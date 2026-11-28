@@ -75,6 +75,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/spotify_windows-859-132758.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cursor/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T19:21:47",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/cursor_windows-859-192147.json",
+   "cleanup": "removed"
   }
  ]
 }

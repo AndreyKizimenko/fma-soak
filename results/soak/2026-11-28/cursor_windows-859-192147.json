@@ -1,0 +1,133 @@
+{
+ "slug": "cursor/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T19:21:47",
+ "catalog_version": "3.32.10",
+ "catalog_id": "789cfe96bdb1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T23:21:36Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-28T17:37:55Z"
+ },
+ "title_id": 35197,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 92,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.32.10"
+ ],
+ "package_version": "3.32.10",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\cursor\\"
+  ],
+  "names": [
+   "Cursor"
+  ],
+  "versions": [
+   "3.32.10"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\cursor\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1096",
+   "2748",
+   "6384",
+   "6668",
+   "7332",
+   "8244",
+   "8884",
+   "9404",
+   "10452",
+   "12280"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping Cursor (PID 1096) before installing.\nStopping Cursor (PID 2748) before installing.\nStopping Cursor (PID 6384) before installing.\nStopping Cursor (PID 6668) before installing.\nStopping Cursor (PID 7332) before installing.\nStopping Cursor (PID 8244) before installing.\nStopping Cursor (PID 8884) before installing.\nStopping Cursor (PID 9404) before installing.\nStopping Cursor (PID 10452) before installing.\nStopping Cursor (PID 12280) before installing.\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping Cursor (PID 1096) before installing.",
+  "Stopping Cursor (PID 2748) before installing.",
+  "Stopping Cursor (PID 6384) before installing.",
+  "Stopping Cursor (PID 6668) before installing.",
+  "Stopping Cursor (PID 7332) before installing.",
+  "Stopping Cursor (PID 8244) before installing.",
+  "Stopping Cursor (PID 8884) before installing.",
+  "Stopping Cursor (PID 9404) before installing.",
+  "Stopping Cursor (PID 10452) before installing.",
+  "Stopping Cursor (PID 12280) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "1188",
+   "2168",
+   "2788",
+   "2856",
+   "5608",
+   "6584",
+   "7856",
+   "8148",
+   "9248",
+   "12228"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\cursor\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-28T19:32:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T23:32:24Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-28T23:32:11Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/cursor_windows-859-192147.json"
+}
