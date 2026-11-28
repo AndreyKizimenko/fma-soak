@@ -19,6 +19,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/tailscale-app_darwin-1788-173414.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-outlook/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-28T18:27:18",
+   "outcome": "environment: installer store: the instance serves 929955840 bytes of the vendor's 1252318554 and the SHA-256 doesn't match the title's",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-outlook_darwin-1798-182718.json",
+   "cleanup": "removed"
   }
  ]
 }
