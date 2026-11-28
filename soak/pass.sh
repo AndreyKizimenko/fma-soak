@@ -2,6 +2,7 @@
 # One soak pass on one platform (task 4.1). loop.py runs this per platform, both side by side, and reads it fresh
 # every pass, so changes here apply from the next pass without restarting the launchd job.
 #   cleanup            uninstall apps an interrupted cycle left on the host (every pass)
+#   leftover recheck   uninstall leftovers (leftovers.py) still there 30 min later become findings (every pass)
 #   canaries (3.5)      when the last canary run on this platform is older than loop.canary_every_hours
 #   update path (3.7)   when the last one is older than loop.update_every_hours; each title runs only when
 #                      runner.update_due says so (new release, new Fleet build, weekly)
@@ -55,6 +56,7 @@ if [[ -n $host ]]; then
     exit $worst
   fi
   step runner.py --cleanup $plat --host $host
+  step leftovers.py --recheck --host $host   # uninstall leftovers from an earlier pass that are due a second look
   if due update-$host $(cfg update_every_hours 12) && fits $(cfg update_budget_minutes 90) "update path"; then step runner.py --update-all $plat --host $host --until "$until"; mkdir -p $stamps && date +%s > $stamps/last-update-$host-$plat; fi
   fits $(cfg recheck_budget_minutes 60) "closed-bug recheck" && step recheck.py run --platform $plat --host $host
   fits $(cfg crosshost_budget_minutes 90) "cross-host repro" && step crosshost.py --platform $plat --host $host
@@ -63,6 +65,7 @@ if [[ -n $host ]]; then
 fi
 if ! step runner.py --online $plat; then step digest.py; exit $worst; fi
 step runner.py --cleanup $plat   # apps an interrupted cycle left behind
+step leftovers.py --recheck --platform $plat   # uninstall leftovers from an earlier pass that are due a second look
 # RC gate: a new build on the instance makes the canaries and the update path due now, so rc_report.py has them on
 # both builds within a pass or two
 cur_build=$(python3 -c "import runner;print(runner.build())" 2>/dev/null)

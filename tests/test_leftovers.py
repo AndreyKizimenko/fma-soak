@@ -1,5 +1,5 @@
 """leftovers.py diff, with the snapshots faked. Run: python3 -m unittest discover -s tests"""
-import os, sys, unittest
+import json, os, sys, tempfile, unittest
 
 os.environ.setdefault("FMA_SOAK_TOKEN", "test")
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "soak"))
@@ -25,8 +25,13 @@ BASE = ["/Applications/Safari.app", "/Library/Preferences/com.apple.x.plist", "r
 
 
 class Diff(unittest.TestCase):
+    """The diff itself, reporting right after the uninstall (recheck_minutes 0; the Recheck class covers the delay)."""
     def setUp(self):
         L.SNAPS.clear(); L.CARRY.clear(); L.RAW.clear()
+        self._rm, L.RECHECK_MINUTES = L.RECHECK_MINUTES, 0
+
+    def tearDown(self):
+        L.RECHECK_MINUTES = self._rm
 
     def test_clean_uninstall_has_no_finding(self):
         rec, found = run("darwin", BASE, BASE + ["/Applications/Foo.app"], BASE)
@@ -107,6 +112,154 @@ class Diff(unittest.TestCase):
         L.CARRY["foo/windows@1"] = ["service:Gone"]
         _, found = run("windows", ["service:Spooler"], ["service:Spooler"], ["service:Spooler"], slug="foo/windows")
         self.assertEqual(found, [])
+
+
+class Recheck(unittest.TestCase):
+    """The delayed recheck: a finding-kind leftover is saved, and only one still there later becomes a finding."""
+    D = "/Library/LaunchDaemons/com.google.GoogleUpdater.wake.system.plist"
+    U = "/Users/jane/Library/LaunchAgents/com.foo.agent.plist"
+
+    def setUp(self):
+        L.SNAPS.clear(); L.CARRY.clear(); L.RAW.clear()
+        self.tmp = tempfile.TemporaryDirectory()
+        self._ws, L.R.WS = L.R.WS, self.tmp.name
+        self._rm, L.RECHECK_MINUTES = L.RECHECK_MINUTES, 30
+        self.pool = os.environ.pop("FMA_SOAK_POOL_SLOT", None)
+
+    def tearDown(self):
+        L.R.WS, L.RECHECK_MINUTES = self._ws, self._rm
+        if self.pool is not None:
+            os.environ["FMA_SOAK_POOL_SLOT"] = self.pool
+        self.tmp.cleanup()
+
+    def cycle(self, left, rec_extra=None, slug="google-chrome/darwin", host=865):
+        """A cycle that leaves `left`, written as runner.finish would; returns (record, findings)."""
+        rec = {"slug": slug, "host": host, "started": "2026-11-28T11:44:42", "findings": [], **(rec_extra or {})}
+        snap = snaps(BASE, BASE + ["/Applications/Google Chrome.app"] + left, BASE + left)
+        L.start(host, "darwin", rec, snap)
+        L.after_install(host, "darwin", rec, snap)
+        L.finish(host, "darwin", rec, lambda shape, msg: rec["findings"].append({"shape": shape, "msg": msg}), True, snap)
+        rec["outcome"] = "findings" if rec["findings"] else "pass"
+        p = L.R.record_path(rec)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        rec["record"] = p
+        json.dump(rec, open(p, "w"))
+        return rec
+
+    def saved(self, host=865):
+        return L.load_pending(host)
+
+    def test_leftover_waits_for_the_recheck(self):
+        rec = self.cycle([self.D])
+        self.assertEqual(rec["findings"], [])
+        self.assertEqual(rec["outcome"], "pass")
+        self.assertIn("recheck", rec["leftovers"])
+        e = self.saved()["google-chrome/darwin"]
+        self.assertEqual(e["items"], [self.D])
+        self.assertEqual(e["record"], os.path.join("results", "soak", "2026-11-28", "google-chrome_darwin-865-114442.json"))
+
+    def test_not_due_yet_is_left_alone(self):
+        self.cycle([self.D])
+        calls = []
+        L.recheck(865, snap=lambda h, p: calls.append(1) or set(BASE), present=lambda h, s: False)
+        self.assertEqual(calls, [])  # no live query before it's due
+        self.assertIn("google-chrome/darwin", self.saved())
+
+    def test_cleared_later_is_not_a_finding(self):
+        # 2026-11-28 on 865: GoogleUpdater removed its own wake daemon within the hour
+        rec = self.cycle([self.D])
+        L.recheck(865, snap=lambda h, p: set(BASE), present=lambda h, s: False, now=time_after(31))
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "pass")
+        self.assertEqual(r["findings"], [])
+        self.assertTrue(r["leftovers"]["recheck"]["result"].startswith("cleared"))
+        self.assertEqual(self.saved(), {})
+        self.assertFalse(os.path.exists(L.pending_path(865)))
+
+    def test_still_there_becomes_a_finding_on_the_original_record(self):
+        rec = self.cycle([self.D])
+        L.recheck(865, snap=lambda h, p: set(BASE + [self.D]), present=lambda h, s: False, now=time_after(31))
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "findings")
+        self.assertEqual(len(r["findings"]), 1)
+        f = r["findings"][0]
+        self.assertEqual(f["shape"], "leftover")
+        self.assertTrue(f["msg"].startswith("the uninstall left 1 item the install created, still there"))  # rc_report match
+        self.assertIn(self.D, f["msg"])
+        self.assertEqual(self.saved(), {})
+
+    def test_flaky_record_becomes_findings_others_keep_their_outcome(self):
+        rec = self.cycle([self.D])
+        r = json.load(open(rec["record"])); r["outcome"] = "flaky: findings on the first run, clean on the retry"
+        json.dump(r, open(rec["record"], "w"))
+        L.recheck(865, snap=lambda h, p: set(BASE + [self.D]), present=lambda h, s: False, now=time_after(31))
+        self.assertEqual(json.load(open(rec["record"]))["outcome"], "findings")
+        rec = self.cycle([self.D], slug="zoom/darwin")
+        r = json.load(open(rec["record"])); r["outcome"] = "environment (known)"
+        json.dump(r, open(rec["record"], "w"))
+        L.recheck(865, snap=lambda h, p: set(BASE + [self.D]), present=lambda h, s: False, now=time_after(31))
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "environment (known)")
+        self.assertEqual(len(r["findings"]), 1)
+
+    def test_user_folder_items_are_saved_without_the_account_name(self):
+        self.cycle([self.U])
+        raw = open(L.pending_path(865)).read()
+        self.assertNotIn("jane", raw)
+        self.assertIn("/Users/<user>/Library/LaunchAgents/com.foo.agent.plist", raw)
+
+    def test_user_folder_item_still_there_matches(self):
+        rec = self.cycle([self.U])
+        L.recheck(865, snap=lambda h, p: set(BASE + [self.U]), present=lambda h, s: False, now=time_after(31))
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "findings")
+        self.assertNotIn("jane", json.dumps(r["findings"]))
+
+    def test_no_answer_keeps_it_then_drops_it(self):
+        rec = self.cycle([self.D])
+        L.recheck(865, snap=lambda h, p: None, present=lambda h, s: False, now=time_after(31))
+        self.assertIn("google-chrome/darwin", self.saved())
+        L.recheck(865, snap=lambda h, p: None, present=lambda h, s: False, now=time_after(25 * 60))
+        self.assertEqual(self.saved(), {})
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "pass")
+        self.assertTrue(r["leftovers"]["recheck"]["result"].startswith("dropped"))
+
+    def test_app_back_on_the_host_is_inconclusive(self):
+        rec = self.cycle([self.D])
+        L.recheck(865, snap=lambda h, p: set(BASE + [self.D]), present=lambda h, s: True, now=time_after(31))
+        r = json.load(open(rec["record"]))
+        self.assertEqual(r["outcome"], "pass")
+        self.assertTrue(r["leftovers"]["recheck"]["result"].startswith("inconclusive"))
+
+    def test_the_apps_own_next_cycle_rechecks_early(self):
+        rec = self.cycle([self.D])
+        L.recheck(865, "google-chrome/darwin", snap=lambda h, p: set(BASE + [self.D]), present=lambda h, s: False,
+                  now=time_after(5))
+        self.assertEqual(json.load(open(rec["record"]))["outcome"], "findings")
+        self.assertEqual(self.saved(), {})
+
+    def test_pool_runner_reports_right_away(self):
+        rec = self.cycle([self.D], rec_extra={"pool_slot": 3})
+        self.assertEqual(len(rec["findings"]), 1)
+        self.assertEqual(self.saved(), {})
+
+    def test_retry_record_takes_over_the_pending_recheck(self):
+        first = self.cycle([self.D])
+        second = {"slug": first["slug"], "host": 865, "record": first["record"].replace("114442", "115219")}
+        L.retried(first, second)
+        self.assertEqual(self.saved()["google-chrome/darwin"]["record"],
+                         os.path.join("results", "soak", "2026-11-28", "google-chrome_darwin-865-115219.json"))
+
+    def test_data_only_leftovers_are_never_saved(self):
+        self.cycle(["/Library/Application Support/Google/GoogleUpdater"])
+        self.assertEqual(self.saved(), {})
+
+
+def time_after(minutes):
+    """now for recheck(): `minutes` after the cycle's leftovers were saved."""
+    return max(e["left_at"] for d in [L.load_pending(865)] for e in d.values()) + minutes * 60 if L.load_pending(865) \
+        else None
 
 
 class Kind(unittest.TestCase):

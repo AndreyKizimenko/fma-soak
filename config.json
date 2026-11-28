@@ -429,6 +429,9 @@
   "enabled": true,
   "finding_kinds": ["app", "launchd", "helper", "extension", "program_dir", "uninstall_key", "service", "task", "run_key"],
   "max_items": 80,
+  "recheck_minutes": 30,
+  "recheck_max_hours": 24,
+  "_recheck_doc": "A finding-kind leftover becomes a finding only if it is still there this many minutes after the uninstall (leftovers.recheck, from runner.run and pass.sh): app updaters tidy up after themselves (Chrome's GoogleUpdater wake daemon on 865, 2026-11-28, gone within the hour). 0 = report right after the uninstall. Pool runners always report right away.",
   "ignore": ["^task:\\\\Microsoft\\\\Windows\\\\", "^service:.+_[0-9a-f]{4,8}$"],
   "_ignore_doc": "regexes for the OS's own churn during a cycle (Windows MDM's EnterpriseMgmt tasks, per-sign-in user-service suffixes); never reported"
  },

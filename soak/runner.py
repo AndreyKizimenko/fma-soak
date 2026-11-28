@@ -1483,6 +1483,12 @@ def restore(rec):
         print(f"   RESTORE FAILED: {rec['slug']} on {host} ended as {rec.get('restore_install_status')}; reinstall it by hand")
 
 
+def record_path(rec):
+    """Where finish() writes a cycle's record (leftovers.py points its delayed recheck at it before it exists)."""
+    return os.path.join(WS, "results", "soak", rec["started"][:10],
+                        f"{rec['slug'].replace('/', '_')}-{rec['host']}-{rec['started'][11:19].replace(':', '')}.json")
+
+
 def finish(rec):
     if rec.get("restore_after") and "restore_install_status" not in rec:
         try:
@@ -1499,9 +1505,9 @@ def finish(rec):
             # findings from a cycle the host dropped out of aren't evidence; keep them in the record, not the digest
             if rec["findings"] and not str(rec.get("outcome")).startswith("environment"):
                 rec["outcome"] = "environment: host unreliable during the cycle (" + "; ".join(why) + ")"
-    d = os.path.join(WS, "results", "soak", rec["started"][:10])
+    p = record_path(rec)
+    d = os.path.dirname(p)
     os.makedirs(d, exist_ok=True)
-    p = os.path.join(d, f"{rec['slug'].replace('/', '_')}-{rec['host']}-{rec['started'][11:19].replace(':', '')}.json")
     if rec["findings"] and (CFG.get("evidence_context") or os.environ.get("FMA_SOAK_UI_EMAIL") or os.environ.get("FMA_SOAK_UI_TOKEN")):
         os.makedirs(os.path.join(d, "evidence"), exist_ok=True)
         try:
@@ -1523,14 +1529,19 @@ def norm(f):
 def run(fn, slug, host):
     """Task 3.8: a cycle with findings runs once more before it counts. Same result twice = reproducible;
     a clean second run = flaky, reported as its own class, never folded into pass."""
+    import leftovers
+    try:  # an earlier cycle's leftovers that are due (or this app's, before it's installed again)
+        leftovers.recheck(host, slug)
+    except Exception as e:  # never costs the cycle
+        print(f"leftover recheck on {host} failed: {type(e).__name__}: {e}")
     first = fn(slug, host)
     if first.get("outcome") != "findings":
         return first
     print(f"{slug} on {host}: retrying once to check the findings reproduce")
-    import leftovers
     leftovers.carry(first, host)
     second = fn(slug, host)
     second["retry_of"] = first["record"]
+    leftovers.retried(first, second)
     if second.get("outcome") == "pass":
         second["outcome"] = "flaky: findings on the first run, clean on the retry"
     elif second.get("outcome") == "findings":

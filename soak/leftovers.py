@@ -27,8 +27,17 @@ generated uninstall scripts don't promise to remove it.
 A cycle's retry starts from a host that still has the first run's leftovers, so its snapshot 0 already holds them
 and they wouldn't count as created. carry() hands the first run's items to the retry, which reports any that are
 still there, so a leftover reproduces instead of turning the result flaky.
+
+Delayed recheck. Snapshot 2 comes seconds after the uninstall, and some apps' own updaters tidy up later: Chrome's
+uninstall left GoogleUpdater's wake LaunchDaemon on 865 (2026-11-28, retry too), and an hour later GoogleUpdater had
+removed it itself. So a finding-kind leftover isn't a finding yet: finish() saves it to
+results/state/leftovers-<host>.json (account names replaced by <user>: the results branch is public) and
+recheck() looks again leftovers.recheck_minutes later (default 30), from runner.run() before the host's next app and
+from pass.sh. Still there: the original cycle record gets the "leftover" finding (pass/flaky -> findings). Gone: the
+record notes it cleared. An app's own next cycle rechecks its items first, whatever the time, before it reinstalls.
+Pool runners (FMA_SOAK_POOL_SLOT) are gone by then, so they report right away, as before.
 """
-import os, re, sys, time
+import argparse, json, os, re, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -45,6 +54,8 @@ CARRY = {}  # "slug@host" -> finding-kind items the first run of a retry pair le
 SNAPS = {}  # "slug@host" -> {phase: set of items}, this cycle's snapshots (process memory only, never saved)
 RAW = {}    # "slug@host" -> the last cycle's finding-kind leftovers, unscrubbed: the record's copy gets user names
             # scrubbed and wouldn't match the host's paths in the retry
+RECHECK_MINUTES = CFG.get("recheck_minutes", 30)  # 0: report right after the uninstall (no delayed recheck)
+RECHECK_MAX_HOURS = CFG.get("recheck_max_hours", 24)  # a host that doesn't answer that long: dropped, noted on the record
 
 
 def q(v):
@@ -178,9 +189,147 @@ def finish(host, plat, rec, find, app_gone, snap=snapshot):
               items={k: R.scrub_all(v[:MAX_ITEMS]) for k, v in sorted(by_kind.items())})
     bad = [it for k, v in sorted(by_kind.items()) if k in FINDING_KINDS for it in v]
     RAW[key] = bad
-    if bad and app_gone:
-        shown = ", ".join(R.scrub(x) for x in bad[:3]) + (f" and {len(bad) - 3} more" if len(bad) > 3 else "")
-        find("leftover", f"the uninstall left {len(bad)} item{'s' if len(bad) != 1 else ''} the install created: {shown}")
+    if not (bad and app_gone):
+        return
+    if RECHECK_MINUTES and not (rec.get("pool_slot") or os.environ.get("FMA_SOAK_POOL_SLOT")):
+        defer(host, plat, rec, bad, s[2])
+        return
+    find("leftover", message(bad))
+
+
+def message(items, minutes=None):
+    shown = ", ".join(R.scrub(x) for x in items[:3]) + (f" and {len(items) - 3} more" if len(items) > 3 else "")
+    later = f", still there {minutes} min later" if minutes is not None else ""
+    return f"the uninstall left {len(items)} item{'s' if len(items) != 1 else ''} the install created{later}: {shown}"
+
+
+# ---- delayed recheck ----
+
+_USER_DIR = [re.compile(r"^(/Users/)(?!Shared/)[^/]+"), re.compile(r"(?i)^(dir:C:\\Users\\)(?!Public\\)[^\\]+")]
+
+
+def norm(items):
+    """Items as saved for the recheck, with account names out: user folders -> <user>, then runner.scrub. The same on
+    both sides of the comparison, so an item in any user's folder matches. scrub() learns names as it reads them, so
+    it reads the raw items once first."""
+    items = list(items)
+    for it in items:
+        R.scrub(it)
+    out = []
+    for it in items:
+        for rx in _USER_DIR:
+            it = rx.sub(r"\1<user>", it)
+        out.append(R.scrub(it))
+    return out
+
+
+def pending_path(host):
+    return os.path.join(R.WS, "results", "state", f"leftovers-{host}.json")
+
+
+def load_pending(host):
+    try:
+        return json.load(open(pending_path(host)))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_pending(host, d):
+    p = pending_path(host)
+    if not d:
+        if os.path.exists(p):
+            os.remove(p)
+        return
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(d, open(p, "w"), indent=1)
+
+
+def defer(host, plat, rec, bad, snap2, now=None):
+    now = now or time.time()
+    d = load_pending(host)
+    d[rec["slug"]] = {"slug": rec["slug"], "plat": plat, "record": os.path.relpath(R.record_path(rec), R.WS),
+                      "items": sorted(set(norm(bad))), "left_at": now, "due": now + RECHECK_MINUTES * 60}
+    save_pending(host, d)
+    rec["leftovers"]["recheck"] = (f"{len(bad)} finding-kind item(s) left; rechecked from "
+                                   f"{time.strftime('%H:%M', time.localtime(now + RECHECK_MINUTES * 60))} before reporting")
+
+
+def retried(first, second):
+    """A retry's record supersedes the first run's: point a pending recheck that still names the first at the second
+    (the retry's own leftover check didn't run, or found nothing new to save)."""
+    host = first["host"]
+    d = load_pending(host)
+    e = d.get(first["slug"])
+    if e and first.get("record") and second.get("record") and \
+            os.path.join(R.WS, e["record"]) == first["record"]:
+        e["record"] = os.path.relpath(second["record"], R.WS)
+        save_pending(host, d)
+
+
+def note(e, recheck, still=()):
+    """Write the recheck's result into the original cycle record."""
+    p = os.path.join(R.WS, e["record"])
+    try:
+        r = json.load(open(p))
+    except (OSError, ValueError):
+        print(f"leftover recheck: record {e['record']} not found, result dropped: {recheck}")
+        return None
+    r.setdefault("leftovers", {})["recheck"] = recheck
+    if still:
+        r.setdefault("findings", []).append({"shape": "leftover", "msg": message(list(still), recheck["minutes"])})
+        o = str(r.get("outcome"))
+        if o == "pass" or o.startswith("flaky"):
+            r["outcome"] = "findings"
+    json.dump(r, open(p, "w"), indent=1)
+    print(f"leftover recheck {e['slug']} on {r.get('host')}: {recheck['result']} -> {e['record']}")
+    return r
+
+
+def app_present(host, slug):
+    try:
+        q = R.catalog_manifest(slug)["versions"][0]["queries"]["exists"]
+    except Exception:
+        return None
+    return R.present(host, q)
+
+
+def recheck(host, slug=None, snap=snapshot, present=app_present, now=None):
+    """Recheck this host's due leftovers (and `slug`'s, due or not: its cycle is about to reinstall it)."""
+    d = load_pending(host)
+    now = now or time.time()
+    due = [k for k, e in d.items() if e["due"] <= now or k == slug]
+    if not due:
+        return
+    s = snap(host, d[due[0]]["plat"])
+    fresh = set(norm(s)) if s is not None else None
+    for k in due:
+        e = d[k]
+        minutes = round((now - e["left_at"]) / 60)
+        base = {"at": time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(now)), "minutes": minutes}
+        if fresh is None:
+            if now - e["left_at"] < RECHECK_MAX_HOURS * 3600:
+                continue  # try again next time
+            note(e, {**base, "result": f"dropped: the host didn't answer the live query for {RECHECK_MAX_HOURS} h"})
+        elif present(host, e["slug"]) is True:
+            note(e, {**base, "result": "inconclusive: the app was on the host again at the recheck"})
+        else:
+            still = [i for i in e["items"] if i in fresh]
+            gone = [i for i in e["items"] if i not in fresh]
+            res = (f"still there: {len(still)}" + (f", cleared: {len(gone)}" if gone else "")) if still else \
+                f"cleared: all {len(gone)} gone {minutes} min after the uninstall"
+            note(e, {**base, "result": res, "still": still[:MAX_ITEMS], "cleared": gone[:MAX_ITEMS]}, still)
+        del d[k]
+    save_pending(host, d)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description="delayed recheck of uninstall leftovers (pass.sh, every pass)")
+    ap.add_argument("--recheck", action="store_true", required=True)
+    g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument("--host", type=int)
+    g.add_argument("--platform", choices=["darwin", "windows"], help="the platform's primary host")
+    a = ap.parse_args()
+    recheck(a.host or R.CFG["hosts"][a.platform][0])
 
 
 def carry(first, host):
