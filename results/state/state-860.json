@@ -3,6 +3,7 @@
   "herdr/darwin": 50014
  },
  "harness_installed": {
-  "herdr/darwin@860": true
+  "herdr/darwin@860": true,
+  "visual-studio-code/darwin@860": true
  }
 }
