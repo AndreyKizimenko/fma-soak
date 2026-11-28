@@ -1,6 +1,6 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "firefox/windows@861": true
+  "firefox@nightly/windows@861": true
  }
 }
