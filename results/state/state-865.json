@@ -1,6 +1,13 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "zoom/darwin@865": true
+  "slack/darwin@865": true
+ },
+ "harness_pins": {
+  "12956": {
+   "slug": "slack/darwin",
+   "version": "4.53.287",
+   "at": "2026-11-28T13:42:39"
+  }
  }
 }

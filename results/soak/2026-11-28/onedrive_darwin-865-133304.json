@@ -1,0 +1,98 @@
+{
+ "slug": "onedrive/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "0eb14007e113",
+ "started": "2026-11-28T13:33:04",
+ "findings": [
+  {
+   "shape": "S4",
+   "msg": "self-service changed by pinning (#59238): True -> False"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T17:32:59Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T17:32:43Z"
+ },
+ "title_id": 23411,
+ "cached_versions": [
+  "26.212.1029",
+  "26.213.1101"
+ ],
+ "active_before": "26.213.1101",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "26.212.1029",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft OneDrive\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/OneDrive.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/OneDrive.app/Contents/MacOS/OneDrive",
+  "bundle_id": "com.microsoft.OneDrive",
+  "versions": [
+   "26.212.1029"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "26.213.1101",
+ "self_service_after_unpin": true,
+ "app_during_upgrade": "closed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 31,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft OneDrive\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_processes_after": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/OneDrive.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/OneDrive.app/Contents/MacOS/OneDrive",
+  "bundle_id": "com.microsoft.OneDrive",
+  "versions": [
+   "26.213.1101"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [
+   "5887"
+  ],
+  "note": null
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 32,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-28T13:37:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T17:37:44Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T17:37:33Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-28/evidence/onedrive_darwin-865-133304-library.png",
+  "inventory": "results/soak/2026-11-28/evidence/onedrive_darwin-865-133304-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/onedrive_darwin-865-133304.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/onedrive_darwin-865-132801.json"
+}
