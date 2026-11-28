@@ -1,0 +1,47 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-creative-cloud/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-creative-cloud.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "4577157e76",
+   "date": "2025-09-22",
+   "title": "4 FMA's (#32460)"
+  },
+  {
+   "sha": "bf025c9d7b",
+   "date": "2025-09-22",
+   "title": "feat: add Adobe Creative Cloud as a maintained app (#30500)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59231,
+   "state": "open",
+   "title": "Move all approved art assets to the company Drive"
+  },
+  {
+   "number": 58758,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Adobe Creative Cloud (Windows) uninstall soon after install reports"
+  },
+  {
+   "number": 28356,
+   "state": "closed",
+   "title": "More macOS Fleet-maintained apps"
+  },
+  {
+   "number": 55338,
+   "state": "closed",
+   "title": "Microsoft Edge FMA: install replaces Edge while it's still running and reports success"
+  },
+  {
+   "number": 45414,
+   "state": "closed",
+   "title": "Software inventory: Add Adobe plugins"
+  }
+ ]
+}

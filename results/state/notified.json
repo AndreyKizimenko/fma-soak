@@ -877,6 +877,7 @@
   "the-unarchiver/darwin@865|S1"
  ],
  "2026-11-28": [
+  "adobe-creative-cloud/darwin@1778|leftover",
   "chatgpt/darwin@1706|S1",
   "docker/windows@859|install",
   "docker/windows@861|install",
@@ -886,6 +887,8 @@
   "google-chrome/darwin@865|leftover",
   "microsoft-powerpoint/darwin@1767|leftover",
   "microsoft-word/darwin@860|leftover",
+  "microsoft-word/darwin@865|S6",
+  "microsoft-word/darwin@865|leftover",
   "phpstorm/darwin@865|install",
   "zoom/darwin@860|S1",
   "zoom/darwin@865|S1"
