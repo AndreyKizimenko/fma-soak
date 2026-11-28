@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T17:18:37",
+ "built": "2026-11-28T17:52:49",
  "items": [
   {
    "issue": 55961,
@@ -2145,7 +2145,7 @@
    "title": "Fleet-maintained apps: Tailscale (macOS) can't be updated or uninstalled after Fleet installs it (\"did not quit\")",
    "slug": "tailscale-app/darwin",
    "platform": "darwin",
-   "host": 636,
+   "host": 1788,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-09T01:39:30",

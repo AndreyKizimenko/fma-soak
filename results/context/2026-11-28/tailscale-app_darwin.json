@@ -1,0 +1,27 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale-app/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/tailscale-app.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "30a6adcdc0",
+   "date": "2026-11-09",
+   "title": "Fleet-maintained apps: stop Tailscale (macOS) with SIGTERM so it can be updated and uninst"
+  },
+  {
+   "sha": "0fc207518f",
+   "date": "2025-11-25",
+   "title": "Add Tailscale as a macOS FMA (#36257)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57920,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Tailscale (macOS) can't be updated or uninstalled after Fleet insta"
+  }
+ ]
+}
