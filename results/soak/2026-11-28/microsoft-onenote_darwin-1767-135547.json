@@ -1,0 +1,123 @@
+{
+ "slug": "microsoft-onenote/darwin",
+ "host": 1767,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T13:55:47",
+ "catalog_version": "16.115.2",
+ "catalog_id": "087799a270c9",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T17:55:39Z",
+  "restarted": "2026-11-28T17:26:06.824915Z",
+  "software_updated": "2026-11-28T17:54:56Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 19560,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft OneNote\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "16.115.2"
+ ],
+ "package_version": "16.115.2",
+ "context_after_install": {
+  "path": "/Applications/Microsoft OneNote.app",
+  "bundle": "0:0 0775",
+  "executable": "0:0 0775",
+  "exe": "/Applications/Microsoft OneNote.app/Contents/MacOS/Microsoft OneNote",
+  "bundle_id": "com.microsoft.onenote.mac",
+  "versions": [
+   "16.115.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.microsoft.package.Microsoft_OneNote.app\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Microsoft OneNote.app\" 2>/dev/null || :\nForgot package 'com.microsoft.package.Microsoft_OneNote.app' on '/'.\n/Users/<user>/Library/Application Scripts/com.microsoft.onenote.mac* doesn't exist.\n/Users/<user>/Library/Containers/com.microsoft.onenote.mac* doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft OneNote\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "65386"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "enote.mac' was running; will relaunch after installation.\nQuitting application 'com.microsoft.onenote.mac'...\nApplication 'com.microsoft.onenote.mac' did not quit.\nLast quit error: 52:56: execution error: Microsoft OneNote got an error: User canceled. (-128)\nStopping application 'com.microsoft.onenote.mac'...\nApplication 'com.microsoft.onenote.mac' stopped.\ninstaller: Package name is Microsoft OneNote\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.microsoft.onenote.mac'...\nApplication 'com.microsoft.onenote.mac' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.microsoft.onenote.mac' was running; will relaunch after installation.",
+  "Quitting application 'com.microsoft.onenote.mac'...",
+  "Application 'com.microsoft.onenote.mac' did not quit.",
+  "Last quit error: 52:56: execution error: Microsoft OneNote got an error: User canceled. (-128)",
+  "Stopping application 'com.microsoft.onenote.mac'...",
+  "Application 'com.microsoft.onenote.mac' stopped.",
+  "Relaunching application 'com.microsoft.onenote.mac'...",
+  "Application 'com.microsoft.onenote.mac' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "67551",
+   "path": "/Applications/Microsoft OneNote.app/Contents/MacOS/Microsoft OneNote",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Microsoft OneNote got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Microsoft OneNote got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "pp\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.microsoft.package.Microsoft_OneNote.app\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Microsoft OneNote.app\" 2>/dev/null || :\nForgot package 'com.microsoft.package.Microsoft_OneNote.app' on '/'.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.onenote.mac.\nremoving /Users/<user>/Library/Containers/com.microsoft.onenote.mac.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-28T14:07:56",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T18:07:49Z",
+  "restarted": "2026-11-28T17:26:06.824915Z",
+  "software_updated": "2026-11-28T18:07:25Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-onenote_darwin-1767-135547.json"
+}
