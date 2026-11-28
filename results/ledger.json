@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T15:53:02",
+ "built": "2026-11-28T17:18:31",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -58,7 +58,7 @@
      "apps": 10,
      "on_time": 9,
      "overdue": {
-      "google-drive/windows": 189
+      "google-drive/windows": 191
      }
     },
     {
@@ -42495,16 +42495,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 99,
+   "lifecycle_runs": 100,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:41",
+    "date": "2026-11-28T15:56:31",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-11-28/claude-arm64_windows-863-151041.json",
+    "record": "results/soak/2026-11-28/claude-arm64_windows-863-155631.json",
     "findings": []
    }
   },
@@ -44207,16 +44207,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 51,
+   "lifecycle_runs": 52,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:26",
+    "date": "2026-11-28T15:56:26",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-28/google-chrome-arm64_windows-864-151026.json",
+    "record": "results/soak/2026-11-28/google-chrome-arm64_windows-864-155626.json",
     "findings": []
    }
   },
@@ -47041,16 +47041,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 51,
+   "lifecycle_runs": 52,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:51",
+    "date": "2026-11-28T15:56:38",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-28/slack-arm64_windows-863-151051.json",
+    "record": "results/soak/2026-11-28/slack-arm64_windows-863-155638.json",
     "findings": []
    }
   },
@@ -48625,16 +48625,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 99,
+   "lifecycle_runs": 100,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:46",
+    "date": "2026-11-28T15:56:34",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-11-28/zoom-arm64_windows-863-151046.json",
+    "record": "results/soak/2026-11-28/zoom-arm64_windows-863-155634.json",
     "findings": []
    }
   },
@@ -50522,16 +50522,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 99,
+   "lifecycle_runs": 100,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:54",
+    "date": "2026-11-28T15:56:41",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-28/docker-arm64_windows-863-151054.json",
+    "record": "results/soak/2026-11-28/docker-arm64_windows-863-155641.json",
     "findings": []
    }
   },
@@ -54169,16 +54169,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 99,
+   "lifecycle_runs": 100,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T15:10:19",
+    "date": "2026-11-28T15:56:19",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-28/visual-studio-code-arm64_windows-864-151019.json",
+    "record": "results/soak/2026-11-28/visual-studio-code-arm64_windows-864-155619.json",
     "findings": []
    }
   },
@@ -54875,16 +54875,16 @@
    }
   },
   "adobe-creative-cloud/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-18T04:06:12",
-   "last_cycled": "2026-11-18T04:06:12",
+   "last_cycled": "2026-11-28T15:56:46",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-18T04:06:12",
+    "outcome": "skipped: the host's queue was still busy after 30 min; nothing queued",
+    "date": "2026-11-28T16:28:09",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.11.0.478.6",
-    "record": "results/soak/2026-11-18/adobe-creative-cloud_darwin-860-040612.json",
+    "record": "results/soak/2026-11-28/adobe-creative-cloud_darwin-860-162809.json",
     "findings": []
    }
   },
@@ -56260,16 +56260,16 @@
    }
   },
   "linear/windows@862": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-18T05:37:29",
-   "last_cycled": "2026-11-21T17:25:20",
+   "last_cycled": "2026-11-28T15:56:05",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-21T17:25:20",
+    "date": "2026-11-28T15:56:05",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.32.8",
-    "record": "results/soak/2026-11-21/linear_windows-862-172520.json",
+    "record": "results/soak/2026-11-28/linear_windows-862-155605.json",
     "findings": []
    }
   },
@@ -63659,16 +63659,16 @@
    }
   },
   "drawio/windows@862": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-21T17:17:41",
-   "last_cycled": "2026-11-25T04:41:09",
+   "last_cycled": "2026-11-28T16:06:15",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T04:41:09",
+    "date": "2026-11-28T16:06:15",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "32.7.4",
-    "record": "results/soak/2026-11-25/drawio_windows-862-044109.json",
+    "record": "results/soak/2026-11-28/drawio_windows-862-160615.json",
     "findings": []
    }
   },
@@ -74177,6 +74177,20 @@
     "findings": [
      "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.acc.installer.v2, /Library/LaunchDaemons/com.adobe.acc.installer.v2.plist"
     ]
+   }
+  },
+  "adobe-creative-cloud/darwin@865": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-11-28T15:55:49",
+   "last_cycled": "2026-11-28T15:55:49",
+   "last_lifecycle": {
+    "outcome": "skipped: the host's queue was still busy after 30 min; nothing queued",
+    "date": "2026-11-28T16:27:16",
+    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "catalog_version": "6.11.0.478.6",
+    "record": "results/soak/2026-11-28/adobe-creative-cloud_darwin-865-162716.json",
+    "findings": []
    }
   },
   "displaylink/darwin@90001": {

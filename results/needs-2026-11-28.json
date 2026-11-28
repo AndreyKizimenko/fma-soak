@@ -107,7 +107,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "not on 860 (skipped) [record](soak/2026-11-28/adobe-creative-cloud_darwin-860-162809.json)",
   "record": "results/soak/2026-11-28/adobe-creative-cloud_darwin-1778-153350.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-creative-cloud/darwin.json), [adobe-creative-cloud.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-creative-cloud.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-09-22 4 FMA's (#32460); 2025-09-22 feat: add Adobe Creative Cloud as a maintained app (#30500) \u00b7 issues mentioning it: #59231 (open), #58758 (closed), #28356 (closed), #55338 (closed), #45414 (closed)"
  },
