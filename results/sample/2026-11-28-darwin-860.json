@@ -43,6 +43,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-word_darwin-860-145018.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "priority twice_daily: last cycled 11 h ago",
+   "started": "2026-11-28T14:59:28",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/slack_darwin-860-145928.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
