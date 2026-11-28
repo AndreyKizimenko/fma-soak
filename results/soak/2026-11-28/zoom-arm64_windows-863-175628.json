@@ -1,0 +1,24 @@
+{
+ "slug": "zoom-arm64/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T17:56:28",
+ "catalog_version": "7.2.51704",
+ "catalog_id": "7f7dbd35709e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T21:56:24Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-28T21:31:08Z"
+ },
+ "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
+ "finished": "2026-11-28T17:56:31",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T21:56:24Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-28T21:31:08Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/zoom-arm64_windows-863-175628.json"
+}
