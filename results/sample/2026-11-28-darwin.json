@@ -43,6 +43,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/visual-studio-code_darwin-865-073749.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "microsoft-teams/darwin",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-28T14:43:59",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-teams_darwin-865-144359.json",
+   "cleanup": "removed"
   }
  ]
 }
