@@ -67,6 +67,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/teamviewer_windows-859-103750.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "spotify/windows",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-28T13:27:57",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/spotify_windows-859-132758.json",
+   "cleanup": "removed"
   }
  ]
 }
