@@ -27,6 +27,22 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-onenote_darwin-1767-135547.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-reader/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-28T18:29:44",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/adobe-acrobat-reader_darwin-1801-184249.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "iterm2/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-28T18:57:28",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/iterm2_darwin-1801-185729.json",
+   "cleanup": "removed"
   }
  ]
 }
