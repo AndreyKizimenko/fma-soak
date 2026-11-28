@@ -1,0 +1,123 @@
+{
+ "slug": "microsoft-word/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T15:21:41",
+ "catalog_version": "16.115.2",
+ "catalog_id": "053f2e8a2bc0",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created: /Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T19:21:34Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T19:21:10Z"
+ },
+ "title_id": 389,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 1,
+  "items": {
+   "launchd": [
+    "/Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_40v' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "16.115.2"
+ ],
+ "package_version": "16.115.2",
+ "context_after_install": {
+  "path": "/Applications/Microsoft Word.app",
+  "bundle": "0:0 0775",
+  "executable": "0:0 0775",
+  "exe": "/Applications/Microsoft Word.app/Contents/MacOS/Microsoft Word",
+  "bundle_id": "com.microsoft.Word",
+  "versions": [
+   "16.115.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 76,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_l48' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "39464"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 152,
+ "open_reinstall_output_tail": "Installing software...\nFailed\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_7mX' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade failed..\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "39869"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "for 'com.microsoft.pkg.licensing' found at '/'.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.Word.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.word.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/CrashReporter/Microsoft Word_*.plist doesn't exist.\nremoving /Users/<user>/Library/Containers/com.microsoft.Word.\n/Users/<user>/Library/Preferences/com.microsoft.Word.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.Word.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-28T15:33:06",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T19:33:04Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T19:32:45Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-28/evidence/microsoft-word_darwin-865-152141-library.png",
+  "inventory": "results/soak/2026-11-28/evidence/microsoft-word_darwin-865-152141-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-word_darwin-865-152141.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-word_darwin-865-150957.json",
+ "crosshost_of": "soak/2026-11-28/microsoft-word_darwin-860-145018.json"
+}

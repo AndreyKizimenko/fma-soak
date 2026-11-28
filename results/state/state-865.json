@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "microsoft-word/darwin": 389
- },
- "harness_installed": {
-  "microsoft-word/darwin@865": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
