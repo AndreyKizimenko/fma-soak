@@ -3,7 +3,6 @@
   "herdr/darwin": 50014
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "adobe-creative-cloud/darwin@860": true
+  "herdr/darwin@860": true
  }
 }
