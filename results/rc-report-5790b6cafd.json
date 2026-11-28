@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 4956,
+ "current_runs": 4977,
  "regressions": [],
  "catalog": [
   {
@@ -481,6 +481,27 @@
    "passes_elsewhere": []
   },
   {
+   "app": "slack/darwin@865",
+   "kind": "update_path",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-15/slack_darwin-865-175957.json",
+   "current_record": "soak/2026-11-28/slack_darwin-865-134705.json",
+   "findings": [
+    "S4: self-service changed by pinning (#59238): True -> False"
+   ],
+   "triaged": [
+    "filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed"
+   ],
+   "why": "passed on the baseline",
+   "reproduced": true,
+   "cause": null,
+   "check": "self-service flag across pin/unpin (a999477c)",
+   "passed_on_current": "2026-11-20T13:09:46",
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  },
+  {
    "app": "slack/windows@861",
    "kind": "update_path",
    "baseline": "pass",
@@ -893,6 +914,6 @@
    "triaged": []
   }
  ],
- "compared": 368,
+ "compared": 369,
  "canaries_not_yet_on_current": []
 }

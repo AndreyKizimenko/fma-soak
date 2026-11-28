@@ -1,0 +1,42 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-powerpoint/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-powerpoint.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "8fe43cb84a",
+   "date": "2025-11-17",
+   "title": "Add Microsoft PowerPoint as a macOS Fleet-maintained app (#35408)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57412,
+   "state": "open",
+   "title": "AI-native configuration profile builder: support 3rd party apps"
+  },
+  {
+   "number": 42446,
+   "state": "closed",
+   "title": "GitOps apply fails when multiple Fleet Maintained Apps share the same installer hash"
+  },
+  {
+   "number": 40647,
+   "state": "closed",
+   "title": "Fleet maintained apps (FMA): Microsoft Office apps (Outlook, PowerPoint, OneNote) show con"
+  },
+  {
+   "number": 42673,
+   "state": "closed",
+   "title": "Incorrect \"Update available\" status when installed version omits trailing build numbers"
+  },
+  {
+   "number": 9386,
+   "state": "closed",
+   "title": "Packages misidentified when scanning for vulnerabilities"
+  }
+ ]
+}
