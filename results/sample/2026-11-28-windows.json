@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-office_windows-861-071211.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "thunderbird/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-28T13:28:03",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/thunderbird_windows-861-132803.json",
+   "cleanup": "removed"
   }
  ]
 }
