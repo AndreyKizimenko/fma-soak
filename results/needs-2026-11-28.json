@@ -100,6 +100,18 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/phpstorm/darwin.json), [phpstorm.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/phpstorm.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2025-11-15 FMA: PhpStorm for macOS (#35578) \u00b7 issues mentioning it: #58173 (closed), #56431 (closed), #35579 (closed), #47478 (closed), #37326 (closed)"
  },
  {
+  "app": "adobe-acrobat-reader/darwin@1801",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/adobe-acrobat-reader_darwin-1801-184249.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-reader/darwin.json), [adobe-acrobat-reader.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-reader.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Fix Adobe Acrobat Reader FMA (macOS) reinstall after Adobe's updater runs (#59951); 2025-12-03 Freeze versioning on Adobe Acrobat Pro (macOS) (#36609); 2025-12-02 Update Fleet-maintained apps (#36589) \u00b7 issues mentioning it: #57681 (open), #59939 (closed), #48355 (open), #51577 (closed), #46324 (closed)"
+ },
+ {
   "app": "adobe-creative-cloud/darwin@1778",
   "shape": "leftover",
   "msgs": [

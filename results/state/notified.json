@@ -877,6 +877,7 @@
   "the-unarchiver/darwin@865|S1"
  ],
  "2026-11-28": [
+  "adobe-acrobat-reader/darwin@1801|leftover",
   "adobe-creative-cloud/darwin@1778|leftover",
   "chatgpt/darwin@1706|S1",
   "docker/windows@859|install",

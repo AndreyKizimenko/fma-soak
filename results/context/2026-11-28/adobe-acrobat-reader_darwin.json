@@ -1,0 +1,52 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-reader/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-reader.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "3e7b164b6f",
+   "date": "2026-11-27",
+   "title": "Fix Adobe Acrobat Reader FMA (macOS) reinstall after Adobe's updater runs (#59951)"
+  },
+  {
+   "sha": "c8d581283d",
+   "date": "2025-12-03",
+   "title": "Freeze versioning on Adobe Acrobat Pro (macOS) (#36609)"
+  },
+  {
+   "sha": "e653b5be7f",
+   "date": "2025-12-02",
+   "title": "Update Fleet-maintained apps (#36589)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57681,
+   "state": "open",
+   "title": "FMA: Adobe Acrobat Reader (Windows) shows up in inventory under a separate \"DC\" title, not"
+  },
+  {
+   "number": 59939,
+   "state": "closed",
+   "title": "Adobe Acrobat Reader FMA does not report as installed"
+  },
+  {
+   "number": 48355,
+   "state": "open",
+   "title": "Account for .pkg FMAs that can't reinstall older versions without uninstalling first"
+  },
+  {
+   "number": 51577,
+   "state": "closed",
+   "title": "FMA auto update cron job doesn't update install scripts for FMAs"
+  },
+  {
+   "number": 46324,
+   "state": "closed",
+   "title": "FMA: Adobe Acrobat Reader does not install but reports as installed"
+  }
+ ]
+}
