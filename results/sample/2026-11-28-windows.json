@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/thunderbird_windows-861-132803.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "7-zip/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-28T17:21:48",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/7-zip_windows-861-172148.json",
+   "cleanup": "removed"
   }
  ]
 }
