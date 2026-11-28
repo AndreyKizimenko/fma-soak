@@ -43,6 +43,22 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/github_darwin-1770-133028.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "sublime-text/darwin",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-28T15:12:17",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_darwin-1778-151217.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-creative-cloud/darwin",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-28T15:22:29",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/adobe-creative-cloud_darwin-1778-153350.json",
+   "cleanup": "removed"
   }
  ]
 }
