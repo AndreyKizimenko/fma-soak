@@ -1,0 +1,90 @@
+{
+ "slug": "teleport-suite/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T12:53:52",
+ "catalog_version": "19.0.1",
+ "catalog_id": "48537161fe44",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T16:53:44Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T16:53:41Z"
+ },
+ "title_id": 23434,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is \ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "19.0.1"
+ ],
+ "package_version": "19.0.1",
+ "context_after_install": {
+  "path": "/Applications/tsh.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/tsh.app/Contents/MacOS/tsh",
+  "bundle_id": "com.gravitational.teleport.tsh",
+  "versions": [
+   "19.0.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "ional.teleport.tsh' found at '/'.\nNo receipt for '(.*).com.gravitational.teleport.tsh' found at '/'.\npkgutil --pkg-info-plist \"com.gravitational.teleport\"\nsudo pkgutil --only-files --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.gravitational.teleport' on '/'.\n/Users/<user>/.tsh doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is \ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 0, 'pids': [], 'note': None})",
+ "open_reinstall_before_close": "",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": ".gravitational.teleport.tsh' found at '/'.\npkgutil --pkg-info-plist \"com.gravitational.teleport\"\nsudo pkgutil --only-files --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.gravitational.teleport' on '/'.\nRemoving Teleport client-tools cache '/Users/<user>/.tsh/bin'.\nremoving /Users/<user>/.tsh.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-28T13:00:19",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T17:00:19Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T16:59:58Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/teleport-suite_darwin-865-125352.json"
+}
