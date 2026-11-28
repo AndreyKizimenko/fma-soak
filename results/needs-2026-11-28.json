@@ -179,8 +179,20 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-11-28/tailscale-app_darwin-860-180513.json)",
   "record": "results/soak/2026-11-28/tailscale-app_darwin-1788-173414.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale-app/darwin.json), [tailscale-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/tailscale-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-09 Fleet-maintained apps: stop Tailscale (macOS) with SIGTERM so it can be updated and uninst; 2025-11-25 Add Tailscale as a macOS FMA (#36257) \u00b7 issues mentioning it: #57920 (closed)"
+ },
+ {
+  "app": "tailscale-app/darwin@860",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: sysext:io.tailscale.ipn.macsys.network-extension"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/tailscale-app_darwin-860-180513.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale-app/darwin.json), [tailscale-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/tailscale-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-09 Fleet-maintained apps: stop Tailscale (macOS) with SIGTERM so it can be updated and uninst; 2025-11-25 Add Tailscale as a macOS FMA (#36257) \u00b7 issues mentioning it: #57920 (closed)"
  }
 ]
