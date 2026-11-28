@@ -1,0 +1,102 @@
+{
+ "slug": "whatsapp/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "ce6aa21cac33",
+ "started": "2026-11-28T13:51:48",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T17:51:39Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T17:51:27Z"
+ },
+ "title_id": 13118,
+ "cached_versions": [
+  "26.47.21",
+  "26.48.12"
+ ],
+ "active_before": "26.48.12",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "26.47.21",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_KlMtMo</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk34</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk34\" ejected.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/WhatsApp.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/WhatsApp.app/Contents/MacOS/WhatsApp",
+  "bundle_id": "net.whatsapp.WhatsApp",
+  "versions": [
+   "26.47.21"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "26.48.12",
+ "self_service_after_unpin": false,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [
+   "13998"
+  ],
+  "note": null
+ },
+ "app_during_upgrade": "open",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 46,
+ "upgrade_install_output_tail": "key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk34</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk34\" ejected.\nApplication 'net.whatsapp.WhatsApp' was running; will relaunch after installation.\nQuitting application 'net.whatsapp.WhatsApp'...\nApplication 'net.whatsapp.WhatsApp' quit successfully.\nRelaunching application 'net.whatsapp.WhatsApp'...\nApplication 'net.whatsapp.WhatsApp' relaunched successfully.\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [
+  "Application 'net.whatsapp.WhatsApp' was running; will relaunch after installation.",
+  "Quitting application 'net.whatsapp.WhatsApp'...",
+  "Application 'net.whatsapp.WhatsApp' quit successfully.",
+  "Relaunching application 'net.whatsapp.WhatsApp'...",
+  "Application 'net.whatsapp.WhatsApp' relaunched successfully."
+ ],
+ "upgrade_processes_after": [
+  {
+   "pid": "14068",
+   "path": "/Applications/WhatsApp.app/Contents/MacOS/WhatsApp",
+   "on_disk": "1"
+  }
+ ],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/WhatsApp.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/WhatsApp.app/Contents/MacOS/WhatsApp",
+  "bundle_id": "net.whatsapp.WhatsApp",
+  "versions": [
+   "26.48.12"
+  ]
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 16,
+ "cleanup_uninstall_output_tail": "pp.WhatsApp.\nremoving /Users/<user>/Library/Containers/net.whatsapp.WhatsApp.WAAppKitBridgeService.\nremoving /Users/<user>/Library/Group Containers/group.com.facebook.family.\nremoving /Users/<user>/Library/Group Containers/group.net.whatsapp.WhatsApp.private.\nremoving /Users/<user>/Library/Group Containers/group.net.whatsapp.WhatsApp.shared.\nremoving /Users/<user>/Library/Group Containers/group.net.whatsapp.family.\nremoving /Users/<user>/Library/Group Containers/group.net.whatsapp.WhatsAppSMB.shared.\n/Users/<user>/Library/Saved Application State/net.whatsapp.WhatsApp.savedState doesn't exist.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "pass",
+ "finished": "2026-11-28T13:56:53",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T17:56:44Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-28T17:56:42Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/whatsapp_darwin-865-135148.json"
+}
