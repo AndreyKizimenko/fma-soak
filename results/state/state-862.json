@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "drawio/windows": 56928
- },
- "harness_installed": {
-  "drawio/windows@862": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }
