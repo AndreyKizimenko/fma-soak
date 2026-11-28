@@ -1,6 +1,6 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "docker-desktop/darwin@865": true
+  "postman/darwin@865": true
  }
 }
