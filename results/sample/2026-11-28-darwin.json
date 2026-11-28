@@ -51,6 +51,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-teams_darwin-865-144359.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-28T18:25:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/okta-verify_darwin-865-182542.json",
+   "cleanup": "removed"
   }
  ]
 }
