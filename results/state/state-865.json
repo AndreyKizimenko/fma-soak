@@ -1,5 +1,9 @@
 {
- "harness_titles": {},
- "harness_installed": {},
+ "harness_titles": {
+  "adobe-creative-cloud/darwin": 16439
+ },
+ "harness_installed": {
+  "adobe-creative-cloud/darwin@865": true
+ },
  "harness_pins": {}
 }
