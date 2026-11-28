@@ -1,4 +1,6 @@
 {
  "harness_titles": {},
- "harness_installed": {}
+ "harness_installed": {
+  "docker-desktop/darwin@865": true
+ }
 }
