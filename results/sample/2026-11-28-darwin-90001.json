@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/willow-voice_darwin-1706-024652.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "github/darwin",
+   "why": "priority daily: last cycled 25 h ago",
+   "started": "2026-11-28T13:30:28",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/github_darwin-1770-133028.json",
+   "cleanup": "removed"
   }
  ]
 }
