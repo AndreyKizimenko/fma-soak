@@ -1,0 +1,24 @@
+{
+ "slug": "google-chrome-arm64/windows",
+ "host": 864,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T19:22:33",
+ "catalog_version": "158.0.8127.89",
+ "catalog_id": "96273f9df0a3",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T23:22:28Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-11-28T23:09:07Z"
+ },
+ "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
+ "finished": "2026-11-28T19:22:36",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T23:22:28Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-11-28T23:09:07Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/google-chrome-arm64_windows-864-192233.json"
+}
