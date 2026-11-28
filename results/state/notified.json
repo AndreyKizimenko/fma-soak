@@ -882,6 +882,7 @@
   "docker/windows@861|install",
   "docker/windows@862|install",
   "figma/windows@861|S3",
+  "google-chrome/darwin@865|leftover",
   "phpstorm/darwin@865|install",
   "zoom/darwin@860|S1",
   "zoom/darwin@865|S1"
