@@ -1,0 +1,24 @@
+{
+ "slug": "docker-arm64/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T19:22:28",
+ "catalog_version": "4.100.1",
+ "catalog_id": "df4fc41f081a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T23:22:24Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-28T22:33:20Z"
+ },
+ "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
+ "finished": "2026-11-28T19:22:33",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T23:22:32Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-28T22:33:20Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/docker-arm64_windows-863-192228.json"
+}
