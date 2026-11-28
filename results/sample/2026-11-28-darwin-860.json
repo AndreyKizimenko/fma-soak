@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-excel_darwin-860-083854.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "google-drive/darwin",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T13:43:00",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/google-drive_darwin-860-134300.json",
+   "cleanup": "removed"
   }
  ]
 }

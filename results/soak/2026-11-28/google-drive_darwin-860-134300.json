@@ -1,0 +1,123 @@
+{
+ "slug": "google-drive/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T13:43:00",
+ "catalog_version": "134.0",
+ "catalog_id": "25bc87eecf39",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-28T17:42:59Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-28T17:42:34Z"
+ },
+ "title_id": 56811,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 6,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Google Drive\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "134.0"
+ ],
+ "package_version": "134.0",
+ "context_after_install": {
+  "path": "/Applications/Google Drive.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Google Drive.app/Contents/MacOS/Google Drive",
+  "bundle_id": "com.google.drivefs",
+  "versions": [
+   "134.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "rary/Application Support/FileProvider/com.google.drivefs.fpext.\n/Users/<user>/Library/Application Support/Google/DriveFS doesn't exist.\n/Users/<user>/Library/Caches/com.google.drivefs doesn't exist.\nremoving /Users/<user>/Library/Containers/com.google.drivefs.fpext.\nremoving /Users/<user>/Library/Containers/com.google.drivefs.finderhelper.findersync.\nremoving /Users/<user>/Library/Group Containers/EQHXZ8M8AV.group.com.google.drivefs.\n/Users/<user>/Library/Preferences/com.google.drivefs*.plist doesn't exist.\n/Users/<user>/Library/Preferences/Google Drive File Stream Helper.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Google Drive\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "53435",
+   "53447",
+   "53448"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "tring>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.google.drivefs' was running; will relaunch after installation.\nQuitting application 'com.google.drivefs'...\nApplication 'com.google.drivefs' quit successfully.\ninstaller: Package name is Google Drive\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.google.drivefs'...\nApplication 'com.google.drivefs' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.google.drivefs' was running; will relaunch after installation.",
+  "Quitting application 'com.google.drivefs'...",
+  "Application 'com.google.drivefs' quit successfully.",
+  "Relaunching application 'com.google.drivefs'...",
+  "Application 'com.google.drivefs' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "53542",
+   "path": "/Applications/Google Drive.app/Contents/MacOS/Google Drive",
+   "on_disk": "1"
+  },
+  {
+   "pid": "53545",
+   "path": "/Applications/Google Drive.app/Contents/MacOS/crashpad_handler",
+   "on_disk": "1"
+  },
+  {
+   "pid": "53546",
+   "path": "/Applications/Google Drive.app/Contents/MacOS/Google Drive",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "ng /Users/<user>/Library/Application Support/Google/DriveFS.\n/Users/<user>/Library/Caches/com.google.drivefs doesn't exist.\nremoving /Users/<user>/Library/Containers/com.google.drivefs.finderhelper.\nremoving /Users/<user>/Library/Containers/com.google.drivefs.fpext.\nremoving /Users/<user>/Library/Containers/com.google.drivefs.finderhelper.findersync.\nremoving /Users/<user>/Library/Group Containers/EQHXZ8M8AV.group.com.google.drivefs.\n/Users/<user>/Library/Preferences/com.google.drivefs*.plist doesn't exist.\n/Users/<user>/Library/Preferences/Google Drive File Stream Helper.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-28T13:49:56",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-28T17:49:49Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-28T17:49:45Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/google-drive_darwin-860-134300.json"
+}
