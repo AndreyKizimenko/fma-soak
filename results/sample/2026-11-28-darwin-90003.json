@@ -11,6 +11,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/malwarebytes_darwin-1704-013639.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tailscale-app/darwin",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T17:23:55",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/tailscale-app_darwin-1788-173414.json",
+   "cleanup": "removed"
   }
  ]
 }
