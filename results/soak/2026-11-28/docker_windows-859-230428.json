@@ -1,0 +1,68 @@
+{
+ "slug": "docker/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "60227c024218",
+ "started": "2026-11-28T23:04:28",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "patched query passes with 4.99.0 installed: the patch policy can't see this host is outdated"
+  },
+  {
+   "shape": "install",
+   "msg": "install of 4.99.0 ended as failed_install; upgrade not tested"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T03:04:20Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-29T01:17:22Z"
+ },
+ "title_id": 22809,
+ "cached_versions": [
+  "4.99.0",
+  "4.100.1"
+ ],
+ "active_before": "4.100.1",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "4.99.0",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "failed_install",
+ "old_install_seconds": 850,
+ "old_install_output_tail": "Installing software...\nFailed\nDocker Desktop did not register within timeout.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": true,
+ "context_old": null,
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "4.100.1",
+ "self_service_after_unpin": false,
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": "failed_uninstall",
+ "cleanup_uninstall_seconds": 15,
+ "cleanup_uninstall_output_tail": "Error: Docker Desktop registry entry not found in HKCU or HKLM.\n\nscript execution error: exit status 1",
+ "cleanup_uninstall_exit_code": 1,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-28T23:21:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T03:21:04Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-29T01:17:22Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-28/evidence/docker_windows-859-230428-library.png",
+  "inventory": "results/soak/2026-11-28/evidence/docker_windows-859-230428-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/docker_windows-859-230428.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/docker_windows-859-224725.json",
+ "crosshost_of": "soak/2026-11-28/docker_windows-861-215022.json"
+}
