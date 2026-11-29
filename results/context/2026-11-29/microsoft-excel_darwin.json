@@ -1,0 +1,47 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-excel/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-excel.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "db5444d6cd",
+   "date": "2025-05-02",
+   "title": "software categories: backend (#28479)"
+  },
+  {
+   "sha": "4e325bb131",
+   "date": "2025-03-12",
+   "title": "FMAv2 ingestion functionality (#27018)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57412,
+   "state": "open",
+   "title": "AI-native configuration profile builder: support 3rd party apps"
+  },
+  {
+   "number": 45493,
+   "state": "open",
+   "title": "Export global activity to CSV"
+  },
+  {
+   "number": 50056,
+   "state": "closed",
+   "title": "FMA install scripts for macOS apps ignore some errors"
+  },
+  {
+   "number": 49811,
+   "state": "closed",
+   "title": "FMAs trying to install wrong version of app"
+  },
+  {
+   "number": 50097,
+   "state": "closed",
+   "title": "FMA auto-update job doesn't update script even though it was not edited by an admin for so"
+  }
+ ]
+}
