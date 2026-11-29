@@ -1,0 +1,24 @@
+{
+ "slug": "slack-arm64/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T03:44:11",
+ "catalog_version": "4.53.292",
+ "catalog_id": "75104032091b",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T07:44:04Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-29T06:50:58Z"
+ },
+ "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
+ "finished": "2026-11-29T03:44:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T07:44:12Z",
+  "restarted": "2026-11-25T12:24:43.591004Z",
+  "software_updated": "2026-11-29T06:50:58Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack-arm64_windows-863-034411.json"
+}
