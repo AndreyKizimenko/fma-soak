@@ -1,5 +1,17 @@
 [
  {
+  "app": "affinity/darwin@865",
+  "shape": "S1",
+  "msgs": [
+   "patched query passes with 3.3.1 installed: the patch policy can't see this host is outdated"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/affinity_darwin-865-023356.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/affinity/darwin.json), [affinity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/affinity.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-23 macOS FMAs: relaunch by path, retry, and log open's error, in every script (#59194); 2026-11-12 Fleet-maintained apps: relaunch Affinity (macOS) by path after an install (#58404); 2026-06-07 FMA - Affinity (#47009) \u00b7 issues mentioning it: #57957 (closed), #49522 (open), #59149 (closed), #59193 (closed), #59094 (closed)"
+ },
+ {
   "app": "chatgpt/darwin@1836",
   "shape": "S1",
   "msgs": [
@@ -10,5 +22,41 @@
   "other_host": null,
   "record": "results/soak/2026-11-29/chatgpt_darwin-1836-012845.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/chatgpt/darwin.json), [chatgpt.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/chatgpt.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-18 Fleet-maintained apps: quit and relaunch the current ChatGPT app on macOS install (#59118); 2026-07-13 Update Fleet-maintained apps (#49196); 2025-11-18 Adding ChatGPT as macOS Fleet-maintained app (#34997) \u00b7 issues mentioning it: #57025 (open), #56935 (open), #59820 (open), #56937 (open), #57515 (closed)"
+ },
+ {
+  "app": "docker-desktop/darwin@865",
+  "shape": "S1",
+  "msgs": [
+   "patched query passes with 4.99.0 installed: the patch policy can't see this host is outdated"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/docker-desktop_darwin-865-025208.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker-desktop/darwin.json), [docker-desktop.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/docker-desktop.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-10-28 Harden Teleport Suite and Docker Desktop FMA scripts against user-home symlinks (#56838); 2026-08-10 Fix Docker Desktop macOS FMA not reporting an installed version (#50885); 2026-07-28 Amend Docker Desktop patch policy SQL (#50041) \u00b7 issues mentioning it: #45458 (open), #34504 (open), #27767 (open), #59066 (open), #57790 (open)"
+ },
+ {
+  "app": "affinity/darwin@865",
+  "shape": "install",
+  "msgs": [
+   "install of 3.3.1 ended as failed_install; upgrade not tested"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/affinity_darwin-865-023356.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/affinity/darwin.json), [affinity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/affinity.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-23 macOS FMAs: relaunch by path, retry, and log open's error, in every script (#59194); 2026-11-12 Fleet-maintained apps: relaunch Affinity (macOS) by path after an install (#58404); 2026-06-07 FMA - Affinity (#47009) \u00b7 issues mentioning it: #57957 (closed), #49522 (open), #59149 (closed), #59193 (closed), #59094 (closed)"
+ },
+ {
+  "app": "docker-desktop/darwin@865",
+  "shape": "install",
+  "msgs": [
+   "install of 4.99.0 ended as failed_install; upgrade not tested"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/docker-desktop_darwin-865-025208.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker-desktop/darwin.json), [docker-desktop.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/docker-desktop.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-10-28 Harden Teleport Suite and Docker Desktop FMA scripts against user-home symlinks (#56838); 2026-08-10 Fix Docker Desktop macOS FMA not reporting an installed version (#50885); 2026-07-28 Amend Docker Desktop patch policy SQL (#50041) \u00b7 issues mentioning it: #45458 (open), #34504 (open), #27767 (open), #59066 (open), #57790 (open)"
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker-desktop/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/docker-desktop.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "687193b999",
+   "date": "2026-10-28",
+   "title": "Harden Teleport Suite and Docker Desktop FMA scripts against user-home symlinks (#56838)"
+  },
+  {
+   "sha": "79305ea296",
+   "date": "2026-08-10",
+   "title": "Fix Docker Desktop macOS FMA not reporting an installed version (#50885)"
+  },
+  {
+   "sha": "4b8a8435af",
+   "date": "2026-07-28",
+   "title": "Amend Docker Desktop patch policy SQL (#50041)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 45458,
+   "state": "open",
+   "title": "Support fleetctl package with Rancher Desktop as an alternative to Docker Desktop"
+  },
+  {
+   "number": 34504,
+   "state": "open",
+   "title": "Preview via Docker Desktop not usable in current state"
+  },
+  {
+   "number": 27767,
+   "state": "open",
+   "title": "Fleet-maintained apps for Windows: installing Docker on Windows requires a reboot"
+  },
+  {
+   "number": 59066,
+   "state": "open",
+   "title": "Clear `fleetctl package --type=msi` error when Docker isn't running"
+  },
+  {
+   "number": 57790,
+   "state": "open",
+   "title": "fleetctl preview: restarting preview deletes the user's reports, policies, and labels"
+  }
+ ]
+}

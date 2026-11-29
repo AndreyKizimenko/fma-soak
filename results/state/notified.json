@@ -848,6 +848,10 @@
   "zoom/darwin@865|S1"
  ],
  "2026-11-29": [
-  "chatgpt/darwin@1836|S1"
+  "affinity/darwin@865|S1",
+  "affinity/darwin@865|install",
+  "chatgpt/darwin@1836|S1",
+  "docker-desktop/darwin@865|S1",
+  "docker-desktop/darwin@865|install"
  ]
 }
