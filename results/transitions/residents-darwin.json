@@ -124,6 +124,14 @@
     "host_reached": "2026-11-28T01:22:06",
     "closed": "2026-11-28T01:22:06",
     "result": "reached"
+   },
+   {
+    "from": "2.36.3",
+    "to": "2.36.4",
+    "promoted_seen": "2026-11-28T23:26:07",
+    "host_reached": "2026-11-28T23:26:07",
+    "closed": "2026-11-28T23:26:07",
+    "result": "reached"
    }
   ],
   "title_id": 23461,
@@ -132,7 +140,7 @@
    "status": "installed",
    "at": "2026-10-29T23:36:50"
   },
-  "fleet_version": "2.36.3"
+  "fleet_version": "2.36.4"
  },
  "codexbar/darwin@631": {
   "slug": "codexbar/darwin",
