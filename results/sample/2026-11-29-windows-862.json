@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/github-desktop_windows-862-031307.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "rocket-chat/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-29T03:43:13",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/rocket-chat_windows-862-034313.json",
+   "cleanup": "removed"
   }
  ]
 }
