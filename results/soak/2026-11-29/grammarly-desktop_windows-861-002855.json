@@ -1,0 +1,85 @@
+{
+ "slug": "grammarly-desktop/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T00:28:55",
+ "catalog_version": "1.2.316.2014",
+ "catalog_id": "48658d81ddc2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T04:28:48Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T03:46:32Z"
+ },
+ "title_id": 57647,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Grammarly for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.2.316.2014"
+ ],
+ "package_version": "1.2.316.2014",
+ "context_after_install": {
+  "install_locations": [
+   "\"C:\\Users\\<user>\\AppData\\Local\\Grammarly\\DesktopIntegrations\""
+  ],
+  "names": [
+   "Grammarly for Windows"
+  ],
+  "versions": [
+   "1.2.316.2014"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Removing Grammarly (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Grammarly Desktop Integrations)\n  Uninstall command: C:\\Users\\<user>\\AppData\\Local\\Grammarly\\DesktopIntegrations\\Uninstall.exe /S\n  Running the uninstaller as <host>\\<user>\n  Uninstall exit code: 0\nGrammarly removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Grammarly for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T00:35:14",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T04:35:12Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T04:34:50Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/grammarly-desktop_windows-861-002855.json",
+ "scenario": "second explorer.exe (#51127)"
+}
