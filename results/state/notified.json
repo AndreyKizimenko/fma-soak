@@ -877,6 +877,7 @@
   "the-unarchiver/darwin@865|S1"
  ],
  "2026-11-28": [
+  "adobe-acrobat-pro/darwin@1803|leftover",
   "adobe-acrobat-reader/darwin@1801|leftover",
   "adobe-creative-cloud/darwin@1778|leftover",
   "chatgpt/darwin@1706|S1",
@@ -886,6 +887,7 @@
   "figma/windows@861|S3",
   "google-chrome/darwin@860|leftover",
   "google-chrome/darwin@865|leftover",
+  "microsoft-outlook/darwin@1804|leftover",
   "microsoft-powerpoint/darwin@1767|leftover",
   "microsoft-word/darwin@860|leftover",
   "microsoft-word/darwin@865|S6",

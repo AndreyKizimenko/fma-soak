@@ -100,7 +100,7 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/phpstorm/darwin.json), [phpstorm.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/phpstorm.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2025-11-15 FMA: PhpStorm for macOS (#35578) \u00b7 issues mentioning it: #58173 (closed), #56431 (closed), #35579 (closed), #47478 (closed), #37326 (closed)"
  },
  {
-  "app": "adobe-acrobat-reader/darwin@1801",
+  "app": "adobe-acrobat-pro/darwin@1803",
   "shape": "leftover",
   "msgs": [
    "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
@@ -108,6 +108,18 @@
   "retried": "reproduced on retry",
   "runs": 2,
   "other_host": null,
+  "record": "results/soak/2026-11-28/adobe-acrobat-pro_darwin-1803-193939.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/darwin.json), [adobe-acrobat-pro.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-pro.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Keep Adobe Acrobat Reader when uninstalling the Acrobat FMA (macOS) (#59953); 2026-11-18 Unfreeze Adobe Acrobat Pro (darwin) (#59168); 2026-11-03 Update Fleet-maintained apps (#57402) \u00b7 issues mentioning it: #48250 (closed), #43441 (closed), #50377 (closed), #43287 (closed), #21567 (closed)"
+ },
+ {
+  "app": "adobe-acrobat-reader/darwin@1801",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": "not on 860 (pass) [record](soak/2026-11-28/adobe-acrobat-reader_darwin-860-192225.json)",
   "record": "results/soak/2026-11-28/adobe-acrobat-reader_darwin-1801-184249.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-reader/darwin.json), [adobe-acrobat-reader.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-reader.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Fix Adobe Acrobat Reader FMA (macOS) reinstall after Adobe's updater runs (#59951); 2025-12-03 Freeze versioning on Adobe Acrobat Pro (macOS) (#36609); 2025-12-02 Update Fleet-maintained apps (#36589) \u00b7 issues mentioning it: #57681 (open), #59939 (closed), #48355 (open), #51577 (closed), #46324 (closed)"
  },
@@ -146,6 +158,18 @@
   "other_host": "reproduced on 860 [record](soak/2026-11-28/google-chrome_darwin-860-133603.json)",
   "record": "results/soak/2026-11-28/google-chrome_darwin-865-115219.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/google-chrome/darwin.json), [google-chrome.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/google-chrome.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-07-24 Populate version for macOS Chrome FMA on import, use Chrome Enterprise PKG instead of DMG,; 2025-05-02 software categories: backend (#28479); 2025-03-12 FMAv2 ingestion functionality (#27018) \u00b7 issues mentioning it: #58305 (open), #56948 (open), #14827 (open), #53291 (open), #28853 (open)"
+ },
+ {
+  "app": "microsoft-outlook/darwin@1804",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/microsoft-outlook_darwin-1804-193633.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-outlook/darwin.json), [microsoft-outlook.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-outlook.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-11-14 Add Microsoft Outlook as a macOS FMA (#35409) \u00b7 issues mentioning it: #21351 (open), #52186 (open), #59084 (open), #56989 (open), #58659 (open)"
  },
  {
   "app": "microsoft-powerpoint/darwin@1767",
