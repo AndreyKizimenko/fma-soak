@@ -9,6 +9,10 @@
   {
    "shape": "S6",
    "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 40 min later: dir:C:\\Program Files\\Docker"
   }
  ],
  "host_at_start": {
@@ -33,7 +37,15 @@
     "dir:C:\\Program Files\\Docker"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 07:07 before reporting"
+  "recheck": {
+   "at": "2026-11-29T07:17:21",
+   "minutes": 40,
+   "result": "still there: 1",
+   "still": [
+    "dir:C:\\Program Files\\Docker"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
