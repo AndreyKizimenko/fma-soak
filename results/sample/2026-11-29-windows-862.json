@@ -75,6 +75,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/onedrive_windows-862-092845.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "spotify/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-29T13:29:10",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/spotify_windows-862-132910.json",
+   "cleanup": "removed"
   }
  ]
 }
