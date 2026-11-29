@@ -1,5 +1,13 @@
 {
  "harness_titles": {},
- "harness_installed": {},
- "harness_pins": {}
+ "harness_installed": {
+  "affinity/darwin@865": true
+ },
+ "harness_pins": {
+  "20416": {
+   "slug": "affinity/darwin",
+   "version": "3.3.1",
+   "at": "2026-11-29T02:27:40"
+  }
+ }
 }
