@@ -1,0 +1,117 @@
+{
+ "slug": "spotify/darwin",
+ "host": 1831,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T00:27:10",
+ "catalog_version": "1.3.11.2657",
+ "catalog_id": "06b45329be32",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T04:27:00Z",
+  "restarted": "2026-11-29T04:21:54.975359Z",
+  "software_updated": "2026-11-29T04:27:00Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 17553,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_OzP1cW</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.3.11.2657"
+ ],
+ "package_version": "1.3.11.2657",
+ "context_after_install": {
+  "path": "/Applications/Spotify.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Spotify.app/Contents/MacOS/Spotify",
+  "bundle_id": "com.spotify.client",
+  "versions": [
+   "1.3.11.2657"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "er doesn't exist.\n/Users/<user>/Library/Cookies/com.spotify.client.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.spotify.client doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.spotify.client.helper doesn't exist.\n/Users/<user>/Library/Logs/Spotify doesn't exist.\n/Users/<user>/Library/Preferences/com.spotify.client.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.spotify.client.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.spotify.client.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.spotify.client doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_QhE4Da</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "18244"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "ct>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.spotify.client' was running; will relaunch after installation.\nQuitting application 'com.spotify.client'...\nApplication 'com.spotify.client' quit successfully.\nRelaunching application 'com.spotify.client'...\nApplication 'com.spotify.client' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.spotify.client' was running; will relaunch after installation.",
+  "Quitting application 'com.spotify.client'...",
+  "Application 'com.spotify.client' quit successfully.",
+  "Relaunching application 'com.spotify.client'...",
+  "Application 'com.spotify.client' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "20155",
+   "path": "/Applications/Spotify.app/Contents/MacOS/Spotify",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "ify.client.helper doesn't exist.\n/Users/<user>/Library/Cookies/com.spotify.client.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.spotify.client.\n/Users/<user>/Library/HTTPStorages/com.spotify.client.helper doesn't exist.\n/Users/<user>/Library/Logs/Spotify doesn't exist.\n/Users/<user>/Library/Preferences/com.spotify.client.helper.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.spotify.client.plist.\n/Users/<user>/Library/Saved Application State/com.spotify.client.savedState doesn't exist.\nremoving /Users/<user>/Library/WebKit/com.spotify.client.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-29T00:39:33",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T04:39:24Z",
+  "restarted": "2026-11-29T04:21:54.975359Z",
+  "software_updated": "2026-11-29T04:39:02Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/spotify_darwin-1831-002710.json"
+}
