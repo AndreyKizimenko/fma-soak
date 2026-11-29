@@ -83,6 +83,14 @@
    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/brave-browser_darwin-865-144920.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "brave-browser/darwin",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-29T15:32:10",
+   "outcome": "skipped: host low on disk (3.69 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/brave-browser_darwin-865-153210.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
