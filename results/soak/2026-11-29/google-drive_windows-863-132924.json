@@ -9,6 +9,10 @@
   {
    "shape": "S6",
    "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 55 min later: service:googledrivefs32452"
   }
  ],
  "host_at_start": {
@@ -32,7 +36,15 @@
     "service:googledrivefs32452"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 14:23 before reporting"
+  "recheck": {
+   "at": "2026-11-29T14:49:14",
+   "minutes": 55,
+   "result": "still there: 1",
+   "still": [
+    "service:googledrivefs32452"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
