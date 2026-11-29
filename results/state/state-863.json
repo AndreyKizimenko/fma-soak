@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "google-drive/windows": 58398
- },
+ "harness_titles": {},
  "harness_installed": {
   "google-chrome/windows@863": true,
-  "google-drive/windows@863": true
+  "slack/windows@863": true
  }
 }

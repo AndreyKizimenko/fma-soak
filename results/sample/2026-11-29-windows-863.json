@@ -451,6 +451,23 @@
    "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-arm64_windows-863-113947.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "google-drive/windows",
+   "why": "priority twice_daily: last cycled 210 h ago",
+   "started": "2026-11-29T12:10:08",
+   "outcome": "environment: host unreliable during the cycle (restarted at 2026-11-29T16:40:08.522401Z)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/google-drive_windows-863-123154.json",
+   "cleanup": "removed",
+   "after_restart": true
+  },
+  {
+   "slug": "1password/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T13:12:56",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_windows-863-131257.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
