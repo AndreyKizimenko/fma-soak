@@ -11,6 +11,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-word_darwin-860-031916.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "ghostty/darwin",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-29T07:18:02",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/ghostty_darwin-860-071802.json",
+   "cleanup": "removed"
   }
  ]
 }
