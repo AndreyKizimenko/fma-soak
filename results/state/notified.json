@@ -863,6 +863,7 @@
   "microsoft-excel/darwin@1867|leftover",
   "microsoft-powerpoint/darwin@1910|leftover",
   "microsoft-word/darwin@860|leftover",
-  "onedrive/windows@862|install"
+  "onedrive/windows@862|install",
+  "tailscale-app/darwin@1935|leftover"
  ]
 }
