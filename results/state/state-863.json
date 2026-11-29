@@ -1,6 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "google-drive/windows": 58398
+ },
  "harness_installed": {
-  "google-chrome/windows@863": true
+  "google-chrome/windows@863": true,
+  "google-drive/windows@863": true
  }
 }
