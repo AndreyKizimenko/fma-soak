@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/iterm2_darwin-1939-182144.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cloudflare-warp/darwin",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-29T19:04:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/cloudflare-warp_darwin-1942-190440.json",
+   "cleanup": "removed"
   }
  ]
 }
