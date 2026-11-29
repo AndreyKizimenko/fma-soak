@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-29",
+ "platform": "windows",
+ "host": 859,
+ "day_seed": "2026-11-29-windows",
+ "picks": [
+  {
+   "slug": "yubico-authenticator/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-29T02:17:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/yubico-authenticator_windows-859-021738.json",
+   "cleanup": "removed"
+  }
+ ]
+}
