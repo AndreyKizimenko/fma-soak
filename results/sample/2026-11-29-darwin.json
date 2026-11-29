@@ -67,6 +67,14 @@
    "outcome": "skipped: host low on disk (3.57 GB free of 99.48, below disk.min_gb 5)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack_darwin-865-071716.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "priority twice_daily: last cycled 17 h ago",
+   "started": "2026-11-29T07:47:26",
+   "outcome": "skipped: host low on disk (3.72 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack_darwin-865-074726.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
