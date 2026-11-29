@@ -11,6 +11,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/brave-browser_windows-862-010022.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-reader/windows",
+   "why": "priority twice_daily: last cycled 11 h ago",
+   "started": "2026-11-29T01:10:09",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/adobe-acrobat-reader_windows-862-011009.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "1password/windows",
+   "why": "priority twice_daily: last cycled 11 h ago",
+   "started": "2026-11-29T01:23:20",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_windows-862-012320.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
