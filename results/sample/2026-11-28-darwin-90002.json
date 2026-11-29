@@ -19,6 +19,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/adobe-acrobat-pro_darwin-1803-193939.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "super-productivity/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-28T23:57:56",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/super-productivity_darwin-1825-235756.json",
+   "cleanup": "removed"
   }
  ]
 }
