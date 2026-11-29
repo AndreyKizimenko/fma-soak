@@ -40,7 +40,7 @@
   "verdict": "fails"
  },
  "adobe-acrobat-pro/windows": {
-  "date": "2026-11-27",
+  "date": "2026-11-29",
   "script": "eff7ec3245fd",
   "verdict": "fails"
  },
@@ -60,7 +60,7 @@
   "verdict": "fails"
  },
  "affinity/windows": {
-  "date": "2026-11-25",
+  "date": "2026-11-29",
   "script": "d668332643da",
   "verdict": "fails"
  },
@@ -229,9 +229,19 @@
   "script": "8355b1dc8879",
   "verdict": "fails"
  },
+ "audiveris/windows": {
+  "date": "2026-11-29",
+  "script": "22e48c466229",
+  "verdict": "fails"
+ },
  "autohotkey/windows": {
   "date": "2026-11-25",
   "script": "2fa23b57fd1d",
+  "verdict": "fails"
+ },
+ "autopsy/windows": {
+  "date": "2026-11-29",
+  "script": "22e48c466229",
   "verdict": "fails"
  },
  "avs-image-converter/windows": {
@@ -242,6 +252,11 @@
  "avs-media-player/windows": {
   "date": "2026-11-26",
   "script": "4ec37563d179",
+  "verdict": "fails"
+ },
+ "aws-cli/windows": {
+  "date": "2026-11-29",
+  "script": "22e48c466229",
   "verdict": "fails"
  },
  "aws-session-manager-plugin/windows": {
@@ -299,6 +314,26 @@
   "script": "5376c4e01a76",
   "verdict": "fails"
  },
+ "bitwarden/windows": {
+  "date": "2026-11-29",
+  "script": "234a36796da0",
+  "verdict": "fails"
+ },
+ "bleachbit/windows": {
+  "date": "2026-11-29",
+  "script": "1037beeb8599",
+  "verdict": "fails"
+ },
+ "brave-browser/windows": {
+  "date": "2026-11-29",
+  "script": "ee744ca8d4e9",
+  "verdict": "fails"
+ },
+ "bulk-crap-uninstaller/windows": {
+  "date": "2026-11-29",
+  "script": "4b4f43b159be",
+  "verdict": "fails"
+ },
  "chatgpt/windows": {
   "date": "2026-11-26",
   "script": "c93442abb078",
@@ -325,7 +360,7 @@
   "verdict": "fails"
  },
  "dynalist/windows": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "script": "84dac224b1a5",
   "verdict": "fails"
  },
@@ -365,17 +400,17 @@
   "verdict": "fails"
  },
  "postman/windows": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "script": "7115b8fff961",
   "verdict": "fails"
  },
  "proton-pass/windows": {
-  "date": "2026-11-24",
+  "date": "2026-11-29",
   "script": "b4e27ad72d4e",
   "verdict": "fails"
  },
  "slack-arm64/windows": {
-  "date": "2026-11-24",
+  "date": "2026-11-29",
   "script": "8b3c53398534",
   "verdict": "skipped"
  },
@@ -385,12 +420,12 @@
   "verdict": "fails"
  },
  "vnc-server/windows": {
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "script": "8e43d9e265c2",
   "verdict": "fails"
  },
  "vnc-viewer/windows": {
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "script": "74f06b30075d",
   "verdict": "fails"
  },

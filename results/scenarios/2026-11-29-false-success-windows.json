@@ -1,0 +1,113 @@
+{
+ "date": "2026-11-29",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "bitwarden/windows",
+   "kind": "exe",
+   "script": "234a36796da0",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "audiveris/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/29/2026  4:44:25 ==="
+  },
+  {
+   "slug": "proton-pass/windows",
+   "kind": "msix",
+   "script": "b4e27ad72d4e",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "vnc-server/windows",
+   "kind": "zip",
+   "script": "8e43d9e265c2",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Found invalid data while decoding.\""
+  },
+  {
+   "slug": "dynalist/windows",
+   "kind": "other",
+   "script": "84dac224b1a5",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "bleachbit/windows",
+   "kind": "exe",
+   "script": "1037beeb8599",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "autopsy/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/29/2026  4:48:37 ==="
+  },
+  {
+   "slug": "slack-arm64/windows",
+   "kind": "msix",
+   "script": "8b3c53398534",
+   "verdict": "skipped",
+   "detail": "already on the host"
+  },
+  {
+   "slug": "vnc-viewer/windows",
+   "kind": "zip",
+   "script": "74f06b30075d",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Block length does not match with its complement.\""
+  },
+  {
+   "slug": "postman/windows",
+   "kind": "other",
+   "script": "7115b8fff961",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "brave-browser/windows",
+   "kind": "exe",
+   "script": "ee744ca8d4e9",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942402"
+  },
+  {
+   "slug": "aws-cli/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/29/2026  4:52:38 ==="
+  },
+  {
+   "slug": "affinity/windows",
+   "kind": "msix",
+   "script": "d668332643da",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "adobe-acrobat-pro/windows",
+   "kind": "zip",
+   "script": "eff7ec3245fd",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Block length does not match with its complement.\""
+  },
+  {
+   "slug": "bulk-crap-uninstaller/windows",
+   "kind": "exe",
+   "script": "4b4f43b159be",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  }
+ ]
+}
