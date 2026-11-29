@@ -59,6 +59,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/drawio_windows-862-160615.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-teams/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T21:04:54",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/microsoft-teams_windows-862-210454.json",
+   "cleanup": "removed"
   }
  ]
 }
