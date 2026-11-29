@@ -1,4 +1,8 @@
 {
- "harness_titles": {},
- "harness_installed": {}
+ "harness_titles": {
+  "adobe-acrobat-reader/windows": 16681
+ },
+ "harness_installed": {
+  "adobe-acrobat-reader/windows@862": true
+ }
 }
