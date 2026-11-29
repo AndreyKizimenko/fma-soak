@@ -4462,6 +4462,62 @@
       "verdict": "harness: title 12954 left pinned to 12.37.0 by an update-path Latest 502 (postman_darwin-858-133210); unpinned 2026-11-28",
       "before": "2026-11-28T09:00:00",
       "added": "2026-11-28"
+    },
+    {
+      "app": "microsoft-word/darwin",
+      "shape": "leftover",
+      "msg_contains": "licensingV3",
+      "verdict": "filed #60113: Word's pinned uninstall script only removes the V2 licensing helper; licensingV3.helper LaunchDaemon left (865, 860)",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "adobe-creative-cloud/darwin",
+      "shape": "leftover",
+      "msg_contains": "acc.installer",
+      "verdict": "filed #60114: custom adobe-cc-uninstall.sh has no launchctl step; com.adobe.acc.installer.v2 LaunchDaemon + helper left (1778, 860)",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "adobe-acrobat-pro/darwin",
+      "shape": "leftover",
+      "msg_contains": "PrivilegedHelperTools/com.adobe.ARMDC",
+      "verdict": "by design: the leftover is the SMJobBless helper binary in /Library/PrivilegedHelperTools; the launchd job and plist are removed. Fleet's script removes exactly what the Homebrew cask's uninstall stanza lists, and brew's own uninstall leaves the same binary (inert once its launchd job is gone)",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "adobe-acrobat-reader/darwin",
+      "shape": "leftover",
+      "msg_contains": "PrivilegedHelperTools/com.adobe.ARMDC",
+      "verdict": "by design: the leftover is the SMJobBless helper binary in /Library/PrivilegedHelperTools; the launchd job and plist are removed. Fleet's script removes exactly what the Homebrew cask's uninstall stanza lists, and brew's own uninstall leaves the same binary (inert once its launchd job is gone)",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "microsoft-outlook/darwin",
+      "shape": "leftover",
+      "msg_contains": "PrivilegedHelperTools/com.microsoft.office.licensingV3.helper",
+      "verdict": "by design: the leftover is the SMJobBless helper binary in /Library/PrivilegedHelperTools; the launchd job and plist are removed. Fleet's script removes exactly what the Homebrew cask's uninstall stanza lists, and brew's own uninstall leaves the same binary (inert once its launchd job is gone); the V3 plist is removed",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "microsoft-powerpoint/darwin",
+      "shape": "leftover",
+      "msg_contains": "PrivilegedHelperTools/com.microsoft.office.licensingV3.helper",
+      "verdict": "by design: the leftover is the SMJobBless helper binary in /Library/PrivilegedHelperTools; the launchd job and plist are removed. Fleet's script removes exactly what the Homebrew cask's uninstall stanza lists, and brew's own uninstall leaves the same binary (inert once its launchd job is gone); the V3 plist is removed",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "google-chrome/darwin",
+      "shape": "leftover",
+      "msg_contains": "com.google.",
+      "verdict": "by design: keystone/GoogleUpdater launchd items are in the cask's zap only (uninstall is just quit), and Fleet doesn't promise zap; 860's keystone.xpcservice plist also cleared on its own by 2026-11-29",
+      "added": "2026-11-29"
+    },
+    {
+      "app": "tailscale-app/darwin",
+      "shape": "leftover",
+      "msg_contains": "io.tailscale.ipn.macsys.network-extension",
+      "verdict": "by design: sysext stays listed as activated_waiting_for_user (never approved, inert) after the app is removed; the cask's uninstall doesn't touch it and a script can't remove a sysext. 865 'clean' only because it was already in snapshot 0",
+      "added": "2026-11-29"
     }
   ]
 }
