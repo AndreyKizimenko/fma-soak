@@ -1,0 +1,102 @@
+{
+ "slug": "spokenly/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "6f43b13c9c4b",
+ "started": "2026-11-29T02:58:57",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T06:58:48Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:58:47Z"
+ },
+ "title_id": 23461,
+ "cached_versions": [
+  "2.36.3",
+  "2.36.4"
+ ],
+ "active_before": "2.36.4",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "2.36.3",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 46,
+ "old_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_S7HDwE</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk38</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk38\" ejected.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/Spokenly.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Spokenly.app/Contents/MacOS/Spokenly",
+  "bundle_id": "app.spokenly",
+  "versions": [
+   "2.36.3"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "2.36.4",
+ "self_service_after_unpin": true,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [
+   "15079"
+  ],
+  "note": null
+ },
+ "app_during_upgrade": "open",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 31,
+ "upgrade_install_output_tail": "\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk38</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk38\" ejected.\nApplication 'app.spokenly' was running; will relaunch after installation.\nQuitting application 'app.spokenly'...\nApplication 'app.spokenly' quit successfully.\nRelaunching application 'app.spokenly'...\nApplication 'app.spokenly' relaunched successfully.\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [
+  "Application 'app.spokenly' was running; will relaunch after installation.",
+  "Quitting application 'app.spokenly'...",
+  "Application 'app.spokenly' quit successfully.",
+  "Relaunching application 'app.spokenly'...",
+  "Application 'app.spokenly' relaunched successfully."
+ ],
+ "upgrade_processes_after": [
+  {
+   "pid": "15152",
+   "path": "/Applications/Spokenly.app/Contents/MacOS/Spokenly",
+   "on_disk": "1"
+  }
+ ],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/Spokenly.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Spokenly.app/Contents/MacOS/Spokenly",
+  "bundle_id": "app.spokenly",
+  "versions": [
+   "2.36.4"
+  ]
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "cleanup_uninstall_output_tail": "/Users/<user>/Library/Application Support/app.spokenly.revenuecat doesn't exist.\nremoving /Users/<user>/Library/Application Support/Spokenly.\nremoving /Users/<user>/Library/Caches/app.spokenly.\n/Users/<user>/Library/HTTPStorages/app.spokenly doesn't exist.\nremoving /Users/<user>/Library/Preferences/app.spokenly.plist.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "pass",
+ "finished": "2026-11-29T03:03:36",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T07:03:28Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T07:03:25Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/spokenly_darwin-865-025857.json"
+}

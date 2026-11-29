@@ -1,0 +1,94 @@
+{
+ "slug": "teleport-suite/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "48537161fe44",
+ "started": "2026-11-29T03:03:36",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T07:03:28Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T07:03:25Z"
+ },
+ "title_id": 23434,
+ "cached_versions": [
+  "19.0.0",
+  "19.0.1"
+ ],
+ "active_before": "19.0.1",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "19.0.0",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 46,
+ "old_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is \ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/tsh.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/tsh.app/Contents/MacOS/tsh",
+  "bundle_id": "com.gravitational.teleport.tsh",
+  "versions": [
+   "19.0.0"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "19.0.1",
+ "self_service_after_unpin": true,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "upgrade_before_close": "",
+ "app_during_upgrade": "open failed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 31,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is \ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRemoving Teleport client-tools cache '/Users/<user>/.tsh/bin'.\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/tsh.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/tsh.app/Contents/MacOS/tsh",
+  "bundle_id": "com.gravitational.teleport.tsh",
+  "versions": [
+   "19.0.1"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "upgrade_after_starts": false,
+ "upgrade_after_running_note": "couldn't open the app; not judged",
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "cleanup_uninstall_output_tail": ".gravitational.teleport.tsh' found at '/'.\npkgutil --pkg-info-plist \"com.gravitational.teleport\"\nsudo pkgutil --only-files --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.gravitational.teleport\" | sed \"s|^|/usr/local/bin/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.gravitational.teleport' on '/'.\nRemoving Teleport client-tools cache '/Users/<user>/.tsh/bin'.\nremoving /Users/<user>/.tsh.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "pass",
+ "finished": "2026-11-29T03:09:41",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T07:09:32Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T07:09:31Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/teleport-suite_darwin-865-030336.json"
+}
