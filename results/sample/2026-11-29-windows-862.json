@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_windows-862-012320.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "github-desktop/windows",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T03:13:06",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/github-desktop_windows-862-031307.json",
+   "cleanup": "removed"
   }
  ]
 }
