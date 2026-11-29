@@ -5,7 +5,7 @@
   "title_id": 13118,
   "older": "26.47.21",
   "newest": "26.48.12",
-  "phase": "open",
+  "phase": "closed",
   "started": "2026-11-29T01:05:02+00:00",
   "started_local": "2026-11-28T21:05:02",
   "findings": [],
@@ -60,6 +60,22 @@
    },
    {
     "at": "2026-11-29T03:55:48+00:00",
+    "last_install": {
+     "uuid": "03463481-eaca-4cf0-a953-7278f5bc8c21",
+     "status": "failed_install",
+     "skipped_install": true,
+     "installed_versions": [
+      "26.47.21"
+     ]
+    },
+    "versions": [
+     "26.47.21"
+    ],
+    "app_running": true,
+    "policy": "fail"
+   },
+   {
+    "at": "2026-11-29T04:25:51+00:00",
     "last_install": {
      "uuid": "03463481-eaca-4cf0-a953-7278f5bc8c21",
      "status": "failed_install",
@@ -133,7 +149,9 @@
    "installed_versions": [
     "26.47.21"
    ]
-  }
+  },
+  "close_close": "",
+  "closed_at": "2026-11-29T04:26:06+00:00"
  },
  "history": [
   {
