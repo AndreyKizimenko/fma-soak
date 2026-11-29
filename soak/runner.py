@@ -484,7 +484,7 @@ def self_service_due(slug, day=None):
 SS_DARWIN = r'''#!/bin/bash
 T=$(cat /opt/orbit/identifier 2>/dev/null)
 [ -n "$T" ] || { echo "SS_STATUS=0 no device token on the host"; exit 0; }
-code=$(curl -s -m 60 -o /tmp/fleet-qa-ss.out -w '%{http_code}' -X POST -H 'Content-Length: 0' "__URL__$T/software/install/__TID__")
+code=$(curl -s -m 60 __CURL_CA__-o /tmp/fleet-qa-ss.out -w '%{http_code}' -X POST -H 'Content-Length: 0' "__URL__$T/software/install/__TID__")
 echo "SS_STATUS=$code $(head -c 300 /tmp/fleet-qa-ss.out | tr -d '\n' | sed "s/$T/<token>/g")"; rm -f /tmp/fleet-qa-ss.out
 '''
 
@@ -507,12 +507,20 @@ def self_service_request(host, tid, plat):
     Fleet Desktop does. The token never leaves the host; the soak's API user (a fleet maintainer) can't read device
     URLs anyway. Returns (HTTP status or 0, message)."""
     url = CFG["instance"].rstrip("/") + "/api/latest/fleet/device/"
+    # a throwaway Fleet with a self-signed cert (soak/prhost.py on a GitHub runner, which is also the host): the
+    # host-side curl needs the same CA the harness trusts, or it fails before reaching Fleet (curl's 000)
+    ca = os.environ.get("FMA_SOAK_CA_FILE", "")
+    curl_ca = f"--cacert '{ca}' " if ca and "'" not in ca else ""
     body = (SS_DARWIN if plat == "darwin" else SS_WINDOWS).replace("__URL__", url).replace("__TID__", str(tid))
+    body = body.replace("__CURL_CA__", curl_ca)
     r = run_script(host, body, timeout=600)
     m = re.search(r"SS_STATUS=(\d+)\s*(.*)", r.get("output", ""))
     if not m:
         return 0, r.get("error") or "no answer from the host-side request"
-    return int(m.group(1)), m.group(2).strip()[:300]
+    st, msg = int(m.group(1)), m.group(2).strip()[:300]
+    if st == 0 and not msg:
+        msg = "the host-side request never reached Fleet (connection or TLS failure)"
+    return st, msg
 
 
 def install(host, tid, rec, label, via="admin"):
