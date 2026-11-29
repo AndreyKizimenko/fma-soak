@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-29",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "calibrite-profiler/darwin",
+   "kind": "dmg",
+   "script": "d73e0ba9f111",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "vnc-server/darwin",
+   "kind": "pkg",
+   "script": "5f47bd192da3",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/VNC-Server-7.19.1-MacOSX-universal.pkg'."
+  },
+  {
+   "slug": "fastscripts/darwin",
+   "kind": "zip",
+   "script": "9395cb88b8ec",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "camtasia/darwin",
+   "kind": "dmg",
+   "script": "f83ad8607182",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "vnc-viewer/darwin",
+   "kind": "pkg",
+   "script": "00b5ffc187bb",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/RealVNC-Connect-Viewer-8.6.2-MacOSX-universal.pkg'."
+  },
+  {
+   "slug": "fetch-app/darwin",
+   "kind": "zip",
+   "script": "62b83e8a3bf5",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "camunda-modeler/darwin",
+   "kind": "dmg",
+   "script": "c2319fc0b02c",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "weasis/darwin",
+   "kind": "pkg",
+   "script": "8d5c775d6bce",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Weasis-4.8.1-aarch64.pkg'."
+  },
+  {
+   "slug": "figma/darwin",
+   "kind": "zip",
+   "script": "eee2c093e15f",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "canva/darwin",
+   "kind": "dmg",
+   "script": "c699c53744e2",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "wifiman/darwin",
+   "kind": "pkg",
+   "script": "3801cdd43e03",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/wifiman-desktop-1.3.0-arm64.pkg'."
+  },
+  {
+   "slug": "file-juicer/darwin",
+   "kind": "zip",
+   "script": "de4e6315d5f0",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "capcut/darwin",
+   "kind": "dmg",
+   "script": "d6976f30aaba",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "windows-app/darwin",
+   "kind": "pkg",
+   "script": "65f6aee40bf6",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Windows_App_11.4.5_installer.pkg'."
+  },
+  {
+   "slug": "fing/darwin",
+   "kind": "zip",
+   "script": "e6a47e5bb55e",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "captain/darwin",
+   "kind": "dmg",
+   "script": "e56efb79fad5",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "worksheet-crafter/darwin",
+   "kind": "pkg",
+   "script": "466ac6ffc1cf",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/worksheet-crafter_2026.3.6.pkg'."
+  },
+  {
+   "slug": "firealpaca/darwin",
+   "kind": "zip",
+   "script": "af9bc4cf7481",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "capto/darwin",
+   "kind": "dmg",
+   "script": "5cbf6f91ec44",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "xcreds/darwin",
+   "kind": "pkg",
+   "script": "134bdb0b30bd",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/XCreds_Build-9148_Version-5.9.pkg'."
+  },
+  {
+   "slug": "fission/darwin",
+   "kind": "zip",
+   "script": "8640efebf2ff",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cavalry/darwin",
+   "kind": "dmg",
+   "script": "6a728855e304",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "xquartz/darwin",
+   "kind": "pkg",
+   "script": "c0d0f6a7b196",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/XQuartz-2.8.6.pkg'."
+  },
+  {
+   "slug": "fluid/darwin",
+   "kind": "zip",
+   "script": "4e08512fd0ba",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "chalk/darwin",
+   "kind": "dmg",
+   "script": "2c5cd9c67973",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "zoom-rooms/darwin",
+   "kind": "pkg",
+   "script": "393511eb73fe",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/ZoomRooms.pkg'."
+  },
+  {
+   "slug": "flux-app/darwin",
+   "kind": "zip",
+   "script": "53551507a449",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "charles/darwin",
+   "kind": "dmg",
+   "script": "779e37105c86",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "zoom/darwin",
+   "kind": "pkg",
+   "script": "27bfdd90630f",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/ZoomInstallerIT.pkg'."
+  },
+  {
+   "slug": "flycut/darwin",
+   "kind": "zip",
+   "script": "3c2c65f8f885",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  }
+ ],
+ "teeth": {
+  "verdict": "FALSE SUCCESS",
+  "detail": "install script exited 0 with a broken installer: Fleet would report Success (it copied a half-written app into /Applications; the probe removed it)",
+  "ok": true,
+  "ref": "baf34ea1900c0d1a494093da6082a1ba325880d9^1"
+ }
+}

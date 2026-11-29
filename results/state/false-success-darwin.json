@@ -619,9 +619,44 @@
   "script": "355e989d78a8",
   "verdict": "fails"
  },
+ "calibrite-profiler/darwin": {
+  "date": "2026-11-29",
+  "script": "d73e0ba9f111",
+  "verdict": "fails"
+ },
  "camo-studio/darwin": {
   "date": "2026-11-24",
   "script": "9f17079da13f",
+  "verdict": "fails"
+ },
+ "camtasia/darwin": {
+  "date": "2026-11-29",
+  "script": "f83ad8607182",
+  "verdict": "fails"
+ },
+ "camunda-modeler/darwin": {
+  "date": "2026-11-29",
+  "script": "c2319fc0b02c",
+  "verdict": "fails"
+ },
+ "canva/darwin": {
+  "date": "2026-11-29",
+  "script": "c699c53744e2",
+  "verdict": "fails"
+ },
+ "capcut/darwin": {
+  "date": "2026-11-29",
+  "script": "d6976f30aaba",
+  "verdict": "fails"
+ },
+ "captain/darwin": {
+  "date": "2026-11-29",
+  "script": "e56efb79fad5",
+  "verdict": "fails"
+ },
+ "capto/darwin": {
+  "date": "2026-11-29",
+  "script": "5cbf6f91ec44",
   "verdict": "fails"
  },
  "carbon-copy-cloner/darwin": {
@@ -632,6 +667,21 @@
  "cardhop/darwin": {
   "date": "2026-11-24",
   "script": "53b4f3aaf399",
+  "verdict": "fails"
+ },
+ "cavalry/darwin": {
+  "date": "2026-11-29",
+  "script": "6a728855e304",
+  "verdict": "fails"
+ },
+ "chalk/darwin": {
+  "date": "2026-11-29",
+  "script": "2c5cd9c67973",
+  "verdict": "fails"
+ },
+ "charles/darwin": {
+  "date": "2026-11-29",
+  "script": "779e37105c86",
   "verdict": "fails"
  },
  "chatgpt/darwin": {
@@ -899,9 +949,59 @@
   "script": "c92846cc449b",
   "verdict": "fails"
  },
+ "fastscripts/darwin": {
+  "date": "2026-11-29",
+  "script": "9395cb88b8ec",
+  "verdict": "fails"
+ },
+ "fetch-app/darwin": {
+  "date": "2026-11-29",
+  "script": "62b83e8a3bf5",
+  "verdict": "fails"
+ },
+ "figma/darwin": {
+  "date": "2026-11-29",
+  "script": "eee2c093e15f",
+  "verdict": "fails"
+ },
+ "file-juicer/darwin": {
+  "date": "2026-11-29",
+  "script": "de4e6315d5f0",
+  "verdict": "fails"
+ },
+ "fing/darwin": {
+  "date": "2026-11-29",
+  "script": "e6a47e5bb55e",
+  "verdict": "fails"
+ },
+ "firealpaca/darwin": {
+  "date": "2026-11-29",
+  "script": "af9bc4cf7481",
+  "verdict": "fails"
+ },
+ "fission/darwin": {
+  "date": "2026-11-29",
+  "script": "8640efebf2ff",
+  "verdict": "fails"
+ },
  "fleet-desktop/darwin": {
   "date": "2026-11-23",
   "script": "d67b1f4c139d",
+  "verdict": "fails"
+ },
+ "fluid/darwin": {
+  "date": "2026-11-29",
+  "script": "4e08512fd0ba",
+  "verdict": "fails"
+ },
+ "flux-app/darwin": {
+  "date": "2026-11-29",
+  "script": "53551507a449",
+  "verdict": "fails"
+ },
+ "flycut/darwin": {
+  "date": "2026-11-29",
+  "script": "3c2c65f8f885",
   "verdict": "fails"
  },
  "gog-galaxy/darwin": {
@@ -1197,6 +1297,56 @@
  "twingate/darwin": {
   "date": "2026-11-28",
   "script": "765264ee9f77",
+  "verdict": "fails"
+ },
+ "vnc-server/darwin": {
+  "date": "2026-11-29",
+  "script": "5f47bd192da3",
+  "verdict": "fails"
+ },
+ "vnc-viewer/darwin": {
+  "date": "2026-11-29",
+  "script": "00b5ffc187bb",
+  "verdict": "fails"
+ },
+ "weasis/darwin": {
+  "date": "2026-11-29",
+  "script": "8d5c775d6bce",
+  "verdict": "fails"
+ },
+ "wifiman/darwin": {
+  "date": "2026-11-29",
+  "script": "3801cdd43e03",
+  "verdict": "fails"
+ },
+ "windows-app/darwin": {
+  "date": "2026-11-29",
+  "script": "65f6aee40bf6",
+  "verdict": "fails"
+ },
+ "worksheet-crafter/darwin": {
+  "date": "2026-11-29",
+  "script": "466ac6ffc1cf",
+  "verdict": "fails"
+ },
+ "xcreds/darwin": {
+  "date": "2026-11-29",
+  "script": "134bdb0b30bd",
+  "verdict": "fails"
+ },
+ "xquartz/darwin": {
+  "date": "2026-11-29",
+  "script": "c0d0f6a7b196",
+  "verdict": "fails"
+ },
+ "zoom-rooms/darwin": {
+  "date": "2026-11-29",
+  "script": "393511eb73fe",
+  "verdict": "fails"
+ },
+ "zoom/darwin": {
+  "date": "2026-11-29",
+  "script": "27bfdd90630f",
   "verdict": "fails"
  }
 }
