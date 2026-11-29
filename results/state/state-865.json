@@ -1,13 +1,13 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "affinity/darwin@865": true
+  "docker-desktop/darwin@865": true
  },
  "harness_pins": {
-  "20416": {
-   "slug": "affinity/darwin",
-   "version": "3.3.1",
-   "at": "2026-11-29T02:27:40"
+  "13109": {
+   "slug": "docker-desktop/darwin",
+   "version": "4.99.0",
+   "at": "2026-11-29T02:44:51"
   }
  }
 }

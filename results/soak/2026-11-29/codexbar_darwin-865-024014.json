@@ -1,0 +1,90 @@
+{
+ "slug": "codexbar/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "60ae1a730649",
+ "started": "2026-11-29T02:40:14",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T06:40:08Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:39:54Z"
+ },
+ "title_id": 23462,
+ "cached_versions": [
+  "0.84.0",
+  "0.85.0"
+ ],
+ "active_before": "0.85.0",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "0.84.0",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "Installing software...\nSuccess\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/CodexBar.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/CodexBar.app/Contents/MacOS/CodexBar",
+  "bundle_id": "com.steipete.codexbar",
+  "versions": [
+   "0.84.0"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "0.85.0",
+ "self_service_after_unpin": false,
+ "app_during_upgrade": "closed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 31,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_processes_after": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/CodexBar.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/CodexBar.app/Contents/MacOS/CodexBar",
+  "bundle_id": "com.steipete.codexbar",
+  "versions": [
+   "0.85.0"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [
+   "11170"
+  ],
+  "note": null
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 16,
+ "cleanup_uninstall_output_tail": "oesn't exist.\n/Users/<user>/Library/HTTPStorages/codexbar.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.steipete.codexbar.\n/Users/<user>/Library/HTTPStorages/com.steipete.codexbar.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/CodexBar-*.ips doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.steipete.codexbar.plist.\n/Users/<user>/Library/Saved Application State/com.steipete.codexbar.savedState doesn't exist.\n/Users/<user>/Library/WebKit/codexbar doesn't exist.\n/Users/<user>/Library/WebKit/com.steipete.codexbar doesn't exist.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "pass",
+ "finished": "2026-11-29T02:44:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T06:44:32Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:44:40Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/codexbar_darwin-865-024014.json"
+}

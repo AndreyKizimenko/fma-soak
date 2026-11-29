@@ -1,0 +1,69 @@
+{
+ "slug": "affinity/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "3a5d31791eba",
+ "started": "2026-11-29T02:33:56",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "patched query passes with 3.3.1 installed: the patch policy can't see this host is outdated"
+  },
+  {
+   "shape": "install",
+   "msg": "install of 3.3.1 ended as failed_install; upgrade not tested"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T06:33:48Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:33:35Z"
+ },
+ "title_id": 20416,
+ "cached_versions": [
+  "3.3.1",
+  "3.3.3"
+ ],
+ "active_before": "3.3.3",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "3.3.1",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "failed_install",
+ "old_install_seconds": 198,
+ "old_install_output_tail": "s/Resources/11 Scripting.afstudio: No space left on device\ncp: /Applications/Affinity.app/Contents/Resources/MacSymbol.txt: No space left on device\ncp: /Applications/Affinity.app/Contents/Resources/place_ready.tiff: No space left on device\ncp: /Applications/Affinity.app/Contents/Resources/cursor_resize_15.tiff: No space left on device\ncp: /Applications/Affinity.app/Contents/Resources/cursor_shear_15.tiff: No space left on device\ncp: /Applications/Affinity.app/Contents/embedded.provisionprofile: No space left on device\ncp: /Applications/Affinity.app/Contents/Frameworks: No space left on device\n",
+ "old_install_error_markers": [
+  "No space left"
+ ],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": true,
+ "context_old": null,
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "3.3.3",
+ "self_service_after_unpin": true,
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "cleanup_uninstall_output_tail": "haredfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.canva.affinity.sfl* doesn't exist.\n/Users/<user>/Library/Caches/com.canva.affinity doesn't exist.\n/Users/<user>/Library/Containers/com.canva.affinity.* doesn't exist.\n/Users/<user>/Library/Group Containers/5HD2ARTBFS.com.canva.affinity doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.canva.affinity doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.canva.affinity.* doesn't exist.\n/Users/<user>/Library/Preferences/com.canva.affinity.plist doesn't exist.\n/Users/<user>/Library/WebKit/com.canva.affinity doesn't exist.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T02:40:04",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T06:39:56Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:39:54Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-29/evidence/affinity_darwin-865-023356-library.png",
+  "inventory": "results/soak/2026-11-29/evidence/affinity_darwin-865-023356-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/affinity_darwin-865-023356.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/affinity_darwin-865-022729.json"
+}
