@@ -1,0 +1,134 @@
+"""prcheck.py: manifest diff, static checks, installer row, verdict and draft, with GitHub and downloads faked.
+Run: python3 -m unittest discover -s tests"""
+import hashlib, io, os, sys, unittest, urllib.error
+from unittest import mock
+
+os.environ.setdefault("FMA_SOAK_TOKEN", "test")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "soak"))
+import prcheck as P  # noqa: E402
+
+
+def man(version="1.0", url="https://x/foo-1.0.dmg", sha="a" * 64, install="echo i", uninstall="echo u",
+        exists="SELECT 1 FROM apps WHERE bundle_identifier = 'com.foo';", patched="SELECT 1 WHERE 1;"):
+    return {"versions": [{"version": version, "installer_url": url, "sha256": sha, "install_script_ref": "i1",
+                          "uninstall_script_ref": "u1", "queries": {"exists": exists, "patched": patched},
+                          "default_categories": ["Productivity"]}],
+            "refs": {"i1": install, "u1": uninstall}}
+
+
+def ok_dl(url, want, unpinned_ok=False):
+    return P.row("installer", True, "fake")
+
+
+class Changes(unittest.TestCase):
+    def test_labels(self):
+        self.assertEqual(P.changes(None, man()), ["new app"])
+        self.assertEqual(P.changes(man(), None), ["removed"])
+        c = P.changes(man(), man(version="1.1", url="https://x/foo-1.1.dmg", sha="b" * 64))
+        self.assertEqual(c, ["version 1.0 → 1.1", "installer URL", "SHA-256"])
+        self.assertEqual(P.changes(man(), man(uninstall="rm -rf x")), ["uninstall script"])
+        self.assertEqual(P.changes(man(), man(exists="SELECT 2;")), ["exists query"])
+        self.assertEqual(P.changes(man(), man()), ["no change to the current version"])
+
+
+class Static(unittest.TestCase):
+    def test_good(self):
+        self.assertEqual(P.verdict(P.static(man(), man(version="1.1"))), "pass")
+
+    def test_unresolved_ref_fails(self):
+        m = man(); m["refs"].pop("u1")
+        r = {x["check"]: x for x in P.static(None, m)}
+        self.assertFalse(r["refs"]["ok"])
+        self.assertIn("uninstall_script_ref", r["refs"]["detail"])
+
+    def test_empty_script_fails(self):
+        self.assertFalse({x["check"]: x for x in P.static(None, man(install="  "))}["refs"]["ok"])
+
+    def test_query_not_select_fails(self):
+        r = {x["check"]: x for x in P.static(None, man(patched=""))}
+        self.assertFalse(r["queries"]["ok"])
+
+    def test_version_backwards_is_a_warning(self):
+        r = {x["check"]: x for x in P.static(man(version="2.0"), man(version="1.9"))}
+        self.assertEqual(r["version"]["ok"], "warn")
+        self.assertEqual(P.verdict(list(r.values())), "warn")
+
+
+class Download(unittest.TestCase):
+    def fake(self, body=b"installer", status=None, length=None):
+        class Resp(io.BytesIO):
+            headers = {"Content-Length": str(length)} if length else {}
+            def __enter__(s): return s
+            def __exit__(s, *a): return False
+        if status:
+            return mock.patch.object(P.urllib.request, "urlopen",
+                                     side_effect=urllib.error.HTTPError("u", status, "x", {}, None))
+        return mock.patch.object(P.urllib.request, "urlopen", return_value=Resp(body))
+
+    def test_match(self):
+        with self.fake(b"abc"):
+            self.assertTrue(P.download("https://x/u", hashlib.sha256(b"abc").hexdigest())["ok"])
+
+    def test_mismatch_fails(self):
+        with self.fake(b"abc"):
+            r = P.download("https://x/u", "0" * 64)
+        self.assertFalse(r["ok"])
+        self.assertIn("mismatch", r["detail"])
+
+    def test_404_fails(self):
+        with self.fake(status=404):
+            self.assertIn("HTTP 404", P.download("https://x/u", "0" * 64)["detail"])
+
+    def test_no_check_warns_only_when_the_pr_owns_it(self):
+        with self.fake(b"abc"):
+            self.assertEqual(P.download("https://x/u", "no_check")["ok"], "warn")
+        with self.fake(b"abc"):
+            self.assertIs(P.download("https://x/u", "no_check", unpinned_ok=True)["ok"], True)
+
+    def test_too_big_is_not_run(self):
+        with self.fake(b"abc", length=5 << 30):
+            self.assertIsNone(P.download("https://x/u", "0" * 64, max_mb=100)["ok"])
+
+    def test_query_only_pr_passes_its_no_check_app(self):
+        # #59722: Chrome's exists/patched queries changed; Chrome's sha256 has always been no_check
+        old, new = man(sha="no_check"), man(sha="no_check", exists="SELECT 1 FROM apps WHERE x;")
+        seen = {}
+        def dl(url, want, unpinned_ok=False):
+            seen["unpinned_ok"] = unpinned_ok
+            return P.row("installer", True, "")
+        P.check_app("google-chrome/darwin", old, new, dl)
+        self.assertTrue(seen["unpinned_ok"])
+        P.check_app("google-chrome/darwin", None, new, dl)
+        self.assertFalse(seen["unpinned_ok"])
+
+
+class PR(unittest.TestCase):
+    PR = {"number": 1, "title": "t", "url": "u", "author": "a", "association": "MEMBER", "draft": False,
+          "head": "h" * 40, "base": "b" * 40,
+          "files": [{"path": "ee/maintained-apps/outputs/foo/darwin.json", "status": "modified"},
+                    {"path": "ee/maintained-apps/outputs/bar/windows.json", "status": "added"},
+                    {"path": "ee/maintained-apps/outputs/old/darwin.json", "status": "removed"}]}
+
+    def test_check_pr_reads_merge_base_and_head(self):
+        got = []
+        def get(sha, path):
+            got.append((sha[:1], path.split("/")[-2]))
+            return man(version="2.0") if sha.startswith("h") else man()
+        apps = P.check_pr(self.PR, dl=ok_dl, get=get, base_of=lambda b, h: "m" * 40)
+        self.assertEqual([a["slug"] for a in apps], ["bar/windows", "foo/darwin", "old/darwin"])
+        self.assertEqual(sorted(got), [("h", "bar"), ("h", "foo"), ("m", "foo"), ("m", "old")])
+        self.assertEqual([a["verdict"] for a in apps], ["pass", "pass", "removed"])
+        self.assertEqual(P.pr_verdict(apps), "pass")
+
+    def test_draft_says_it_is_a_draft_and_names_failures(self):
+        apps = [P.check_app("foo/darwin", man(), man(version="2.0"),
+                            lambda u, w, unpinned_ok=False: P.row("installer", False, "download failed: HTTP 404"))]
+        d = P.draft(self.PR, apps)
+        self.assertTrue(d.startswith("<!-- DRAFT, not posted."))
+        self.assertIn("## FMA soak: #1 ❌ 1 of 1 app(s) fail", d)
+        self.assertIn("- ❌ FAIL installer — download failed: HTTP 404", d)
+        self.assertIn("⏭️ NOT RUN host cycle", d)
+
+
+if __name__ == "__main__":
+    unittest.main()
