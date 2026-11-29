@@ -1,0 +1,16 @@
+{
+ "firefox/windows": {
+  "slug": "firefox/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-11-29/firefox_windows-861-090622.json",
+  "items": [
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingRefreshForExpirationTask-{3cc15244-d4b2-41af-9b37-d9c65dbc54da}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495509_EN-US-userIdle-{eced5851-ac03-4193-9cd0-1ff829d700b4}"
+  ],
+  "left_at": 1795958119.135111,
+  "due": 1795959919.135111
+ }
+}

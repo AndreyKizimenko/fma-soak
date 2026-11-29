@@ -1,0 +1,173 @@
+{
+ "slug": "firefox@developer-edition/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T09:15:19",
+ "catalog_version": "162.0",
+ "catalog_id": "17d4bdde07ca",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T13:15:16Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T13:14:55Z"
+ },
+ "title_id": 23409,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 5,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "162.0"
+ ],
+ "package_version": "162.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Firefox Developer Edition"
+  ],
+  "names": [
+   "Firefox Developer Edition (x64 en-US)"
+  ],
+  "versions": [
+   "162.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "5244",
+   "6212",
+   "7608",
+   "7676",
+   "9024",
+   "9096",
+   "14024",
+   "14112",
+   "15272"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "7676",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "6212",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "5244",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "9024",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "15272",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "9096",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "14112",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "7608",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "14024",
+   "path": "C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  }
+ ],
+ "open_reinstall_running_note": "the old copy kept running from its renamed files (C:\\Program Files\\Firefox Developer Edition\\tobedeleted\\nseA6D3.tmp, pid 7676); expected on Windows",
+ "open_reinstall_after_old_close": "0",
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "820",
+   "1704",
+   "3424",
+   "4212",
+   "6424",
+   "9044",
+   "13100",
+   "13456",
+   "15156"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T09:25:20",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T13:25:20Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T13:24:56Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/firefox@developer-edition_windows-861-091519.json"
+}
