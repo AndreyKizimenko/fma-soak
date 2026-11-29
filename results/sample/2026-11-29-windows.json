@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-29",
+ "platform": "windows",
+ "host": 861,
+ "day_seed": "2026-11-29-windows",
+ "picks": [
+  {
+   "slug": "slack/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T02:17:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack_windows-861-021741.json",
+   "cleanup": "kept: not added by the harness"
+  }
+ ]
+}
