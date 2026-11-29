@@ -2,7 +2,7 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 4.94.0-rc.2610272345 (937e87458c), 4.94.0-rc.2610282316 (7dcab65fcd), 4.95.0-rc.2611162253 (5790b6cafd)
 
-**1. Runs** — 16959 cycles: pass 8158, findings 3139, flaky 651, environment 1072, harness 357, skipped 3582
+**1. Runs** — 16970 cycles: pass 8161, findings 3140, flaky 651, environment 1079, harness 357, skipped 3582
 
 **2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 919/919, twice_daily 5/10 on time, daily 15/15 on time, twice_weekly 25/25 on time; windows 515/515 (100.0%), quarter 1/1 this week 454/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
 
@@ -206,6 +206,8 @@
 | #60013 | open | Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned installer URL returns 404 |
 | #60052 | open | Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned installer URL returns 404 |
 | #60053 | open | Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes |
+| #60113 | open | Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing LaunchDaemon behind |
+| #60114 | open | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
 
 **4. Build changes**
 
