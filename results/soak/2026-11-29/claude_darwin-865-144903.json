@@ -1,0 +1,24 @@
+{
+ "slug": "claude/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T14:49:03",
+ "catalog_version": "7.37095.0",
+ "catalog_id": "ef9470de9d80",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T18:49:00Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T18:08:25Z"
+ },
+ "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+ "finished": "2026-11-29T14:49:04",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T18:49:00Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T18:08:25Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/claude_darwin-865-144903.json"
+}
