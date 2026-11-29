@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "microsoft-office/windows": 57865
- },
- "harness_installed": {
-  "microsoft-office/windows@859": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
