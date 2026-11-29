@@ -12,6 +12,30 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/chatgpt/darwin.json), [chatgpt.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/chatgpt.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-18 Fleet-maintained apps: quit and relaunch the current ChatGPT app on macOS install (#59118); 2026-07-13 Update Fleet-maintained apps (#49196); 2025-11-18 Adding ChatGPT as macOS Fleet-maintained app (#34997) \u00b7 issues mentioning it: #57025 (open), #56935 (open), #59820 (open), #56937 (open), #57515 (closed)"
  },
  {
+  "app": "docker/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "patched query passes with 4.99.0 installed: the patch policy can't see this host is outdated"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/docker_windows-861-215022.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker/windows.json), [docker.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/docker.json), [docker_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_install.ps1), [docker_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-24 Install DevToys, Webex and Docker Desktop where users can run them (#59708); 2026-05-14 Update Fleet-maintained apps (#45503); 2026-04-08 Update Cursor and Docker metadata (#43256) \u00b7 issues mentioning it: #53287 (open), #59066 (open), #27767 (open), #42691 (open), #50503 (open)"
+ },
+ {
+  "app": "sublime-text/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "patched query passes with 4.0.0.421500 installed: the patch policy can't see this host is outdated"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/sublime-text_windows-861-224113.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sublime-text/windows.json), [sublime-text.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sublime-text.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-11-02 Check Sublime Text (Windows) version from sublime_text.exe (#57186); 2025-12-01 Add Sublime Text as a Windows FMA (#36448) \u00b7 issues mentioning it: #57187 (open), #57118 (closed), #57810 (closed), #57225 (closed), #44038 (closed)"
+ },
+ {
   "app": "zoom/darwin@860",
   "shape": "S1",
   "msgs": [
@@ -34,6 +58,18 @@
   "other_host": "reproduced on 860 [record](soak/2026-11-28/zoom_darwin-860-013934.json)",
   "record": "results/soak/2026-11-28/zoom_darwin-865-005614.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/zoom/darwin.json), [zoom.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/zoom.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-01 Revert \"Support default pkg install script when cask lacks pkg artifact and URL override i; 2026-06-01 Support default pkg install script when cask lacks pkg artifact and URL override is used (; 2025-12-04 Switched 1Password, Slack, and Zoom for macOS to universal installers (#36660) \u00b7 issues mentioning it: #54478 (open), #57397 (open), #57230 (open), #55140 (open), #55901 (open)"
+ },
+ {
+  "app": "adobe-acrobat-pro/darwin@860",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install closed the open app and didn't reopen it; the script said it would relaunch it (#56809 shape)"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-28/adobe-acrobat-pro_darwin-860-211716.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/darwin.json), [adobe-acrobat-pro.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-pro.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Keep Adobe Acrobat Reader when uninstalling the Acrobat FMA (macOS) (#59953); 2026-11-18 Unfreeze Adobe Acrobat Pro (darwin) (#59168); 2026-11-03 Update Fleet-maintained apps (#57402) \u00b7 issues mentioning it: #48250 (closed), #43441 (closed), #50377 (closed), #43287 (closed), #21567 (closed)"
  },
  {
   "app": "microsoft-word/darwin@865",
@@ -65,12 +101,13 @@
   "shape": "install",
   "msgs": [
    "first install ended as failed_install",
-   "second install ended as failed_install"
+   "second install ended as failed_install",
+   "install of 4.99.0 ended as failed_install; upgrade not tested"
   ],
   "retried": "reproduced on retry",
-  "runs": 1,
+  "runs": 2,
   "other_host": null,
-  "record": "results/soak/2026-11-28/docker_windows-861-044958.json",
+  "record": "results/soak/2026-11-28/docker_windows-861-215022.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker/windows.json), [docker.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/docker.json), [docker_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_install.ps1), [docker_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-24 Install DevToys, Webex and Docker Desktop where users can run them (#59708); 2026-05-14 Update Fleet-maintained apps (#45503); 2026-04-08 Update Cursor and Docker metadata (#43256) \u00b7 issues mentioning it: #53287 (open), #59066 (open), #27767 (open), #42691 (open), #50503 (open)"
  },
  {
@@ -107,7 +144,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-11-28/adobe-acrobat-pro_darwin-860-211716.json)",
   "record": "results/soak/2026-11-28/adobe-acrobat-pro_darwin-1803-193939.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/darwin.json), [adobe-acrobat-pro.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-pro.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Keep Adobe Acrobat Reader when uninstalling the Acrobat FMA (macOS) (#59953); 2026-11-18 Unfreeze Adobe Acrobat Pro (darwin) (#59168); 2026-11-03 Update Fleet-maintained apps (#57402) \u00b7 issues mentioning it: #48250 (closed), #43441 (closed), #50377 (closed), #43287 (closed), #21567 (closed)"
  },
@@ -167,7 +204,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "not on 860 (pass) [record](soak/2026-11-28/microsoft-outlook_darwin-860-212716.json)",
   "record": "results/soak/2026-11-28/microsoft-outlook_darwin-1804-193633.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-outlook/darwin.json), [microsoft-outlook.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-outlook.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-11-14 Add Microsoft Outlook as a macOS FMA (#35409) \u00b7 issues mentioning it: #21351 (open), #52186 (open), #59084 (open), #56989 (open), #58659 (open)"
  },

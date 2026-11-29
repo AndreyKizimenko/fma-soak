@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T21:01:38",
+ "built": "2026-11-28T22:44:09",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -58,7 +58,7 @@
      "apps": 10,
      "on_time": 9,
      "overdue": {
-      "google-drive/windows": 195
+      "google-drive/windows": 196
      }
     },
     {
@@ -37097,16 +37097,16 @@
    }
   },
   "notion/darwin@90001": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-13T00:18:23",
-   "last_cycled": "2026-11-26T21:59:21",
+   "last_cycled": "2026-11-28T21:08:21",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:59:21",
+    "date": "2026-11-28T21:08:21",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.44.1",
-    "record": "results/soak/2026-11-26/notion_darwin-1561-215921.json",
+    "record": "results/soak/2026-11-28/notion_darwin-1808-210821.json",
     "findings": []
    }
   },
@@ -38073,13 +38073,13 @@
   },
   "010-editor/windows@861": {
    "lifecycle_runs": 1,
-   "update_runs": 11,
+   "update_runs": 12,
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-27T17:28:10",
+    "date": "2026-11-28T21:06:41",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/010-editor_windows-861-172810.json",
+    "record": "results/soak/2026-11-28/010-editor_windows-861-210641.json",
     "findings": []
    },
    "first_cycled": "2026-11-19T21:35:48",
@@ -38214,14 +38214,16 @@
   },
   "8x8-work/windows@861": {
    "lifecycle_runs": 0,
-   "update_runs": 22,
+   "update_runs": 24,
    "last_update": {
-    "outcome": "skipped: title is pinned to an older version by someone else; not touching it",
-    "date": "2026-11-28T07:38:13",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-11-28T21:16:48",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-28/8x8-work_windows-861-073813.json",
-    "findings": []
+    "record": "results/soak/2026-11-28/8x8-work_windows-861-211648.json",
+    "findings": [
+     "self-service changed by pinning (#59238): False -> True"
+    ]
    }
   },
   "activitywatch/windows@862": {
@@ -38392,13 +38394,13 @@
   },
   "aptakube/windows@861": {
    "lifecycle_runs": 0,
-   "update_runs": 13,
+   "update_runs": 14,
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-27T17:33:54",
+    "date": "2026-11-28T21:21:28",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/aptakube_windows-861-173354.json",
+    "record": "results/soak/2026-11-28/aptakube_windows-861-212128.json",
     "findings": []
    }
   },
@@ -38418,13 +38420,13 @@
   },
   "asana/windows@861": {
    "lifecycle_runs": 0,
-   "update_runs": 11,
+   "update_runs": 12,
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-27T17:38:59",
+    "date": "2026-11-28T21:26:26",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/asana_windows-861-173859.json",
+    "record": "results/soak/2026-11-28/asana_windows-861-212626.json",
     "findings": []
    }
   },
@@ -39016,14 +39018,17 @@
   },
   "docker/windows@861": {
    "lifecycle_runs": 19,
-   "update_runs": 21,
+   "update_runs": 23,
    "last_update": {
-    "outcome": "skipped: title is pinned to an older version by someone else; not touching it",
-    "date": "2026-11-28T07:38:14",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-11-28T21:50:22",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-28/docker_windows-861-073814.json",
-    "findings": []
+    "record": "results/soak/2026-11-28/docker_windows-861-215022.json",
+    "findings": [
+     "patched query passes with 4.99.0 installed: the patch policy can't see this host is outdated",
+     "install of 4.99.0 ended as failed_install; upgrade not tested"
+    ]
    },
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
@@ -39315,7 +39320,7 @@
   },
   "firefox@developer-edition/windows@861": {
    "lifecycle_runs": 23,
-   "update_runs": 13,
+   "update_runs": 14,
    "first_cycled": "2026-11-15T22:03:45",
    "last_cycled": "2026-11-28T19:39:04",
    "last_lifecycle": {
@@ -39328,10 +39333,10 @@
    },
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-27T17:44:41",
+    "date": "2026-11-28T22:07:20",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/firefox@developer-edition_windows-861-174441.json",
+    "record": "results/soak/2026-11-28/firefox@developer-edition_windows-861-220720.json",
     "findings": []
    }
   },
@@ -39349,7 +39354,7 @@
   },
   "firefox@nightly/windows@861": {
    "lifecycle_runs": 24,
-   "update_runs": 13,
+   "update_runs": 14,
    "first_cycled": "2026-11-15T22:24:59",
    "last_cycled": "2026-11-28T19:48:06",
    "last_lifecycle": {
@@ -39362,10 +39367,10 @@
    },
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-27T17:50:40",
+    "date": "2026-11-28T22:13:09",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/firefox@nightly_windows-861-175040.json",
+    "record": "results/soak/2026-11-28/firefox@nightly_windows-861-221309.json",
     "findings": []
    }
   },
@@ -40508,7 +40513,7 @@
   },
   "postman/windows@861": {
    "lifecycle_runs": 28,
-   "update_runs": 11,
+   "update_runs": 12,
    "first_cycled": "2026-11-15T22:39:12",
    "last_cycled": "2026-11-28T20:05:45",
    "last_lifecycle": {
@@ -40520,11 +40525,11 @@
     "findings": []
    },
    "last_update": {
-    "outcome": "skipped: title is pinned to an older version by someone else; not touching it",
-    "date": "2026-11-28T07:38:14",
+    "outcome": "pass",
+    "date": "2026-11-28T22:20:18",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-28/postman_windows-861-073814.json",
+    "record": "results/soak/2026-11-28/postman_windows-861-222018.json",
     "findings": []
    }
   },
@@ -40901,7 +40906,7 @@
   },
   "signal/windows@861": {
    "lifecycle_runs": 22,
-   "update_runs": 16,
+   "update_runs": 18,
    "first_cycled": "2026-11-15T23:01:32",
    "last_cycled": "2026-11-28T20:38:33",
    "last_lifecycle": {
@@ -40914,10 +40919,10 @@
    },
    "last_update": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-27T18:05:11",
+    "date": "2026-11-28T22:32:53",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/signal_windows-861-180511.json",
+    "record": "results/soak/2026-11-28/signal_windows-861-223253.json",
     "findings": [
      "self-service changed by pinning (#59238): True -> False"
     ]
@@ -42499,16 +42504,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 104,
+   "lifecycle_runs": 105,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:17",
+    "date": "2026-11-28T21:05:54",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-11-28/claude-arm64_windows-863-192217.json",
+    "record": "results/soak/2026-11-28/claude-arm64_windows-863-210554.json",
     "findings": []
    }
   },
@@ -44125,16 +44130,16 @@
    }
   },
   "git/windows@859": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-16T19:50:42",
-   "last_cycled": "2026-11-26T21:34:22",
+   "last_cycled": "2026-11-28T21:05:16",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:34:22",
+    "date": "2026-11-28T21:05:16",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "2.56.1",
-    "record": "results/soak/2026-11-26/git_windows-859-213422.json",
+    "record": "results/soak/2026-11-28/git_windows-859-210516.json",
     "findings": []
    }
   },
@@ -44211,16 +44216,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 56,
+   "lifecycle_runs": 57,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:33",
+    "date": "2026-11-28T21:05:55",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-28/google-chrome-arm64_windows-864-192233.json",
+    "record": "results/soak/2026-11-28/google-chrome-arm64_windows-864-210555.json",
     "findings": []
    }
   },
@@ -45297,16 +45302,16 @@
    }
   },
   "microsoft-teams/windows@862": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-16T03:10:18",
-   "last_cycled": "2026-11-26T21:25:23",
+   "last_cycled": "2026-11-28T21:04:54",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:25:23",
+    "date": "2026-11-28T21:04:54",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "26304.1207.5384.858",
-    "record": "results/soak/2026-11-26/microsoft-teams_windows-862-212523.json",
+    "record": "results/soak/2026-11-28/microsoft-teams_windows-862-210454.json",
     "findings": []
    }
   },
@@ -45952,16 +45957,16 @@
    }
   },
   "okta-verify/windows@859": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:22:46",
-   "last_cycled": "2026-11-26T21:45:34",
+   "last_cycled": "2026-11-28T21:10:42",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:45:34",
+    "date": "2026-11-28T21:10:42",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.3.0",
-    "record": "results/soak/2026-11-26/okta-verify_windows-859-214534.json",
+    "record": "results/soak/2026-11-28/okta-verify_windows-859-211042.json",
     "findings": []
    }
   },
@@ -47045,16 +47050,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 56,
+   "lifecycle_runs": 57,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:25",
+    "date": "2026-11-28T21:06:10",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-28/slack-arm64_windows-863-192225.json",
+    "record": "results/soak/2026-11-28/slack-arm64_windows-863-210610.json",
     "findings": []
    }
   },
@@ -47344,14 +47349,17 @@
   },
   "sublime-text/windows@861": {
    "lifecycle_runs": 2,
-   "update_runs": 23,
+   "update_runs": 26,
    "last_update": {
-    "outcome": "skipped: installing 4.0.0.421500 ended as installed",
-    "date": "2026-11-27T20:28:38",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-11-28T22:41:13",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-27/sublime-text_windows-861-202838.json",
-    "findings": []
+    "record": "results/soak/2026-11-28/sublime-text_windows-861-224113.json",
+    "findings": [
+     "self-service changed by pinning (#59238): True -> False",
+     "patched query passes with 4.0.0.421500 installed: the patch policy can't see this host is outdated"
+    ]
    },
    "first_cycled": "2026-11-19T06:30:58",
    "last_cycled": "2026-11-19T06:34:13",
@@ -48631,16 +48639,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 104,
+   "lifecycle_runs": 105,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:21",
+    "date": "2026-11-28T21:06:00",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-11-28/zoom-arm64_windows-863-192221.json",
+    "record": "results/soak/2026-11-28/zoom-arm64_windows-863-210600.json",
     "findings": []
    }
   },
@@ -50528,16 +50536,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 104,
+   "lifecycle_runs": 105,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:28",
+    "date": "2026-11-28T21:06:17",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-28/docker-arm64_windows-863-192228.json",
+    "record": "results/soak/2026-11-28/docker-arm64_windows-863-210617.json",
     "findings": []
    }
   },
@@ -52231,16 +52239,16 @@
    }
   },
   "microsoft-outlook/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T23:08:39",
-   "last_cycled": "2026-11-22T11:37:43",
+   "last_cycled": "2026-11-28T21:27:16",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-22T11:37:43",
+    "date": "2026-11-28T21:27:16",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "16.115",
-    "record": "results/soak/2026-11-22/microsoft-outlook_darwin-860-113743.json",
+    "record": "results/soak/2026-11-28/microsoft-outlook_darwin-860-212716.json",
     "findings": []
    }
   },
@@ -54175,16 +54183,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 104,
+   "lifecycle_runs": 105,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-28T19:22:25",
+    "date": "2026-11-28T21:05:46",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-28/visual-studio-code-arm64_windows-864-192225.json",
+    "record": "results/soak/2026-11-28/visual-studio-code-arm64_windows-864-210546.json",
     "findings": []
    }
   },
@@ -54848,36 +54856,33 @@
    }
   },
   "adobe-acrobat-pro/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-18T13:51:27",
-   "last_cycled": "2026-11-18T14:01:55",
+   "last_cycled": "2026-11-28T21:17:16",
    "last_lifecycle": {
-    "outcome": "findings (different on retry)",
-    "date": "2026-11-18T14:01:55",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-11-28T21:17:16",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "26.002.22031",
-    "record": "results/soak/2026-11-18/adobe-acrobat-pro_darwin-860-140155.json",
+    "catalog_version": "26.003.22110",
+    "record": "results/soak/2026-11-28/adobe-acrobat-pro_darwin-860-211716.json",
     "findings": [
-     "first install ended as None",
-     "second install ended as None"
+     "reinstall over the open app: the install closed the open app and didn't reopen it; the script said it would relaunch it (#56809 shape)"
     ]
    }
   },
   "adobe-acrobat-pro/darwin@865": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-18T13:39:27",
    "last_cycled": "2026-11-18T13:49:52",
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-18T13:49:52",
+    "outcome": "skipped: host low on disk (3.73 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-28T21:08:02",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "26.002.22031",
-    "record": "results/soak/2026-11-18/adobe-acrobat-pro_darwin-865-134952.json",
-    "findings": [
-     "reinstall over the open app: the install closed the open app and didn't reopen it; the script said it would relaunch it (#56809 shape)"
-    ]
+    "catalog_version": "26.003.22110",
+    "record": "results/soak/2026-11-28/adobe-acrobat-pro_darwin-865-210802.json",
+    "findings": []
    }
   },
   "adobe-creative-cloud/darwin@860": {
@@ -61585,16 +61590,16 @@
    }
   },
   "microsoft-outlook/darwin@865": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-20T12:05:49",
    "last_cycled": "2026-11-25T14:49:59",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-25T14:49:59",
+    "outcome": "skipped: host low on disk (3.73 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-28T21:08:03",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "16.115",
-    "record": "results/soak/2026-11-25/microsoft-outlook_darwin-865-144959.json",
+    "record": "results/soak/2026-11-28/microsoft-outlook_darwin-865-210803.json",
     "findings": []
    }
   },
