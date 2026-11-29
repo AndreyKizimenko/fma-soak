@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_darwin-860-073456.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "priority twice_daily: last cycled 18 h ago",
+   "started": "2026-11-29T08:38:44",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack_darwin-860-083844.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
