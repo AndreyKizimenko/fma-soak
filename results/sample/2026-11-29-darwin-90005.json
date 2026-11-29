@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/google-drive_darwin-1902-133227.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-reader/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T18:23:45",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/adobe-acrobat-reader_darwin-1941-183816.json",
+   "cleanup": "removed"
   }
  ]
 }
