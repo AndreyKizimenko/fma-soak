@@ -740,6 +740,46 @@
    "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-arm64_windows-863-173219.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "visual-studio-code/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T18:18:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/visual-studio-code_windows-863-181824.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "claude-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-23)",
+   "started": "2026-11-29T18:28:06",
+   "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/claude-arm64_windows-863-182806.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zoom-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-23)",
+   "started": "2026-11-29T18:28:10",
+   "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/zoom-arm64_windows-863-182810.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-23)",
+   "started": "2026-11-29T18:28:15",
+   "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/slack-arm64_windows-863-182815.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "docker-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-23)",
+   "started": "2026-11-29T18:28:18",
+   "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-arm64_windows-863-182818.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }

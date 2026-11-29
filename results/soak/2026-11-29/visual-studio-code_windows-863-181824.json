@@ -1,0 +1,131 @@
+{
+ "slug": "visual-studio-code/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T18:18:24",
+ "catalog_version": "1.148.0",
+ "catalog_id": "fea49ce6dd71",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T22:18:20Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-29T22:02:23Z"
+ },
+ "title_id": 23299,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 33,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.148.0"
+ ],
+ "package_version": "1.148.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Microsoft VS Code\\"
+  ],
+  "names": [
+   "Microsoft Visual Studio Code"
+  ],
+  "versions": [
+   "1.148.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Microsoft VS Code\\unins000.exe\nUninstall args: /SILENT /VERYSILENT\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1668",
+   "2256",
+   "2584",
+   "2876",
+   "4188",
+   "5464",
+   "7132",
+   "9904",
+   "11112"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping Code (PID 1668) before installing.\nStopping Code (PID 2256) before installing.\nStopping Code (PID 2584) before installing.\nStopping Code (PID 2876) before installing.\nStopping Code (PID 4188) before installing.\nStopping Code (PID 5464) before installing.\nStopping Code (PID 7132) before installing.\nStopping Code (PID 9904) before installing.\nStopping Code (PID 11112) before installing.\nStopping copilot-runtime (PID 5076) before installing.\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping Code (PID 1668) before installing.",
+  "Stopping Code (PID 2256) before installing.",
+  "Stopping Code (PID 2584) before installing.",
+  "Stopping Code (PID 2876) before installing.",
+  "Stopping Code (PID 4188) before installing.",
+  "Stopping Code (PID 5464) before installing.",
+  "Stopping Code (PID 7132) before installing.",
+  "Stopping Code (PID 9904) before installing.",
+  "Stopping Code (PID 11112) before installing.",
+  "Stopping copilot-runtime (PID 5076) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "1340",
+   "5948",
+   "6684",
+   "7068",
+   "9256",
+   "9564",
+   "9600",
+   "11240",
+   "11244"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Microsoft VS Code\\unins000.exe\nUninstall args: /SILENT /VERYSILENT\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T18:28:05",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T22:27:56Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-29T22:27:43Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/visual-studio-code_windows-863-181824.json"
+}
