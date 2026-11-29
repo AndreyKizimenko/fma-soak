@@ -1,9 +1,10 @@
 {
  "harness_titles": {
-  "herdr/darwin": 50014
+  "herdr/darwin": 50014,
+  "adobe-acrobat-pro/darwin": 17585
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "visual-studio-code/darwin@860": true
+  "adobe-acrobat-pro/darwin@860": true
  }
 }
