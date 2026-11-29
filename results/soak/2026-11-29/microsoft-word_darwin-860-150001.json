@@ -5,7 +5,12 @@
  "started": "2026-11-29T15:00:01",
  "catalog_version": "16.115.2",
  "catalog_id": "053f2e8a2bc0",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 53 min later: /Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-11-29T19:00:00Z",
@@ -27,7 +32,15 @@
     "/Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 15:39 before reporting"
+  "recheck": {
+   "at": "2026-11-29T16:02:39",
+   "minutes": 53,
+   "result": "still there: 1",
+   "still": [
+    "/Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -112,7 +125,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-11-29T15:09:43",
  "host_at_end": {
   "status": "online",
