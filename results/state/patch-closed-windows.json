@@ -138,6 +138,12 @@
    "started": "2026-11-28T00:28:38+00:00",
    "outcome": "skipped: installing 4.0.0.421500 ended as installed",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-27/sublime-text_windows-861-202838.json"
+  },
+  {
+   "slug": "sublime-text/windows",
+   "started": "2026-11-29T01:05:03+00:00",
+   "outcome": "skipped: installing 4.0.0.421500 ended as installed",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_windows-861-210503.json"
   }
  ]
 }

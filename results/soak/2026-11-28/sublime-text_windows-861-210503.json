@@ -1,0 +1,43 @@
+{
+ "slug": "sublime-text/windows",
+ "host": 861,
+ "kind": "patch_when_closed",
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-28T21:05:03",
+ "findings": [],
+ "outcome": "skipped: installing 4.0.0.421500 ended as installed",
+ "scenario": {
+  "slug": "sublime-text/windows",
+  "host": 861,
+  "title_id": 18520,
+  "older": "4.0.0.421500",
+  "newest": "4.2.1.5",
+  "phase": "start",
+  "started": "2026-11-29T01:05:03+00:00",
+  "started_local": "2026-11-28T21:05:03",
+  "findings": [],
+  "observations": [],
+  "pin_older": 200,
+  "old_install_request": 202,
+  "old_install_status": "installed",
+  "old_install_seconds": 31,
+  "old_install_output_tail": "Installing software...\nSuccess\nInstalling Sublime Text from: C:\\WINDOWS\\SystemTemp\\2875625156\\sublime_text_build_4215_x64_setup.exe\nStarting installation with arguments: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nInstall exit code: 0\n",
+  "old_install_error_markers": [],
+  "old_install_app_lines": [],
+  "pin_latest": 200,
+  "pin_latest_statuses": [
+   200
+  ],
+  "context_old": null,
+  "patch_off": 200,
+  "policy_after_patch_off": null,
+  "end_uninstall_request": 202,
+  "end_uninstall_status": null,
+  "end_uninstall_seconds": 46,
+  "end_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Sublime Text\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+  "end_uninstall_exit_code": 0,
+  "ended": "2026-11-29T01:06:37+00:00"
+ },
+ "finished": "2026-11-28T21:06:37",
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_windows-861-210503.json"
+}
