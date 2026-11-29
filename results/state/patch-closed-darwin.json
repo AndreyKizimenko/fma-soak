@@ -41,6 +41,22 @@
     ],
     "app_running": true,
     "policy": "fail"
+   },
+   {
+    "at": "2026-11-29T03:25:38+00:00",
+    "last_install": {
+     "uuid": "69cd0613-6ab8-49a1-9100-23c1dfe003ad",
+     "status": "failed_install",
+     "skipped_install": true,
+     "installed_versions": [
+      "26.47.21"
+     ]
+    },
+    "versions": [
+     "26.47.21"
+    ],
+    "app_running": true,
+    "policy": "fail"
    }
   ],
   "pin_older": 200,
