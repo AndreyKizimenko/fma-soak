@@ -19,6 +19,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/ghostty_darwin-860-071802.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "visual-studio-code/darwin",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T07:26:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/visual-studio-code_darwin-860-072653.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "1password/darwin",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T07:34:56",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_darwin-860-073456.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
