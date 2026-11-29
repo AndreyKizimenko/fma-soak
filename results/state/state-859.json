@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "cloudflare-warp/windows": 57854
+ },
  "harness_installed": {
-  "docker/windows@859": true
+  "cloudflare-warp/windows@859": true
  },
  "harness_pins": {}
 }
