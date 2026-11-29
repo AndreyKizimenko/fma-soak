@@ -1,0 +1,76 @@
+{
+ "slug": "sublime-text/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "5bd7ed2e1005",
+ "started": "2026-11-28T22:41:13",
+ "findings": [
+  {
+   "shape": "S4",
+   "msg": "self-service changed by pinning (#59238): True -> False"
+  },
+  {
+   "shape": "S1",
+   "msg": "patched query passes with 4.0.0.421500 installed: the patch policy can't see this host is outdated"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T02:41:08Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T02:41:04Z"
+ },
+ "title_id": 18520,
+ "cached_versions": [
+  "4.0.0.421500",
+  "4.2.1.5"
+ ],
+ "active_before": "4.2.1.5",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "4.0.0.421500",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "Installing software...\nSuccess\nInstalling Sublime Text from: C:\\WINDOWS\\SystemTemp\\657913486\\sublime_text_build_4215_x64_setup.exe\nStarting installation with arguments: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nInstall exit code: 0\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": true,
+ "context_old": null,
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "4.2.1.5",
+ "self_service_after_unpin": true,
+ "app_during_upgrade": "off",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 16,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\nInstalling Sublime Text from: C:\\WINDOWS\\SystemTemp\\3336137969\\sublime_text_build_4215_x64_setup.exe\nStarting installation with arguments: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nInstall exit code: 0\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": null,
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 16,
+ "cleanup_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Sublime Text\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-28T22:43:15",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T02:43:08Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T02:43:15Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-28/evidence/sublime-text_windows-861-224113-library.png",
+  "inventory": "results/soak/2026-11-28/evidence/sublime-text_windows-861-224113-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_windows-861-224113.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_windows-861-223912.json"
+}
