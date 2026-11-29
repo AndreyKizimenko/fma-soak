@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T14:46:15",
+ "built": "2026-11-29T15:28:45",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -23,8 +23,8 @@
       "claude/darwin": 27,
       "docker-desktop/darwin": 27,
       "firefox/darwin": 27,
-      "google-chrome/darwin": 25,
-      "zoom/darwin": 25
+      "google-chrome/darwin": 26,
+      "zoom/darwin": 26
      }
     },
     {
@@ -64,7 +64,7 @@
      "apps": 10,
      "on_time": 9,
      "overdue": {
-      "google-drive/windows": 212
+      "google-drive/windows": 213
      }
     },
     {
@@ -37035,17 +37035,19 @@
    }
   },
   "microsoft-powerpoint/darwin@90001": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-13T20:54:37",
-   "last_cycled": "2026-11-13T20:54:37",
+   "last_cycled": "2026-11-29T15:05:57",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-13T20:54:37",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "16.115",
-    "record": "results/soak/2026-11-13/microsoft-powerpoint_darwin-841-205437.json",
-    "findings": []
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-11-29T15:05:57",
+    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "catalog_version": "16.115.2",
+    "record": "results/soak/2026-11-29/microsoft-powerpoint_darwin-1910-150557.json",
+    "findings": [
+     "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+    ]
    }
   },
   "microsoft-teams/darwin@90003": {
@@ -38691,7 +38693,7 @@
    }
   },
   "claude/darwin@865": {
-   "lifecycle_runs": 17,
+   "lifecycle_runs": 18,
    "update_runs": 4,
    "last_update": {
     "outcome": "pass",
@@ -38704,11 +38706,11 @@
    "first_cycled": "2026-11-19T21:56:53",
    "last_cycled": "2026-11-28T12:07:39",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:33",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:03",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.37095.0",
-    "record": "results/soak/2026-11-29/claude_darwin-865-021733.json",
+    "record": "results/soak/2026-11-29/claude_darwin-865-144903.json",
     "findings": []
    }
   },
@@ -39629,7 +39631,8 @@
     "catalog_version": "134.0.1.0",
     "record": "results/soak/2026-11-29/google-drive_windows-863-132924.json",
     "findings": [
-     "reinstall over the open app: the install over the open app ended as failed_install"
+     "reinstall over the open app: the install over the open app ended as failed_install",
+     "the uninstall left 1 item the install created, still there 55 min later: service:googledrivefs32452"
     ]
    }
   },
@@ -40154,16 +40157,16 @@
    }
   },
   "microsoft-teams/darwin@860": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-15T18:58:53",
-   "last_cycled": "2026-11-28T03:08:18",
+   "last_cycled": "2026-11-29T14:50:37",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-28T03:08:18",
+    "date": "2026-11-29T14:50:37",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "26304.1206.5384.1209",
-    "record": "results/soak/2026-11-28/microsoft-teams_darwin-860-030818.json",
+    "record": "results/soak/2026-11-29/microsoft-teams_darwin-860-145037.json",
     "findings": []
    }
   },
@@ -42513,16 +42516,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 124,
+   "lifecycle_runs": 125,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T13:54:13",
+    "date": "2026-11-29T14:49:35",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-11-29/claude-arm64_windows-863-135413.json",
+    "record": "results/soak/2026-11-29/claude-arm64_windows-863-144935.json",
     "findings": []
    }
   },
@@ -44225,16 +44228,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 76,
+   "lifecycle_runs": 77,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T14:45:38",
+    "date": "2026-11-29T14:50:00",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-144538.json",
+    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-145000.json",
     "findings": []
    }
   },
@@ -45339,19 +45342,17 @@
    }
   },
   "microsoft-word/darwin@860": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 0,
    "first_cycled": "2026-11-16T08:16:45",
-   "last_cycled": "2026-11-29T03:19:16",
+   "last_cycled": "2026-11-29T15:00:01",
    "last_lifecycle": {
-    "outcome": "findings",
-    "date": "2026-11-29T03:19:16",
+    "outcome": "pass",
+    "date": "2026-11-29T15:00:01",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "16.115.2",
-    "record": "results/soak/2026-11-29/microsoft-word_darwin-860-031916.json",
-    "findings": [
-     "the uninstall left 1 item the install created, still there 45 min later: /Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
-    ]
+    "record": "results/soak/2026-11-29/microsoft-word_darwin-860-150001.json",
+    "findings": []
    }
   },
   "mimestream/darwin@858": {
@@ -47059,16 +47060,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 76,
+   "lifecycle_runs": 77,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T13:54:33",
+    "date": "2026-11-29T14:49:43",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-29/slack-arm64_windows-863-135433.json",
+    "record": "results/soak/2026-11-29/slack-arm64_windows-863-144943.json",
     "findings": []
    }
   },
@@ -48648,16 +48649,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 124,
+   "lifecycle_runs": 125,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T13:54:23",
+    "date": "2026-11-29T14:49:39",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-135423.json",
+    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-144939.json",
     "findings": []
    }
   },
@@ -50545,16 +50546,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 124,
+   "lifecycle_runs": 125,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T13:54:43",
+    "date": "2026-11-29T14:49:46",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-29/docker-arm64_windows-863-135443.json",
+    "record": "results/soak/2026-11-29/docker-arm64_windows-863-144946.json",
     "findings": []
    }
   },
@@ -50901,16 +50902,16 @@
    }
   },
   "figma/darwin@865": {
-   "lifecycle_runs": 16,
+   "lifecycle_runs": 17,
    "update_runs": 3,
    "first_cycled": "2026-11-17T18:40:49",
    "last_cycled": "2026-11-28T12:40:28",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:37",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:08",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "126.11.11",
-    "record": "results/soak/2026-11-29/figma_darwin-865-021737.json",
+    "record": "results/soak/2026-11-29/figma_darwin-865-144908.json",
     "findings": []
    },
    "last_update": {
@@ -50965,7 +50966,7 @@
    }
   },
   "firefox/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 4,
    "last_update": {
     "outcome": "pass",
@@ -50978,11 +50979,11 @@
    "first_cycled": "2026-11-20T10:40:09",
    "last_cycled": "2026-11-28T11:59:53",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:33",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:02",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "161.0",
-    "record": "results/soak/2026-11-29/firefox_darwin-865-021733.json",
+    "record": "results/soak/2026-11-29/firefox_darwin-865-144902.json",
     "findings": []
    }
   },
@@ -51016,7 +51017,7 @@
    }
   },
   "fleet-desktop/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 4,
    "last_update": {
     "outcome": "findings (reproduced on retry)",
@@ -51032,11 +51033,11 @@
    "first_cycled": "2026-11-20T10:27:38",
    "last_cycled": "2026-11-28T11:37:47",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:31",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:00",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.6.0",
-    "record": "results/soak/2026-11-29/fleet-desktop_darwin-865-021731.json",
+    "record": "results/soak/2026-11-29/fleet-desktop_darwin-865-144900.json",
     "findings": []
    }
   },
@@ -54192,16 +54193,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 124,
+   "lifecycle_runs": 125,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T14:45:32",
+    "date": "2026-11-29T14:49:53",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-144532.json",
+    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-144953.json",
     "findings": []
    }
   },
@@ -58828,16 +58829,16 @@
    }
   },
   "docker-desktop/darwin@865": {
-   "lifecycle_runs": 16,
+   "lifecycle_runs": 17,
    "update_runs": 5,
    "first_cycled": "2026-11-19T21:48:40",
    "last_cycled": "2026-11-28T12:14:57",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:34",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:04",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-29/docker-desktop_darwin-865-021734.json",
+    "record": "results/soak/2026-11-29/docker-desktop_darwin-865-144904.json",
     "findings": []
    },
    "last_update": {
@@ -59363,16 +59364,16 @@
    }
   },
   "onedrive/darwin@865": {
-   "lifecycle_runs": 17,
+   "lifecycle_runs": 18,
    "update_runs": 3,
    "first_cycled": "2026-11-19T21:33:38",
    "last_cycled": "2026-11-28T12:24:37",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:35",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:06",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "26.213.1101",
-    "record": "results/soak/2026-11-29/onedrive_darwin-865-021735.json",
+    "record": "results/soak/2026-11-29/onedrive_darwin-865-144906.json",
     "findings": []
    },
    "last_update": {
@@ -61103,16 +61104,16 @@
    }
   },
   "google-chrome/darwin@865": {
-   "lifecycle_runs": 16,
+   "lifecycle_runs": 17,
    "update_runs": 2,
    "first_cycled": "2026-11-20T10:33:44",
    "last_cycled": "2026-11-28T11:52:19",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:32",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:01",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-29/google-chrome_darwin-865-021732.json",
+    "record": "results/soak/2026-11-29/google-chrome_darwin-865-144901.json",
     "findings": []
    },
    "last_update": {
@@ -61536,16 +61537,16 @@
    }
   },
   "microsoft-defender/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 0,
    "first_cycled": "2026-11-20T11:38:55",
    "last_cycled": "2026-11-28T13:07:47",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:40",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:13",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "101.26092.0012",
-    "record": "results/soak/2026-11-29/microsoft-defender_darwin-865-021740.json",
+    "record": "results/soak/2026-11-29/microsoft-defender_darwin-865-144913.json",
     "findings": []
    }
   },
@@ -62098,16 +62099,16 @@
    }
   },
   "postman/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 14,
    "first_cycled": "2026-11-20T11:08:23",
    "last_cycled": "2026-11-28T12:33:22",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:36",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:07",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "12.38.6",
-    "record": "results/soak/2026-11-29/postman_darwin-865-021736.json",
+    "record": "results/soak/2026-11-29/postman_darwin-865-144907.json",
     "findings": []
    },
    "last_update": {
@@ -62302,16 +62303,16 @@
    }
   },
   "santa/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 1,
    "first_cycled": "2026-11-20T11:32:41",
    "last_cycled": "2026-11-28T13:00:19",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:39",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:11",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "2026.10",
-    "record": "results/soak/2026-11-29/santa_darwin-865-021739.json",
+    "record": "results/soak/2026-11-29/santa_darwin-865-144911.json",
     "findings": []
    },
    "last_update": {
@@ -62394,16 +62395,16 @@
    }
   },
   "signal/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 3,
    "first_cycled": "2026-11-20T11:21:06",
    "last_cycled": "2026-11-28T12:47:11",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:37",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:09",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "8.36.0",
-    "record": "results/soak/2026-11-29/signal_darwin-865-021737.json",
+    "record": "results/soak/2026-11-29/signal_darwin-865-144909.json",
     "findings": []
    },
    "last_update": {
@@ -62642,16 +62643,16 @@
    }
   },
   "teleport-suite/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 9,
    "first_cycled": "2026-11-20T11:27:22",
    "last_cycled": "2026-11-28T12:53:52",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:38",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:10",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "19.0.1",
-    "record": "results/soak/2026-11-29/teleport-suite_darwin-865-021738.json",
+    "record": "results/soak/2026-11-29/teleport-suite_darwin-865-144910.json",
     "findings": []
    },
    "last_update": {
@@ -62997,16 +62998,16 @@
    }
   },
   "zoom/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 4,
    "first_cycled": "2026-11-20T11:46:27",
    "last_cycled": "2026-11-28T13:16:57",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (4.68 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T02:17:40",
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:14",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.5.90525",
-    "record": "results/soak/2026-11-29/zoom_darwin-865-021740.json",
+    "record": "results/soak/2026-11-29/zoom_darwin-865-144914.json",
     "findings": []
    },
    "last_update": {
@@ -74349,6 +74350,18 @@
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "3.0.24",
     "record": "results/soak/2026-11-28/vlc_darwin-1711-031009.json",
+    "findings": []
+   }
+  },
+  "brave-browser/darwin@865": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "last_lifecycle": {
+    "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T14:49:20",
+    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "catalog_version": "158.1.100.59",
+    "record": "results/soak/2026-11-29/brave-browser_darwin-865-144920.json",
     "findings": []
    }
   },
