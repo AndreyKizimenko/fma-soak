@@ -2,7 +2,7 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 4.94.0-rc.2610272345 (937e87458c), 4.94.0-rc.2610282316 (7dcab65fcd), 4.95.0-rc.2611162253 (5790b6cafd)
 
-**1. Runs** — 16911 cycles: pass 8145, findings 3136, flaky 651, environment 1040, harness 357, skipped 3582
+**1. Runs** — 16927 cycles: pass 8152, findings 3139, flaky 651, environment 1046, harness 357, skipped 3582
 
 **2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 919/919, twice_daily 5/10 on time, daily 15/15 on time, twice_weekly 25/25 on time; windows 515/515 (100.0%), quarter 1/1 this week 454/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
 
@@ -14,7 +14,7 @@
 | #42082 | open | Windows FMAs: Support multiple architectures |
 | #45895 | merged | DMG install script use yes and update scripts |
 | #47037 | merged | Add several Windows FMAs |
-| #49123 | unknown |  |
+| #49123 | closed | Send browser User-Agent when downloading FMA installers |
 | #49682 | closed | Show a clear error when adding Mozilla Firefox and Firefox ESR to the same fleet |
 | #50077 | open | Windows software with version in name still matches wrong title for apps needing a custom match pattern |
 | #50937 | open | Allow multi-file software installers via archive extraction |

@@ -859,7 +859,9 @@
   "docker/windows@861|leftover",
   "docker/windows@862|S6",
   "docker/windows@862|leftover",
+  "firefox/windows@861|leftover",
   "microsoft-excel/darwin@1867|leftover",
-  "microsoft-word/darwin@860|leftover"
+  "microsoft-word/darwin@860|leftover",
+  "onedrive/windows@862|install"
  ]
 }

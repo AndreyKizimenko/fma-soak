@@ -1,0 +1,53 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/firefox/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/firefox.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_uninstall.ps1"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "8707021b39",
+   "date": "2026-11-12",
+   "title": "Add ARM64 Windows Fleet-maintained apps for 23 popular apps (#56802)"
+  },
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "9852d3822f",
+   "date": "2026-10-16",
+   "title": "Unfreeze Windows Firefox FMA and update to 157.0.1 (#55756)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59977,
+   "state": "open",
+   "title": "macOS Firefox ESR is matched as regular Firefox when one Firefox Fleet-maintained app is a"
+  },
+  {
+   "number": 56168,
+   "state": "open",
+   "title": "macOS Firefox is ingested as \"Firefox.app\" on hosts with fleetd tables, which creates dupl"
+  },
+  {
+   "number": 58685,
+   "state": "open",
+   "title": "Android apps match CVEs with an unversioned \"vulnerable\" Android OS entry at any version ("
+  },
+  {
+   "number": 59242,
+   "state": "open",
+   "title": "Fleet-maintained app install script doesn't quit a running app on macOS: \"application id \u2026"
+  },
+  {
+   "number": 55657,
+   "state": "open",
+   "title": "Linux setup experience prefers Firefox over the user's default browser"
+  }
+ ]
+}

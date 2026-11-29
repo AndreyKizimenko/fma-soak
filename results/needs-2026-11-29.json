@@ -96,6 +96,19 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker-desktop/darwin.json), [docker-desktop.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/docker-desktop.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-10-28 Harden Teleport Suite and Docker Desktop FMA scripts against user-home symlinks (#56838); 2026-08-10 Fix Docker Desktop macOS FMA not reporting an installed version (#50885); 2026-07-28 Amend Docker Desktop patch policy SQL (#50041) \u00b7 issues mentioning it: #45458 (open), #34504 (open), #27767 (open), #59066 (open), #57790 (open)"
  },
  {
+  "app": "onedrive/windows@862",
+  "shape": "install",
+  "msgs": [
+   "first install ended as failed_install",
+   "second install ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/onedrive_windows-862-092845.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/onedrive/windows.json), [onedrive.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/onedrive.json), [onedrive_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/onedrive_install.ps1), [onedrive_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/onedrive_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-08-08 Validate all Fleet-maintained apps (#50811); 2026-06-07 Add several Windows FMAs (#47037) \u00b7 issues mentioning it: #58947 (open), #57008 (closed), #22713 (closed), #48248 (open), #57412 (open)"
+ },
+ {
   "app": "docker/windows@859",
   "shape": "leftover",
   "msgs": [
@@ -130,6 +143,18 @@
   "other_host": null,
   "record": "results/soak/2026-11-29/docker_windows-862-060239.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker/windows.json), [docker.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/docker.json), [docker_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_install.ps1), [docker_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_uninstall.ps1) \u00b7 last changes: 2026-11-24 Install DevToys, Webex and Docker Desktop where users can run them (#59708); 2026-05-14 Update Fleet-maintained apps (#45503); 2026-04-08 Update Cursor and Docker metadata (#43256) \u00b7 issues mentioning it: #53287 (open), #59066 (open), #27767 (open), #42691 (open), #50503 (open)"
+ },
+ {
+  "app": "firefox/windows@861",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 5 items the install created, still there 36 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-29/firefox_windows-861-090622.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/firefox/windows.json), [firefox.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/firefox.json), [firefox_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_install.ps1), [firefox_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_uninstall.ps1) \u00b7 last changes: 2026-11-12 Add ARM64 Windows Fleet-maintained apps for 23 popular apps (#56802); 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-16 Unfreeze Windows Firefox FMA and update to 157.0.1 (#55756) \u00b7 issues mentioning it: #59977 (open), #56168 (open), #58685 (open), #59242 (open), #55657 (open)"
  },
  {
   "app": "microsoft-excel/darwin@1867",
