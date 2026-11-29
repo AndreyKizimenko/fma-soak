@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5252,
+ "current_runs": 5262,
  "regressions": [],
  "catalog": [
   {
@@ -201,7 +201,8 @@
    "baseline_record": "soak/2026-11-17/firefox_windows-861-083118.json",
    "current_record": "soak/2026-11-29/firefox_windows-861-090622.json",
    "findings": [
-    "leftover: the uninstall left 5 items the install created, still there 36 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more"
+    "leftover: the uninstall left 5 items the install created, still there 36 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more",
+    "leftover: the uninstall left 5 items the install created, still there 83 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more"
    ],
    "triaged": [],
    "why": "passed on the baseline",
@@ -210,7 +211,10 @@
    "check": "uninstall leftovers, phase 2 (6c6c7bca)",
    "passed_on_current": "2026-11-28T19:29:04",
    "baseline_elsewhere": [],
-   "passes_elsewhere": []
+   "passes_elsewhere": [
+    859,
+    862
+   ]
   },
   {
    "app": "google-chrome/darwin@858",

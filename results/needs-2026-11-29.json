@@ -148,11 +148,12 @@
   "app": "firefox/windows@861",
   "shape": "leftover",
   "msgs": [
-   "the uninstall left 5 items the install created, still there 36 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more"
+   "the uninstall left 5 items the install created, still there 36 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more",
+   "the uninstall left 5 items the install created, still there 83 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{21d2727b-b949-4773-8a16-55b6f978882b}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{2a681d6c-92d1-4d54-a515-7407ee970288} and 2 more"
   ],
   "retried": "not retried",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 863 (pass) [record](soak/2026-11-29/firefox_windows-863-103913.json)",
   "record": "results/soak/2026-11-29/firefox_windows-861-090622.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/firefox/windows.json), [firefox.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/firefox.json), [firefox_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_install.ps1), [firefox_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/firefox_uninstall.ps1) \u00b7 last changes: 2026-11-12 Add ARM64 Windows Fleet-maintained apps for 23 popular apps (#56802); 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-16 Unfreeze Windows Firefox FMA and update to 157.0.1 (#55756) \u00b7 issues mentioning it: #59977 (open), #56168 (open), #58685 (open), #59242 (open), #55657 (open)"
  },
