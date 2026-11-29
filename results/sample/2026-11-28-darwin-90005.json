@@ -43,6 +43,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/iterm2_darwin-1801-185729.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "franz/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-28T23:26:40",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/franz_darwin-1819-232640.json",
+   "cleanup": "removed"
   }
  ]
 }
