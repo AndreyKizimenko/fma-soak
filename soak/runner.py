@@ -41,6 +41,13 @@ def token():
 
 
 TOKEN = token()
+if os.environ.get("FMA_SOAK_CA_FILE"):
+    # prhost.py's throwaway server on the runner has a self-signed certificate: trust it as well as the usual CAs,
+    # so the harness reaches it and vendors' HTTPS still verifies
+    import ssl
+    _ctx = ssl.create_default_context()
+    _ctx.load_verify_locations(os.environ["FMA_SOAK_CA_FILE"])
+    urllib.request.install_opener(urllib.request.build_opener(urllib.request.HTTPSHandler(context=_ctx)))
 BASE = CFG["instance"].rstrip("/") + "/api/latest/fleet"
 
 
@@ -109,6 +116,8 @@ def save_state(s, host):
 
 def catalog_manifest(slug):
     base, plat = slug.split("/")
+    if os.environ.get("FMA_CATALOG_DIR"):  # prhost.py: a PR head's manifests, served by a local origin
+        return json.load(open(os.path.join(os.environ["FMA_CATALOG_DIR"], base, f"{plat}.json")))
     out = subprocess.run(["git", "-C", REPO, "show", f"origin/main:ee/maintained-apps/outputs/{base}/{plat}.json"],
                          capture_output=True, text=True, check=True).stdout
     return json.loads(out)
@@ -350,7 +359,14 @@ def variant_sibling(slug):
     return f"{sib}/{plat}" if sib != base else None
 
 
+# prhost.py: {slug: title id} of a custom package it uploaded for a catalog PR (Windows on qa.fleetdm.com, where a PR's
+# manifest can't arrive as an FMA); the cycle uses that title instead of adding the FMA
+TITLE_OVERRIDE = {}
+
+
 def ensure_title(slug, state, host):
+    if slug in TITLE_OVERRIDE:
+        return TITLE_OVERRIDE[slug], False
     st, d = api("GET", f"/software/fleet_maintained_apps?fleet_id={FID}&per_page=2000")
     apps = d.get("fleet_maintained_apps", [])
     row = next((a for a in apps if a["slug"] == slug), None)

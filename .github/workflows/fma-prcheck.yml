@@ -1,0 +1,205 @@
+# FMA catalog PR checks (fma-soak plan, phase 5): soak a Fleet-maintained app change before it merges.
+#
+#   plan     static checks of every open fleetdm/fleet PR touching ee/maintained-apps/outputs/*/{darwin,windows}.json
+#            (soak/prcheck.py: refs, queries, version, installer download + SHA-256), a draft per PR on the results
+#            branch (results/prs/<N>.md), and the host-cycle plan: apps from PRs whose author is a fleetdm member or
+#            collaborator, prcheck.host_apps_per_run per platform
+#   macos    a throwaway Fleet on this macOS runner (pipeline/prserver.sh) serves each PR's manifest as an FMA; the
+#            runner enrolls itself and runs the soak's lifecycle cycle on it (soak/prhost.py darwin). Nothing here
+#            touches qa.fleetdm.com beyond reading its /version (the build under test is the soak's).
+#   windows  the PR's .exe/.msi as a custom package in the PR-checks fleet on qa.fleetdm.com (vars.FMA_PR_FLEET_ID),
+#            cycled on that fleet's Windows host (vars.FMA_PR_HOST_WINDOWS); off while either variable is empty
+#   drafts   re-renders the drafts with the host results (prcheck.py refresh)
+#
+# Nothing is posted to fleetdm/fleet: the drafts are for a person to read and paste, or not.
+name: FMA PR checks
+
+on:
+  schedule:
+    - cron: "40 1-23/4 * * *"   # every 4 h, offset from the soak's report jobs
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "optional: check only this fleetdm/fleet PR number (again, even if its head was checked)"
+        default: ""
+
+concurrency:
+  group: fma-prcheck
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  TZ: America/Puerto_Rico
+  FLEET_URL: ${{ vars.FLEET_URL }}
+  FMA_SOAK_FLEET_ID: ${{ vars.FMA_SOAK_FLEET_ID }}
+  FMA_SOAK_HOST_DARWIN: ${{ vars.FMA_SOAK_HOST_DARWIN }}
+  FMA_SOAK_HOST_WINDOWS: ${{ vars.FMA_SOAK_HOST_WINDOWS }}
+  FMA_CATALOG_REPO: ${{ github.workspace }}/fleet
+  FMA_SOAK_NO_DIGEST: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write }
+    outputs:
+      darwin: ${{ steps.plan.outputs.darwin }}
+      windows: ${{ steps.plan.outputs.windows }}
+    env:
+      FMA_SOAK_TOKEN: unused   # the plan reads GitHub and the instance's public /version only
+      GH_TOKEN: ${{ github.token }}
+      FMA_PR_HOST_PLATFORMS: ${{ (vars.FMA_PR_FLEET_ID != '' && vars.FMA_PR_HOST_WINDOWS != '') && 'darwin,windows' || 'darwin' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { path: harness, persist-credentials: false }
+      - uses: ./harness/.github/actions/setup
+        with: { browser: "false" }
+      - name: Restore state
+        run: ./harness/ci/results.sh restore
+      - name: Static checks, drafts and the host plan
+        id: plan
+        working-directory: harness/soak
+        env: { PR: "${{ inputs.pr }}" }   # never pasted into the script: a dispatch input
+        run: |
+          args=()
+          if [[ -n "$PR" ]]; then [[ "$PR" =~ ^[0-9]+$ ]] || { echo "pr must be a number"; exit 1; }; args=(--pr "$PR" --force); fi
+          python3 -u prcheck.py plan --out "$RUNNER_TEMP/plan.json" --github-output "$GITHUB_OUTPUT" "${args[@]}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "prcheck-plan-${{ github.run_id }}", path: "${{ runner.temp }}/plan.json", retention-days: 7 }
+      - name: Save drafts and state
+        if: always()
+        env: { RESULTS_TOKEN: "${{ github.token }}" }
+        run: ./harness/ci/results.sh save "prcheck plan ${{ github.run_id }}"
+
+  macos:
+    needs: plan
+    if: needs.plan.outputs.darwin != '' && needs.plan.outputs.darwin != '0'
+    runs-on: macos-15
+    timeout-minutes: 330
+    permissions: { contents: write }
+    env:
+      FMA_SOAK_TOKEN: unused   # replaced by the throwaway server's own token below
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { path: harness, persist-credentials: false }
+      - uses: ./harness/.github/actions/setup
+        with: { browser: "false" }
+      - name: The soak's build
+        id: rev
+        run: |
+          v=$(curl -fsS "$FLEET_URL/version")
+          echo "ref=$(jq -r .revision <<<"$v")" >> "$GITHUB_OUTPUT"; echo "ver=$(jq -r .version <<<"$v")" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { repository: fleetdm/fleet, ref: "${{ steps.rev.outputs.ref }}", path: fleetsrc, persist-credentials: false }
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with: { go-version-file: fleetsrc/go.mod, cache-dependency-path: fleetsrc/go.sum }
+      - name: Build fleet + fleetctl (API only; no frontend bundle)
+        working-directory: fleetsrc
+        env: { VER: "${{ steps.rev.outputs.ver }}" }
+        run: |
+          rev=$(git rev-parse HEAD)
+          mkdir -p assets
+          go run github.com/kevinburke/go-bindata/go-bindata -pkg=bindata -tags full -o=server/bindata/generated.go \
+            frontend/templates/ assets/... server/mail/templates
+          V=github.com/fleetdm/fleet/v4/server/version
+          LDF="-s -w -X $V.appName=fleet -X $V.version=$VER -X $V.revision=$rev -X $V.branch=prcheck -X $V.buildDate=$(date -u +%FT%TZ)"
+          mkdir -p ../harness/pipeline/bin
+          CGO_ENABLED=1 go build -tags full,fts5,netgo -ldflags "$LDF" -o ../harness/pipeline/bin/fleet ./cmd/fleet
+          CGO_ENABLED=0 go build -ldflags "${LDF/appName=fleet/appName=fleetctl}" -o ../harness/pipeline/bin/fleetctl ./cmd/fleetctl
+      - name: MySQL and Redis
+        run: brew install -q mysql@8.0 redis
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: "prcheck-plan-${{ github.run_id }}", path: "${{ runner.temp }}" }
+      - name: Restore state
+        run: ./harness/ci/results.sh restore
+      - name: Throwaway server
+        working-directory: harness/pipeline
+        run: |
+          zsh prserver.sh up "$PWD/bin/fleet" "$PWD/bin/fleetctl"
+          source state/env
+          echo "::add-mask::$PR_TOKEN"; echo "::add-mask::$PR_ENROLL_SECRET"
+          { echo "PR_FLEET_ID=$PR_FLEET_ID"; echo "PR_TOKEN=$PR_TOKEN"; } >> "$GITHUB_ENV"
+      - name: Enroll this runner
+        id: enroll
+        working-directory: harness/pipeline
+        run: |
+          for k in ComputerName HostName LocalHostName; do sudo scutil --set $k "fma-prcheck-${{ github.run_id }}"; done
+          echo "host=$(zsh prserver.sh enroll)" >> "$GITHUB_OUTPUT"
+      - name: Host cycles
+        if: steps.enroll.outputs.host
+        working-directory: harness/soak
+        env:
+          HOST: ${{ steps.enroll.outputs.host }}
+          FMA_SOAK_CA_FILE: ${{ github.workspace }}/harness/pipeline/state/cert.pem
+        run: |
+          export FLEET_URL=https://localhost:8443 FMA_SOAK_FLEET_ID=$PR_FLEET_ID FMA_SOAK_TOKEN=$PR_TOKEN
+          export FMA_SOAK_HOST_DARWIN=$HOST FMA_SOAK_HOST_WINDOWS=
+          P=../pipeline
+          python3 -u prhost.py darwin --plan "$RUNNER_TEMP/plan.json" --host "$HOST" --origin $P/state/origin \
+            --ctl $P/bin/fleetctl --ctl-config $P/state/ctl.yml --until "$(date -v+280M +%Y-%m-%dT%H:%M:%S)"
+      - name: Save host results
+        if: always()
+        env: { RESULTS_TOKEN: "${{ github.token }}" }
+        run: ./harness/ci/results.sh save "prcheck macos ${{ github.run_id }}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: prcheck-macos-server-${{ github.run_id }}
+          path: harness/pipeline/state/*.log
+          if-no-files-found: ignore
+          retention-days: 14
+
+  windows:
+    needs: plan
+    if: needs.plan.outputs.windows != '' && needs.plan.outputs.windows != '0' && vars.FMA_PR_FLEET_ID != '' && vars.FMA_PR_HOST_WINDOWS != ''
+    runs-on: ubuntu-latest
+    environment: fma-soak
+    timeout-minutes: 330
+    permissions: { contents: write }
+    env:
+      FMA_SOAK_TOKEN: ${{ secrets.FMA_SOAK_TOKEN }}
+      FMA_SOAK_FLEET_ID: ${{ vars.FMA_PR_FLEET_ID }}
+      FMA_SOAK_HOST_WINDOWS: ${{ vars.FMA_PR_HOST_WINDOWS }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { path: harness, persist-credentials: false }
+      - uses: ./harness/.github/actions/setup
+        with: { browser: "false" }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: "prcheck-plan-${{ github.run_id }}", path: "${{ runner.temp }}" }
+      - name: Restore state
+        run: ./harness/ci/results.sh restore
+      - name: Host cycles
+        working-directory: harness/soak
+        run: |
+          python3 -u prhost.py windows --plan "$RUNNER_TEMP/plan.json" --host "$FMA_SOAK_HOST_WINDOWS" \
+            --until "$(date -d '+300 min' +%Y-%m-%dT%H:%M:%S)"
+      - name: Save host results
+        if: always()
+        env: { RESULTS_TOKEN: "${{ github.token }}" }
+        run: ./harness/ci/results.sh save "prcheck windows ${{ github.run_id }}"
+
+  drafts:
+    needs: [plan, macos, windows]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write }
+    env:
+      FMA_SOAK_TOKEN: unused
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { path: harness, persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.12" }
+      - run: pip install -q pyyaml
+      - name: Restore state
+        run: ./harness/ci/results.sh restore
+      - name: Drafts with the host results
+        working-directory: harness/soak
+        run: python3 -u prcheck.py refresh
+      - name: Save drafts
+        env: { RESULTS_TOKEN: "${{ github.token }}" }
+        run: ./harness/ci/results.sh save "prcheck drafts ${{ github.run_id }}"

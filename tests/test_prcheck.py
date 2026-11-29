@@ -130,5 +130,93 @@ class PR(unittest.TestCase):
         self.assertIn("⏭️ NOT RUN host cycle", d)
 
 
+class Host(unittest.TestCase):
+    """Phase 5 step 2: trust filter, host rows from prhost.py results, the plan, and refresh."""
+    PR = dict(PR.PR)
+
+    def setUp(self):
+        import tempfile, json
+        self.json = json
+        self.tmp = tempfile.mkdtemp()
+        for name, val in (("HOST_DIR", os.path.join(self.tmp, "host")), ("DRAFTS", os.path.join(self.tmp, "prs")),
+                          ("STATE", os.path.join(self.tmp, "prs.json")), ("HOST_PLATFORMS", {"darwin", "windows"})):
+            p = mock.patch.object(P, name, val); p.start(); self.addCleanup(p.stop)
+        os.makedirs(P.HOST_DIR)
+
+    def get(self, sha, path):
+        return None if "new" in path and sha.startswith("m") else man(version="2.0" if sha.startswith("h") else "1.0")
+
+    def apps(self, pr):
+        return P.check_pr(pr, dl=ok_dl, get=self.get, base_of=lambda b, h: "m" * 40)
+
+    def write(self, slug, **r):
+        app, plat = slug.split("/")
+        self.json.dump(r, open(os.path.join(P.HOST_DIR, f"1-{'h' * 10}-{app}_{plat}.json"), "w"))
+
+    def host(self, apps, slug):
+        return next(r for a in apps if a["slug"] == slug for r in a["rows"] if r["check"] == "host cycle")
+
+    def test_outside_author_never_cycles(self):
+        apps = self.apps(dict(self.PR, association="CONTRIBUTOR"))
+        self.assertIn("isn't a fleetdm member", self.host(apps, "foo/darwin")["detail"])
+        self.assertFalse(any(a["host_pending"] for a in apps))
+        self.assertEqual(P.plan_items([(self.PR, apps)]), {"darwin": [], "windows": []})
+
+    def test_member_pending_until_a_result_lands(self):
+        apps = self.apps(self.PR)
+        self.assertEqual(sorted(a["slug"] for a in apps if a["host_pending"]), ["bar/windows", "foo/darwin"])
+        plan = P.plan_items([(self.PR, apps)])
+        self.assertEqual([i["slug"] for i in plan["darwin"]], ["foo/darwin"])
+        self.assertEqual(plan["windows"][0]["path"], "ee/maintained-apps/outputs/bar/windows.json")
+        self.write("foo/darwin", outcome="pass", where="runner")
+        self.write("bar/windows", outcome="findings (reproduced on retry)", findings=["[S3] x"], where="629")
+        apps = self.apps(self.PR)
+        self.assertTrue(self.host(apps, "foo/darwin")["ok"])
+        self.assertIs(self.host(apps, "bar/windows")["ok"], False)
+        self.assertFalse(any(a["host_pending"] for a in apps))
+        self.assertEqual(P.pr_verdict(apps), "fail")
+
+    def test_unfinished_run_retries_once(self):
+        self.write("foo/darwin", outcome="running", attempt=1)
+        self.assertTrue(next(a for a in self.apps(self.PR) if a["slug"] == "foo/darwin")["host_pending"])
+        self.write("foo/darwin", outcome="running", attempt=2)
+        a = next(a for a in self.apps(self.PR) if a["slug"] == "foo/darwin")
+        self.assertFalse(a["host_pending"])
+        self.assertIn("didn't finish", self.host([a], "foo/darwin")["detail"])
+
+    def test_platform_without_host_not_pending(self):
+        with mock.patch.object(P, "HOST_PLATFORMS", {"darwin"}):
+            apps = self.apps(self.PR)
+        self.assertIn("no windows host", self.host(apps, "bar/windows")["detail"])
+        self.assertFalse(next(a for a in apps if a["slug"] == "bar/windows")["host_pending"])
+
+    def test_environment_and_flaky_warn(self):
+        self.assertEqual(P.host_row({"outcome": "flaky: findings on the first run, clean on the retry"})["ok"], "warn")
+        self.assertEqual(P.host_row({"outcome": "environment: host needs a restart"})["ok"], "warn")
+        self.assertIsNone(P.host_row({"outcome": "not run: msix installer can't be a custom package"})["ok"])
+
+    def test_plan_order_and_cap(self):
+        pr = dict(self.PR, files=[{"path": f"ee/maintained-apps/outputs/a{i}/darwin.json", "status": "modified"}
+                                  for i in range(4)] + [{"path": "ee/maintained-apps/outputs/new/darwin.json", "status": "added"}])
+        with mock.patch.object(P, "PER_RUN", {"darwin": 2, "windows": 0}):
+            plan = P.plan_items([(pr, self.apps(pr))])
+        self.assertEqual([i["slug"] for i in plan["darwin"]], ["new/darwin", "a0/darwin"])
+
+    def test_refresh_swaps_host_rows_without_downloading(self):
+        apps = self.apps(self.PR)
+        st = {"1": {"head": self.PR["head"], "verdict": "pass", "host_pending": ["bar/windows", "foo/darwin"],
+                    "detail": {"pr": {"number": 1, "head": self.PR["head"], "association": "MEMBER"}, "apps": apps}}}
+        self.json.dump(st, open(P.STATE, "w"))
+        self.write("foo/darwin", outcome="pass", where="runner")
+        os.makedirs(P.DRAFTS)
+        with mock.patch.object(P.R, "build", lambda: "x"), mock.patch.object(P, "download", side_effect=AssertionError):
+            P.refresh()
+        st = self.json.load(open(P.STATE))
+        self.assertEqual(st["1"]["host_pending"], ["bar/windows"])
+        d = open(os.path.join(P.DRAFTS, "1.md")).read()
+        self.assertIn("✅ PASS host cycle — install ×2", d)
+        self.assertIn("pending: queued for the next host run", d)
+
+
 if __name__ == "__main__":
     unittest.main()
