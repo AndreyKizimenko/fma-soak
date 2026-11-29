@@ -43,6 +43,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-office_windows-859-065357.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cursor/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-29T19:03:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/cursor_windows-859-190339.json",
+   "cleanup": "removed"
   }
  ]
 }
