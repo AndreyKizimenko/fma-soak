@@ -475,3 +475,4 @@
 {"at": "2026-11-28T17:55:49", "build": "4.95.0-rc.2611162253 (5790b6cafd)", "main_version": "2.36.3", "fleet_version": "2.36.3", "host_versions": ["2.36.3"], "policy": "pass", "upcoming": []}
 {"at": "2026-11-28T18:25:44", "build": "4.95.0-rc.2611162253 (5790b6cafd)", "main_version": "2.36.3", "fleet_version": "2.36.3", "host_versions": ["2.36.3"], "policy": "pass", "upcoming": []}
 {"at": "2026-11-28T19:22:00", "build": "4.95.0-rc.2611162253 (5790b6cafd)", "main_version": "2.36.3", "fleet_version": "2.36.3", "host_versions": ["2.36.3"], "policy": "pass", "upcoming": []}
+{"at": "2026-11-28T21:05:03", "build": "4.95.0-rc.2611162253 (5790b6cafd)", "main_version": "2.36.3", "fleet_version": "2.36.3", "host_versions": ["2.36.3"], "policy": "pass", "upcoming": []}
