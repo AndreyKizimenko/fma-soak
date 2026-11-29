@@ -1,0 +1,184 @@
+{
+ "slug": "firefox/windows",
+ "host": 864,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T10:39:06",
+ "catalog_version": "160.0.1",
+ "catalog_id": "0f635ca0d806",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T14:39:04Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-11-29T14:13:12Z"
+ },
+ "title_id": 17719,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 33,
+  "created": 5,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "160.0.1"
+ ],
+ "package_version": "160.0.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Mozilla Firefox"
+  ],
+  "names": [
+   "Mozilla Firefox (x64 en-US)"
+  ],
+  "versions": [
+   "160.0.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Mozilla Firefox\\uninstall\\helper.exe\nUninstall args: /S\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "456",
+   "3564",
+   "4148",
+   "5664",
+   "5672",
+   "9756",
+   "10152",
+   "10228",
+   "10280",
+   "10500"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "9756",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "10228",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "4148",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "10280",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "3564",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "10500",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "10152",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "5664",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "456",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "5672",
+   "path": "C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp",
+   "on_disk": "1",
+   "moved": true
+  }
+ ],
+ "open_reinstall_running_note": "the old copy kept running from its renamed files (C:\\Program Files\\Mozilla Firefox\\tobedeleted\\nsv1E29.tmp, pid 9756); expected on Windows",
+ "open_reinstall_after_old_close": "0",
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "1360",
+   "1384",
+   "1940",
+   "3800",
+   "5024",
+   "5720",
+   "6304",
+   "7588",
+   "8712",
+   "10008"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T10:48:07",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T14:48:00Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-11-29T14:47:46Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/firefox_windows-864-103906.json",
+ "crosshost_of": "soak/2026-11-29/firefox_windows-861-090622.json"
+}
