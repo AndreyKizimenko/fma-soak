@@ -1,6 +1,6 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "docker/windows@862": true
+  "visual-studio-code/windows@862": true
  }
 }
