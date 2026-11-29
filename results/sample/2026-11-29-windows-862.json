@@ -43,6 +43,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/rocket-chat_windows-862-034313.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "visual-studio-code/windows",
+   "why": "priority twice_daily: last cycled 13 h ago",
+   "started": "2026-11-29T06:37:18",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/visual-studio-code_windows-862-063718.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "vlc/windows",
+   "why": "priority daily: last cycled 25 h ago",
+   "started": "2026-11-29T06:47:55",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/vlc_windows-862-064755.json",
+   "cleanup": "removed"
   }
  ]
 }

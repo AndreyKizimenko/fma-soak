@@ -1,0 +1,91 @@
+{
+ "slug": "vlc/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T06:47:55",
+ "catalog_version": "3.0.24",
+ "catalog_id": "b679695ec5dd",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T10:47:52Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-29T10:47:30Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 17659,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": ": Post-install cleanup: removing installer file 'C:\\WINDOWS\\Installer\\17daf097.msp'\r\nMSI (s) (A8:C4) [10:49:43:669]: Post-install cleanup: removing installer file 'C:\\WINDOWS\\Installer\\17db05de.msp'\r\nMSI (s) (A8:C4) [10:49:43:673]: Destroying RemoteAPI object.\r\nMSI (s) (A8:4C) [10:49:43:673]: Custom Action Manager thread ending.\r\nMSI (c) (D0:2C) [10:49:43:677]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (D0:2C) [10:49:43:679]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/29/2026  10:49:43 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/29/2026  10:49:43 ===",
+  "=== Verbose logging stopped: 11/29/2026  10:49:43 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.0.24.0"
+ ],
+ "package_version": "3.0.24",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\VideoLAN\\VLC\\"
+  ],
+  "names": [
+   "VLC media player"
+  ],
+  "versions": [
+   "3.0.24.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Found product code: {585C109D-9729-4B98-A2B8-EACD8885D115}\nAttempting to uninstall using msiexec...\nUninstall failed with exit code: \n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (A8:C4) [10:52:20:711]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (A8:C4) [10:52:20:711]: Destroying RemoteAPI object.\r\nMSI (s) (A8:F0) [10:52:20:711]: Custom Action Manager thread ending.\r\nMSI (c) (2C:80) [10:52:20:715]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (2C:80) [10:52:20:717]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/29/2026  10:52:20 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/29/2026  10:52:20 ===",
+  "=== Verbose logging stopped: 11/29/2026  10:52:20 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T06:54:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T10:54:40Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-29T10:54:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/vlc_windows-862-064755.json"
+}
