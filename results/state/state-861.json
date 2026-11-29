@@ -1,5 +1,7 @@
 {
  "harness_titles": {},
- "harness_installed": {},
+ "harness_installed": {
+  "docker/windows@861": true
+ },
  "harness_pins": {}
 }
