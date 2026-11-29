@@ -1,0 +1,134 @@
+{
+ "slug": "microsoft-powerpoint/darwin",
+ "host": 1910,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T15:05:57",
+ "catalog_version": "16.115.2",
+ "catalog_id": "833c9cd63591",
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T19:05:48Z",
+  "restarted": "2026-11-29T18:46:26.133551Z",
+  "software_updated": "2026-11-29T19:05:35Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 19640,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 2,
+  "left": 1,
+  "items": {
+   "helper": [
+    "/Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 78,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft PowerPoint\ninstaller: choices changes file '/tmp/choice_xml_u7h' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "16.115.2"
+ ],
+ "package_version": "16.115.2",
+ "context_after_install": {
+  "path": "/Applications/Microsoft PowerPoint.app",
+  "bundle": "0:0 0775",
+  "executable": "0:0 0775",
+  "exe": "/Applications/Microsoft PowerPoint.app/Contents/MacOS/Microsoft PowerPoint",
+  "bundle_id": "com.microsoft.Powerpoint",
+  "versions": [
+   "16.115.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "xargs -0 -- /bin/rm -rf\nForgot package 'com.microsoft.pkg.licensing.v3' on '/'.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.Powerpoint.widgetextension.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.powerpoint.sfl* doesn't exist.\nremoving /Users/<user>/Library/Containers/com.microsoft.Powerpoint.widgetextension.\n/Users/<user>/Library/Preferences/com.microsoft.Powerpoint.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.Powerpoint.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft PowerPoint\ninstaller: choices changes file '/tmp/choice_xml_KW9' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "53385"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 124,
+ "open_reinstall_output_tail": "ting application 'com.microsoft.Powerpoint'...\nApplication 'com.microsoft.Powerpoint' did not quit.\nLast quit error: 52:56: execution error: Microsoft PowerPoint got an error: User canceled. (-128)\nStopping application 'com.microsoft.Powerpoint'...\nApplication 'com.microsoft.Powerpoint' stopped.\ninstaller: Package name is Microsoft PowerPoint\ninstaller: choices changes file '/tmp/choice_xml_pEd' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.microsoft.Powerpoint'...\nApplication 'com.microsoft.Powerpoint' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.microsoft.Powerpoint' was running; will relaunch after installation.",
+  "Quitting application 'com.microsoft.Powerpoint'...",
+  "Application 'com.microsoft.Powerpoint' did not quit.",
+  "Last quit error: 52:56: execution error: Microsoft PowerPoint got an error: User canceled. (-128)",
+  "Stopping application 'com.microsoft.Powerpoint'...",
+  "Application 'com.microsoft.Powerpoint' stopped.",
+  "Relaunching application 'com.microsoft.Powerpoint'...",
+  "Application 'com.microsoft.Powerpoint' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "58018",
+   "path": "/Applications/Microsoft PowerPoint.app/Contents/MacOS/Microsoft PowerPoint",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Microsoft PowerPoint got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Microsoft PowerPoint got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "Powerpoint.widgetextension.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.Powerpoint.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.powerpoint.sfl* doesn't exist.\nremoving /Users/<user>/Library/Containers/com.microsoft.Powerpoint.widgetextension.\nremoving /Users/<user>/Library/Containers/com.microsoft.Powerpoint.\n/Users/<user>/Library/Preferences/com.microsoft.Powerpoint.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.Powerpoint.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T15:21:00",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T19:20:52Z",
+  "restarted": "2026-11-29T18:46:26.133551Z",
+  "software_updated": "2026-11-29T19:20:18Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-powerpoint_darwin-1910-150557.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-powerpoint_darwin-1910-145143.json"
+}
