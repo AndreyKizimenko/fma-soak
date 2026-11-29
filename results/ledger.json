@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T00:57:26",
+ "built": "2026-11-29T02:14:20",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -58,7 +58,7 @@
      "apps": 10,
      "on_time": 9,
      "overdue": {
-      "google-drive/windows": 199
+      "google-drive/windows": 200
      }
     },
     {
@@ -11973,16 +11973,16 @@
    }
   },
   "chatgpt/darwin@90005": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-05T19:28:33",
-   "last_cycled": "2026-11-22T21:35:53",
+   "last_cycled": "2026-11-29T01:28:45",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-22T21:35:53",
+    "date": "2026-11-29T01:28:45",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "26.1117.41037",
-    "record": "results/soak/2026-11-22/chatgpt_darwin-1307-213553.json",
+    "catalog_version": "26.1120.50957",
+    "record": "results/soak/2026-11-29/chatgpt_darwin-1836-012845.json",
     "findings": [
      "inventory never reported the app after install + refetch"
     ]
@@ -37564,16 +37564,16 @@
    }
   },
   "cursor/darwin@90005": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-14T01:34:24",
-   "last_cycled": "2026-11-20T02:32:11",
+   "last_cycled": "2026-11-29T01:54:36",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-20T02:32:11",
+    "date": "2026-11-29T01:54:36",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "3.31.11",
-    "record": "results/soak/2026-11-20/cursor_darwin-1014-023211.json",
+    "catalog_version": "3.32.10",
+    "record": "results/soak/2026-11-29/cursor_darwin-1836-015436.json",
     "findings": []
    }
   },
@@ -38299,16 +38299,16 @@
    "last_cycled": "2026-11-22T15:59:26"
   },
   "adobe-acrobat-reader/windows@862": {
-   "lifecycle_runs": 12,
+   "lifecycle_runs": 13,
    "update_runs": 0,
    "first_cycled": "2026-11-15T17:15:33",
-   "last_cycled": "2026-11-22T14:44:37",
+   "last_cycled": "2026-11-29T01:10:09",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-22T14:44:37",
+    "date": "2026-11-29T01:10:09",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "26.003.22110",
-    "record": "results/soak/2026-11-22/adobe-acrobat-reader_windows-862-144437.json",
+    "record": "results/soak/2026-11-29/adobe-acrobat-reader_windows-862-011009.json",
     "findings": []
    }
   },
@@ -41714,16 +41714,16 @@
    }
   },
   "1password/windows@862": {
-   "lifecycle_runs": 13,
+   "lifecycle_runs": 14,
    "update_runs": 0,
    "first_cycled": "2026-11-16T05:23:44",
-   "last_cycled": "2026-11-27T04:05:14",
+   "last_cycled": "2026-11-29T01:23:20",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T04:05:14",
+    "date": "2026-11-29T01:23:20",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "8.12.46",
-    "record": "results/soak/2026-11-27/1password_windows-862-040514.json",
+    "record": "results/soak/2026-11-29/1password_windows-862-012320.json",
     "findings": []
    }
   },
@@ -42507,16 +42507,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 109,
+   "lifecycle_runs": 110,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:08",
+    "date": "2026-11-29T01:01:26",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-11-29/claude-arm64_windows-863-002608.json",
+    "record": "results/soak/2026-11-29/claude-arm64_windows-863-010126.json",
     "findings": []
    }
   },
@@ -44219,16 +44219,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 61,
+   "lifecycle_runs": 62,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:21",
+    "date": "2026-11-29T01:01:09",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-002621.json",
+    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-010109.json",
     "findings": []
    }
   },
@@ -47053,16 +47053,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 61,
+   "lifecycle_runs": 62,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:16",
+    "date": "2026-11-29T01:01:36",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-29/slack-arm64_windows-863-002616.json",
+    "record": "results/soak/2026-11-29/slack-arm64_windows-863-010136.json",
     "findings": []
    }
   },
@@ -48365,7 +48365,7 @@
   },
   "whatsapp/darwin@865": {
    "lifecycle_runs": 1,
-   "update_runs": 8,
+   "update_runs": 9,
    "first_cycled": "2026-11-16T18:49:03",
    "last_cycled": "2026-11-16T18:49:03",
    "last_lifecycle": {
@@ -48378,10 +48378,10 @@
    },
    "last_update": {
     "outcome": "pass",
-    "date": "2026-11-28T13:51:48",
+    "date": "2026-11-28T21:05:02",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": null,
-    "record": "results/soak/2026-11-28/whatsapp_darwin-865-135148.json",
+    "record": "results/soak/2026-11-28/whatsapp_darwin-865-210502.json",
     "findings": []
    }
   },
@@ -48642,16 +48642,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 109,
+   "lifecycle_runs": 110,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:11",
+    "date": "2026-11-29T01:01:31",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-002611.json",
+    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-010131.json",
     "findings": []
    }
   },
@@ -49931,16 +49931,16 @@
    }
   },
   "brave-browser/windows@862": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-17T08:15:30",
-   "last_cycled": "2026-11-27T04:23:56",
+   "last_cycled": "2026-11-29T01:00:22",
    "last_lifecycle": {
-    "outcome": "flaky: findings on the first run, clean on the retry",
-    "date": "2026-11-27T04:23:56",
+    "outcome": "pass",
+    "date": "2026-11-29T01:00:22",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.1.100.58",
-    "record": "results/soak/2026-11-27/brave-browser_windows-862-042356.json",
+    "record": "results/soak/2026-11-29/brave-browser_windows-862-010022.json",
     "findings": []
    }
   },
@@ -50539,16 +50539,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 109,
+   "lifecycle_runs": 110,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:19",
+    "date": "2026-11-29T01:01:39",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-29/docker-arm64_windows-863-002619.json",
+    "record": "results/soak/2026-11-29/docker-arm64_windows-863-010139.json",
     "findings": []
    }
   },
@@ -54186,16 +54186,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 109,
+   "lifecycle_runs": 110,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T00:26:12",
+    "date": "2026-11-29T01:00:47",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-002612.json",
+    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-010047.json",
     "findings": []
    }
   },

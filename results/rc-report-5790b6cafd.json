@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5120,
+ "current_runs": 5133,
  "regressions": [],
  "catalog": [
   {
@@ -720,6 +720,16 @@
    "current": "pass",
    "baseline_record": "soak/2026-11-16/bitwarden_windows-862-201710.json",
    "current_record": "soak/2026-11-23/bitwarden_windows-862-210025.json",
+   "findings": [],
+   "triaged": []
+  },
+  {
+   "app": "brave-browser/windows@862",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-17/brave-browser_windows-862-084647.json",
+   "current_record": "soak/2026-11-29/brave-browser_windows-862-010022.json",
    "findings": [],
    "triaged": []
   },
