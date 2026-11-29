@@ -60,5 +60,64 @@ class Handle(unittest.TestCase):
             self.assertEqual(restarts.blocked(863), set())
 
 
+GD_UNINSTALL = ("Uninstall exit code: 3010\nUninstall succeeded. Restart the host before installing Google Drive again.\n")
+
+
+class AfterUninstall(unittest.TestCase):
+    """Google Drive: restart right after an uninstall that leaves a restart pending, inside the cycle."""
+    def test_pending_restarts_and_is_not_needed_after(self):
+        calls = []
+        rec = {"first_uninstall_output_tail": GD_UNINSTALL}
+        self.assertTrue(restarts.after_uninstall(863, "windows", rec, "first_uninstall",
+                                                 restart=lambda h, why: calls.append(h) or "restarted"))
+        self.assertEqual(calls, [863])
+        self.assertEqual(rec["restarted_after"], ["first_uninstall"])
+        self.assertIsNone(runner.restart_needed(rec))
+
+    def test_clean_uninstall_no_restart(self):
+        rec = {"first_uninstall_output_tail": "Uninstall exit code: 0\n"}
+        self.assertFalse(restarts.after_uninstall(863, "windows", rec, "first_uninstall",
+                                                  restart=lambda h, why: self.fail("restarted")))
+        self.assertNotIn("restarts_in_cycle", rec)
+
+    def test_macos_never(self):
+        rec = {"first_uninstall_output_tail": GD_UNINSTALL}
+        self.assertFalse(restarts.after_uninstall(90005, "darwin", rec, "first_uninstall",
+                                                  restart=lambda h, why: self.fail("restarted")))
+
+    def test_not_restarted_stays_needed(self):
+        rec = {"first_uninstall_output_tail": GD_UNINSTALL}
+        self.assertFalse(restarts.after_uninstall(862, "windows", rec, "first_uninstall",
+                                                  restart=lambda h, why: "host not in restart.hosts"))
+        self.assertEqual(rec["restarts_in_cycle"][0]["result"], "host not in restart.hosts")
+        self.assertIn("3010", runner.restart_needed(rec))
+
+    def test_only_restarted_outputs_ignored(self):
+        rec = {"first_uninstall_output_tail": GD_UNINSTALL, "second_uninstall_output_tail": GD_UNINSTALL,
+               "restarted_after": ["first_uninstall"]}
+        self.assertTrue(runner.restart_needed(rec).startswith("second_uninstall"))
+
+
+class Unblock(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.p = mock.patch.object(runner, "WS", self.tmp)
+        self.p.start()
+        self.cfg = mock.patch.dict(runner.CFG, {"restart": {"hosts": [863], "max_per_day": 4,
+                                                            "unblock": {"google-drive/windows": "2026-11-29T12:00:00+00:00"}}})
+        self.cfg.start()
+
+    def tearDown(self):
+        self.p.stop(); self.cfg.stop()
+
+    def test_old_block_ends_new_block_and_others_stay(self):
+        restarts.save(863, {"history": [], "blocked": {"google-drive/windows": "2026-11-25T12:39:57+00:00",
+                                                       "visual-studio-2022-community/windows": "2026-11-24T14:42:08+00:00"}})
+        with mock.patch.object(runner, "api", lambda *a, **k: (200, {"host": {"last_restarted_at": "2026-11-20T00:00:00Z"}})):
+            self.assertEqual(restarts.blocked(863), {"visual-studio-2022-community/windows"})
+            restarts.save(863, {"history": [], "blocked": {"google-drive/windows": "2026-11-30T01:00:00+00:00"}})
+            self.assertEqual(restarts.blocked(863), {"google-drive/windows"})
+
+
 if __name__ == "__main__":
     unittest.main()

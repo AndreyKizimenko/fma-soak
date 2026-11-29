@@ -13,10 +13,15 @@ After a cycle whose install or uninstall output says a restart is needed (runner
   2. otherwise (host not listed, no restarts left, or it didn't come back as restarted), block the app on this host
      until Fleet shows a restart after the block (blocked()).
 
+In the cycle itself (after_uninstall, from runner.cycle): an uninstall that ends with a restart pending (Google
+Drive's always does) restarts the host right away, before the second round and after the last uninstall, so the
+second install isn't refused with 1610 and the next app starts on a clean host. Before 2026-11-29 the restart came
+only after the cycle and the rerun hit the same 3010, so Google Drive stayed blocked on every Windows host.
+
 State per host in results/state/restart-<host>.json, written only by the job that cycles that host:
   {"history": [ISO UTC restart times], "blocked": {slug: ISO UTC since}}
 """
-import datetime, json, os, sys, time
+import datetime, json, os, re, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -67,7 +72,10 @@ def blocked(host, now=None):
         return set()
     st, d = R.api("GET", f"/hosts/{host}")
     last = R.utc(((d.get("host") or {}).get("last_restarted_at")) if st == 200 else None)
-    keep = {k: v for k, v in s["blocked"].items() if not (last and last > R.utc(v))}
+    # restart.unblock {slug: ISO UTC}: blocks set before that time end (the harness learned to handle the app)
+    unblock = {k: R.utc(v) for k, v in cfg().get("unblock", {}).items()}
+    keep = {k: v for k, v in s["blocked"].items()
+            if not (last and last > R.utc(v)) and not (k in unblock and R.utc(v) < unblock[k])}
     if keep != s["blocked"]:
         s["blocked"] = keep
         save(host, s)
@@ -81,25 +89,22 @@ def block(host, slug, why):
     print(f"   {slug}: blocked on {host} until it restarts ({why})")
 
 
-def handle(host, slug, plat):
-    """After a cycle that needs a restart: True when the host was restarted and is settled (rerun the app),
-    False when the app was blocked on the host instead."""
+def restart(host, why, now=None):
+    """Restart a Windows soak host through MDM and wait until it is back and settled. Returns "restarted" or why
+    it wasn't (host not in restart.hosts, no restarts left today, restart not sent, no restart seen)."""
     c = cfg()
-    if plat != "windows" or host not in c.get("hosts", []):
-        block(host, slug, "host not in restart.hosts")
-        return False
+    if host not in c.get("hosts", []):
+        return "host not in restart.hosts"
     s = load(host)
-    if restarts_today(s) >= c.get("max_per_day", 2):
-        block(host, slug, f"already restarted {restarts_today(s)} times today (restart.max_per_day)")
-        return False
+    if restarts_today(s, now) >= c.get("max_per_day", 2):
+        return f"already restarted {restarts_today(s, now)} times today (restart.max_per_day)"
     import stuck
     R.queue_idle(host)
     before = uptime(host)
     sent = stuck.restart(host)
-    print(f"   {slug} needs a restart: MDM restart of {host}: {sent} (uptime before {before}s)")
+    print(f"   {why}: MDM restart of {host}: {sent} (uptime before {before}s)")
     if sent != "sent":
-        block(host, slug, f"restart not sent: {sent}")
-        return False
+        return f"restart not sent: {sent}"
     s["history"] = (s.get("history", []) + [now_utc().isoformat(timespec="seconds")])[-50:]
     save(host, s)
     # restarted = it answers with an uptime smaller than before (or, without a before, under 15 min)
@@ -111,10 +116,44 @@ def handle(host, slug, plat):
             break
         time.sleep(60)
     else:
-        block(host, slug, f"no restart seen within {c.get('wait_minutes', 25)} min (uptime {up})")
-        return False
+        return f"no restart seen within {c.get('wait_minutes', 25)} min (uptime {up})"
     need = R.CFG.get("loop", {}).get("settle_minutes", 10) * 60
     if up < need:
         print(f"   {host} restarted (up {up // 60} min): waiting {(need - up) // 60 + 1} min for it to settle")
         time.sleep(need - up)
-    return R.wait_online(host)
+    return "restarted" if R.wait_online(host) else "restarted, but the host didn't come back online"
+
+
+# an uninstall that finished but left a restart pending (Google Drive: "Uninstall exit code: 3010 ... Restart the
+# host before installing Google Drive again"); 1610 is not here: that is an install refused by a pending restart
+PENDING = re.compile(r"exit code: (1641|3010)\b|restart the host", re.I)
+
+
+def after_uninstall(host, plat, rec, label, restart=restart):
+    """In-cycle: when an uninstall's output says a restart is pending, restart the host right away, so the next
+    install (the cycle's second round, or the next app) isn't refused with 1610. Restarts done here are listed in
+    rec["restarted_after"], and runner.restart_needed ignores those outputs. Returns True when it restarted."""
+    tail = str(rec.get(f"{label}_output_tail") or "")
+    if plat != "windows" or not PENDING.search(tail):
+        return False
+    r = restart(host, f"{label} left a restart pending")
+    rec.setdefault("restarts_in_cycle", []).append({"after": label, "result": r,
+                                                    "at": now_utc().isoformat(timespec="seconds")})
+    if r == "restarted":
+        rec.setdefault("restarted_after", []).append(label)
+        return True
+    print(f"   {label} left a restart pending on {host}; not restarted: {r}")
+    return False
+
+
+def handle(host, slug, plat):
+    """After a cycle that needs a restart: True when the host was restarted and is settled (rerun the app),
+    False when the app was blocked on the host instead."""
+    if plat != "windows":
+        block(host, slug, "not a Windows host")
+        return False
+    r = restart(host, f"{slug} needs a restart")
+    if r != "restarted":
+        block(host, slug, r)
+        return False
+    return True

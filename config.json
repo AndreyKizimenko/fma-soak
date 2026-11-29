@@ -544,8 +544,12 @@
    861,
    859
   ],
-  "max_per_day": 2,
-  "wait_minutes": 25
+  "max_per_day": 4,
+  "wait_minutes": 25,
+  "_unblock_doc": "blocks set before these times end: Google Drive was blocked on every Windows host 2026-11-21..28 because its uninstall always leaves a restart pending; since 2026-11-29 the cycle restarts the host after that uninstall (restarts.after_uninstall), which takes 2 restarts per cycle, so max_per_day went 2 -> 4",
+  "unblock": {
+   "google-drive/windows": "2026-11-29T12:00:00+00:00"
+  }
  },
  "rc_report": {
   "_doc": "rc_report.py: new_checks = soak checks added after a baseline may have run; a failure made only of their findings is listed as 'no baseline for the check', not a regression, while the baseline's last run of the app predates 'since' (record 'started', UTC: when the commit went live).",

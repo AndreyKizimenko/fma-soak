@@ -863,6 +863,8 @@ def cycle(slug, host):
                 if ev:
                     find("S2", f"the Application event log has errors naming the app after Fleet installed and opened it: {ev[0]}")
         uninstall(host, tid, rec, f"{rnd}_uninstall")
+        import restarts  # a restart the uninstall left pending: restart now, before the next install (Google Drive)
+        restarts.after_uninstall(host, plat, rec, f"{rnd}_uninstall")
         p = present(host, presence_q)
         rec[f"{rnd}_present_after_uninstall"] = p
         ustatus = rec.get(f"{rnd}_uninstall_status")
@@ -921,8 +923,9 @@ def app_event_errors(host, name, since):
 
 def restart_needed(rec):
     """The first restart marker in the cycle's install/uninstall output, or None."""
+    done = set(rec.get("restarted_after") or [])  # restarted in the cycle (restarts.after_uninstall)
     for k in sorted(rec):
-        if k.endswith("_output_tail") and not k.startswith("preexisting"):
+        if k.endswith("_output_tail") and not k.startswith("preexisting") and k[:-len("_output_tail")] not in done:
             m = RESTART_MARK.search(str(rec[k]))
             if m:
                 return f"{k[:-len('_output_tail')]}: {m.group(0)}"
