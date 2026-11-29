@@ -19,6 +19,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-powerpoint_darwin-1910-150557.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "iterm2/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T18:21:44",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/iterm2_darwin-1939-182144.json",
+   "cleanup": "removed"
   }
  ]
 }
