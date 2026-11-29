@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/okta-verify_darwin-1935-175525.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "linear/darwin",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-29T19:04:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/linear_darwin-1945-190439.json",
+   "cleanup": "removed"
   }
  ]
 }
