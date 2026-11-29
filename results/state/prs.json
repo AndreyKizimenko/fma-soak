@@ -57,7 +57,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T18:21:28"
  },
  "60112": {
   "head": "a4fc7790201da9887da87c89eabeb38ee762dc35",
@@ -723,17 +724,15 @@
  },
  "59907": {
   "head": "b06a91153b17313f1ec2d236485bff1b07750210",
-  "verdict": "pass",
+  "verdict": "fail",
   "checked": "2026-11-29T13:32:09",
   "title": "Add Nessus Agent (macOS) Fleet-maintained app",
   "author": "harrisonravazzolo",
   "association": "MEMBER",
   "apps": {
-   "nessus-agent/darwin": "pass"
+   "nessus-agent/darwin": "fail"
   },
-  "host_pending": [
-   "nessus-agent/darwin"
-  ],
+  "host_pending": [],
   "detail": {
    "pr": {
     "number": 59907,
@@ -764,16 +763,17 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": false,
+       "detail": "findings (reproduced on retry): [S1] inventory never reported the app after install + refetch; [install] second install ended as None (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
-     "verdict": "pass",
+     "verdict": "fail",
      "path": "ee/maintained-apps/outputs/nessus-agent/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T18:21:28"
  },
  "59722": {
   "head": "4aa9053375ba8324d73903a494bc89f4a29ce46f",
@@ -2123,7 +2123,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T18:21:28"
  },
  "58980": {
   "head": "ac49d7d0a100817bd0f9fa65ad894a821cb7292a",
@@ -3196,7 +3197,7 @@
  },
  "56315": {
   "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
-  "verdict": "pass",
+  "verdict": "fail",
   "checked": "2026-11-29T13:38:20",
   "title": "Normalize +build and parenthesized-build versions in patch policies",
   "author": "allenhouchins",
@@ -3204,7 +3205,7 @@
   "apps": {
    "ableton-live-suite/darwin": "pass",
    "adobe-dng-converter/darwin": "pass",
-   "cursorsense/darwin": "pass",
+   "cursorsense/darwin": "fail",
    "cycling74-max/darwin": "pass",
    "lm-studio/darwin": "pass",
    "rstudio/windows": "pass",
@@ -3214,12 +3215,6 @@
    "zoom@government/darwin": "pass"
   },
   "host_pending": [
-   "ableton-live-suite/darwin",
-   "adobe-dng-converter/darwin",
-   "cursorsense/darwin",
-   "cycling74-max/darwin",
-   "lm-studio/darwin",
-   "steermouse/darwin",
    "zoom-rooms/darwin",
    "zoom/darwin",
    "zoom@government/darwin"
@@ -3254,13 +3249,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/ableton-live-suite/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "adobe-dng-converter/darwin",
@@ -3285,13 +3280,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/adobe-dng-converter/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "cursorsense/darwin",
@@ -3316,13 +3311,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": false,
+       "detail": "findings (reproduced on retry): [install] second install ended as None (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
-     "verdict": "pass",
+     "verdict": "fail",
      "path": "ee/maintained-apps/outputs/cursorsense/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "cycling74-max/darwin",
@@ -3347,13 +3342,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cycling74-max/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "lm-studio/darwin",
@@ -3378,13 +3373,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/lm-studio/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "rstudio/windows",
@@ -3440,13 +3435,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/steermouse/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "zoom-rooms/darwin",
@@ -3542,7 +3537,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T18:21:28"
  },
  "42733": {
   "head": "66980a8bb78722374043bc4f89526c88ca57f417",
