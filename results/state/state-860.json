@@ -1,9 +1,11 @@
 {
  "harness_titles": {
-  "herdr/darwin": 50014
+  "herdr/darwin": 50014,
+  "microsoft-word/darwin": 389
  },
  "harness_installed": {
-  "herdr/darwin@860": true
+  "herdr/darwin@860": true,
+  "microsoft-word/darwin@860": true
  },
  "harness_pins": {}
 }
