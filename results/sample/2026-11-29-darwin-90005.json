@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-29",
+ "platform": "darwin",
+ "host": 90005,
+ "day_seed": "2026-11-29-darwin",
+ "picks": [
+  {
+   "slug": "chatgpt/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T01:02:49",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/chatgpt_darwin-1836-012845.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cursor/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T01:54:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/cursor_darwin-1836-015436.json",
+   "cleanup": "removed"
+  }
+ ]
+}
