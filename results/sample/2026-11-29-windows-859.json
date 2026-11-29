@@ -19,6 +19,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/7-zip_windows-859-063628.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cloudflare-warp/windows",
+   "why": "priority daily: last cycled 25 h ago",
+   "started": "2026-11-29T06:40:45",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/cloudflare-warp_windows-859-064045.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "notepad++/windows",
+   "why": "priority daily: last cycled 25 h ago",
+   "started": "2026-11-29T06:46:33",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/notepad++_windows-859-064634.json",
+   "cleanup": "removed"
   }
  ]
 }
