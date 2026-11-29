@@ -1,0 +1,89 @@
+{
+ "slug": "cursorsense/darwin",
+ "host": 1,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T16:00:29",
+ "catalog_version": "2.5.1",
+ "catalog_id": "07b2f5ce0c03",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "second install ended as None"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T20:00:17Z",
+  "restarted": "2026-11-29T17:38:26.97509Z",
+  "software_updated": "2026-11-29T19:57:08Z"
+ },
+ "title_id": 696,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": true,
+  "seconds": 180,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 30,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.5.1(2F1B)"
+ ],
+ "package_version": "2.5.1",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": ".plentycom.CursorSense.boa\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/jp.plentycom.cursorsense.boa.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/SteerMouse & CursorSense doesn't exist.\n/Users/<user>/Library/Caches/jp.plentycom.CursorSense.app doesn't exist.\n/Users/<user>/Library/HTTPStorages/jp.plentycom.CursorSense.app doesn't exist.\n/Users/<user>/Library/LaunchAgents/jp.plentycom.CursorSense.boa.plist doesn't exist.\n/Users/<user>/Library/Preferences/jp.plentycom.CursorSense.app.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 0,
+ "second_install_error": "",
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": ".plentycom.CursorSense.boa\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/jp.plentycom.cursorsense.boa.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/SteerMouse & CursorSense doesn't exist.\n/Users/<user>/Library/Caches/jp.plentycom.CursorSense.app doesn't exist.\n/Users/<user>/Library/HTTPStorages/jp.plentycom.CursorSense.app doesn't exist.\n/Users/<user>/Library/LaunchAgents/jp.plentycom.CursorSense.boa.plist doesn't exist.\n/Users/<user>/Library/Preferences/jp.plentycom.CursorSense.app.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: False",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: False"
+ ],
+ "outcome": "findings",
+ "finished": "2026-11-29T16:22:00",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T20:21:37Z",
+  "restarted": "2026-11-29T17:38:26.97509Z",
+  "software_updated": "2026-11-29T20:13:33Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/cursorsense_darwin-1-160029.json"
+}

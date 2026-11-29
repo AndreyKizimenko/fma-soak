@@ -1,0 +1,86 @@
+{
+ "slug": "nessus-agent/darwin",
+ "host": 1,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T14:20:47",
+ "catalog_version": "11.2.4",
+ "catalog_id": "36c7145a1aa9",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as None"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T18:20:25Z",
+  "restarted": "2026-11-29T17:38:26.97509Z",
+  "software_updated": "2026-11-29T17:57:40Z"
+ },
+ "title_id": 692,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": true,
+  "seconds": 215,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Tenable Nessus Agent\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "11.2.4",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 30,
+ "first_uninstall_output_tail": "hctl service com.tenablesecurity.nessusagent\npkgutil --pkg-info-plist \"com.tenablesecurity.NessusAgent.Preferences\"\nsudo pkgutil --only-files --files \"com.tenablesecurity.NessusAgent.Preferences\" | sed \"s|^|//|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.tenablesecurity.NessusAgent.Preferences\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.tenablesecurity.NessusAgent.Preferences' on '/'.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 0,
+ "second_install_error": "",
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": "t.Preferences\" | sed \"s|^|/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nNo receipt for 'com.tenablesecurity.NessusAgent.Preferences' found at '/'.\nsudo pkgutil --only-dirs --files \"com.tenablesecurity.NessusAgent.Preferences\" | sed \"s|^|/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nNo receipt for 'com.tenablesecurity.NessusAgent.Preferences' found at '/'.\nNo receipt for 'com.tenablesecurity.NessusAgent.Preferences' found at '/'.\nNo receipt for 'com.tenablesecurity.NessusAgent.Preferences' found at '/'.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T14:51:51",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T18:51:29Z",
+  "restarted": "2026-11-29T17:38:26.97509Z",
+  "software_updated": "2026-11-29T17:57:40Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/nessus-agent_darwin-1-142047.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/nessus-agent_darwin-1-134648.json"
+}

@@ -1,0 +1,12 @@
+{
+ "harness_titles": {
+  "nessus-agent/darwin": 692,
+  "ableton-live-suite/darwin": 694,
+  "adobe-dng-converter/darwin": 695,
+  "cursorsense/darwin": 696,
+  "cycling74-max/darwin": 697,
+  "lm-studio/darwin": 698,
+  "steermouse/darwin": 699
+ },
+ "harness_installed": {}
+}

@@ -1,0 +1,12 @@
+{
+ "pr": 56315,
+ "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
+ "slug": "steermouse/darwin",
+ "outcome": "pass",
+ "findings": [],
+ "record": "results/prs/ws/results/soak/2026-11-29/steermouse_darwin-1-174618.json",
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "where": "GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled",
+ "attempt": 1,
+ "at": "2026-11-29T18:12:54"
+}
