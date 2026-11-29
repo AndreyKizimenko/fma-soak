@@ -1,0 +1,69 @@
+{
+ "slug": "docker-desktop/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "5785cca4f320",
+ "started": "2026-11-29T02:52:08",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "patched query passes with 4.99.0 installed: the patch policy can't see this host is outdated"
+  },
+  {
+   "shape": "install",
+   "msg": "install of 4.99.0 ended as failed_install; upgrade not tested"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T06:52:00Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:51:48Z"
+ },
+ "title_id": 13109,
+ "cached_versions": [
+  "4.99.0",
+  "4.100.1"
+ ],
+ "active_before": "4.100.1",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "4.99.0",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "failed_install",
+ "old_install_seconds": 228,
+ "old_install_output_tail": "ile failed: No space left on device\ncp: /private/tmp/859677731/Docker.app/Contents/Resources/model-runner/lib/libllama-common.0.0.1.dylib: fcopyfile failed: No space left on device\ncp: /private/tmp/859677731/Docker.app/Contents/Resources/model-runner/lib/libllama-server-impl.dylib: fcopyfile failed: No space left on device\ncp: /private/tmp/859677731/Docker.app/Contents/Resources/model-runner/lib/libllama.0.0.1.dylib: fcopyfile failed: No space left on device\ncp: /private/tmp/859677731/Docker.app/Contents/Resources/model-runner/lib/libmtmd.0.0.1.dylib: fcopyfile failed: No space left on device\n",
+ "old_install_error_markers": [
+  "No space left"
+ ],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": true,
+ "context_old": null,
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "4.100.1",
+ "self_service_after_unpin": true,
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 16,
+ "cleanup_uninstall_output_tail": "docker doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.docker.docker.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/Docker Desktop doesn't exist.\n/Users/<user>/Library/Preferences/com.docker.docker.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.docker-frontend.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.dockerdesktop.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.docker-frontend.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.dockerdesktop.savedState doesn't exist.\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T02:58:47",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T06:58:40Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T06:58:47Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-29/evidence/docker-desktop_darwin-865-025208-library.png",
+  "inventory": "results/soak/2026-11-29/evidence/docker-desktop_darwin-865-025208-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-desktop_darwin-865-025208.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-desktop_darwin-865-024440.json"
+}

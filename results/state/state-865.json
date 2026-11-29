@@ -1,13 +1,7 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "docker-desktop/darwin@865": true
+  "spokenly/darwin@865": true
  },
- "harness_pins": {
-  "13109": {
-   "slug": "docker-desktop/darwin",
-   "version": "4.99.0",
-   "at": "2026-11-29T02:44:51"
-  }
- }
+ "harness_pins": {}
 }
