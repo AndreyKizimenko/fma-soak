@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5191,
+ "current_runs": 5208,
  "regressions": [],
  "catalog": [
   {
@@ -87,6 +87,25 @@
    "baseline_elsewhere": [
     635
    ],
+   "passes_elsewhere": []
+  },
+  {
+   "app": "docker/windows@862",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-17/docker_windows-862-044543.json",
+   "current_record": "soak/2026-11-29/docker_windows-862-060239.json",
+   "findings": [
+    "S6: reinstall over the open app: the install over the open app ended as failed_install"
+   ],
+   "triaged": [],
+   "why": "new failure shape S6",
+   "reproduced": true,
+   "cause": "catalog: 4.99.0 -> 4.100.1",
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
    "passes_elsewhere": []
   },
   {

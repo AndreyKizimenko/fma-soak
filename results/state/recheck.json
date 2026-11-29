@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T05:24:43",
+ "built": "2026-11-29T07:14:29",
  "items": [
   {
    "issue": 55961,
@@ -4050,7 +4050,7 @@
    "title": "Fleet-maintained apps: Docker Desktop (Windows) install always fails because the installer refuses a per-user install from SYSTEM",
    "slug": "docker/windows",
    "platform": "windows",
-   "host": 861,
+   "host": 862,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-24T11:31:17",
