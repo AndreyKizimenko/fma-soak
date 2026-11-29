@@ -882,6 +882,7 @@
   "adobe-acrobat-reader/darwin@1801|leftover",
   "adobe-creative-cloud/darwin@1778|leftover",
   "chatgpt/darwin@1706|S1",
+  "docker/windows@859|S1",
   "docker/windows@859|install",
   "docker/windows@861|S1",
   "docker/windows@861|install",
