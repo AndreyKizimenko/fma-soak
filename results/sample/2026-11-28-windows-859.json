@@ -99,6 +99,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/okta-verify_windows-859-211042.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tightvnc/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-28T23:55:33",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/tightvnc_windows-859-235533.json",
+   "cleanup": "removed"
   }
  ]
 }
