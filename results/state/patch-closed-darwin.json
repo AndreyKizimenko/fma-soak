@@ -1,158 +1,5 @@
 {
- "active": {
-  "slug": "whatsapp/darwin",
-  "host": 865,
-  "title_id": 13118,
-  "older": "26.47.21",
-  "newest": "26.48.12",
-  "phase": "closed",
-  "started": "2026-11-29T01:05:02+00:00",
-  "started_local": "2026-11-28T21:05:02",
-  "findings": [],
-  "observations": [
-   {
-    "at": "2026-11-29T01:07:58+00:00",
-    "last_install": {
-     "uuid": "b1064ec8-51ee-433d-a548-4228fdb3d440",
-     "status": "failed_install",
-     "skipped_install": true,
-     "installed_versions": [
-      "26.47.21"
-     ]
-    },
-    "versions": [
-     "26.47.21"
-    ],
-    "app_running": true,
-    "policy": "fail"
-   },
-   {
-    "at": "2026-11-29T02:47:59+00:00",
-    "last_install": {
-     "uuid": "69cd0613-6ab8-49a1-9100-23c1dfe003ad",
-     "status": "pending_install",
-     "skipped_install": false,
-     "installed_versions": [
-      "26.47.21"
-     ]
-    },
-    "versions": [
-     "26.47.21"
-    ],
-    "app_running": true,
-    "policy": "fail"
-   },
-   {
-    "at": "2026-11-29T03:25:38+00:00",
-    "last_install": {
-     "uuid": "69cd0613-6ab8-49a1-9100-23c1dfe003ad",
-     "status": "failed_install",
-     "skipped_install": true,
-     "installed_versions": [
-      "26.47.21"
-     ]
-    },
-    "versions": [
-     "26.47.21"
-    ],
-    "app_running": true,
-    "policy": "fail"
-   },
-   {
-    "at": "2026-11-29T03:55:48+00:00",
-    "last_install": {
-     "uuid": "03463481-eaca-4cf0-a953-7278f5bc8c21",
-     "status": "failed_install",
-     "skipped_install": true,
-     "installed_versions": [
-      "26.47.21"
-     ]
-    },
-    "versions": [
-     "26.47.21"
-    ],
-    "app_running": true,
-    "policy": "fail"
-   },
-   {
-    "at": "2026-11-29T04:25:51+00:00",
-    "last_install": {
-     "uuid": "03463481-eaca-4cf0-a953-7278f5bc8c21",
-     "status": "failed_install",
-     "skipped_install": true,
-     "installed_versions": [
-      "26.47.21"
-     ]
-    },
-    "versions": [
-     "26.47.21"
-    ],
-    "app_running": true,
-    "policy": "fail"
-   }
-  ],
-  "pin_older": 200,
-  "old_install_request": 202,
-  "old_install_status": "installed",
-  "old_install_seconds": 46,
-  "old_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_B0BVUI</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk36</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk36\" ejected.\n",
-  "old_install_error_markers": [],
-  "old_install_app_lines": [],
-  "pin_latest": 200,
-  "pin_latest_statuses": [
-   200
-  ],
-  "context_old": {
-   "path": "/Applications/WhatsApp.app",
-   "bundle": "0:80 0755",
-   "executable": "0:80 0755",
-   "exe": "/Applications/WhatsApp.app/Contents/MacOS/WhatsApp",
-   "bundle_id": "net.whatsapp.WhatsApp",
-   "versions": [
-    "26.47.21"
-   ]
-  },
-  "open_open": {
-   "exit": 0,
-   "pids": [
-    "88682"
-   ],
-   "note": null
-  },
-  "target": {
-   "plat": "darwin",
-   "app": "/Applications/WhatsApp.app",
-   "exe": "/Applications/WhatsApp.app/Contents/MacOS/WhatsApp",
-   "bundle_id": "net.whatsapp.WhatsApp",
-   "pids": [
-    "88682"
-   ]
-  },
-  "pids": [
-   "88682"
-  ],
-  "before_uuid": "f4b09510-e873-4a50-887a-884288f393b1",
-  "patch_on": 200,
-  "policy": {
-   "id": 1269,
-   "name": "macOS - \u200eWhatsApp up to date",
-   "patch_when_closed": true,
-   "continuous_automations_enabled": true,
-   "patch_title": 13118,
-   "install_title": 13118
-  },
-  "opened_at": "2026-11-29T01:06:32+00:00",
-  "first_attempt": {
-   "uuid": "b1064ec8-51ee-433d-a548-4228fdb3d440",
-   "status": "failed_install",
-   "skipped_install": true,
-   "installed_versions": [
-    "26.47.21"
-   ]
-  },
-  "close_close": "",
-  "closed_at": "2026-11-29T04:26:06+00:00"
- },
+ "active": null,
  "history": [
   {
    "slug": "1password/darwin",
@@ -303,6 +150,12 @@
    "started": "2026-11-28T00:29:19+00:00",
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-27/slack_darwin-865-202919.json"
+  },
+  {
+   "slug": "whatsapp/darwin",
+   "started": "2026-11-29T01:05:02+00:00",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/whatsapp_darwin-865-210502.json"
   }
  ]
 }
