@@ -1,0 +1,74 @@
+{
+ "slug": "onedrive/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T08:59:06",
+ "catalog_version": "26.212.1029.0006",
+ "catalog_id": "ddcf7662a26e",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "first install ended as failed_install"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T12:59:04Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-29T12:07:35Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 20524,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 13
+ },
+ "first_install_request": 202,
+ "first_install_status": "failed_install",
+ "first_install_seconds": 822,
+ "first_install_output_tail": "Installing software...\nFailed\nOneDriveSetup exited with code: 0, but no per-machine registry entry was found.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": "failed_uninstall",
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Uninstaller for 'Microsoft OneDrive' not found.\n\nscript execution error: exit status 1",
+ "first_uninstall_exit_code": 1,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 823,
+ "second_install_output_tail": "Installing software...\nFailed\nOneDriveSetup exited with code: 0, but no per-machine registry entry was found.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": "failed_uninstall",
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstaller for 'Microsoft OneDrive' not found.\n\nscript execution error: exit status 1",
+ "second_uninstall_exit_code": 1,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-29T09:28:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T13:28:24Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-29T13:11:53Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-29/evidence/onedrive_windows-862-085906-library.png",
+  "inventory": "results/soak/2026-11-29/evidence/onedrive_windows-862-085906-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/onedrive_windows-862-085906.json"
+}
