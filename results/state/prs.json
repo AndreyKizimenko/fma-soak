@@ -1,0 +1,3703 @@
+{
+ "60115": {
+  "head": "f5eab5e0b219d923111793b66cd96c1366c97379",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:28:36",
+  "title": "Unfreeze Wins (darwin)",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "wins/darwin": "pass"
+  },
+  "host_pending": [
+   "wins/darwin"
+  ],
+  "detail": {
+   "pr": {
+    "number": 60115,
+    "head": "f5eab5e0b219d923111793b66cd96c1366c97379",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "wins/darwin",
+     "changes": [
+      "version 3.6 \u2192 3.6.1",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "3.6 \u2192 3.6.1"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads (57.0 MB); sha256 is no_check, so the hash isn't pinned (unchanged by this PR)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/wins/darwin.json",
+     "host_pending": true
+    }
+   ]
+  }
+ },
+ "60112": {
+  "head": "a4fc7790201da9887da87c89eabeb38ee762dc35",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:32:07",
+  "title": "Update Fleet-maintained apps",
+  "author": "fleet-release",
+  "association": "CONTRIBUTOR",
+  "apps": {
+   "android-studio/windows": "pass",
+   "autohotkey/windows": "pass",
+   "cato-enterprise-browser/windows": "pass",
+   "datadog-agent/windows": "pass",
+   "dialpad/windows": "pass",
+   "firefox@nightly/darwin": "pass",
+   "modern-csv/darwin": "pass",
+   "qgis@ltr/darwin": "pass",
+   "sqlpro-for-mssql/darwin": "pass",
+   "sqlpro-for-mysql/darwin": "pass",
+   "sqlpro-for-postgres/darwin": "pass",
+   "sqlpro-for-sqlite/darwin": "pass",
+   "sqlpro-studio/darwin": "pass",
+   "stats/darwin": "pass",
+   "telegram/darwin": "pass",
+   "wispr-flow/darwin": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 60112,
+    "head": "a4fc7790201da9887da87c89eabeb38ee762dc35",
+    "association": "CONTRIBUTOR"
+   },
+   "apps": [
+    {
+     "slug": "android-studio/windows",
+     "changes": [
+      "version 2026.2.2.10 \u2192 2026.2.2.11",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.2.2.10 \u2192 2026.2.2.11"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1460.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/android-studio/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "autohotkey/windows",
+     "changes": [
+      "version 2.0.32 \u2192 2.0.33",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2.0.32 \u2192 2.0.33"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (3.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/autohotkey/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "cato-enterprise-browser/windows",
+     "changes": [
+      "version 1.3.2647.194 \u2192 1.4.2648.211",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "1.3.2647.194 \u2192 1.4.2648.211"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (164.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cato-enterprise-browser/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "datadog-agent/windows",
+     "changes": [
+      "version 7.85.4.0 \u2192 7.86.0.0",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "7.85.4.0 \u2192 7.86.0.0"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (154.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/datadog-agent/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "dialpad/windows",
+     "changes": [
+      "installer URL"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (156.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/dialpad/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "firefox@nightly/darwin",
+     "changes": [
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (178.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/firefox@nightly/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "modern-csv/darwin",
+     "changes": [
+      "version 3.0 \u2192 3.0.1",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "3.0 \u2192 3.0.1"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (40.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/modern-csv/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "qgis@ltr/darwin",
+     "changes": [
+      "version 3.44.15 \u2192 3.44.16",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "3.44.15 \u2192 3.44.16"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1483.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/qgis@ltr/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "sqlpro-for-mssql/darwin",
+     "changes": [
+      "version 2026.301 \u2192 2026.331",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.301 \u2192 2026.331"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (28.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/sqlpro-for-mssql/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "sqlpro-for-mysql/darwin",
+     "changes": [
+      "version 2026.301 \u2192 2026.331",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.301 \u2192 2026.331"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (28.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/sqlpro-for-mysql/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "sqlpro-for-postgres/darwin",
+     "changes": [
+      "version 2026.301 \u2192 2026.331",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.301 \u2192 2026.331"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (28.4 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/sqlpro-for-postgres/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "sqlpro-for-sqlite/darwin",
+     "changes": [
+      "version 2026.301 \u2192 2026.331",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.301 \u2192 2026.331"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (30.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/sqlpro-for-sqlite/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "sqlpro-studio/darwin",
+     "changes": [
+      "version 2026.301 \u2192 2026.331",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "2026.301 \u2192 2026.331"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (117.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/sqlpro-studio/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "stats/darwin",
+     "changes": [
+      "version 3.1.1 \u2192 3.1.2",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "3.1.1 \u2192 3.1.2"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (8.4 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/stats/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "telegram/darwin",
+     "changes": [
+      "installer URL",
+      "SHA-256"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (161.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/telegram/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "wispr-flow/darwin",
+     "changes": [
+      "uninstall script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (316.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/wispr-flow/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "59999": {
+  "head": "aca50aba8a7d1f174dfc6f8ac611c2e0f525fac6",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:32:08",
+  "title": "Name macOS ChatGPT after itself and link its installers to it",
+  "author": "juan-fdz-hawa",
+  "association": "CONTRIBUTOR",
+  "apps": {
+   "codex-app/darwin": "removed"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 59999,
+    "head": "aca50aba8a7d1f174dfc6f8ac611c2e0f525fac6",
+    "association": "CONTRIBUTOR"
+   },
+   "apps": [
+    {
+     "slug": "codex-app/darwin",
+     "changes": [
+      "removed"
+     ],
+     "rows": [],
+     "verdict": "removed",
+     "path": "ee/maintained-apps/outputs/codex-app/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "59907": {
+  "head": "b06a91153b17313f1ec2d236485bff1b07750210",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:32:09",
+  "title": "Add Nessus Agent (macOS) Fleet-maintained app",
+  "author": "harrisonravazzolo",
+  "association": "MEMBER",
+  "apps": {
+   "nessus-agent/darwin": "pass"
+  },
+  "host_pending": [
+   "nessus-agent/darwin"
+  ],
+  "detail": {
+   "pr": {
+    "number": 59907,
+    "head": "b06a91153b17313f1ec2d236485bff1b07750210",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "nessus-agent/darwin",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (45.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/nessus-agent/darwin.json",
+     "host_pending": true
+    }
+   ]
+  }
+ },
+ "59722": {
+  "head": "4aa9053375ba8324d73903a494bc89f4a29ce46f",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:32:11",
+  "title": "Exclude apps on mounted disk images from macOS patch and app queries",
+  "author": "jmorris-notion",
+  "association": "NONE",
+  "apps": {
+   "google-chrome/darwin": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 59722,
+    "head": "4aa9053375ba8324d73903a494bc89f4a29ce46f",
+    "association": "NONE"
+   },
+   "apps": [
+    {
+     "slug": "google-chrome/darwin",
+     "changes": [
+      "exists query",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads (266.5 MB); sha256 is no_check, so the hash isn't pinned (unchanged by this PR)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (NONE)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/google-chrome/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "59655": {
+  "head": "022fb2de0a728340b3bd449485a06e5046323458",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:32:12",
+  "title": "Remove SigmaOS macOS Fleet-maintained app",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "sigmaos/darwin": "removed"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 59655,
+    "head": "022fb2de0a728340b3bd449485a06e5046323458",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "sigmaos/darwin",
+     "changes": [
+      "removed"
+     ],
+     "rows": [],
+     "verdict": "removed",
+     "path": "ee/maintained-apps/outputs/sigmaos/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "59487": {
+  "head": "4625c97d9e7801f0ce57052a6855fecd7f12a770",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:34:25",
+  "title": "Fleet-maintained apps: install missing runtime dependencies (Windows)",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "alacritty/windows": "pass",
+   "allway-sync/windows": "fail",
+   "camtasia/windows": "pass",
+   "chatbox/windows": "pass",
+   "cherry-keys/windows": "pass",
+   "connect-fonts/windows": "pass",
+   "dell-command-update/windows": "pass",
+   "devolutions-launcher/windows": "pass",
+   "dymo-id/windows": "pass",
+   "elgato-stream-deck/windows": "pass",
+   "genesys-cloud/windows": "pass",
+   "git-extensions/windows": "pass",
+   "goldendict-ng/windows": "pass",
+   "handbrake/windows": "pass",
+   "keepassxc/windows": "pass",
+   "lapce/windows": "pass",
+   "libreoffice/windows": "pass",
+   "microsoft-odbc-driver-17/windows": "pass",
+   "microsoft-odbc-driver-18/windows": "pass",
+   "microsoft-ole-db-driver-18/windows": "pass",
+   "microsoft-ole-db-driver-19/windows": "pass",
+   "mindmanager/windows": "pass",
+   "mysqlworkbench/windows": "pass",
+   "nitro-pdf-pro/windows": "pass",
+   "nordvpn/windows": "pass",
+   "p4v/windows": "pass",
+   "power-automate/windows": "pass",
+   "remote-desktop-manager/windows": "pass",
+   "snagit/windows": "pass",
+   "topaz-gigapixel-ai/windows": "pass",
+   "tortoisegit-arm64/windows": "pass",
+   "tortoisegit/windows": "pass",
+   "tower/windows": "pass",
+   "twingate/windows": "pass",
+   "virtualbox/windows": "pass",
+   "viscosity/windows": "pass",
+   "wacom-tablet/windows": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 59487,
+    "head": "4625c97d9e7801f0ce57052a6855fecd7f12a770",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "alacritty/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (2.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/alacritty/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "allway-sync/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "download failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/allway-sync/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "camtasia/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (306.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/camtasia/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "chatbox/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (230.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/chatbox/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "cherry-keys/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (48.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cherry-keys/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "connect-fonts/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (222.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/connect-fonts/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "dell-command-update/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (86.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/dell-command-update/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "devolutions-launcher/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (331.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/devolutions-launcher/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "dymo-id/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (73.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/dymo-id/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "elgato-stream-deck/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (208.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/elgato-stream-deck/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "genesys-cloud/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (158.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/genesys-cloud/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "git-extensions/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (25.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/git-extensions/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "goldendict-ng/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (149.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/goldendict-ng/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "handbrake/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (24.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/handbrake/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "keepassxc/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (66.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/keepassxc/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "lapce/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (19.4 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/lapce/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "libreoffice/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (358.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/libreoffice/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "microsoft-odbc-driver-17/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (4.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/microsoft-odbc-driver-17/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "microsoft-odbc-driver-18/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (9.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/microsoft-odbc-driver-18/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "microsoft-ole-db-driver-18/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (7.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/microsoft-ole-db-driver-18/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "microsoft-ole-db-driver-19/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (14.4 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/microsoft-ole-db-driver-19/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "mindmanager/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (440.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/mindmanager/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "mysqlworkbench/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (274.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/mysqlworkbench/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "nitro-pdf-pro/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (410.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/nitro-pdf-pro/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "nordvpn/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (92.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/nordvpn/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "p4v/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (210.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/p4v/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "power-automate/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (477.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/power-automate/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "remote-desktop-manager/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (356.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/remote-desktop-manager/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "snagit/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (421.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/snagit/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "topaz-gigapixel-ai/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (443.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/topaz-gigapixel-ai/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "tortoisegit-arm64/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (14.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/tortoisegit-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "tortoisegit/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (18.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/tortoisegit/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "tower/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (81.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/tower/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "twingate/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (30.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/twingate/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "virtualbox/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (169.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/virtualbox/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "viscosity/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (16.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/viscosity/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "wacom-tablet/windows",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (305.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/wacom-tablet/windows.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "59457": {
+  "head": "9581b15ccabb0c1769a2d101292eba078ea2ddbe",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:34:26",
+  "title": "Fix jamovi FMA: retry downloads with a Referer when the vendor serves a web page",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "jamovi/darwin": "fail"
+  },
+  "host_pending": [
+   "jamovi/darwin"
+  ],
+  "detail": {
+   "pr": {
+    "number": 59457,
+    "head": "9581b15ccabb0c1769a2d101292eba078ea2ddbe",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "jamovi/darwin",
+     "changes": [
+      "version 28.17.0.0 \u2192 28.18.0.0",
+      "installer URL",
+      "SHA-256",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "28.17.0.0 \u2192 28.18.0.0"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "SHA-256 mismatch (0.0 MB): manifest c529eb4517c7\u2026, download 2d6a2d850753\u2026"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/jamovi/darwin.json",
+     "host_pending": true
+    }
+   ]
+  }
+ },
+ "58980": {
+  "head": "ac49d7d0a100817bd0f9fa65ad894a821cb7292a",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:34:26",
+  "title": "Remove the PyCharm Community Edition FMA (discontinued by JetBrains)",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "pycharm-ce/darwin": "removed",
+   "pycharm-ce/windows": "removed"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 58980,
+    "head": "ac49d7d0a100817bd0f9fa65ad894a821cb7292a",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "pycharm-ce/darwin",
+     "changes": [
+      "removed"
+     ],
+     "rows": [],
+     "verdict": "removed",
+     "path": "ee/maintained-apps/outputs/pycharm-ce/darwin.json",
+     "host_pending": false
+    },
+    {
+     "slug": "pycharm-ce/windows",
+     "changes": [
+      "removed"
+     ],
+     "rows": [],
+     "verdict": "removed",
+     "path": "ee/maintained-apps/outputs/pycharm-ce/windows.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "58973": {
+  "head": "e71169c64c3784c3c2f8ce41040b3b94b576b627",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:34:27",
+  "title": "Source Windows Tableau Desktop and Prep FMAs from tableau.com",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "tableau-desktop/windows": "fail",
+   "tableau-prep/windows": "fail"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 58973,
+    "head": "e71169c64c3784c3c2f8ce41040b3b94b576b627",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "tableau-desktop/windows",
+     "changes": [
+      "version 24.3.965 \u2192 26.3.2162",
+      "installer URL",
+      "SHA-256",
+      "exists query",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "24.3.965 \u2192 26.3.2162"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "download failed: HTTP 403"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/tableau-desktop/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "tableau-prep/windows",
+     "changes": [
+      "version 24.3.41107 \u2192 26.3.46814",
+      "installer URL",
+      "SHA-256",
+      "exists query",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "version",
+       "ok": true,
+       "detail": "24.3.41107 \u2192 26.3.46814"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "download failed: HTTP 403"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/tableau-prep/windows.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "57858": {
+  "head": "4a28239c4c6f3f1b3ea4bf795c549afd15ecad56",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:34:42",
+  "title": "Fleet-maintained apps: link Adobe Acrobat Reader and Pro (Windows) to inventory by upgrade code",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "adobe-acrobat-pro/windows": "fail",
+   "adobe-acrobat-reader/windows": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 57858,
+    "head": "4a28239c4c6f3f1b3ea4bf795c549afd15ecad56",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "adobe-acrobat-pro/windows",
+     "changes": [
+      "upgrade code"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "SHA-256 mismatch (1554.7 MB): manifest 8fd2b12cf31f\u2026, download 3462ae56e25d\u2026"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/adobe-acrobat-pro/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "adobe-acrobat-reader/windows",
+     "changes": [
+      "upgrade code"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (761.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/adobe-acrobat-reader/windows.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "57262": {
+  "head": "d9b1d8f01f13b624d44c8ca18961dbb110bf5504",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:34:44",
+  "title": "add cap fleet-maintained app",
+  "author": "FindMalek",
+  "association": "NONE",
+  "apps": {
+   "cap/darwin": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 57262,
+    "head": "d9b1d8f01f13b624d44c8ca18961dbb110bf5504",
+    "association": "NONE"
+   },
+   "apps": [
+    {
+     "slug": "cap/darwin",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (105.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (NONE)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cap/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "56851": {
+  "head": "3aec176d95eca6cf7196c1de88db178252e60f06",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:36:56",
+  "title": "Support both x64 and ARM64 Windows FMA builds in one fleet",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "7-zip-arm64/windows": "pass",
+   "blender-arm64/windows": "fail",
+   "claude-arm64/windows": "pass",
+   "cursor-arm64/windows": "pass",
+   "docker-arm64/windows": "pass",
+   "firefox-arm64/windows": "pass",
+   "firefox@esr-arm64/windows": "pass",
+   "git-arm64/windows": "pass",
+   "github-desktop-arm64/windows": "pass",
+   "google-chrome-arm64/windows": "warn",
+   "intellij-idea-arm64/windows": "pass",
+   "microsoft-teams-arm64/windows": "pass",
+   "notepad++-arm64/windows": "pass",
+   "notepad++/windows": "pass",
+   "phpstorm-arm64/windows": "pass",
+   "powershell-arm64/windows": "pass",
+   "powertoys-arm64/windows": "pass",
+   "putty-arm64/windows": "pass",
+   "python-3.13-arm64/windows": "pass",
+   "slack-arm64/windows": "pass",
+   "tortoisegit-arm64/windows": "pass",
+   "visual-studio-code-arm64/windows": "pass",
+   "vlc-arm64/windows": "pass",
+   "zoom-arm64/windows": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 56851,
+    "head": "3aec176d95eca6cf7196c1de88db178252e60f06",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "7-zip-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/7-zip-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "blender-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "download failed: HTTP 403"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/blender-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "claude-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (277.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/claude-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "cursor-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (193.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cursor-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "docker-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (538.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/docker-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "firefox-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (83.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/firefox-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "firefox@esr-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (80.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/firefox@esr-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "git-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (61.4 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/git-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "github-desktop-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (255.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/github-desktop-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "google-chrome-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": "warn",
+       "detail": "downloads (170.0 MB); sha256 is no_check, so the hash isn't pinned"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "warn",
+     "path": "ee/maintained-apps/outputs/google-chrome-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "intellij-idea-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1132.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/intellij-idea-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "microsoft-teams-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (276.9 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/microsoft-teams-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "notepad++-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (6.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/notepad++-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "notepad++/windows",
+     "changes": [
+      "exists query",
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (6.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/notepad++/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "phpstorm-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (796.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/phpstorm-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "powershell-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (105.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/powershell-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "powertoys-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (274.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/powertoys-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "putty-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (3.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/putty-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "python-3.13-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (27.5 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/python-3.13-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "slack-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (162.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/slack-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "tortoisegit-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (14.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/tortoisegit-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "visual-studio-code-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (214.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/visual-studio-code-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "vlc-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (54.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/vlc-arm64/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "zoom-arm64/windows",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (152.7 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/zoom-arm64/windows.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "56315": {
+  "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:38:20",
+  "title": "Normalize +build and parenthesized-build versions in patch policies",
+  "author": "allenhouchins",
+  "association": "MEMBER",
+  "apps": {
+   "ableton-live-suite/darwin": "pass",
+   "adobe-dng-converter/darwin": "pass",
+   "cursorsense/darwin": "pass",
+   "cycling74-max/darwin": "pass",
+   "lm-studio/darwin": "pass",
+   "rstudio/windows": "pass",
+   "steermouse/darwin": "pass",
+   "zoom-rooms/darwin": "pass",
+   "zoom/darwin": "pass",
+   "zoom@government/darwin": "pass"
+  },
+  "host_pending": [
+   "ableton-live-suite/darwin",
+   "adobe-dng-converter/darwin",
+   "cursorsense/darwin",
+   "cycling74-max/darwin",
+   "lm-studio/darwin",
+   "steermouse/darwin",
+   "zoom-rooms/darwin",
+   "zoom/darwin",
+   "zoom@government/darwin"
+  ],
+  "detail": {
+   "pr": {
+    "number": 56315,
+    "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
+    "association": "MEMBER"
+   },
+   "apps": [
+    {
+     "slug": "ableton-live-suite/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": null,
+       "detail": "5217 MB, over prcheck.max_download_mb 4000: not downloaded"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/ableton-live-suite/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "adobe-dng-converter/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1759.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/adobe-dng-converter/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "cursorsense/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (2.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cursorsense/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "cycling74-max/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1045.0 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/cycling74-max/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "lm-studio/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (658.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/lm-studio/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "rstudio/windows",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (360.8 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: no windows host for PR checks is set up"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/rstudio/windows.json",
+     "host_pending": false
+    },
+    {
+     "slug": "steermouse/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (2.3 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/steermouse/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "zoom-rooms/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (595.6 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/zoom-rooms/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "zoom/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads (367.2 MB); sha256 is no_check, so the hash isn't pinned (unchanged by this PR)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/zoom/darwin.json",
+     "host_pending": true
+    },
+    {
+     "slug": "zoom@government/darwin",
+     "changes": [
+      "patched query"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (367.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "pending: queued for the next host run"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/zoom@government/darwin.json",
+     "host_pending": true
+    }
+   ]
+  }
+ },
+ "42733": {
+  "head": "66980a8bb78722374043bc4f89526c88ca57f417",
+  "verdict": "pass",
+  "checked": "2026-11-29T13:38:48",
+  "title": "Add custom install script for VS Code FMA",
+  "author": "tux234",
+  "association": "CONTRIBUTOR",
+  "apps": {
+   "visual-studio-code/darwin": "pass"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 42733,
+    "head": "66980a8bb78722374043bc4f89526c88ca57f417",
+    "association": "CONTRIBUTOR"
+   },
+   "apps": [
+    {
+     "slug": "visual-studio-code/darwin",
+     "changes": [
+      "install script"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": true,
+       "detail": "exists + patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (173.1 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "pass",
+     "path": "ee/maintained-apps/outputs/visual-studio-code/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "42167": {
+  "head": "16443418d96c3dddc245df477eaf95bedf256855",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:39:17",
+  "title": "Add Fleet maintained app: Foxit PDF Editor (macOS)",
+  "author": "kilo-code-bot[bot]",
+  "association": "CONTRIBUTOR",
+  "apps": {
+   "foxit-pdf-editor/darwin": "fail"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 42167,
+    "head": "16443418d96c3dddc245df477eaf95bedf256855",
+    "association": "CONTRIBUTOR"
+   },
+   "apps": [
+    {
+     "slug": "foxit-pdf-editor/darwin",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": false,
+       "detail": "missing or not a SELECT: patched"
+      },
+      {
+       "check": "installer",
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (1458.2 MB)"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (CONTRIBUTOR)"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/foxit-pdf-editor/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ },
+ "40676": {
+  "head": "15a2dade8cdec7e81c83f75280cccfd44b72ef19",
+  "verdict": "fail",
+  "checked": "2026-11-29T13:39:18",
+  "title": "Add AltTab as a maintained app for macOS",
+  "author": "soymgomez",
+  "association": "NONE",
+  "apps": {
+   "alt-tab/darwin": "fail"
+  },
+  "host_pending": [],
+  "detail": {
+   "pr": {
+    "number": 40676,
+    "head": "15a2dade8cdec7e81c83f75280cccfd44b72ef19",
+    "association": "NONE"
+   },
+   "apps": [
+    {
+     "slug": "alt-tab/darwin",
+     "changes": [
+      "new app"
+     ],
+     "rows": [
+      {
+       "check": "refs",
+       "ok": true,
+       "detail": "install + uninstall scripts"
+      },
+      {
+       "check": "queries",
+       "ok": false,
+       "detail": "missing or not a SELECT: patched"
+      },
+      {
+       "check": "installer",
+       "ok": false,
+       "detail": "download failed: HTTP 404"
+      },
+      {
+       "check": "host cycle",
+       "ok": null,
+       "detail": "not run: the PR's author isn't a fleetdm member or collaborator (NONE)"
+      }
+     ],
+     "verdict": "fail",
+     "path": "ee/maintained-apps/outputs/alt-tab/darwin.json",
+     "host_pending": false
+    }
+   ]
+  }
+ }
+}
