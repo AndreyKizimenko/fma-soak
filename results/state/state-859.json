@@ -1,4 +1,13 @@
 {
  "harness_titles": {},
- "harness_installed": {}
+ "harness_installed": {
+  "docker/windows@859": true
+ },
+ "harness_pins": {
+  "22809": {
+   "slug": "docker/windows",
+   "version": "4.99.0",
+   "at": "2026-11-28T22:47:34"
+  }
+ }
 }
