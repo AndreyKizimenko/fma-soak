@@ -1,7 +1,6 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "google-chrome/windows@863": true,
   "slack/windows@863": true
  }
 }

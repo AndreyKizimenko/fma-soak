@@ -3,7 +3,5 @@
   "postman/windows": 23458,
   "asana/windows": 34245
  },
- "harness_installed": {
-  "google-chrome/windows@629": true
- }
+ "harness_installed": {}
 }
