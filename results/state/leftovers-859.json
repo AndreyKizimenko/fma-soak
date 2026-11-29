@@ -1,0 +1,12 @@
+{
+ "docker/windows": {
+  "slug": "docker/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-11-29/docker_windows-859-052739.json",
+  "items": [
+   "dir:C:\\Program Files\\Docker"
+  ],
+  "left_at": 1795946529.5383737,
+  "due": 1795948329.5383737
+ }
+}
