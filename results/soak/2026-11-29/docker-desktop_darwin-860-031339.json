@@ -1,0 +1,137 @@
+{
+ "slug": "docker-desktop/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "5785cca4f320",
+ "started": "2026-11-29T03:13:39",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T07:13:32Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-29T01:35:32Z"
+ },
+ "title_id": 13109,
+ "cached_versions": [
+  "4.99.0",
+  "4.100.1"
+ ],
+ "active_before": "4.100.1",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "4.99.0",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 61,
+ "old_install_output_tail": "ey>\n\t\t\t<string>EFI</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "path": "/Applications/Docker.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+  "bundle_id": "com.docker.docker",
+  "versions": [
+   "4.99.0"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "4.100.1",
+ "self_service_after_unpin": true,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [
+   "63288",
+   "63292",
+   "63293",
+   "63396",
+   "63397",
+   "63398",
+   "63400"
+  ],
+  "note": null
+ },
+ "app_during_upgrade": "open",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 77,
+ "upgrade_install_output_tail": "\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'com.electron.dockerdesktop' was running; will relaunch after installation.\nQuitting application 'com.electron.dockerdesktop'...\nApplication 'com.electron.dockerdesktop' quit successfully.\nRelaunching application 'com.electron.dockerdesktop'...\nApplication 'com.electron.dockerdesktop' relaunched successfully.\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [
+  "Application 'com.electron.dockerdesktop' was running; will relaunch after installation.",
+  "Quitting application 'com.electron.dockerdesktop'...",
+  "Application 'com.electron.dockerdesktop' quit successfully.",
+  "Relaunching application 'com.electron.dockerdesktop'...",
+  "Application 'com.electron.dockerdesktop' relaunched successfully."
+ ],
+ "upgrade_processes_after": [
+  {
+   "pid": "63468",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63472",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63473",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63576",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/MacOS/Docker Desktop",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63577",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper.app/Contents/MacOS/Docker Desktop Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63578",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper.app/Contents/MacOS/Docker Desktop Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "63580",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper (Renderer).app/Contents/MacOS/Docker Desktop Helper (Renderer)",
+   "on_disk": "1"
+  }
+ ],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "path": "/Applications/Docker.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+  "bundle_id": "com.docker.docker",
+  "versions": [
+   "4.100.1"
+  ]
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "outcome": "pass",
+ "finished": "2026-11-29T03:19:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T07:19:04Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-29T07:19:02Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/docker-desktop_darwin-860-031339.json",
+ "crosshost_of": "soak/2026-11-29/docker-desktop_darwin-865-025208.json"
+}
