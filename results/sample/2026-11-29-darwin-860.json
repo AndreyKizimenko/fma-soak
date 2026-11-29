@@ -51,6 +51,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-teams_darwin-860-145037.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-word/darwin",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T15:00:01",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-word_darwin-860-150001.json",
+   "cleanup": "removed"
   }
  ]
 }

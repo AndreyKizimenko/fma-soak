@@ -1,0 +1,124 @@
+{
+ "slug": "microsoft-word/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T15:00:01",
+ "catalog_version": "16.115.2",
+ "catalog_id": "053f2e8a2bc0",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T19:00:00Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-29T18:59:48Z"
+ },
+ "title_id": 389,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 2,
+  "left": 1,
+  "items": {
+   "launchd": [
+    "/Library/LaunchDaemons/com.microsoft.office.licensingV3.helper.plist"
+   ]
+  },
+  "recheck": "1 finding-kind item(s) left; rechecked from 15:39 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_vOr' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "16.115.2"
+ ],
+ "package_version": "16.115.2",
+ "context_after_install": {
+  "path": "/Applications/Microsoft Word.app",
+  "bundle": "0:0 0775",
+  "executable": "0:0 0775",
+  "exe": "/Applications/Microsoft Word.app/Contents/MacOS/Microsoft Word",
+  "bundle_id": "com.microsoft.Word",
+  "versions": [
+   "16.115.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "icrosoft.pkg.licensing' found at '/'.\n/Users/<user>/Library/Application Scripts/com.microsoft.Word doesn't exist.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.word.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/CrashReporter/Microsoft Word_*.plist doesn't exist.\n/Users/<user>/Library/Containers/com.microsoft.Word doesn't exist.\n/Users/<user>/Library/Preferences/com.microsoft.Word.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.Word.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_pdu' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "23999"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 92,
+ "open_reinstall_output_tail": " running; will relaunch after installation.\nQuitting application 'com.microsoft.Word'...\nApplication 'com.microsoft.Word' did not quit.\nLast quit error: 52:56: execution error: Microsoft Word got an error: User canceled. (-128)\nStopping application 'com.microsoft.Word'...\nApplication 'com.microsoft.Word' stopped.\ninstaller: Package name is Microsoft Word\ninstaller: choices changes file '/tmp/choice_xml_CG8' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.microsoft.Word'...\nApplication 'com.microsoft.Word' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.microsoft.Word' was running; will relaunch after installation.",
+  "Quitting application 'com.microsoft.Word'...",
+  "Application 'com.microsoft.Word' did not quit.",
+  "Last quit error: 52:56: execution error: Microsoft Word got an error: User canceled. (-128)",
+  "Stopping application 'com.microsoft.Word'...",
+  "Application 'com.microsoft.Word' stopped.",
+  "Relaunching application 'com.microsoft.Word'...",
+  "Application 'com.microsoft.Word' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "25181",
+   "path": "/Applications/Microsoft Word.app/Contents/MacOS/Microsoft Word",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Microsoft Word got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Microsoft Word got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "for 'com.microsoft.pkg.licensing' found at '/'.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.Word.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.word.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/CrashReporter/Microsoft Word_*.plist doesn't exist.\nremoving /Users/<user>/Library/Containers/com.microsoft.Word.\n/Users/<user>/Library/Preferences/com.microsoft.Word.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.Word.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-29T15:09:43",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T19:09:36Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-29T19:09:22Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-word_darwin-860-150001.json"
+}
