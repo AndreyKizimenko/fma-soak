@@ -83,6 +83,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/cursor_windows-859-192147.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "git/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T21:05:16",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/git_windows-859-210516.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-28T21:10:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/okta-verify_windows-859-211042.json",
+   "cleanup": "removed"
   }
  ]
 }
