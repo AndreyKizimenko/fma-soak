@@ -1,10 +1,8 @@
 {
  "harness_titles": {
-  "herdr/darwin": 50014,
-  "microsoft-outlook/darwin": 19670
+  "herdr/darwin": 50014
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "microsoft-outlook/darwin@860": true
+  "herdr/darwin@860": true
  }
 }
