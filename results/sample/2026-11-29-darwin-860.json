@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-29",
+ "platform": "darwin",
+ "host": 860,
+ "day_seed": "2026-11-29-darwin",
+ "picks": [
+  {
+   "slug": "microsoft-word/darwin",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-29T03:19:16",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-word_darwin-860-031916.json",
+   "cleanup": "removed"
+  }
+ ]
+}
