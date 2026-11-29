@@ -11,6 +11,22 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/spotify_darwin-1831-002710.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tailscale-app/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T17:34:31",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/tailscale-app_darwin-1935-174449.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T17:55:25",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/okta-verify_darwin-1935-175525.json",
+   "cleanup": "removed"
   }
  ]
 }
