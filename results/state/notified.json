@@ -854,8 +854,11 @@
   "docker-desktop/darwin@865|S1",
   "docker-desktop/darwin@865|install",
   "docker/windows@859|S6",
+  "docker/windows@859|leftover",
   "docker/windows@861|S6",
+  "docker/windows@861|leftover",
   "docker/windows@862|S6",
+  "docker/windows@862|leftover",
   "microsoft-word/darwin@860|leftover"
  ]
 }

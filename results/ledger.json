@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T07:14:23",
+ "built": "2026-11-29T07:42:20",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -18,11 +18,13 @@
      "name": "twice_daily",
      "every_hours": 12,
      "apps": 10,
-     "on_time": 7,
+     "on_time": 5,
      "overdue": {
-      "claude/darwin": 19,
+      "claude/darwin": 20,
       "docker-desktop/darwin": 19,
-      "firefox/darwin": 19
+      "firefox/darwin": 20,
+      "google-chrome/darwin": 18,
+      "zoom/darwin": 18
      }
     },
     {
@@ -39007,7 +39009,8 @@
     "catalog_version": "4.100.1",
     "record": "results/soak/2026-11-29/docker_windows-859-060220.json",
     "findings": [
-     "reinstall over the open app: the install over the open app ended as failed_install"
+     "reinstall over the open app: the install over the open app ended as failed_install",
+     "the uninstall left 1 item the install created, still there 42 min later: dir:C:\\Program Files\\Docker"
     ]
    },
    "last_update": {
@@ -39043,7 +39046,8 @@
     "catalog_version": "4.100.1",
     "record": "results/soak/2026-11-29/docker_windows-861-044901.json",
     "findings": [
-     "reinstall over the open app: the install over the open app ended as failed_install"
+     "reinstall over the open app: the install over the open app ended as failed_install",
+     "the uninstall left 1 item the install created, still there 114 min later: dir:C:\\Program Files\\Docker"
     ]
    },
    "first_cycled": "2026-11-18T10:31:34",
@@ -40977,7 +40981,7 @@
    }
   },
   "slack/darwin@865": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 5,
    "last_update": {
     "outcome": "findings (reproduced on retry)",
@@ -40992,11 +40996,11 @@
    "first_cycled": "2026-11-15T18:41:28",
    "last_cycled": "2026-11-28T03:40:06",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (3.58 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-29T05:27:48",
+    "outcome": "skipped: host low on disk (3.57 GB free of 99.48, below disk.min_gb 5)",
+    "date": "2026-11-29T07:17:16",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-29/slack_darwin-865-052748.json",
+    "record": "results/soak/2026-11-29/slack_darwin-865-071716.json",
     "findings": []
    }
   },
@@ -42506,16 +42510,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 115,
+   "lifecycle_runs": 116,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:28:30",
+    "date": "2026-11-29T07:18:03",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-11-29/claude-arm64_windows-863-052830.json",
+    "record": "results/soak/2026-11-29/claude-arm64_windows-863-071803.json",
     "findings": []
    }
   },
@@ -43342,7 +43346,8 @@
     "catalog_version": "4.100.1",
     "record": "results/soak/2026-11-29/docker_windows-862-060239.json",
     "findings": [
-     "reinstall over the open app: the install over the open app ended as failed_install"
+     "reinstall over the open app: the install over the open app ended as failed_install",
+     "the uninstall left 1 item the install created, still there 40 min later: dir:C:\\Program Files\\Docker"
     ]
    },
    "first_cycled": "2026-11-17T04:12:44",
@@ -44217,16 +44222,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 67,
+   "lifecycle_runs": 68,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:29:03",
+    "date": "2026-11-29T07:18:32",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "158.0.8127.89",
-    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-052903.json",
+    "record": "results/soak/2026-11-29/google-chrome-arm64_windows-864-071832.json",
     "findings": []
    }
   },
@@ -47051,16 +47056,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 67,
+   "lifecycle_runs": 68,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:28:36",
+    "date": "2026-11-29T07:18:25",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-29/slack-arm64_windows-863-052836.json",
+    "record": "results/soak/2026-11-29/slack-arm64_windows-863-071825.json",
     "findings": []
    }
   },
@@ -48032,16 +48037,16 @@
    }
   },
   "visual-studio-code/darwin@860": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:26:03",
-   "last_cycled": "2026-11-28T19:30:56",
+   "last_cycled": "2026-11-29T07:26:53",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-28T19:30:56",
+    "date": "2026-11-29T07:26:53",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-28/visual-studio-code_darwin-860-193056.json",
+    "record": "results/soak/2026-11-29/visual-studio-code_darwin-860-072653.json",
     "findings": []
    }
   },
@@ -48640,16 +48645,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 115,
+   "lifecycle_runs": 116,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:28:33",
+    "date": "2026-11-29T07:18:21",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-052833.json",
+    "record": "results/soak/2026-11-29/zoom-arm64_windows-863-071821.json",
     "findings": []
    }
   },
@@ -48765,16 +48770,16 @@
    }
   },
   "1password/darwin@860": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "first_cycled": "2026-11-17T08:49:11",
-   "last_cycled": "2026-11-28T19:38:46",
+   "last_cycled": "2026-11-29T07:34:56",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-28T19:38:46",
+    "date": "2026-11-29T07:34:56",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "8.12.46",
-    "record": "results/soak/2026-11-28/1password_darwin-860-193846.json",
+    "record": "results/soak/2026-11-29/1password_darwin-860-073456.json",
     "findings": []
    }
   },
@@ -50537,16 +50542,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 115,
+   "lifecycle_runs": 116,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:28:38",
+    "date": "2026-11-29T07:18:28",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "4.100.1",
-    "record": "results/soak/2026-11-29/docker-arm64_windows-863-052838.json",
+    "record": "results/soak/2026-11-29/docker-arm64_windows-863-071828.json",
     "findings": []
    }
   },
@@ -54184,16 +54189,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 115,
+   "lifecycle_runs": 116,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-11-29T05:29:00",
+    "date": "2026-11-29T07:18:25",
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-052900.json",
+    "record": "results/soak/2026-11-29/visual-studio-code-arm64_windows-864-071825.json",
     "findings": []
    }
   },
@@ -74341,6 +74346,20 @@
     "build": "4.95.0-rc.2611162253 (5790b6cafd)",
     "catalog_version": "3.0.24",
     "record": "results/soak/2026-11-28/vlc_darwin-1711-031009.json",
+    "findings": []
+   }
+  },
+  "ghostty/darwin@860": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-11-29T07:18:02",
+   "last_cycled": "2026-11-29T07:18:02",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-11-29T07:18:02",
+    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "catalog_version": "1.4.0",
+    "record": "results/soak/2026-11-29/ghostty_darwin-860-071802.json",
     "findings": []
    }
   }
