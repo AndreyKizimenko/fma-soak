@@ -1,0 +1,101 @@
+{
+ "slug": "aptakube/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "6d04b571635c",
+ "started": "2026-11-28T21:21:28",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T01:21:20Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T01:21:07Z"
+ },
+ "title_id": 23463,
+ "cached_versions": [
+  "1.23.0",
+  "1.23.1"
+ ],
+ "active_before": "1.23.1",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "1.23.0",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 16,
+ "old_install_output_tail": "4:492]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (FC:34) [01:21:54:492]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (FC:34) [01:21:54:492]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A0:EC) [01:21:54:494]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A0:EC) [01:21:54:496]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/29/2026  1:21:54 ===\r\n\r\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [
+  "=== Logging stopped: 11/29/2026  1:21:54 ===",
+  "=== Verbose logging stopped: 11/29/2026  1:21:54 ==="
+ ],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "install_locations": [
+   "C:\\Program Files\\Aptakube\\"
+  ],
+  "names": [
+   "Aptakube"
+  ],
+  "versions": [
+   "1.23.0"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "1.23.1",
+ "self_service_after_unpin": false,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "upgrade_before_close": "0",
+ "app_during_upgrade": "open failed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 16,
+ "upgrade_install_output_tail": "99]: Post-install cleanup: removing installer file 'C:\\WINDOWS\\Installer\\{9573C763-112A-4B46-AAF9-AD423DC55417}\\ProductIcon'\r\nMSI (s) (FC:18) [01:23:27:999]: Post-install cleanup: removing installer folder 'C:\\WINDOWS\\Installer\\{9573C763-112A-4B46-AAF9-AD423DC55417}\\' (if empty)\r\nMSI (s) (FC:18) [01:23:27:999]: Note: 1: 2318 2:  \r\nMSI (c) (34:50) [01:23:28:003]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (34:50) [01:23:28:003]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/29/2026  1:23:28 ===\r\n\r\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [
+  "=== Logging stopped: 11/29/2026  1:23:27 ===",
+  "=== Verbose logging stopped: 11/29/2026  1:23:28 ==="
+ ],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "install_locations": [
+   "C:\\Program Files\\Aptakube\\"
+  ],
+  "names": [
+   "Aptakube"
+  ],
+  "versions": [
+   "1.23.1"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [
+   "2776"
+  ],
+  "note": null
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "0",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "outcome": "pass",
+ "finished": "2026-11-28T21:26:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T01:26:16Z",
+  "restarted": "2026-11-25T00:51:29.589368Z",
+  "software_updated": "2026-11-29T01:26:14Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/aptakube_windows-861-212128.json"
+}
