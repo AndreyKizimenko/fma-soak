@@ -59,6 +59,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/vlc_windows-862-064755.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "notion/windows",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T06:54:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/notion_windows-862-065441.json",
+   "cleanup": "removed"
   }
  ]
 }
