@@ -1,0 +1,24 @@
+{
+ "slug": "brave-browser/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T17:32:09",
+ "catalog_version": "158.1.100.59",
+ "catalog_id": "b5329c8161f9",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T21:32:04Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T21:25:36Z"
+ },
+ "outcome": "skipped: host low on disk (3.71 GB free of 99.48, below disk.min_gb 5)",
+ "finished": "2026-11-29T17:32:09",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-29T21:32:04Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-29T21:25:36Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/brave-browser_darwin-865-173209.json"
+}
