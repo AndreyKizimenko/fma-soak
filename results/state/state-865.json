@@ -1,5 +1,7 @@
 {
  "harness_titles": {},
- "harness_installed": {},
+ "harness_installed": {
+  "whatsapp/darwin@865": true
+ },
  "harness_pins": {}
 }
