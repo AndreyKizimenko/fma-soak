@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-29",
+ "platform": "darwin",
+ "host": 90001,
+ "day_seed": "2026-11-29-darwin",
+ "picks": [
+  {
+   "slug": "microsoft-teams/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-29T03:14:35",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-teams_darwin-1845-031435.json",
+   "cleanup": "removed"
+  }
+ ]
+}
