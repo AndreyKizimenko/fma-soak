@@ -147,6 +147,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mozilla-vpn_windows-861-110519.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tableau-prep/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:12:23",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableau-prep_windows-861-112153.json",
+   "cleanup": "removed"
   }
  ]
 }
