@@ -139,6 +139,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/duo-desktop_windows-862-081831.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "dupeguru/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:23:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dupeguru_windows-862-082353.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bandiview/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T08:32:08",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bandiview_windows-862-083208.json",
+   "cleanup": "removed"
   }
  ]
 }
