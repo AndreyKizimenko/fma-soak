@@ -1,0 +1,24 @@
+{
+ "slug": "gitup-app/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T03:58:12",
+ "catalog_version": "1.5.0",
+ "catalog_id": "d80781deaeb5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:58:12Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T07:33:25Z"
+ },
+ "outcome": "skipped: host low on disk (3.68 GB free of 99.48, below disk.min_gb 5)",
+ "finished": "2026-11-30T03:58:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T07:58:12Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T07:33:25Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gitup-app_darwin-865-035812.json"
+}

@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-30",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "charmstone/darwin",
+   "kind": "dmg",
+   "script": "05e0c0706a13",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "zoom@government/darwin",
+   "kind": "pkg",
+   "script": "27bfdd90630f",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/ZoomInstallerIT.pkg'."
+  },
+  {
+   "slug": "forecast/darwin",
+   "kind": "zip",
+   "script": "2fd9b7f29774",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "chatgpt-atlas/darwin",
+   "kind": "dmg",
+   "script": "10b207cb5004",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "1password/darwin",
+   "kind": "pkg",
+   "script": "d0e7c58dcf45",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/1Password.pkg'."
+  },
+  {
+   "slug": "forklift/darwin",
+   "kind": "zip",
+   "script": "229500890429",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "chatwise/darwin",
+   "kind": "dmg",
+   "script": "d78802fe5b74",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "anka-virtualization/darwin",
+   "kind": "pkg",
+   "script": "4d74c141e439",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Anka-3.10.2.225.pkg'."
+  },
+  {
+   "slug": "framer/darwin",
+   "kind": "zip",
+   "script": "5928cd4bbf61",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cheetah3d/darwin",
+   "kind": "dmg",
+   "script": "87d3ea17187e",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "avast-secure-browser/darwin",
+   "kind": "pkg",
+   "script": "bc4696ac78cd",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/AvastSecureBrowserSetupARM.pkg'."
+  },
+  {
+   "slug": "freefilesync/darwin",
+   "kind": "zip",
+   "script": "e94704ed9c54",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cherry-studio/darwin",
+   "kind": "dmg",
+   "script": "3b1edfe51256",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "aviatrix-vpn-client/darwin",
+   "kind": "pkg",
+   "script": "eb1c3695496b",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/AVPNC_mac.pkg'."
+  },
+  {
+   "slug": "front/darwin",
+   "kind": "zip",
+   "script": "a6af336164d0",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "chrome-remote-desktop-host/darwin",
+   "kind": "dmg",
+   "script": "92f5be774dbd",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "aws-vpn-client/darwin",
+   "kind": "pkg",
+   "script": "fe6b713ac03a",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/AWS_VPN_Client_ARM64.pkg'."
+  },
+  {
+   "slug": "fsmonitor/darwin",
+   "kind": "zip",
+   "script": "9fa91e464104",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "claude-devtools/darwin",
+   "kind": "dmg",
+   "script": "a05739433971",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "background-music/darwin",
+   "kind": "pkg",
+   "script": "4fc8d9f2989c",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/BackgroundMusic-0.5.0.pkg'."
+  },
+  {
+   "slug": "gather/darwin",
+   "kind": "zip",
+   "script": "ab99aaaff8e1",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cleanclip/darwin",
+   "kind": "dmg",
+   "script": "b2623744ddd9",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "blurscreen/darwin",
+   "kind": "pkg",
+   "script": "5eed1ccf5869",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/BlurScreen-v2.pkg'."
+  },
+  {
+   "slug": "geekbench/darwin",
+   "kind": "zip",
+   "script": "96f50ce8bab7",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cleanshot/darwin",
+   "kind": "dmg",
+   "script": "7fa6c25e7bf0",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "box-drive/darwin",
+   "kind": "pkg",
+   "script": "e99c6b6766e3",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/BoxDrive-2.54.172.pkg'."
+  },
+  {
+   "slug": "gemini/darwin",
+   "kind": "zip",
+   "script": "ddc115e05347",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "clickup/darwin",
+   "kind": "dmg",
+   "script": "425e9bd701b3",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "bricklink-studio/darwin",
+   "kind": "pkg",
+   "script": "d7c71a79bb4c",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Studio+2.0.pkg'."
+  },
+  {
+   "slug": "github/darwin",
+   "kind": "zip",
+   "script": "48dca8e35f35",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  }
+ ],
+ "teeth": {
+  "verdict": "FALSE SUCCESS",
+  "detail": "install script exited 0 with a broken installer: Fleet would report Success (it copied a half-written app into /Applications; the probe removed it)",
+  "ok": true,
+  "ref": "baf34ea1900c0d1a494093da6082a1ba325880d9^1"
+ }
+}

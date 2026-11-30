@@ -5,8 +5,8 @@
   "verdict": "fails"
  },
  "1password/darwin": {
-  "date": "2026-11-21",
-  "script": "ab3f7792edae",
+  "date": "2026-11-30",
+  "script": "d0e7c58dcf45",
   "verdict": "fails"
  },
  "4k-slideshow-maker/darwin": {
@@ -245,8 +245,8 @@
   "verdict": "fails"
  },
  "anka-virtualization/darwin": {
-  "date": "2026-11-21",
-  "script": "06c7e5c48bb1",
+  "date": "2026-11-30",
+  "script": "4d74c141e439",
   "verdict": "fails"
  },
  "another-redis-desktop-manager/darwin": {
@@ -350,18 +350,18 @@
   "verdict": "fails"
  },
  "avast-secure-browser/darwin": {
-  "date": "2026-11-21",
-  "script": "d2f9a325d444",
+  "date": "2026-11-30",
+  "script": "bc4696ac78cd",
   "verdict": "fails"
  },
  "aviatrix-vpn-client/darwin": {
-  "date": "2026-11-21",
-  "script": "8101c076674b",
+  "date": "2026-11-30",
+  "script": "eb1c3695496b",
   "verdict": "fails"
  },
  "aws-vpn-client/darwin": {
-  "date": "2026-11-21",
-  "script": "ac46c74081c2",
+  "date": "2026-11-30",
+  "script": "fe6b713ac03a",
   "verdict": "fails"
  },
  "axure-rp/darwin": {
@@ -370,8 +370,8 @@
   "verdict": "fails"
  },
  "background-music/darwin": {
-  "date": "2026-11-21",
-  "script": "b1e475cd5a2b",
+  "date": "2026-11-30",
+  "script": "4fc8d9f2989c",
   "verdict": "fails"
  },
  "badgeify/darwin": {
@@ -520,8 +520,8 @@
   "verdict": "fails"
  },
  "blurscreen/darwin": {
-  "date": "2026-11-21",
-  "script": "d654f399d83c",
+  "date": "2026-11-30",
+  "script": "5eed1ccf5869",
   "verdict": "fails"
  },
  "boltai/darwin": {
@@ -550,8 +550,8 @@
   "verdict": "fails"
  },
  "box-drive/darwin": {
-  "date": "2026-11-21",
-  "script": "1fe902668d74",
+  "date": "2026-11-30",
+  "script": "e99c6b6766e3",
   "verdict": "fails"
  },
  "box-tools/darwin": {
@@ -570,8 +570,8 @@
   "verdict": "fails"
  },
  "bricklink-studio/darwin": {
-  "date": "2026-11-21",
-  "script": "28608c4914a6",
+  "date": "2026-11-30",
+  "script": "d7c71a79bb4c",
   "verdict": "fails"
  },
  "bruno/darwin": {
@@ -684,9 +684,34 @@
   "script": "779e37105c86",
   "verdict": "fails"
  },
+ "charmstone/darwin": {
+  "date": "2026-11-30",
+  "script": "05e0c0706a13",
+  "verdict": "fails"
+ },
+ "chatgpt-atlas/darwin": {
+  "date": "2026-11-30",
+  "script": "10b207cb5004",
+  "verdict": "fails"
+ },
  "chatgpt/darwin": {
   "date": "2026-11-24",
   "script": "58777ffd8e1e",
+  "verdict": "fails"
+ },
+ "chatwise/darwin": {
+  "date": "2026-11-30",
+  "script": "d78802fe5b74",
+  "verdict": "fails"
+ },
+ "cheetah3d/darwin": {
+  "date": "2026-11-30",
+  "script": "87d3ea17187e",
+  "verdict": "fails"
+ },
+ "cherry-studio/darwin": {
+  "date": "2026-11-30",
+  "script": "3b1edfe51256",
   "verdict": "fails"
  },
  "chime/darwin": {
@@ -699,6 +724,11 @@
   "script": "e2610d49e70a",
   "verdict": "fails"
  },
+ "chrome-remote-desktop-host/darwin": {
+  "date": "2026-11-30",
+  "script": "92f5be774dbd",
+  "verdict": "fails"
+ },
  "cisco-jabber/darwin": {
   "date": "2026-11-21",
   "script": "c5db5b41f6ac",
@@ -709,9 +739,19 @@
   "script": "82fa482f27fc",
   "verdict": "fails"
  },
+ "claude-devtools/darwin": {
+  "date": "2026-11-30",
+  "script": "a05739433971",
+  "verdict": "fails"
+ },
  "claude/darwin": {
   "date": "2026-11-25",
   "script": "02bc71fe3cdd",
+  "verdict": "fails"
+ },
+ "cleanclip/darwin": {
+  "date": "2026-11-30",
+  "script": "b2623744ddd9",
   "verdict": "fails"
  },
  "cleanmymac/darwin": {
@@ -719,9 +759,19 @@
   "script": "184341e77188",
   "verdict": "fails"
  },
+ "cleanshot/darwin": {
+  "date": "2026-11-30",
+  "script": "7fa6c25e7bf0",
+  "verdict": "fails"
+ },
  "clickshare/darwin": {
   "date": "2026-11-25",
   "script": "9c49d60b291f",
+  "verdict": "fails"
+ },
+ "clickup/darwin": {
+  "date": "2026-11-30",
+  "script": "425e9bd701b3",
   "verdict": "fails"
  },
  "clocker/darwin": {
@@ -1002,6 +1052,56 @@
  "flycut/darwin": {
   "date": "2026-11-29",
   "script": "3c2c65f8f885",
+  "verdict": "fails"
+ },
+ "forecast/darwin": {
+  "date": "2026-11-30",
+  "script": "2fd9b7f29774",
+  "verdict": "fails"
+ },
+ "forklift/darwin": {
+  "date": "2026-11-30",
+  "script": "229500890429",
+  "verdict": "fails"
+ },
+ "framer/darwin": {
+  "date": "2026-11-30",
+  "script": "5928cd4bbf61",
+  "verdict": "fails"
+ },
+ "freefilesync/darwin": {
+  "date": "2026-11-30",
+  "script": "e94704ed9c54",
+  "verdict": "fails"
+ },
+ "front/darwin": {
+  "date": "2026-11-30",
+  "script": "a6af336164d0",
+  "verdict": "fails"
+ },
+ "fsmonitor/darwin": {
+  "date": "2026-11-30",
+  "script": "9fa91e464104",
+  "verdict": "fails"
+ },
+ "gather/darwin": {
+  "date": "2026-11-30",
+  "script": "ab99aaaff8e1",
+  "verdict": "fails"
+ },
+ "geekbench/darwin": {
+  "date": "2026-11-30",
+  "script": "96f50ce8bab7",
+  "verdict": "fails"
+ },
+ "gemini/darwin": {
+  "date": "2026-11-30",
+  "script": "ddc115e05347",
+  "verdict": "fails"
+ },
+ "github/darwin": {
+  "date": "2026-11-30",
+  "script": "48dca8e35f35",
   "verdict": "fails"
  },
  "gog-galaxy/darwin": {
@@ -1346,6 +1446,11 @@
  },
  "zoom/darwin": {
   "date": "2026-11-29",
+  "script": "27bfdd90630f",
+  "verdict": "fails"
+ },
+ "zoom@government/darwin": {
+  "date": "2026-11-30",
   "script": "27bfdd90630f",
   "verdict": "fails"
  }
