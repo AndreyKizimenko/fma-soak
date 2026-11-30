@@ -1,6 +1,8 @@
 {
  "harness_titles": {
-  "rider/windows": 59733
+  "rustrover/windows": 59766
  },
- "harness_installed": {}
+ "harness_installed": {
+  "rustrover/windows@862": true
+ }
 }
