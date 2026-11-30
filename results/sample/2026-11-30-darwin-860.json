@@ -275,6 +275,38 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bricklink-studio_darwin-860-105048.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "bruno/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:00:47",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bruno_darwin-860-110048.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "duo-desktop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:07:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/duo-desktop_darwin-860-110739.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "keepassxc/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:14:56",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keepassxc_darwin-860-111456.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "keeweb/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:15:34",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keeweb_darwin-860-111534.json",
+   "cleanup": "removed"
   }
  ]
 }
