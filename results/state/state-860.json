@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "microsoft-excel/darwin": 12364
+  "macsyzones/darwin": 60292
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "microsoft-excel/darwin@860": true
+  "macsyzones/darwin@860": true
  },
  "harness_pins": {}
 }

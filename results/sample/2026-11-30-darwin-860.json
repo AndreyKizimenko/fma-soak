@@ -539,6 +539,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/markedit_darwin-860-161046.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-30T17:07:14",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/okta-verify_darwin-860-170714.json",
+   "cleanup": "removed"
   }
  ]
 }
