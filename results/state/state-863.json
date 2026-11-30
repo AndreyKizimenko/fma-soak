@@ -1,4 +1,8 @@
 {
- "harness_titles": {},
- "harness_installed": {}
+ "harness_titles": {
+  "tortoisegit-arm64/windows": 59433
+ },
+ "harness_installed": {
+  "tortoisegit-arm64/windows@863": true
+ }
 }
