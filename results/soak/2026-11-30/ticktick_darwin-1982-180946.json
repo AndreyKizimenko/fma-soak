@@ -1,0 +1,116 @@
+{
+ "slug": "ticktick/darwin",
+ "host": 1982,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T18:09:46",
+ "catalog_version": "8.2.60",
+ "catalog_id": "9c38da520535",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T22:09:43Z",
+  "restarted": "2026-11-30T20:46:59.842063Z",
+  "software_updated": "2026-11-30T22:08:59Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60318,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_ZljJ2q</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.2.60"
+ ],
+ "package_version": "8.2.60",
+ "context_after_install": {
+  "path": "/Applications/TickTick.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/TickTick.app/Contents/MacOS/TickTick",
+  "bundle_id": "com.TickTick.task.mac",
+  "versions": [
+   "8.2.60"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "<user>/Library/Caches/bugsnag-shared-com.TickTick.task.mac doesn't exist.\n/Users/<user>/Library/Caches/com.TickTick.task.mac doesn't exist.\n/Users/<user>/Library/Caches/TickTick doesn't exist.\nremoving /Users/<user>/Library/Containers/com.TickTick.task.mac.MainWidget.\n/Users/<user>/Library/Group Containers/75TY9UT8AY.com.TickTick.task.mac doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.TickTick.task.mac* doesn't exist.\n/Users/<user>/Library/Preferences/com.TickTick.task.mac.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.TickTick.task.mac.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_2yVDZD</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "63767"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.TickTick.task.mac' was running; will relaunch after installation.\nQuitting application 'com.TickTick.task.mac'...\nApplication 'com.TickTick.task.mac' quit successfully.\nRelaunching application 'com.TickTick.task.mac'...\nApplication 'com.TickTick.task.mac' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.TickTick.task.mac' was running; will relaunch after installation.",
+  "Quitting application 'com.TickTick.task.mac'...",
+  "Application 'com.TickTick.task.mac' quit successfully.",
+  "Relaunching application 'com.TickTick.task.mac'...",
+  "Application 'com.TickTick.task.mac' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "65587",
+   "path": "/Applications/TickTick.app/Contents/MacOS/TickTick",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "ick.task.mac.\nremoving /Users/<user>/Library/Caches/com.TickTick.task.mac.\n/Users/<user>/Library/Caches/TickTick doesn't exist.\nremoving /Users/<user>/Library/Containers/com.TickTick.task.mac.MainWidget.\nremoving /Users/<user>/Library/Group Containers/75TY9UT8AY.com.TickTick.task.mac.\nremoving /Users/<user>/Library/HTTPStorages/com.TickTick.task.mac.\nremoving /Users/<user>/Library/HTTPStorages/com.TickTick.task.mac.binarycookies.\nremoving /Users/<user>/Library/Preferences/com.TickTick.task.mac.plist.\n/Users/<user>/Library/Saved Application State/com.TickTick.task.mac.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T18:21:39",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T22:21:29Z",
+  "restarted": "2026-11-30T20:46:59.842063Z",
+  "software_updated": "2026-11-30T22:21:07Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ticktick_darwin-1982-180946.json"
+}

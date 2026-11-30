@@ -323,6 +323,580 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/comet_darwin-1981-161435.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "supercollider/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:26",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/supercollider_darwin-1982-165127.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "podman-desktop/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T17:03:13",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/podman-desktop_darwin-1982-170314.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "blurscreen/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T17:14:26",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/blurscreen_darwin-1982-171426.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "superhuman/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T17:25:41",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/superhuman_darwin-1982-172541.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "netspot/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T17:36:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/netspot_darwin-1982-173602.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "retroarch/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T17:47:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/retroarch_darwin-1982-174719.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "timescribe/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T17:58:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/timescribe_darwin-1982-175811.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ticktick/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:09:45",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ticktick_darwin-1982-180946.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "taskade/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:21:41",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/taskade_darwin-1982-182141.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "twine-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:32:20",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/twine-app_darwin-1982-183220.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "xnconvert/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:42:52",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/xnconvert_darwin-1982-184252.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "safe-exam-browser/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:54:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/safe-exam-browser_darwin-1982-185410.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rustrover/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:05:08",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rustrover_darwin-1982-190509.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "focusrite-control-2/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:20:54",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/focusrite-control-2_darwin-1982-192055.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "front/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T19:33:28",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "unicodechecker/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "elmedia-player/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T19:33:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "tabby/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:30",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "suspicious-package/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:31",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "boop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:32",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "kaleidoscope/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:33",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fantastical/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:34",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "readest/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:35",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ocenaudio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:36",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "only-switch/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:37",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "power-monitor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:37",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "blip/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:38",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "boltai/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:39",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "box-tools/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:40",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "buttercup/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:41",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "buzz/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:42",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "capto/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:42",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "chatwise/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:43",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "mist/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:44",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "proton-mail/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:45",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "protopie/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:46",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "raspberry-pi-imager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:47",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "missive/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:48",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "rectangle-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:49",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "minisim/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:50",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "smallstepagent/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:51",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "super-productivity/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:52",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "superhuman-docs/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:53",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "drata-agent/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:54",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "flexoptix/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:55",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "marta/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:56",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "milanote/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:56",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "redcine-x-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:58",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "remote-desktop-manager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:58",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "mace/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:33:59",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "macpass/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:00",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "vysor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:01",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "rubymine/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:02",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fellow/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:03",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "druva-insync@govcloud/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:04",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cryptomator/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:04",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cursorsense/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:05",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "dropzone/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:06",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "vivaldi/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:07",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "viscosity/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:08",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "vnc-viewer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:09",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "upscayl/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:09",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "virtualbuddy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:10",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "unity-hub/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:11",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "background-music/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:12",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "balenaetcher/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:13",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "superset/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:14",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sharefile/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:14",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "affinity/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:15",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fsmonitor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:16",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "joplin/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:17",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "surge/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:17",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "crossover/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:18",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cloudmounter/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:19",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ableton-live-suite/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:20",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "clipbook/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:21",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "comet/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:21",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fing/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:22",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sc-menu/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:23",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "latest/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:24",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "wifiman/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:25",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fontbase/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:25",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "wealthfolio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:26",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "airy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:27",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "krisp/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:28",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "arc/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "affinity-designer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "alcove/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:30",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "logitech-g-hub/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:31",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "010-editor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:32",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "4k-stogram/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:34:33",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
   }
  ]
 }

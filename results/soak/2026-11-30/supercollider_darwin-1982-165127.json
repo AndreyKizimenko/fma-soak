@@ -1,0 +1,122 @@
+{
+ "slug": "supercollider/darwin",
+ "host": 1982,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:51:27",
+ "catalog_version": "3.14.1",
+ "catalog_id": "33f1040d186f",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:51:27Z",
+  "restarted": "2026-11-30T20:46:59.842063Z",
+  "software_updated": "2026-11-30T20:51:05Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60289,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_UBdBU9</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.14.1"
+ ],
+ "package_version": "3.14.1",
+ "context_after_install": {
+  "path": "/Applications/SuperCollider.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/SuperCollider.app/Contents/MacOS/SuperCollider",
+  "bundle_id": "net.sourceforge.supercollider",
+  "versions": [
+   "3.14.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/SuperCollider doesn't exist.\n/Users/<user>/Library/Preferences/net.sourceforge.supercollider.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/net.sourceforge.supercollider.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_hPGl4M</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "17000"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 32,
+ "open_reinstall_output_tail": "_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'net.sourceforge.supercollider' was running; will relaunch after installation.\nQuitting application 'net.sourceforge.supercollider'...\nApplication 'net.sourceforge.supercollider' quit successfully.\nRelaunching application 'net.sourceforge.supercollider'...\nApplication 'net.sourceforge.supercollider' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'net.sourceforge.supercollider' was running; will relaunch after installation.",
+  "Quitting application 'net.sourceforge.supercollider'...",
+  "Application 'net.sourceforge.supercollider' quit successfully.",
+  "Relaunching application 'net.sourceforge.supercollider'...",
+  "Application 'net.sourceforge.supercollider' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "18065",
+   "path": "/Applications/SuperCollider.app/Contents/MacOS/SuperCollider",
+   "on_disk": "1"
+  },
+  {
+   "pid": "18068",
+   "path": "/Applications/SuperCollider.app/Contents/MacOS/sclang",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 17,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/SuperCollider.\n/Users/<user>/Library/Preferences/net.sourceforge.supercollider.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/net.sourceforge.supercollider.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T17:03:03",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T21:02:53Z",
+  "restarted": "2026-11-30T20:46:59.842063Z",
+  "software_updated": "2026-11-30T21:02:42Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/supercollider_darwin-1982-165127.json"
+}
