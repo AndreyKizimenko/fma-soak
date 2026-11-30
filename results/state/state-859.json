@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "localsend/windows": 24066
+  "druva-insync/windows": 59866
  },
- "harness_installed": {
-  "localsend/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
