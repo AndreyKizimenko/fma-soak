@@ -19,6 +19,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/github_darwin-1906-133250.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-outlook/darwin",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-29T20:59:36",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-outlook_darwin-1959-211552.json",
+   "cleanup": "removed"
   }
  ]
 }
