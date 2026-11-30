@@ -1,0 +1,118 @@
+{
+ "slug": "proton-drive/darwin",
+ "host": 1979,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:24:18",
+ "catalog_version": "3.1.1",
+ "catalog_id": "045f34d51559",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:24:15Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T19:23:41Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60198,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.1.1"
+ ],
+ "package_version": "3.1.1",
+ "context_after_install": {
+  "path": "/Applications/Proton Drive.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Proton Drive.app/Contents/MacOS/Proton Drive",
+  "bundle_id": "ch.protonmail.drive",
+  "versions": [
+   "3.1.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": ".protonmail.drive.agent\nremoving /Users/<user>/Library/Application Scripts/ch.protonmail.drive.fileprovider.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/ch.protonmail.drive.sfl* doesn't exist.\nremoving /Users/<user>/Library/Application Support/FileProvider/ch.protonmail.drive.fileprovider.\nremoving /Users/<user>/Library/Containers/ch.protonmail.drive.fileprovider.\nremoving /Users/<user>/Library/Group Containers/2SB5Z68H26.ch.protonmail.protondrive.\n/Users/<user>/Library/Preferences/ch.protonmail.drive* doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "62744"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": ">\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'ch.protonmail.drive' was running; will relaunch after installation.\nQuitting application 'ch.protonmail.drive'...\nApplication 'ch.protonmail.drive' quit successfully.\nRelaunching application 'ch.protonmail.drive'...\nApplication 'ch.protonmail.drive' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'ch.protonmail.drive' was running; will relaunch after installation.",
+  "Quitting application 'ch.protonmail.drive'...",
+  "Application 'ch.protonmail.drive' quit successfully.",
+  "Relaunching application 'ch.protonmail.drive'...",
+  "Application 'ch.protonmail.drive' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "63995",
+   "path": "/Applications/Proton Drive.app/Contents/MacOS/Proton Drive",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/ch.protonmail.drive.sfl3.\nremoving /Users/<user>/Library/Application Support/FileProvider/ch.protonmail.drive.fileprovider.\nremoving /Users/<user>/Library/Containers/ch.protonmail.drive.\nremoving /Users/<user>/Library/Containers/ch.protonmail.drive.fileprovider.\nremoving /Users/<user>/Library/Group Containers/2SB5Z68H26.ch.protonmail.protondrive.\nremoving /Users/<user>/Library/Group Containers/group.ch.protonmail.protondrive.\n/Users/<user>/Library/Preferences/ch.protonmail.drive* doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T15:36:23",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:36:17Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T19:35:41Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proton-drive_darwin-1979-152418.json"
+}

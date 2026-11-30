@@ -1,0 +1,116 @@
+{
+ "slug": "gitify/darwin",
+ "host": 1979,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T14:34:05",
+ "catalog_version": "8.3.0",
+ "catalog_id": "418b5f199026",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T18:34:03Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T18:33:19Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60152,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.3.0"
+ ],
+ "package_version": "8.3.0",
+ "context_after_install": {
+  "path": "/Applications/Gitify.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Gitify.app/Contents/MacOS/Gitify",
+  "bundle_id": "com.electron.gitify",
+  "versions": [
+   "8.3.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "pport/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.gitify.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/gitify doesn't exist.\n/Users/<user>/Library/Caches/com.electron.gitify* doesn't exist.\n/Users/<user>/Library/Caches/gitify-updater doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.electron.gitify doesn't exist.\n/Users/<user>/Library/Logs/gitify doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.gitify*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.gitify.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 32,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "70932"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.electron.gitify' was running; will relaunch after installation.\nQuitting application 'com.electron.gitify'...\nApplication 'com.electron.gitify' quit successfully.\nRelaunching application 'com.electron.gitify'...\nApplication 'com.electron.gitify' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.electron.gitify' was running; will relaunch after installation.",
+  "Quitting application 'com.electron.gitify'...",
+  "Application 'com.electron.gitify' quit successfully.",
+  "Relaunching application 'com.electron.gitify'...",
+  "Application 'com.electron.gitify' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "72130",
+   "path": "/Applications/Gitify.app/Contents/MacOS/Gitify",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.gitify.sfl3.\nremoving /Users/<user>/Library/Application Support/gitify.\n/Users/<user>/Library/Caches/com.electron.gitify* doesn't exist.\n/Users/<user>/Library/Caches/gitify-updater doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.electron.gitify doesn't exist.\nremoving /Users/<user>/Library/Logs/gitify.\nremoving /Users/<user>/Library/Preferences/com.electron.gitify.plist.\n/Users/<user>/Library/Saved Application State/com.electron.gitify.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T14:44:19",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T18:44:11Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T18:43:58Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gitify_darwin-1979-143405.json"
+}

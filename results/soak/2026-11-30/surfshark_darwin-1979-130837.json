@@ -1,0 +1,117 @@
+{
+ "slug": "surfshark/darwin",
+ "host": 1979,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:08:37",
+ "catalog_version": "4.31.0",
+ "catalog_id": "093146c1f1a2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:08:37Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T17:07:44Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60063,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_zYrsLN</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.31.0"
+ ],
+ "package_version": "4.31.0",
+ "context_after_install": {
+  "path": "/Applications/Surfshark.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Surfshark.app/Contents/MacOS/Surfshark",
+  "bundle_id": "com.surfshark.vpnclient.macos.direct",
+  "versions": [
+   "4.31.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "k.vpnclient.macos.direct doesn't exist.\nremoving /Users/<user>/Library/Containers/com.surfshark.vpnclient.macos.direct.SurfsharkFinderExtension.\n/Users/<user>/Library/Group Containers/YHUG37CKN8.com.surfshark.vpn doesn't exist.\n/Users/<user>/Library/Group Containers/YHUG37CKN8.com.surfshark.vpn.direct doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.surfshark.vpnclient.macos.direct* doesn't exist.\n/Users/<user>/Library/Preferences/com.surfshark.vpnclient.macos.direct.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.surfshark.vpnclient.macos.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_319NH8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "99879"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.surfshark.vpnclient.macos.direct' was running; will relaunch after installation.\nQuitting application 'com.surfshark.vpnclient.macos.direct'...\nApplication 'com.surfshark.vpnclient.macos.direct' quit successfully.\nRelaunching application 'com.surfshark.vpnclient.macos.direct'...\nApplication 'com.surfshark.vpnclient.macos.direct' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.surfshark.vpnclient.macos.direct' was running; will relaunch after installation.",
+  "Quitting application 'com.surfshark.vpnclient.macos.direct'...",
+  "Application 'com.surfshark.vpnclient.macos.direct' quit successfully.",
+  "Relaunching application 'com.surfshark.vpnclient.macos.direct'...",
+  "Application 'com.surfshark.vpnclient.macos.direct' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "1661",
+   "path": "/Applications/Surfshark.app/Contents/MacOS/Surfshark",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "ary/Containers/com.surfshark.vpnclient.macos.direct.launchAgent.\n/Users/<user>/Library/Group Containers/YHUG37CKN8.com.surfshark.vpn doesn't exist.\nremoving /Users/<user>/Library/Group Containers/YHUG37CKN8.com.surfshark.vpn.direct.\nremoving /Users/<user>/Library/HTTPStorages/com.surfshark.vpnclient.macos.direct.\nremoving /Users/<user>/Library/HTTPStorages/com.surfshark.vpnclient.macos.direct.binarycookies.\nremoving /Users/<user>/Library/Preferences/com.surfshark.vpnclient.macos.direct.plist.\n/Users/<user>/Library/Saved Application State/com.surfshark.vpnclient.macos.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:19:18",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:19:09Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T17:18:56Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/surfshark_darwin-1979-130837.json"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "ollama/darwin",
+ "host": 1979,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:12:29",
+ "catalog_version": "0.40.19",
+ "catalog_id": "a3188ab0a222",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:12:29Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T20:11:15Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60272,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+ "finished": "2026-11-30T16:13:03",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:12:59Z",
+  "restarted": "2026-11-30T16:20:49.593105Z",
+  "software_updated": "2026-11-30T20:11:15Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ollama_darwin-1979-161229.json"
+}
