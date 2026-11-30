@@ -27,6 +27,38 @@
    "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-chrome-arm64_windows-864-034200.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "python-3.13-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:42:03",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/python-3.13-arm64_windows-864-040257.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "firefox@nightly-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:24:29",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@nightly-arm64_windows-864-042440.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "git-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:24:51",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/git-arm64_windows-864-042451.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "visual-studio-code-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:29:02",
+   "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code-arm64_windows-864-042902.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }

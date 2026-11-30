@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "python-3.13-arm64/windows": 59431
+  "firefox-arm64/windows": 59488
  },
  "harness_installed": {
-  "python-3.13-arm64/windows@864": true
+  "firefox-arm64/windows@864": true
  }
 }
