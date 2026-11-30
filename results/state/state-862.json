@@ -1,8 +1,6 @@
 {
- "harness_titles": {
-  "obs/windows": 59512
- },
+ "harness_titles": {},
  "harness_installed": {
-  "obs/windows@862": true
+  "docker/windows@862": true
  }
 }

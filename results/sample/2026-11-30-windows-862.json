@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github-desktop_windows-862-045002.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "obs/windows",
+   "why": "priority twice_weekly: last cycled 87 h ago",
+   "started": "2026-11-30T04:59:06",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/obs_windows-862-045907.json",
+   "cleanup": "removed"
   }
  ]
 }
