@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "dax-studio/windows": 60096
+  "zettlr/windows": 60118
  },
- "harness_installed": {
-  "dax-studio/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
