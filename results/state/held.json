@@ -1,7 +1,9 @@
 {
  "first_seen": {
   "leftover herdr/darwin@860": "2026-11-24T15:32:22",
-  "leftover tableau-desktop/windows@861": "2026-11-30T12:21:31"
+  "leftover loop/darwin@860": "2026-11-30T16:47:52",
+  "leftover ibm-semeru-jdk-11/windows@862": "2026-11-30T16:47:52",
+  "leftover cyberduck-cli/windows@859": "2026-11-30T16:47:52"
  },
  "last_digest": "2026-11-30"
 }
