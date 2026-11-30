@@ -1,0 +1,98 @@
+{
+ "slug": "firefox@developer-edition/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "17d4bdde07ca",
+ "started": "2026-11-30T04:03:08",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:03:00Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T08:03:08Z"
+ },
+ "title_id": 23409,
+ "cached_versions": [
+  "160.0",
+  "162.0"
+ ],
+ "active_before": "162.0",
+ "self_service_before_pin": true,
+ "pin_older_status": 200,
+ "active_after_pin": "160.0",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "install_locations": [
+   "C:\\Program Files\\Firefox Developer Edition"
+  ],
+  "names": [
+   "Firefox Developer Edition (x64 en-US)"
+  ],
+  "versions": [
+   "160.0"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "162.0",
+ "self_service_after_unpin": true,
+ "app_during_upgrade": "closed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 77,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_processes_after": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "install_locations": [
+   "C:\\Program Files\\Firefox Developer Edition"
+  ],
+  "names": [
+   "Firefox Developer Edition (x64 en-US)"
+  ],
+  "versions": [
+   "162.0"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [
+   "2532",
+   "3756",
+   "4824",
+   "6544",
+   "8672",
+   "8724",
+   "9224",
+   "10072",
+   "10264"
+  ],
+  "note": null
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "0",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "outcome": "pass",
+ "finished": "2026-11-30T04:09:01",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:08:54Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T08:08:50Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@developer-edition_windows-861-040308.json"
+}
