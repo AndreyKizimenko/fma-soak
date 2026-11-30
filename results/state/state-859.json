@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "azul-zulu-25-jre/windows": 60257
- },
+ "harness_titles": {},
  "harness_installed": {
-  "azul-zulu-25-jre/windows@859": true
+  "viscosity/windows@859": true
  },
  "harness_pins": {}
 }
