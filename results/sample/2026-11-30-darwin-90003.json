@@ -227,6 +227,102 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/musescore_darwin-1974-113134.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "github/darwin",
+   "why": "priority daily: last cycled 25 h ago",
+   "started": "2026-11-30T14:23:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github_darwin-1981-142339.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "capcut/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T14:34:55",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/capcut_darwin-1981-143455.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-excel/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T14:48:53",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-excel_darwin-1981-150418.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ok-json/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:27:03",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ok-json_darwin-1981-152703.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "roboform/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:34:43",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/roboform_darwin-1981-153443.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "parsec/darwin",
+   "why": "validator blind spot (no_check sha256, ingester special-cases its cask)",
+   "started": "2026-11-30T15:42:40",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/parsec_darwin-1981-154240.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "scrivener/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:48:46",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/scrivener_darwin-1981-154846.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "filen/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T15:57:20",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/filen_darwin-1981-155720.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bome-network/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T16:05:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bome-network_darwin-1981-160538.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "readest/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T16:13:18",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/readest_darwin-1981-161318.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "superhuman-docs/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:13:54",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/superhuman-docs_darwin-1981-161354.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "comet/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T16:14:35",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/comet_darwin-1981-161435.json",
+   "cleanup": "removed"
   }
  ]
 }
