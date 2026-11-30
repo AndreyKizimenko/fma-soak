@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "zed/windows": 59810
+  "imazing/windows": 59840
  },
  "harness_installed": {
-  "zed/windows@861": true
+  "imazing/windows@861": true
  },
  "harness_pins": {}
 }
