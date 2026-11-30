@@ -848,6 +848,7 @@
   "zoom/darwin@865|S1"
  ],
  "2026-11-29": [
+  "adobe-acrobat-pro/windows@862|S1",
   "adobe-acrobat-reader/darwin@1941|leftover",
   "affinity/darwin@865|S1",
   "affinity/darwin@865|install",
@@ -862,9 +863,12 @@
   "docker/windows@862|leftover",
   "firefox/windows@861|leftover",
   "microsoft-excel/darwin@1867|leftover",
+  "microsoft-outlook/darwin@1959|leftover",
   "microsoft-powerpoint/darwin@1910|leftover",
+  "microsoft-teams/windows@859|S2",
   "microsoft-word/darwin@860|leftover",
   "onedrive/windows@862|install",
+  "python-3.14/windows@862|S1",
   "tailscale-app/darwin@1935|leftover"
  ]
 }

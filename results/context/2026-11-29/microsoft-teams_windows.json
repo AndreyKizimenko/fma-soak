@@ -1,0 +1,55 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-teams/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/microsoft-teams.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/microsoft-teams_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/microsoft-teams_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "1630653f29",
+   "date": "2026-11-13",
+   "title": "Fleet-maintained apps: register a newer MSIX already on the host for the signed-in user (W"
+  },
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "467c6e46e3",
+   "date": "2026-11-06",
+   "title": "Microsoft Teams (Windows): don't fail uninstall when Teams is only left for signed-out use"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58659,
+   "state": "open",
+   "title": "Fleet-maintained apps: Microsoft Teams (Windows) shows as installed on hosts that only hav"
+  },
+  {
+   "number": 33031,
+   "state": "open",
+   "title": "Support Microsoft Teams as a webhook destination"
+  },
+  {
+   "number": 42082,
+   "state": "open",
+   "title": "Windows FMAs: Support multiple architectures"
+  },
+  {
+   "number": 59820,
+   "state": "open",
+   "title": "Microsoft Store apps: match inventory by package family name"
+  },
+  {
+   "number": 49522,
+   "state": "open",
+   "title": "MSIX FMA install scripts stage the per-user script in world-writable $env:PUBLIC"
+  }
+ ]
+}

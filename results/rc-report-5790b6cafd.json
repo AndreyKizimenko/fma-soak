@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5404,
+ "current_runs": 5423,
  "regressions": [],
  "catalog": [
   {
@@ -235,6 +235,27 @@
    "baseline_elsewhere": [],
    "passes_elsewhere": [
     865
+   ]
+  },
+  {
+   "app": "microsoft-teams/windows@859",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-17/microsoft-teams_windows-859-112339.json",
+   "current_record": "soak/2026-11-29/microsoft-teams_windows-859-210948.json",
+   "findings": [
+    "S2: the Application event log has errors naming the app after Fleet installed and opened it: 8198 Microsoft-Windows-Security-SPP: License Activation (slui.exe) failed with the following error code: hr=0x803F7001 Command-line arguments: RuleId=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;Action=AutoActivate;AppId=55c92734-d682-4d71-983e-d6ec3f16059f;SkuId=4"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": true,
+   "cause": "catalog: 26288.2004.5269.3420 -> 26304.1207.5384.858",
+   "check": "Windows event-log scan (a999477c)",
+   "passed_on_current": "2026-11-27T20:54:34",
+   "baseline_elsewhere": [],
+   "passes_elsewhere": [
+    862
    ]
   },
   {
