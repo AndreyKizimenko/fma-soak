@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "nova/darwin": 59487
+  "another-redis-desktop-manager/darwin": 59497
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "nova/darwin@860": true
+  "another-redis-desktop-manager/darwin@860": true
  },
  "harness_pins": {}
 }
