@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "tortoisegit-arm64/windows": 59433
+  "firefox@developer-edition-arm64/windows": 59469
  },
  "harness_installed": {
-  "tortoisegit-arm64/windows@863": true
+  "firefox@developer-edition-arm64/windows@863": true
  }
 }
