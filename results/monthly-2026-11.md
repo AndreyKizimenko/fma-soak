@@ -2,9 +2,9 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 4.94.0-rc.2610272345 (937e87458c), 4.94.0-rc.2610282316 (7dcab65fcd), 4.95.0-rc.2611162253 (5790b6cafd)
 
-**1. Runs** — 17411 cycles: pass 8281, findings 3167, flaky 653, environment 1187, harness 357, skipped 3766
+**1. Runs** — 17754 cycles: pass 8450, findings 3186, flaky 654, environment 1200, harness 357, skipped 3907
 
-**2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 41/919, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 23/25 on time; windows 516/515 (100.2%), quarter 1/1 this week 36/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
+**2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 163/919, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 23/25 on time; windows 516/515 (100.2%), quarter 1/1 this week 83/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
 
 **3. Escapes caught or confirmed**
 

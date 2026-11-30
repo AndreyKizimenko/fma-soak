@@ -687,14 +687,31 @@
   "tailscale-app/darwin@1935|leftover"
  ],
  "2026-11-30": [
+  "affinity/darwin@865|S1",
+  "affinity/darwin@865|install",
   "blender-arm64/windows@863|S1",
   "chatgpt/darwin@1968|S1",
+  "chrome-remote-desktop-host/darwin@1974|leftover",
+  "docker/windows@859|S6",
+  "docker/windows@861|S6",
   "docker/windows@862|S6",
+  "druva-insync/windows@859|S2",
+  "google-earth-pro/darwin@1974|leftover",
+  "infix-pdf-editor/windows@861|S6",
+  "infix-pdf-editor/windows@861|leftover",
+  "julia-app/windows@862|S6",
   "microsoft-dotnet-sdk-9/windows@859|S1",
   "microsoft-dotnet-sdk-9/windows@861|S1",
   "microsoft-dotnet-sdk-9/windows@862|S1",
+  "miro/windows@862|add",
+  "nordlayer/darwin@1974|leftover",
+  "python-3.13-arm64/windows@863|S1",
   "python-3.13-arm64/windows@864|S1",
+  "recents/darwin@1972|S1",
+  "resharper/windows@862|install",
   "sublime-text/windows@861|S1",
+  "tableau-desktop/windows@861|S1",
+  "tableau-prep/windows@861|install",
   "visual-paradigm/darwin@860|add"
  ]
 }

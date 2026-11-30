@@ -1,0 +1,32 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/google-earth-pro/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/google-earth-pro.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "7537a401c5",
+   "date": "2026-11-06",
+   "title": "Full pass of macOS Fleet-maintained apps (#57894)"
+  },
+  {
+   "sha": "5a9f8fccc3",
+   "date": "2026-06-09",
+   "title": "Add macOS Fleet-maintained apps (G) (#47232)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 51577,
+   "state": "closed",
+   "title": "FMA auto update cron job doesn't update install scripts for FMAs"
+  },
+  {
+   "number": 50020,
+   "state": "closed",
+   "title": "Windows FMAs: 11 apps blocked on install validation (split from #48501)"
+  }
+ ]
+}

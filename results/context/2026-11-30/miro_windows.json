@@ -1,0 +1,45 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/miro/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/miro.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/miro_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/miro_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "d97f75a6f5",
+   "date": "2026-11-09",
+   "title": "Remove stranded SysWOW64 copies in per-user Windows FMA uninstall scripts (#58086)"
+  },
+  {
+   "sha": "566dce26d9",
+   "date": "2026-11-07",
+   "title": "Align per-user Windows FMA uninstall scripts with Zed's template (#58010)"
+  },
+  {
+   "sha": "e9f5fbc58e",
+   "date": "2026-11-04",
+   "title": "Harden per-user Windows FMA install and uninstall scripts (L\u2013Y) (#57372)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 48248,
+   "state": "open",
+   "title": "Windows FMA patch policies don't distinguish per-user vs per-machine install scope, leavin"
+  },
+  {
+   "number": 35599,
+   "state": "closed",
+   "title": "New FMA: Miro"
+  },
+  {
+   "number": 51875,
+   "state": "closed",
+   "title": "Per-user Windows Fleet-maintained apps install into SYSTEM's profile, where they are unusa"
+  }
+ ]
+}

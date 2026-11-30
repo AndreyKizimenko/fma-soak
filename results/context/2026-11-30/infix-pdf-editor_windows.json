@@ -1,0 +1,33 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/infix-pdf-editor/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/infix-pdf-editor.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/infix-pdf-editor_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/infix-pdf-editor_uninstall.ps1"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "5da71655e3",
+   "date": "2026-11-30",
+   "title": "Stop Infix PDF Editor (Windows) installs from hanging after Setup finishes (#60133)"
+  },
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "7c8eb349ab",
+   "date": "2026-11-03",
+   "title": "Stop running apps before Inno Setup installs in Windows FMAs (#57347)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59834,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Infix PDF Editor (Windows) install hangs after the app is already i"
+  }
+ ]
+}

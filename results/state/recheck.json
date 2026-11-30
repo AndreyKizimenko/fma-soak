@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T07:42:28",
+ "built": "2026-11-30T12:18:22",
  "items": [
   {
    "issue": 55961,
@@ -3442,7 +3442,7 @@
    "title": "Fleet-maintained apps: Tableau Prep (Windows) install fails with exit code 65535 while the app is open",
    "slug": "tableau-prep/windows",
    "platform": "windows",
-   "host": 635,
+   "host": 861,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-11T03:13:35",
@@ -3930,9 +3930,9 @@
     }
    ],
    "not_before": "2026-11-30T02:27:37",
-   "status": "pending",
-   "record": "soak/2026-11-30/devtoys_windows-861-050237.json",
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/devtoys_windows-861-074524.json",
+   "since": "2026-11-30T12:18:22"
   },
   {
    "issue": 59571,
@@ -4020,7 +4020,7 @@
    ],
    "not_before": "2026-11-30T02:29:19",
    "status": "pending",
-   "record": "soak/2026-11-30/transmission_darwin-865-035549.json",
+   "record": "soak/2026-11-30/transmission_darwin-865-082256.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4070,7 +4070,7 @@
    "title": "Fleet-maintained apps: Docker Desktop (Windows) install always fails because the installer refuses a per-user install from SYSTEM",
    "slug": "docker/windows",
    "platform": "windows",
-   "host": 862,
+   "host": 861,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-24T11:31:17",
@@ -4125,7 +4125,7 @@
    ],
    "not_before": "2026-11-30T02:29:19",
    "status": "pending",
-   "record": "soak/2026-11-30/elmedia-player_darwin-865-035551.json",
+   "record": "soak/2026-11-30/elmedia-player_darwin-865-082257.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4145,9 +4145,9 @@
     }
    ],
    "not_before": "2026-11-30T02:28:20",
-   "status": "pending",
-   "record": "soak/2026-11-30/infix-pdf-editor_windows-861-050313.json",
-   "since": "2026-11-30T03:28:23"
+   "status": "still broken",
+   "record": "soak/2026-11-30/infix-pdf-editor_windows-861-080316.json",
+   "since": "2026-11-30T12:18:22"
   },
   {
    "issue": 59835,
@@ -4166,9 +4166,9 @@
     }
    ],
    "not_before": "2026-11-30T02:27:37",
-   "status": "pending",
-   "record": "soak/2026-11-30/protopie_windows-861-050347.json",
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/protopie_windows-861-081420.json",
+   "since": "2026-11-30T12:18:22"
   },
   {
    "issue": 59961,
@@ -4187,9 +4187,9 @@
     }
    ],
    "not_before": "2026-11-30T01:46:03",
-   "status": "pending",
-   "record": null,
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/evernote_windows-861-082442.json",
+   "since": "2026-11-30T12:18:22"
   },
   {
    "issue": 60012,
@@ -4209,7 +4209,7 @@
    ],
    "not_before": "2026-11-30T01:35:12",
    "status": "pending",
-   "record": "soak/2026-11-30/logi-options+_darwin-865-035552.json",
+   "record": "soak/2026-11-30/logi-options+_darwin-865-082258.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4293,7 +4293,7 @@
    ],
    "not_before": "2026-11-30T01:38:18",
    "status": "pending",
-   "record": "soak/2026-11-30/adobe-creative-cloud_darwin-865-035553.json",
+   "record": "soak/2026-11-30/adobe-creative-cloud_darwin-865-082300.json",
    "since": "2026-11-30T03:28:23"
   }
  ]

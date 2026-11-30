@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5736,
+ "current_runs": 6079,
  "regressions": [],
  "catalog": [
   {
@@ -893,16 +893,6 @@
    "triaged": []
   },
   {
-   "app": "transmission/windows@859",
-   "kind": "lifecycle",
-   "baseline": "findings",
-   "current": "pass",
-   "baseline_record": "soak/2026-11-16/transmission_windows-859-090300.json",
-   "current_record": "soak/2026-11-23/transmission_windows-859-104959.json",
-   "findings": [],
-   "triaged": []
-  },
-  {
    "app": "whispering/darwin@865",
    "kind": "lifecycle",
    "baseline": "findings",
@@ -933,6 +923,6 @@
    "triaged": []
   }
  ],
- "compared": 382,
+ "compared": 384,
  "canaries_not_yet_on_current": []
 }

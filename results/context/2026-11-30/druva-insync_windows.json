@@ -1,0 +1,53 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/druva-insync/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/druva-insync.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "c6899a65fe",
+   "date": "2026-11-19",
+   "title": "Unfreeze 16 Fleet-maintained apps that pass validation (#59297)"
+  },
+  {
+   "sha": "a66a088308",
+   "date": "2026-10-31",
+   "title": "Updating all macOS Fleet-maintained app scripts (#57031)"
+  },
+  {
+   "sha": "337f4a9e04",
+   "date": "2026-04-20",
+   "title": "Add Druva inSync as a Windows FMA (#43817)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57052,
+   "state": "open",
+   "title": "Druva InSync for GovCloud FMA unlinked from policy automation"
+  },
+  {
+   "number": 52732,
+   "state": "open",
+   "title": "Add Druva inSync GovCloud as a distinct Fleet-maintained app (Windows)"
+  },
+  {
+   "number": 57051,
+   "state": "closed",
+   "title": "Druva InSync (GovCloud) colliding with Druva InSync"
+  },
+  {
+   "number": 59093,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Druva inSync (macOS) never shows an installed version (catalog bund"
+  },
+  {
+   "number": 52612,
+   "state": "closed",
+   "title": "Add Druva inSync GovCloud as a distinct Fleet-maintained app (macOS)"
+  }
+ ]
+}

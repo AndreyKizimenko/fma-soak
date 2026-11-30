@@ -1,0 +1,16 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/chrome-remote-desktop-host/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/chrome-remote-desktop-host.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "4d284da197",
+   "date": "2026-06-09",
+   "title": "Add macOS Fleet-maintained apps (C) (#47208)"
+  }
+ ],
+ "issues": []
+}

@@ -1,0 +1,33 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tableau-prep/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/tableau-prep.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "38ad214a3c",
+   "date": "2026-09-09",
+   "title": "Add Tableau Prep Builder as a Windows Fleet-maintained app (#52653)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58319,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Tableau Prep (Windows) install fails with exit code 65535 while the"
+  },
+  {
+   "number": 59532,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Windscribe (Windows) install fails with exit code 1603 while the ap"
+  }
+ ]
+}

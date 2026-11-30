@@ -1,0 +1,16 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/nordlayer/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/nordlayer.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "48b45577ae",
+   "date": "2026-06-13",
+   "title": "Add macOS Fleet-maintained apps (N) (#47537)"
+  }
+ ],
+ "issues": []
+}
