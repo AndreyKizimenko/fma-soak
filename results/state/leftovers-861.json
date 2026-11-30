@@ -1,0 +1,18 @@
+{
+ "infix-pdf-editor/windows": {
+  "slug": "infix-pdf-editor/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-11-30/infix-pdf-editor_windows-861-080316.json",
+  "items": [
+   "run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp",
+   "service:Printer Control",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{ff90af56-2ddb-41b5-a03f-bb8b46272d43}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{c2e5613f-85e8-419e-9335-ec0f8069d266}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{4d5dc90f-5ae5-4738-bc1b-713e21abb3ba}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingRefreshForExpirationTask-{32772a8a-7b88-4a66-9bc7-ff880070cf3b}",
+   "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495509_EN-US-userIdle-{c4f41042-4c57-4177-b8cd-c75dbcd25cc6}"
+  ],
+  "left_at": 1796040849.3474317,
+  "due": 1796042649.3474317
+ }
+}
