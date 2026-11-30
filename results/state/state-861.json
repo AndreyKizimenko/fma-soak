@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "github-copilot-app/windows": 60095
+  "thorium/windows": 25880
  },
  "harness_installed": {
-  "github-copilot-app/windows@861": true
+  "thorium/windows@861": true
  },
  "harness_pins": {}
 }

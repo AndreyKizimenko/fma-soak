@@ -219,6 +219,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/4k-video-downloader-plus_windows-861-134101.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "github-copilot-app/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:49:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github-copilot-app_windows-861-134939.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vim/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:57:06",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vim_windows-861-135706.json",
+   "cleanup": "removed"
   }
  ]
 }
