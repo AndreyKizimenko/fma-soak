@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "yubico-yubikey-manager/windows": 60164
+  "todoist-app/windows": 60175
  },
  "harness_installed": {
-  "yubico-yubikey-manager/windows@859": true
+  "todoist-app/windows@859": true
  },
  "harness_pins": {}
 }
