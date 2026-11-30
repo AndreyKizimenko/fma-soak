@@ -1,0 +1,115 @@
+{
+ "slug": "box-drive/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:56:50",
+ "catalog_version": "2.55.145",
+ "catalog_id": "430d8c8ed40d",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:56:47Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T17:56:34Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 13376,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (08:14) [17:58:01:171]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (08:14) [17:58:01:223]: Destroying RemoteAPI object.\r\nMSI (s) (08:90) [17:58:01:225]: Custom Action Manager thread ending.\r\nMSI (c) (78:20) [17:58:01:229]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (78:20) [17:58:01:247]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  17:58:01 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  17:57:58 ===",
+  "=== Verbose logging stopped: 11/30/2026  17:58:01 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.55.145"
+ ],
+ "package_version": "2.55.145",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Box\\Box\\"
+  ],
+  "names": [
+   "Box"
+  ],
+  "versions": [
+   "2.55.145"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (08:A8) [18:00:50:331]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (08:A8) [18:00:50:379]: Destroying RemoteAPI object.\r\nMSI (s) (08:98) [18:00:50:379]: Custom Action Manager thread ending.\r\nMSI (c) (AC:38) [18:00:50:379]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (AC:38) [18:00:50:379]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  18:00:50 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  18:00:47 ===",
+  "=== Verbose logging stopped: 11/30/2026  18:00:50 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2672"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 32,
+ "open_reinstall_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (08:A8) [18:02:26:503]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (08:A8) [18:02:26:505]: Destroying RemoteAPI object.\r\nMSI (s) (08:7C) [18:02:26:505]: Custom Action Manager thread ending.\r\nMSI (c) (AC:D4) [18:02:26:508]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (AC:D4) [18:02:26:510]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  18:02:26 ===\r\n\r\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "=== Logging stopped: 11/30/2026  18:02:26 ===",
+  "=== Verbose logging stopped: 11/30/2026  18:02:26 ==="
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2672",
+   "path": "C:\\Program Files\\Box\\Box\\Box.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T14:05:42",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T18:05:39Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T18:05:29Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/box-drive_windows-862-135650.json"
+}
