@@ -1,6 +1,8 @@
 {
  "harness_titles": {
-  "audiveris/windows": 60320
+  "autopsy/windows": 60338
  },
- "harness_installed": {}
+ "harness_installed": {
+  "autopsy/windows@862": true
+ }
 }
