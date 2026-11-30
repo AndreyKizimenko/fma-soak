@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "tableau-desktop/windows": 59906
+  "miro/windows": 60027
  },
  "harness_installed": {
-  "tableau-desktop/windows@861": true
+  "miro/windows@861": true
  },
  "harness_pins": {}
 }
