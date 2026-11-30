@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "aws-sam-cli/windows": 60066
+  "dataspell/windows": 60082
  },
  "harness_installed": {
-  "aws-sam-cli/windows@859": true
+  "dataspell/windows@859": true
  },
  "harness_pins": {}
 }
