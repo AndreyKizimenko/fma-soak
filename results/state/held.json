@@ -2,8 +2,11 @@
  "first_seen": {
   "leftover herdr/darwin@860": "2026-11-24T15:32:22",
   "leftover spokenly/darwin@865": "2026-11-29T03:12:55",
-  "leftover whatsapp/darwin@865": "2026-11-29T20:57:59",
-  "leftover rtools/windows@861": "2026-11-30T03:31:10"
+  "leftover openboard/darwin@860": "2026-11-30T07:45:18",
+  "leftover firefox-arm64/windows@864": "2026-11-30T07:45:18",
+  "leftover blender-arm64/windows@863": "2026-11-30T07:45:18",
+  "leftover kiro/windows@862": "2026-11-30T07:45:18",
+  "leftover knime/windows@859": "2026-11-30T07:45:18"
  },
  "last_digest": "2026-11-30"
 }
