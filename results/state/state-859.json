@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "amazon-corretto-8/windows": 60341
+  "amazon-workspaces/windows": 60350
  },
- "harness_installed": {},
+ "harness_installed": {
+  "amazon-workspaces/windows@859": true
+ },
  "harness_pins": {}
 }
