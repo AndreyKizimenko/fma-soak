@@ -1,0 +1,105 @@
+{
+ "slug": "foxit-pdf-editor/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T09:47:00",
+ "catalog_version": "14.0.8.33807",
+ "catalog_id": "bc9126ac7247",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T13:46:51Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T13:44:31Z"
+ },
+ "title_id": 59786,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 244,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "14.0.8.33807",
+  "14.0.8.33807"
+ ],
+ "package_version": "14.0.8.33807",
+ "context_after_install": {
+  "install_locations": [
+   "",
+   "C:\\Program Files\\Foxit Software\\Foxit PDF Editor\\"
+  ],
+  "names": [
+   "Foxit PDF Editor"
+  ],
+  "versions": [
+   "14.0.8.33807"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 123,
+ "first_uninstall_output_tail": "Running bundle uninstall: C:\\ProgramData\\Package Cache\\{c07831af-f9c4-4aa3-8961-4f180feb0586}\\GA_PDFEditor_AllLang_Online_Full_ClassC_x64_v14.0.8.33807.exe\nBundle uninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 183,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2336"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2336",
+   "path": "C:\\Program Files\\Foxit Software\\Foxit PDF Editor\\FoxitPDFEditor.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 169,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:06:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:06:39Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T14:06:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/foxit-pdf-editor_windows-861-094700.json"
+}
