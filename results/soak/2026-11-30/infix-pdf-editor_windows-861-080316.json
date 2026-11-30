@@ -9,6 +9,10 @@
   {
    "shape": "S6",
    "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 2 items the install created, still there 91 min later: run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp, service:Printer Control"
   }
  ],
  "host_at_start": {
@@ -42,7 +46,22 @@
     "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495509_EN-US-userIdle-{c4f41042-4c57-4177-b8cd-c75dbcd25cc6}"
    ]
   },
-  "recheck": "7 finding-kind item(s) left; rechecked from 08:44 before reporting"
+  "recheck": {
+   "at": "2026-11-30T09:45:07",
+   "minutes": 91,
+   "result": "still there: 2, cleared: 5",
+   "still": [
+    "run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp",
+    "service:Printer Control"
+   ],
+   "cleared": [
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{ff90af56-2ddb-41b5-a03f-bb8b46272d43}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{c2e5613f-85e8-419e-9335-ec0f8069d266}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{4d5dc90f-5ae5-4738-bc1b-713e21abb3ba}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingRefreshForExpirationTask-{32772a8a-7b88-4a66-9bc7-ff880070cf3b}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495509_EN-US-userIdle-{c4f41042-4c57-4177-b8cd-c75dbcd25cc6}"
+   ]
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
