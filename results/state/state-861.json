@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "3df-zephyr-free/windows": 20687
+  "github-copilot-app/windows": 60095
  },
  "harness_installed": {
-  "3df-zephyr-free/windows@861": true
+  "github-copilot-app/windows@861": true
  },
  "harness_pins": {}
 }
