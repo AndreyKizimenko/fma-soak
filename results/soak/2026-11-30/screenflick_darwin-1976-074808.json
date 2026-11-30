@@ -1,0 +1,141 @@
+{
+ "slug": "screenflick/darwin",
+ "host": 1976,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T07:48:08",
+ "catalog_version": "3.3.3",
+ "catalog_id": "d9a511d2841d",
+ "findings": [],
+ "host_at_start": {
+  "status": "offline",
+  "seen": "2026-11-30T11:47:07Z",
+  "restarted": "0001-01-01T00:00:00Z",
+  "software_updated": "2026-11-30T11:45:47Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 59584,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.3.3"
+ ],
+ "package_version": "3.3.3",
+ "context_after_install": {
+  "path": "/Applications/Screenflick.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Screenflick.app/Contents/MacOS/Screenflick",
+  "bundle_id": "com.araeliumgroup.screenflick",
+  "versions": [
+   "3.3.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Caches/com.araeliumgroup.screenflick doesn't exist.\n/Users/<user>/Library/Preferences/com.araeliumgroup.screenflick.plist doesn't exist.\n/Users/<user>/Library/WebKit/com.araeliumgroup.screenflick doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 32,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "16906",
+   "16910",
+   "16913",
+   "16915"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.araeliumgroup.screenflick' was running; will relaunch after installation.\nQuitting application 'com.araeliumgroup.screenflick'...\nApplication 'com.araeliumgroup.screenflick' quit successfully.\nRelaunching application 'com.araeliumgroup.screenflick'...\nApplication 'com.araeliumgroup.screenflick' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.araeliumgroup.screenflick' was running; will relaunch after installation.",
+  "Quitting application 'com.araeliumgroup.screenflick'...",
+  "Application 'com.araeliumgroup.screenflick' quit successfully.",
+  "Relaunching application 'com.araeliumgroup.screenflick'...",
+  "Application 'com.araeliumgroup.screenflick' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "17670",
+   "path": "/Applications/Screenflick.app/Contents/MacOS/Screenflick",
+   "on_disk": "1"
+  },
+  {
+   "pid": "17673",
+   "path": "/Applications/Screenflick.app/Contents/MacOS/Screenflick Controls.app/Contents/MacOS/Screenflick Controls",
+   "on_disk": "1"
+  },
+  {
+   "pid": "17676",
+   "path": "/Applications/Screenflick.app/Contents/MacOS/sfdesktophider",
+   "on_disk": "1"
+  },
+  {
+   "pid": "17677",
+   "path": "/Applications/Screenflick.app/Contents/MacOS/sfaudiobuddy",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Caches/com.araeliumgroup.screenflick.\nremoving /Users/<user>/Library/Preferences/com.araeliumgroup.screenflick.plist.\nremoving /Users/<user>/Library/WebKit/com.araeliumgroup.screenflick.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T07:59:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T11:59:52Z",
+  "restarted": "2026-11-30T11:44:32.105558Z",
+  "software_updated": "2026-11-30T11:59:14Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-11-30T11:44:32.105558Z"
+ ],
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/screenflick_darwin-1976-074808.json"
+}

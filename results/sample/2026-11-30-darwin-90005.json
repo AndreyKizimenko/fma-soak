@@ -91,6 +91,174 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sensei_darwin-1970-050624.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "screenflick/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T07:48:08",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/screenflick_darwin-1976-074808.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "screenflow/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:00:06",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/screenflow_darwin-1976-080006.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sensei/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:12:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sensei_darwin-1976-081202.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "keyboard-maestro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:22:31",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keyboard-maestro_darwin-1976-082231.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "logseq/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:32:17",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/logseq_darwin-1976-083218.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "loom/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:42:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/loom_darwin-1976-084251.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "imazing-profile-editor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:54:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/imazing-profile-editor_darwin-1976-085411.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "jetbrains-toolbox/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:06:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/jetbrains-toolbox_darwin-1976-090629.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bezel/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:17:56",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bezel_darwin-1976-091757.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bluej/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:28:17",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bluej_darwin-1976-092817.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "boom-3d/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:42:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/boom-3d_darwin-1976-094250.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "yt-music/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:53:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/yt-music_darwin-1976-095336.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "xnviewmp/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:04:45",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/xnviewmp_darwin-1976-100446.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "default-folder-x/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:15:16",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/default-folder-x_darwin-1976-101516.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "firefox@developer-edition/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T10:25:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@developer-edition_darwin-1976-102510.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "jitsi-meet/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:35:00",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/jitsi-meet_darwin-1976-103501.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "keeper-password-manager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:44:00",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keeper-password-manager_darwin-1976-104400.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "reaper/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:56:05",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/reaper_darwin-1976-105605.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "syncovery/darwin",
+   "why": "validator blind spot (ingester special-cases its cask)",
+   "started": "2026-11-30T11:07:49",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/syncovery_darwin-1976-110750.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cycling74-max/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:18:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cycling74-max_darwin-1976-111838.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dbgate/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:34:17",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dbgate_darwin-1976-113417.json",
+   "cleanup": "removed"
   }
  ]
 }

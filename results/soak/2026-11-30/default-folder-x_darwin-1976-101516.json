@@ -1,0 +1,124 @@
+{
+ "slug": "default-folder-x/darwin",
+ "host": 1976,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:15:16",
+ "catalog_version": "6.3.3",
+ "catalog_id": "04ad96f73619",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:15:13Z",
+  "restarted": "2026-11-30T11:44:32.105558Z",
+  "software_updated": "2026-11-30T14:14:41Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 59815,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "6.3.3"
+ ],
+ "package_version": "6.3.3",
+ "context_after_install": {
+  "path": "/Applications/Default Folder X.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Default Folder X.app/Contents/MacOS/Default Folder X",
+  "bundle_id": "com.stclairsoft.DefaultFolderX5",
+  "versions": [
+   "6.3.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "rary/Application Support/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Caches/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Caches/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Containers/com.stclairsoft.DefaultFolderX6.DrawerButtonExtension doesn't exist.\n/Users/<user>/Library/Containers/com.stclairsoft.DefaultFolderX6.MenuButtonExtension doesn't exist.\n/Users/<user>/Library/Preferences/com.stclairsoft.DefaultFolderX6.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.stclairsoft.DefaultFolderX6.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 32,
+ "second_install_output_tail": "</key>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_OniVkV</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "87384"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.stclairsoft.DefaultFolderX5' was running; will relaunch after installation.\nQuitting application 'com.stclairsoft.DefaultFolderX5'...\nApplication 'com.stclairsoft.DefaultFolderX5' did not quit.\nLast quit error: 52:56: execution error: Default Folder X got an error: User canceled. (-128)\nStopping application 'com.stclairsoft.DefaultFolderX5'...\nApplication 'com.stclairsoft.DefaultFolderX5' stopped.\nRelaunching application 'com.stclairsoft.DefaultFolderX5'...\nApplication 'com.stclairsoft.DefaultFolderX5' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.stclairsoft.DefaultFolderX5' was running; will relaunch after installation.",
+  "Quitting application 'com.stclairsoft.DefaultFolderX5'...",
+  "Application 'com.stclairsoft.DefaultFolderX5' did not quit.",
+  "Last quit error: 52:56: execution error: Default Folder X got an error: User canceled. (-128)",
+  "Stopping application 'com.stclairsoft.DefaultFolderX5'...",
+  "Application 'com.stclairsoft.DefaultFolderX5' stopped.",
+  "Relaunching application 'com.stclairsoft.DefaultFolderX5'...",
+  "Application 'com.stclairsoft.DefaultFolderX5' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "88748",
+   "path": "/Applications/Default Folder X.app/Contents/MacOS/Default Folder X",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Default Folder X got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Default Folder X got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "rary/Application Support/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Caches/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Caches/com.stclairsoft.DefaultFolderX6 doesn't exist.\n/Users/<user>/Library/Containers/com.stclairsoft.DefaultFolderX6.DrawerButtonExtension doesn't exist.\n/Users/<user>/Library/Containers/com.stclairsoft.DefaultFolderX6.MenuButtonExtension doesn't exist.\n/Users/<user>/Library/Preferences/com.stclairsoft.DefaultFolderX6.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.stclairsoft.DefaultFolderX6.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:25:06",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:24:57Z",
+  "restarted": "2026-11-30T11:44:32.105558Z",
+  "software_updated": "2026-11-30T14:24:45Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/default-folder-x_darwin-1976-101516.json"
+}

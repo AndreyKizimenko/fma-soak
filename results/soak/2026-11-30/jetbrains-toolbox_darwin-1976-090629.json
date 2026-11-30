@@ -1,0 +1,119 @@
+{
+ "slug": "jetbrains-toolbox/darwin",
+ "host": 1976,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T09:06:29",
+ "catalog_version": "3.9.2",
+ "catalog_id": "dccf6e997867",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T13:06:24Z",
+  "restarted": "2026-11-30T11:44:32.105558Z",
+  "software_updated": "2026-11-30T13:06:05Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 59750,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_NaTfe6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.9.2.89815"
+ ],
+ "package_version": "3.9.2",
+ "context_after_install": {
+  "path": "/Applications/JetBrains Toolbox.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/JetBrains Toolbox.app/Contents/MacOS/jetbrains-toolbox",
+  "bundle_id": "com.jetbrains.toolbox",
+  "versions": [
+   "3.9.2.89815"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "s.toolbox\nSignalling 'TERM' to application ID 'com.jetbrains.toolbox' for user '<user>'\nNo processes found for bundle ID 'com.jetbrains.toolbox'.\n/Users/<user>/Library/Application Support/JetBrains/Toolbox doesn't exist.\n/Users/<user>/Library/Caches/JetBrains/Toolbox doesn't exist.\n/Users/<user>/Library/Logs/JetBrains/Toolbox doesn't exist.\n/Users/<user>/Library/Preferences/com.jetbrains.toolbox.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.jetbrains.toolbox.renderer.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.toolbox.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_A46w7y</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "60916"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.jetbrains.toolbox' was running; will relaunch after installation.\nQuitting application 'com.jetbrains.toolbox'...\nApplication 'com.jetbrains.toolbox' quit successfully.\nRelaunching application 'com.jetbrains.toolbox'...\nApplication 'com.jetbrains.toolbox' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.jetbrains.toolbox' was running; will relaunch after installation.",
+  "Quitting application 'com.jetbrains.toolbox'...",
+  "Application 'com.jetbrains.toolbox' quit successfully.",
+  "Relaunching application 'com.jetbrains.toolbox'...",
+  "Application 'com.jetbrains.toolbox' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "62043",
+   "path": "/Applications/JetBrains Toolbox.app/Contents/MacOS/jetbrains-toolbox",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "service com.jetbrains.toolbox\nSignalling 'TERM' to application ID 'com.jetbrains.toolbox' for user '<user>'\nNo processes found for bundle ID 'com.jetbrains.toolbox'.\nremoving /Users/<user>/Library/Application Support/JetBrains/Toolbox.\nremoving /Users/<user>/Library/Caches/JetBrains/Toolbox.\nremoving /Users/<user>/Library/Logs/JetBrains/Toolbox.\nremoving /Users/<user>/Library/Preferences/com.jetbrains.toolbox.plist.\n/Users/<user>/Library/Preferences/com.jetbrains.toolbox.renderer.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.toolbox.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T09:17:52",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T13:17:44Z",
+  "restarted": "2026-11-30T11:44:32.105558Z",
+  "software_updated": "2026-11-30T13:17:21Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/jetbrains-toolbox_darwin-1976-090629.json"
+}
