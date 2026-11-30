@@ -1,10 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "keepassxc/darwin": 60042
+  "melodics/darwin": 60055
  },
  "harness_installed": {
-  "herdr/darwin@860": true
+  "herdr/darwin@860": true,
+  "melodics/darwin@860": true
  },
  "harness_pins": {}
 }

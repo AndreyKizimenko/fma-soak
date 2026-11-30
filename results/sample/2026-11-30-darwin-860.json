@@ -323,6 +323,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/notepadexe_darwin-860-124441.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "keepassxc/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T12:51:30",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keepassxc_darwin-860-125130.json",
+   "cleanup": "removed"
   }
  ]
 }
