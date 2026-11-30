@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "tableplus/windows": 59826
+  "localsend/windows": 24066
  },
  "harness_installed": {
-  "tableplus/windows@859": true
+  "localsend/windows@859": true
  },
  "harness_pins": {}
 }

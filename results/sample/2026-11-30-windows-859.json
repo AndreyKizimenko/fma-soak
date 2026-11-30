@@ -131,6 +131,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-credential-provider-for-windows_windows-859-102156.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tableplus/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:27:09",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableplus_windows-859-102709.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sonicwall-global-vpn-client/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:32:43",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sonicwall-global-vpn-client_windows-859-103243.json",
+   "cleanup": "removed"
   }
  ]
 }
