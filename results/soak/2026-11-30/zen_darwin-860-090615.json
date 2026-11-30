@@ -1,0 +1,160 @@
+{
+ "slug": "zen/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T09:06:15",
+ "catalog_version": "1.25b",
+ "catalog_id": "ac172116fd77",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T13:06:08Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T13:06:03Z"
+ },
+ "title_id": 59748,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.25b"
+ ],
+ "package_version": "1.25b",
+ "context_after_install": {
+  "path": "/Applications/Zen.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Zen.app/Contents/MacOS/zen",
+  "bundle_id": "app.zen-browser.zen",
+  "versions": [
+   "1.25b"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Application Support/Zen doesn't exist.\n/Users/<user>/Library/Caches/Mozilla/updates/Applications/Zen Browser doesn't exist.\n/Users/<user>/Library/Caches/Mozilla/updates/Applications/Zen doesn't exist.\n/Users/<user>/Library/Caches/Zen doesn't exist.\n/Users/<user>/Library/Preferences/app.zen-browser.zen.plist doesn't exist.\n/Users/<user>/Library/Preferences/org.mozilla.com.zen.browser.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/app.zen-browser.zen.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/org.mozilla.com.zen.browser.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "35020",
+   "35024",
+   "35025",
+   "35026",
+   "35028"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'app.zen-browser.zen' was running; will relaunch after installation.\nQuitting application 'app.zen-browser.zen'...\nApplication 'app.zen-browser.zen' quit successfully.\nRelaunching application 'app.zen-browser.zen'...\nApplication 'app.zen-browser.zen' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'app.zen-browser.zen' was running; will relaunch after installation.",
+  "Quitting application 'app.zen-browser.zen'...",
+  "Application 'app.zen-browser.zen' quit successfully.",
+  "Relaunching application 'app.zen-browser.zen'...",
+  "Application 'app.zen-browser.zen' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "35090",
+   "path": "/Applications/Zen.app/Contents/MacOS/zen",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35091",
+   "path": "/Applications/Zen.app/Contents/MacOS/gpu-helper.app/Contents/MacOS/Zen GPU Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35093",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35094",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35095",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35096",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35097",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35098",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35099",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "35100",
+   "path": "/Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "ng /Users/<user>/Library/Application Support/Zen.\n/Users/<user>/Library/Caches/Mozilla/updates/Applications/Zen Browser doesn't exist.\nremoving /Users/<user>/Library/Caches/Mozilla/updates/Applications/Zen.\nremoving /Users/<user>/Library/Caches/Zen.\n/Users/<user>/Library/Preferences/app.zen-browser.zen.plist doesn't exist.\n/Users/<user>/Library/Preferences/org.mozilla.com.zen.browser.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/app.zen-browser.zen.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/org.mozilla.com.zen.browser.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T09:12:46",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T13:12:40Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T13:12:26Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zen_darwin-860-090615.json"
+}
