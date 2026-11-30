@@ -1,11 +1,10 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "purevpn/darwin": 59696
+  "robofont/darwin": 59716
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "purevpn/darwin@860": true
+  "herdr/darwin@860": true
  },
  "harness_pins": {}
 }
