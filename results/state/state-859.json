@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "microsoft-teams/windows": 17024
+  "granola/windows": 59016
  },
  "harness_installed": {
-  "microsoft-teams/windows@859": true
+  "granola/windows@859": true
  },
  "harness_pins": {}
 }

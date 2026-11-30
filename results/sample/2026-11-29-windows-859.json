@@ -51,6 +51,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/cursor_windows-859-190339.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-teams/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-29T20:58:00",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-teams_windows-859-210948.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-dotnet-desktop-runtime-10/windows",
+   "why": "quarter 1 (week of 2026-11-23)",
+   "started": "2026-11-29T21:20:49",
+   "outcome": "skipped: the copy already on the host is still there after its uninstall (None)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-dotnet-desktop-runtime-10_windows-859-212049.json",
+   "cleanup": "removed"
   }
  ]
 }

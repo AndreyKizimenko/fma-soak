@@ -1,0 +1,99 @@
+{
+ "slug": "microsoft-teams/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T21:09:48",
+ "catalog_version": "26304.1207.5384.858",
+ "catalog_id": "a62c327e748c",
+ "findings": [
+  {
+   "shape": "S2",
+   "msg": "the Application event log has errors naming the app after Fleet installed and opened it: 8198 Microsoft-Windows-Security-SPP: License Activation (slui.exe) failed with the following error code: hr=0x803F7001 Command-line arguments: RuleId=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;Action=AutoActivate;AppId=55c92734-d682-4d71-983e-d6ec3f16059f;SkuId=4"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T01:09:48Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T01:09:12Z"
+ },
+ "title_id": 17024,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 0,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 152,
+ "first_install_output_tail": "Installing software...\nSuccess\nProvisioning MSIX for all users...\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRegistering MSIX for logged-on user '<host>\\<user>' via scheduled task...\nPer-user registration completed for '<host>\\<user>'.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26304.1207.5384.858"
+ ],
+ "package_version": "26304.1207.5384.858",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\WindowsApps\\MSTeams_26304.1207.5384.858_x64__8wekyb3d8bbwe"
+  ],
+  "names": [
+   "Microsoft Teams"
+  ],
+  "versions": [
+   "26304.1207.5384.858"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Removing provisioned package: MSTeams_26304.1207.5384.858_x64__8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nMicrosoft Teams (MSTeams_8wekyb3d8bbwe) is no longer present.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 183,
+ "second_install_output_tail": "Installing software...\nSuccess\nProvisioning MSIX for all users...\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRegistering MSIX for logged-on user '<host>\\<user>' via scheduled task...\nPer-user registration completed for '<host>\\<user>'.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [
+  "8198 Microsoft-Windows-Security-SPP: License Activation (slui.exe) failed with the following error code: hr=0x803F7001 Command-line arguments: RuleId=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;Action=AutoActivate;AppId=55c92734-d682-4d71-983e-d6ec3f16059f;SkuId=4"
+ ],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing provisioned package: MSTeams_26304.1207.5384.858_x64__8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nMicrosoft Teams (MSTeams_8wekyb3d8bbwe) is no longer present.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T21:20:37",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T01:20:36Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T01:20:13Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-29/evidence/microsoft-teams_windows-859-210948-library.png",
+  "inventory": "results/soak/2026-11-29/evidence/microsoft-teams_windows-859-210948-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-teams_windows-859-210948.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-teams_windows-859-205800.json"
+}

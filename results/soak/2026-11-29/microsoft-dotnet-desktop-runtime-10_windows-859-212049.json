@@ -1,0 +1,33 @@
+{
+ "slug": "microsoft-dotnet-desktop-runtime-10/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T21:20:49",
+ "catalog_version": "10.0.15",
+ "catalog_id": "1296168b7ee9",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T01:20:48Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T01:20:13Z"
+ },
+ "title_id": 24104,
+ "title_added_by_harness": true,
+ "present_before": true,
+ "preexisting_uninstall_request": 202,
+ "preexisting_uninstall_status": null,
+ "preexisting_uninstall_seconds": 15,
+ "preexisting_uninstall_output_tail": "Uninstall entry not found for product code: {B198B6E8-FF66-4131-ACFF-BEAEAF82FF84}\n",
+ "preexisting_uninstall_exit_code": 0,
+ "preexisting_removed": false,
+ "outcome": "skipped: the copy already on the host is still there after its uninstall (None)",
+ "finished": "2026-11-29T21:21:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T01:21:32Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T01:20:13Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-dotnet-desktop-runtime-10_windows-859-212049.json"
+}
