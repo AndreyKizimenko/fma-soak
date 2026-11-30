@@ -1,0 +1,117 @@
+{
+ "slug": "goland/darwin",
+ "host": 1978,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:46:44",
+ "catalog_version": "2026.3.0.1",
+ "catalog_id": "8cc3a5b2c74f",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:46:35Z",
+  "restarted": "2026-11-30T16:20:39.785907Z",
+  "software_updated": "2026-11-30T16:46:12Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 60040,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_C6MH51</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.3.0.1"
+ ],
+ "package_version": "2026.3.0.1",
+ "context_after_install": {
+  "path": "/Applications/GoLand.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/GoLand.app/Contents/MacOS/goland",
+  "bundle_id": "com.jetbrains.goland",
+  "versions": [
+   "2026.3.0.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "aemon.*\nNo loaded launchctl service matches application.com.jetbrains.app.daemon.*\n/Users/<user>/Library/Application Support/JetBrains/GoLand doesn't exist.\n/Users/<user>/Library/Application Support/JetBrains/GoLand2026.3 doesn't exist.\n/Users/<user>/Library/Caches/JetBrains/GoLand2026.3 doesn't exist.\n/Users/<user>/Library/Logs/JetBrains/GoLand2026.3 doesn't exist.\n/Users/<user>/Library/Preferences/com.jetbrains.goland.plist doesn't exist.\n/Users/<user>/Library/Preferences/GoLand2026.3 doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.goland.SavedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 92,
+ "second_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_GK8vpp</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "65769"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "t>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.jetbrains.goland' was running; will relaunch after installation.\nQuitting application 'com.jetbrains.goland'...\nApplication 'com.jetbrains.goland' quit successfully.\nRelaunching application 'com.jetbrains.goland'...\nApplication 'com.jetbrains.goland' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.jetbrains.goland' was running; will relaunch after installation.",
+  "Quitting application 'com.jetbrains.goland'...",
+  "Application 'com.jetbrains.goland' quit successfully.",
+  "Relaunching application 'com.jetbrains.goland'...",
+  "Application 'com.jetbrains.goland' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "67727",
+   "path": "/Applications/GoLand.app/Contents/MacOS/goland",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Removing launchctl service application.com.jetbrains.app.daemon.*\n/Users/<user>/Library/Application Support/JetBrains/GoLand doesn't exist.\nremoving /Users/<user>/Library/Application Support/JetBrains/GoLand2026.3.\nremoving /Users/<user>/Library/Caches/JetBrains/GoLand2026.3.\nremoving /Users/<user>/Library/Logs/JetBrains/GoLand2026.3.\nremoving /Users/<user>/Library/Preferences/com.jetbrains.goland.plist.\n/Users/<user>/Library/Preferences/GoLand2026.3 doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.goland.SavedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:01:09",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:01:01Z",
+  "restarted": "2026-11-30T16:20:39.785907Z",
+  "software_updated": "2026-11-30T17:00:37Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/goland_darwin-1978-124644.json"
+}
