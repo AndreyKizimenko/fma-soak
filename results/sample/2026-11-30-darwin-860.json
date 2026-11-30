@@ -163,6 +163,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zen_darwin-860-090615.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "antigravity-ide/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:12:49",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/antigravity-ide_darwin-860-091249.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "antigravity/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:23:52",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/antigravity_darwin-860-092352.json",
+   "cleanup": "removed"
   }
  ]
 }
