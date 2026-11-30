@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "julia-app/windows": 59909
- },
- "harness_installed": {
-  "julia-app/windows@862": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }
