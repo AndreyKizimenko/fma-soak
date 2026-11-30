@@ -1,0 +1,133 @@
+{
+ "slug": "choosy/darwin",
+ "host": 1973,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T08:53:59",
+ "catalog_version": "2.5.2",
+ "catalog_id": "95721e28e937",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T12:53:52Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T12:53:17Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 59734,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 15,
+  "left": 13,
+  "items": {
+   "data": [
+    "/Users/<user>/Library/Application Support/BraveSoftware",
+    "/Users/<user>/Library/Application Support/Google",
+    "/Users/<user>/Library/Application Support/Microsoft Edge",
+    "/Users/<user>/Library/Application Support/Microsoft Edge Beta",
+    "/Users/<user>/Library/Application Support/Microsoft Edge Canary",
+    "/Users/<user>/Library/Application Support/Microsoft Edge Dev",
+    "/Users/<user>/Library/Application Support/Mozilla",
+    "/Users/<user>/Library/Application Support/Vivaldi",
+    "/Users/<user>/Library/Application Support/Vivaldi Snapshot",
+    "/Users/<user>/Library/Application Support/com.operasoftware.Opera",
+    "/Users/<user>/Library/Application Support/com.operasoftware.OperaDeveloper",
+    "/Users/<user>/Library/Application Support/com.operasoftware.OperaNext",
+    "/Users/<user>/Library/Preferences/com.choosyosx.Choosy.plist"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Choosy\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.5.2"
+ ],
+ "package_version": "2.5.2",
+ "context_after_install": {
+  "path": "/Applications/Choosy.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Choosy.app/Contents/MacOS/Choosy",
+  "bundle_id": "com.choosyosx.Choosy",
+  "versions": [
+   "2.5.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": "ssagingHosts/com.choosyosx.choosy.nativemessaging.json.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/com.choosyosx.Choosy.help* doesn't exist.\n/Users/<user>/Library/Caches/com.choosyosx.Choosy doesn't exist.\n/Users/<user>/Library/Containers/com.choosyosx.Choosy.Safari doesn't exist.\n/Users/<user>/Library/Containers/com.choosyosx.Choosy.Share doesn't exist.\nremoving /Users/<user>/Library/Group Containers/5YVSNS92FV.com.choosyosx.Choosy.\nremoving /Users/<user>/Library/HTTPStorages/com.choosyosx.Choosy.\n/Users/<user>/Library/Preferences/com.choosyosx.ChoosyPrefPane.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Choosy\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "45412"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.choosyosx.Choosy' was running; will relaunch after installation.\nQuitting application 'com.choosyosx.Choosy'...\nApplication 'com.choosyosx.Choosy' quit successfully.\ninstaller: Package name is Choosy\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.choosyosx.Choosy'...\nApplication 'com.choosyosx.Choosy' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.choosyosx.Choosy' was running; will relaunch after installation.",
+  "Quitting application 'com.choosyosx.Choosy'...",
+  "Application 'com.choosyosx.Choosy' quit successfully.",
+  "Relaunching application 'com.choosyosx.Choosy'...",
+  "Application 'com.choosyosx.Choosy' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "48619",
+   "path": "/Applications/Choosy.app/Contents/MacOS/Choosy",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "ssagingHosts/com.choosyosx.choosy.nativemessaging.json.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/com.choosyosx.Choosy.help* doesn't exist.\n/Users/<user>/Library/Caches/com.choosyosx.Choosy doesn't exist.\n/Users/<user>/Library/Containers/com.choosyosx.Choosy.Safari doesn't exist.\n/Users/<user>/Library/Containers/com.choosyosx.Choosy.Share doesn't exist.\nremoving /Users/<user>/Library/Group Containers/5YVSNS92FV.com.choosyosx.Choosy.\nremoving /Users/<user>/Library/HTTPStorages/com.choosyosx.Choosy.\n/Users/<user>/Library/Preferences/com.choosyosx.ChoosyPrefPane.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T09:04:01",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T13:03:52Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T13:03:30Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/choosy_darwin-1973-085359.json"
+}

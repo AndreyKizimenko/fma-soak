@@ -1,0 +1,117 @@
+{
+ "slug": "lm-studio/darwin",
+ "host": 1973,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:58:13",
+ "catalog_version": "0.4.29+2",
+ "catalog_id": "ee627ef3f029",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:58:09Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T14:57:27Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 59868,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 108,
+ "first_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_wItGzn</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.4.29+2"
+ ],
+ "package_version": "0.4.29+2",
+ "context_after_install": {
+  "path": "/Applications/LM Studio.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/LM Studio.app/Contents/MacOS/LM Studio",
+  "bundle_id": "ai.elementlabs.lmstudio",
+  "versions": [
+   "0.4.29+2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": ".LSSharedFileList.ApplicationRecentDocuments/ai.elementlabs.lmstudio.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/LM Studio doesn't exist.\n/Users/<user>/Library/Caches/ai.elementlabs.lmstudio doesn't exist.\n/Users/<user>/Library/Caches/ai.elementlabs.lmstudio.ShipIt doesn't exist.\n/Users/<user>/Library/HTTPStorages/ai.elementlabs.lmstudio doesn't exist.\n/Users/<user>/Library/Logs/LM Studio doesn't exist.\n/Users/<user>/Library/Preferences/ai.elementlabs.lmstudio.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/ai.elementlabs.lmstudio.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 109,
+ "second_install_output_tail": "ey>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>EFI</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "9078"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 403,
+ "open_reinstall_output_tail": "ent-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'ai.elementlabs.lmstudio' was running; will relaunch after installation.\nQuitting application 'ai.elementlabs.lmstudio'...\nApplication 'ai.elementlabs.lmstudio' quit successfully.\nRelaunching application 'ai.elementlabs.lmstudio'...\nApplication 'ai.elementlabs.lmstudio' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'ai.elementlabs.lmstudio' was running; will relaunch after installation.",
+  "Quitting application 'ai.elementlabs.lmstudio'...",
+  "Application 'ai.elementlabs.lmstudio' quit successfully.",
+  "Relaunching application 'ai.elementlabs.lmstudio'...",
+  "Application 'ai.elementlabs.lmstudio' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "17987",
+   "path": "/Applications/LM Studio.app/Contents/MacOS/LM Studio",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "pple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/ai.elementlabs.lmstudio.sfl3.\nremoving /Users/<user>/Library/Application Support/LM Studio.\n/Users/<user>/Library/Caches/ai.elementlabs.lmstudio doesn't exist.\n/Users/<user>/Library/Caches/ai.elementlabs.lmstudio.ShipIt doesn't exist.\n/Users/<user>/Library/HTTPStorages/ai.elementlabs.lmstudio doesn't exist.\nremoving /Users/<user>/Library/Logs/LM Studio.\nremoving /Users/<user>/Library/Preferences/ai.elementlabs.lmstudio.plist.\n/Users/<user>/Library/Saved Application State/ai.elementlabs.lmstudio.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T11:18:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T15:18:29Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T15:18:06Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lm-studio_darwin-1973-105813.json"
+}

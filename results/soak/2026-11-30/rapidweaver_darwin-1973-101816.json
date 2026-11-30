@@ -1,0 +1,121 @@
+{
+ "slug": "rapidweaver/darwin",
+ "host": 1973,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:18:16",
+ "catalog_version": "9.6.8",
+ "catalog_id": "b1be92861d9a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:18:13Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T14:17:51Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 59817,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "9.6.8"
+ ],
+ "package_version": "9.6.8",
+ "context_after_install": {
+  "path": "/Applications/RapidWeaver.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/RapidWeaver.app/Contents/MacOS/RapidWeaver Classic",
+  "bundle_id": "com.realmacsoftware.rapidweaver8",
+  "versions": [
+   "9.6.8"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Scripts/*.com.realmacsoftware.rapidweaver* doesn't exist.\n/Users/<user>/Library/Containers/com.realmacsoftware.rapidweaver* doesn't exist.\n/Users/<user>/Library/Group Containers/*.com.realmacsoftware.rapidweaver* doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "20117"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.realmacsoftware.rapidweaver8' was running; will relaunch after installation.\nQuitting application 'com.realmacsoftware.rapidweaver8'...\nApplication 'com.realmacsoftware.rapidweaver8' did not quit.\nLast quit error: 52:56: execution error: RapidWeaver got an error: User canceled. (-128)\nStopping application 'com.realmacsoftware.rapidweaver8'...\nApplication 'com.realmacsoftware.rapidweaver8' stopped.\nRelaunching application 'com.realmacsoftware.rapidweaver8'...\nApplication 'com.realmacsoftware.rapidweaver8' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.realmacsoftware.rapidweaver8' was running; will relaunch after installation.",
+  "Quitting application 'com.realmacsoftware.rapidweaver8'...",
+  "Application 'com.realmacsoftware.rapidweaver8' did not quit.",
+  "Last quit error: 52:56: execution error: RapidWeaver got an error: User canceled. (-128)",
+  "Stopping application 'com.realmacsoftware.rapidweaver8'...",
+  "Application 'com.realmacsoftware.rapidweaver8' stopped.",
+  "Relaunching application 'com.realmacsoftware.rapidweaver8'...",
+  "Application 'com.realmacsoftware.rapidweaver8' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "21891",
+   "path": "/Applications/RapidWeaver.app/Contents/MacOS/RapidWeaver Classic",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: RapidWeaver got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: RapidWeaver got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "n Scripts/P97H7FTHWN.com.realmacsoftware.rapidweaver8.\nremoving /Users/<user>/Library/Application Scripts/P97H7FTHWN.com.realmacsoftware.rapidweaver7.\nremoving /Users/<user>/Library/Application Scripts/P97H7FTHWN.com.realmacsoftware.rapidweaver.\nremoving /Users/<user>/Library/Containers/com.realmacsoftware.rapidweaver8.\nremoving /Users/<user>/Library/Group Containers/P97H7FTHWN.com.realmacsoftware.rapidweaver8.\nremoving /Users/<user>/Library/Group Containers/P97H7FTHWN.com.realmacsoftware.rapidweaver7.\nremoving /Users/<user>/Library/Group Containers/P97H7FTHWN.com.realmacsoftware.rapidweaver.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:27:47",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:27:39Z",
+  "restarted": "2026-11-30T11:44:42.709863Z",
+  "software_updated": "2026-11-30T14:27:06Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rapidweaver_darwin-1973-101816.json"
+}
