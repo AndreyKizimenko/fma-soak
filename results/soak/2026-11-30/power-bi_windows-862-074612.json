@@ -1,0 +1,87 @@
+{
+ "slug": "power-bi/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T07:46:12",
+ "catalog_version": "2.160.1151.0",
+ "catalog_id": "478c62212e26",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T11:46:04Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T11:41:19Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 59568,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 42,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 367,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.160.1151.0"
+ ],
+ "package_version": "2.160.1151.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Microsoft Power BI Desktop (x64)"
+  ],
+  "versions": [
+   "2.160.1151.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": "failed_uninstall",
+ "first_uninstall_seconds": 306,
+ "first_uninstall_output_tail": "Uninstalling bundle: 'Microsoft PowerBI Desktop (x64)'\n  Command: C:\\ProgramData\\Package Cache\\{fe41d28c-7491-4f9d-80b0-5c100d2bcb9c}\\PBIDesktopSetup_x64.exe\n  Args: /uninstall /quiet /norestart\n  Exit code: 0\n\nscript execution error: exit status 1",
+ "first_uninstall_exit_code": -1,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 382,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": "failed_uninstall",
+ "second_uninstall_seconds": 321,
+ "second_uninstall_output_tail": "Uninstalling bundle: 'Microsoft PowerBI Desktop (x64)'\n  Command: C:\\ProgramData\\Package Cache\\{fe41d28c-7491-4f9d-80b0-5c100d2bcb9c}\\PBIDesktopSetup_x64.exe\n  Args: /uninstall /quiet /norestart\n  Exit code: 0\n\nscript execution error: exit status 1",
+ "second_uninstall_exit_code": -1,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T08:12:43",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T12:12:28Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T11:53:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/power-bi_windows-862-074612.json"
+}
