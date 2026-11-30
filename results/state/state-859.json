@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "brave-browser/windows": 18243
+ },
  "harness_installed": {
-  "microsoft-dotnet-sdk-9/windows@859": true
+  "brave-browser/windows@859": true
  },
  "harness_pins": {}
 }
