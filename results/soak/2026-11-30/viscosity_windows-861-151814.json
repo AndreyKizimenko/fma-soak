@@ -1,0 +1,113 @@
+{
+ "slug": "viscosity/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:18:14",
+ "catalog_version": "1.13.2.1888",
+ "catalog_id": "d89adbb06133",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:18:05Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T19:17:39Z"
+ },
+ "title_id": 60179,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.13.2.1888"
+ ],
+ "package_version": "1.13.2.1888",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Viscosity\\"
+  ],
+  "names": [
+   "Viscosity 1.13.2"
+  ],
+  "versions": [
+   "1.13.2.1888"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Viscosity\\unins000.exe\nUninstall args: /SILENT\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "7448"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 122,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nInstall exit code: 5\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "7448",
+   "path": "C:\\Program Files\\Viscosity\\Viscosity.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Viscosity\\unins000.exe\nUninstall args: /SILENT\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T15:27:51",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:27:51Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T19:27:28Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/viscosity_windows-861-151814-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/viscosity_windows-861-151814-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/viscosity_windows-861-151814.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/viscosity_windows-861-150815.json"
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "topaz-photo-ai/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:28:03",
+ "catalog_version": "4.0.4",
+ "catalog_id": "ef9e1fe2bad4",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:28:03Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T19:27:28Z"
+ },
+ "title_id": 60201,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 92,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (F4:30) [19:30:17:510]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (F4:30) [19:30:17:531]: Destroying RemoteAPI object.\r\nMSI (s) (F4:10) [19:30:17:533]: Custom Action Manager thread ending.\r\nMSI (c) (78:F0) [19:30:17:538]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (78:F0) [19:30:17:544]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:30:17 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:30:15 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:30:17 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.0.4"
+ ],
+ "package_version": "4.0.4",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Topaz Photo AI"
+  ],
+  "versions": [
+   "4.0.4"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 108,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (F4:88) [19:35:13:200]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (F4:88) [19:35:13:222]: Destroying RemoteAPI object.\r\nMSI (s) (F4:7C) [19:35:13:222]: Custom Action Manager thread ending.\r\nMSI (c) (40:3C) [19:35:13:226]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (40:3C) [19:35:13:228]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:35:13 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:35:11 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:35:13 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T15:37:52",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:37:51Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T19:37:28Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/topaz-photo-ai_windows-861-152803.json"
+}

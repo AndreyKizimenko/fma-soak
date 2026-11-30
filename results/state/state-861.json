@@ -1,10 +1,8 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "viscosity/windows": 60179
+  "rocket-chat/windows": 60226
  },
- "harness_installed": {
-  "viscosity/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
