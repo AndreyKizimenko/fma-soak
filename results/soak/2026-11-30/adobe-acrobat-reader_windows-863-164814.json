@@ -1,0 +1,83 @@
+{
+ "slug": "adobe-acrobat-reader/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:48:14",
+ "catalog_version": "26.003.22110",
+ "catalog_id": "5ee697c753a5",
+ "findings": [
+  {
+   "shape": "S3",
+   "msg": "first install: Fleet says installed but the app isn't on the host"
+  },
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  },
+  {
+   "shape": "S3",
+   "msg": "second install: Fleet says installed but the app isn't on the host"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:48:13Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-30T20:33:39Z"
+ },
+ "title_id": 16681,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 12
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_needed_grace": false,
+ "first_present_after_install": false,
+ "inventory_versions": [],
+ "package_version": "26.003.22110",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall entry not found\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_needed_grace": false,
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Uninstall entry not found\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-30T17:12:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T21:12:53Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-30T21:09:35Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/adobe-acrobat-reader_windows-863-164814-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/adobe-acrobat-reader_windows-863-164814-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/adobe-acrobat-reader_windows-863-164814.json"
+}
