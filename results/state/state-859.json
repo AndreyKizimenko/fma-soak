@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "sql-server-management-studio/windows": 60307
+  "amazon-corretto-8/windows": 60341
  },
- "harness_installed": {
-  "sql-server-management-studio/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
