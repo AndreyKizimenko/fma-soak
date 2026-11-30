@@ -1,0 +1,95 @@
+{
+ "slug": "tableau-desktop/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T11:53:29",
+ "catalog_version": "24.3.965",
+ "catalog_id": "b23d695f0cc7",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T15:53:29Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T15:53:05Z"
+ },
+ "title_id": 59906,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 92,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstaller version: 24.3.965.0\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "24.3.965",
+ "context_after_install": {
+  "install_locations": [
+   "",
+   "C:\\Program Files\\Tableau\\Tableau 2024.3"
+  ],
+  "names": [
+   "Tableau 2024.3 (20243.25.0208.0338)"
+  ],
+  "versions": [
+   "24.3.965"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 62,
+ "first_uninstall_output_tail": "Uninstalling: C:\\ProgramData\\Package Cache\\{d714e372-fc8d-4b8c-81dc-72acb6490691}\\tableau-setup-std-tableau-2024-3.25.0208.0338-x64.exe\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstaller version: 24.3.965.0\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 93,
+ "second_uninstall_output_tail": "Uninstalling: C:\\ProgramData\\Package Cache\\{d714e372-fc8d-4b8c-81dc-72acb6490691}\\tableau-setup-std-tableau-2024-3.25.0208.0338-x64.exe\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T12:17:23",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T16:17:21Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T16:16:59Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/tableau-desktop_windows-861-115329-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/tableau-desktop_windows-861-115329-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableau-desktop_windows-861-115329.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableau-desktop_windows-861-112923.json"
+}
