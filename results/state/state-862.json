@@ -1,8 +1,6 @@
 {
  "harness_titles": {
-  "vlc/windows": 17659
+  "devin-desktop/windows": 59541
  },
- "harness_installed": {
-  "vlc/windows@862": true
- }
+ "harness_installed": {}
 }
