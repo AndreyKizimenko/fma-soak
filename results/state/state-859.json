@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "cyberduck-cli/windows": 60262
+  "azul-zulu-25-jre/windows": 60257
  },
  "harness_installed": {
-  "cyberduck-cli/windows@859": true
+  "azul-zulu-25-jre/windows@859": true
  },
  "harness_pins": {}
 }
