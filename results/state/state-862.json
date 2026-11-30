@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "azul-zulu-25-jdk/windows": 60374
- },
- "harness_installed": {
-  "azul-zulu-25-jdk/windows@862": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }

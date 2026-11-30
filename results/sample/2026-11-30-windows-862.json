@@ -531,6 +531,740 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aws-vpn-client_windows-862-185657.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "azul-zulu-25-jdk/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:03:03",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azul-zulu-25-jdk_windows-862-192319.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tailscale/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-30T19:45:54",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "git/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-30T19:45:55",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "azure-data-studio/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:45:56",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "omnissa-horizon-client/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:45:57",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "zoom-rooms/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:45:58",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nvm-windows/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:45:58",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "eclipse-temurin-jdk-17/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:45:59",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "eclipse-temurin-jdk-21/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:00",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ibm-semeru-jre-8/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:01",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "imageglass/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:02",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "vernier-spectral-analysis/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:03",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "tortoisesvn/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:04",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "proxyman/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:05",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "power-automate/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:05",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "pycharm-ce/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:06",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "pycharm/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:07",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "tightvnc/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:08",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nordvpn/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:09",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "textexpander/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:10",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "pale-moon/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:11",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "standard-notes/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:12",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sqlectron/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:13",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "spyder/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:13",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sonos/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:14",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "gpg4win/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:15",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "gpodder/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:16",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "r/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:17",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "go/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:18",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "camtasia/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:19",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cato-client/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:19",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "chatgpt/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:20",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "chef-workstation/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:21",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cinc/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:22",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cisco-jabber/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:23",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ibm-semeru-jre-17/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:24",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "inkscape/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:25",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "insomnia/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:26",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ibm-semeru-jre-11/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:26",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "citrix-workspace/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:27",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "clickup/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:28",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nordpass/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nosql-workbench/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:30",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nagstamon/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:31",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "mullvad-vpn/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:32",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "yacreader/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:32",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "yaak/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:34",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "microsoft-odbc-driver-18/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:35",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "gnupg/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:35",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "positron/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:36",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "codemeter-runtime-kit/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:37",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "comet/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:38",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "electrum/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:39",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "elevate-uc/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:40",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "elgato-control-center/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:40",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "elgato-stream-deck/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:41",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "dbeaver-enterprise/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:42",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "dialpad/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:43",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "alacritty/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:44",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "amazon-chime/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:45",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "zerotier-one/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:46",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "snagit/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:47",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "shift/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:47",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "fortify/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:48",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "freecad/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:49",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "git-extensions/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:50",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "goldendict-ng/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:50",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "mremoteng/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:51",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "mysqlworkbench/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:52",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "lapce/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:53",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "visual-studio-2022-enterprise/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:54",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "virtualbox/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:55",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "logitech-unifying-software/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:55",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "microsoft-dotnet-runtime-10/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:56",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "microsoft-dotnet-runtime-8/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:57",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "microsoft-odbc-driver-17/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:58",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "crystaldiskmark/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:46:59",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "activitywatch/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:00",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "airparrot/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:00",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "amazon-corretto-25/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:01",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "android-studio/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:02",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "burp-suite-community/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:03",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "burp-suite-professional/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:04",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cmake-app/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:05",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "vnc-viewer/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:06",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "windows-app/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:07",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sharefile/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:07",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "scrivener/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:09",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "naps2/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:10",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "grepwin/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:10",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "drofus/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:11",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "egnyte/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:12",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "endnote/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:13",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "google-earth-pro/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:13",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "groove-omnidialer/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:14",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "k6/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:15",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "ocenaudio/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:16",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "postgresql-18/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:16",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "qemu/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:17",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "winlogbeat/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:18",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "xnviewmp/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:19",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "zoom-vdi-universal-plugin/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:20",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "readest/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:20",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "crestron-airmedia/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:21",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cube-browser/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:22",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "darktable/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:23",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "teleport-connect/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:24",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "scribe/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:25",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "openrefine/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:25",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "pdfsam-basic/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:26",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "qgis/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:27",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "raspberry-pi-imager/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:28",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "connect-fonts/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:29",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "cpu-z/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:30",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "zotero/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:30",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "keystore-explorer/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:31",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nitro-pdf-pro/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:32",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "dataflare/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:33",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "nvda/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:34",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "crestron-airmedia-peripherals/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:35",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "notesnook/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:36",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "3dxware-10/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:47:37",
+   "outcome": "error: HTTPError: HTTP Error 410: Gone"
   }
  ]
 }
