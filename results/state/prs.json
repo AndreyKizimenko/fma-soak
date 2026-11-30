@@ -2506,14 +2506,14 @@
  "56315": {
   "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
   "verdict": "fail",
-  "checked": "2026-11-30T10:23:09",
+  "checked": "2026-11-30T12:10:37",
   "title": "Normalize +build and parenthesized-build versions in patch policies",
   "author": "allenhouchins",
   "association": "MEMBER",
   "apps": {
    "ableton-live-suite/darwin": "pass",
    "adobe-dng-converter/darwin": "pass",
-   "cursorsense/darwin": "fail",
+   "cursorsense/darwin": "pass",
    "cycling74-max/darwin": "pass",
    "lm-studio/darwin": "pass",
    "rstudio/windows": "pass",
@@ -2522,7 +2522,10 @@
    "zoom/darwin": "pass",
    "zoom@government/darwin": "pass"
   },
-  "host_pending": [],
+  "host_pending": [
+   "cursorsense/darwin",
+   "rstudio/windows"
+  ],
   "detail": {
    "pr": {
     "number": 56315,
@@ -2615,13 +2618,13 @@
       },
       {
        "check": "host cycle",
-       "ok": false,
-       "detail": "findings (reproduced on retry): [install] second install ended as None (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
+       "ok": null,
+       "detail": "pending: queued for the next host run"
       }
      ],
-     "verdict": "fail",
+     "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cursorsense/darwin.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "cycling74-max/darwin",
@@ -2709,12 +2712,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/rstudio/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "steermouse/darwin",
