@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "portfolioperformance/windows": 60137
+  "sql-server-management-studio/windows": 60145
  },
  "harness_installed": {
-  "portfolioperformance/windows@862": true
+  "sql-server-management-studio/windows@862": true
  }
 }
