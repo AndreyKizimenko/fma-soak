@@ -1,0 +1,117 @@
+{
+ "slug": "evernote/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T08:24:42",
+ "catalog_version": "11.44.6",
+ "catalog_id": "722abb0109c2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T12:24:28Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T12:24:16Z"
+ },
+ "title_id": 59713,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0 (attempt 1 of 3)\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "11.44.6"
+ ],
+ "package_version": "11.44.6",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files (x86)\\Evernote"
+  ],
+  "names": [
+   "Evernote 11.44.6 (All Users)"
+  ],
+  "versions": [
+   "11.44.6"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files (x86)\\Evernote\\Uninstall Evernote.exe\nUninstall args: /AllUsers /S /allusers /S\nUninstall exit code: 0\n'Evernote' was removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0 (attempt 1 of 3)\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2148",
+   "5136",
+   "5976",
+   "8680",
+   "11032",
+   "11788"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping Evernote (6 processes) before installing.\nInstall exit code: 0 (attempt 1 of 3)\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping Evernote (6 processes) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "3888",
+   "5040",
+   "6480",
+   "6620",
+   "8464",
+   "10080"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files (x86)\\Evernote\\Uninstall Evernote.exe\nUninstall args: /AllUsers /S /allusers /S\nUninstall exit code: 0\n'Evernote' was removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T08:34:04",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T12:34:04Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T12:33:41Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/evernote_windows-861-082442.json",
+ "recheck_of": 59961
+}

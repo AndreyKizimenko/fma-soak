@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "evernote/windows": 59713
- },
+ "harness_titles": {},
  "harness_installed": {
-  "evernote/windows@861": true
+  "docker/windows@861": true
  },
  "harness_pins": {}
 }
