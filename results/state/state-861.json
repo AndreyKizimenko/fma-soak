@@ -1,5 +1,9 @@
 {
- "harness_titles": {},
- "harness_installed": {},
+ "harness_titles": {
+  "infix-pdf-editor/windows": 59684
+ },
+ "harness_installed": {
+  "infix-pdf-editor/windows@861": true
+ },
  "harness_pins": {}
 }
