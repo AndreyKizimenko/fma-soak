@@ -139,6 +139,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/python-3.14_windows-862-222708.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "chatbox/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-29T22:52:12",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/chatbox_windows-862-225212.json",
+   "cleanup": "removed"
   }
  ]
 }
