@@ -1,0 +1,127 @@
+{
+ "slug": "protopie/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T08:14:20",
+ "catalog_version": "8.3.1",
+ "catalog_id": "b6b276617d3d",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T12:14:16Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T12:13:45Z"
+ },
+ "title_id": 59703,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling ProtoPie for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.3.1"
+ ],
+ "package_version": "8.3.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Users\\<user>\\AppData\\Local\\Programs\\ProtoPie\\"
+  ],
+  "names": [
+   "ProtoPie"
+  ],
+  "versions": [
+   "8.3.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Removing 'ProtoPie' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{74652C8A-186D-4EF6-90E3-EC60507959A3}_is1)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\ProtoPie\\unins000.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\n  Uninstall exit code: 0\nProtoPie removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling ProtoPie for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3556",
+   "5048",
+   "5652",
+   "6708",
+   "7888",
+   "8376",
+   "8748",
+   "9384",
+   "10524",
+   "11568"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling ProtoPie for <host>\\<user>\nStopping ProtoPie: adb (5076), ProtoPie (3556), ProtoPie (5048), ProtoPie (5652), ProtoPie (6708), ProtoPie (7888), ProtoPie (8376), ProtoPie (8748), ProtoPie (9384), ProtoPie (10524), ProtoPie (11568)\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping ProtoPie: adb (5076), ProtoPie (3556), ProtoPie (5048), ProtoPie (5652), ProtoPie (6708), ProtoPie (7888), ProtoPie (8376), ProtoPie (8748), ProtoPie ("
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "732",
+   "1244",
+   "1868",
+   "4516",
+   "4776",
+   "5276",
+   "5824",
+   "7696",
+   "9244",
+   "9948"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing 'ProtoPie' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{74652C8A-186D-4EF6-90E3-EC60507959A3}_is1)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\ProtoPie\\unins000.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\n  Uninstall exit code: 0\nProtoPie removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T08:24:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T12:24:28Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T12:24:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/protopie_windows-861-081420.json",
+ "recheck_of": 59835
+}
