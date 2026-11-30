@@ -91,6 +91,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code_darwin-860-074626.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "1password/darwin",
+   "why": "priority twice_daily: last cycled 13 h ago",
+   "started": "2026-11-30T07:53:45",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/1password_darwin-860-075345.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "evernote/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T08:00:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/evernote_darwin-860-080040.json",
+   "cleanup": "removed"
   }
  ]
 }
