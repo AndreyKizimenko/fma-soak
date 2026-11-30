@@ -435,6 +435,38 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hp-prime-virtual-calculator_windows-862-155948.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "ibm-semeru-jdk-11/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:07:25",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ibm-semeru-jdk-11_windows-862-160725.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sonos/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:13:30",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sonos_windows-862-161331.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "arduino-ide/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:14:08",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/arduino-ide_windows-862-161408.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "audacity/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:14:49",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/audacity_windows-862-161449.json",
+   "cleanup": "removed"
   }
  ]
 }
