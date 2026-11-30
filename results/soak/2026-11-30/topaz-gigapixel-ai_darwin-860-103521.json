@@ -1,0 +1,111 @@
+{
+ "slug": "topaz-gigapixel-ai/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:35:21",
+ "catalog_version": "8.4.4",
+ "catalog_id": "b90fc20e62c1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:35:17Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T14:34:56Z"
+ },
+ "title_id": 59837,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Topaz Gigapixel AI\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.4.4"
+ ],
+ "package_version": "8.4.4",
+ "context_after_install": {
+  "path": "/Applications/Topaz Gigapixel AI.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Topaz Gigapixel AI.app/Contents/MacOS/Topaz Gigapixel AI",
+  "bundle_id": "com.topazlabs.TopazGigapixelAI",
+  "versions": [
+   "8.4.4"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Topaz Gigapixel AI\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "86065"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.topazlabs.TopazGigapixelAI' was running; will relaunch after installation.\nQuitting application 'com.topazlabs.TopazGigapixelAI'...\nApplication 'com.topazlabs.TopazGigapixelAI' quit successfully.\ninstaller: Package name is Topaz Gigapixel AI\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.topazlabs.TopazGigapixelAI'...\nApplication 'com.topazlabs.TopazGigapixelAI' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.topazlabs.TopazGigapixelAI' was running; will relaunch after installation.",
+  "Quitting application 'com.topazlabs.TopazGigapixelAI'...",
+  "Application 'com.topazlabs.TopazGigapixelAI' quit successfully.",
+  "Relaunching application 'com.topazlabs.TopazGigapixelAI'...",
+  "Application 'com.topazlabs.TopazGigapixelAI' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "86150",
+   "path": "/Applications/Topaz Gigapixel AI.app/Contents/MacOS/Topaz Gigapixel AI",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.topazlabs.TopazGigapixelAI' on '/'.\nremoving /Users/<user>/Library/Caches/Topaz Labs LLC/Topaz Gigapixel AI.\n/Users/<user>/Library/Preferences/com.topaz-labs-llc.Topaz Gigapixel AI.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.topazlabs.Topaz Gigapixel AI.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.topazlabs.TopazGigapixelAI.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.topazlabs.TopazGigapixelAI.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:43:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:43:03Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T14:42:51Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/topaz-gigapixel-ai_darwin-860-103521.json"
+}
