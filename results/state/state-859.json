@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "resharper/windows": 60037
  },
  "harness_installed": {
-  "miro/windows@859": true
+  "resharper/windows@859": true
  },
  "harness_pins": {}
 }

@@ -1,0 +1,121 @@
+{
+ "slug": "miro/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:33:46",
+ "catalog_version": "0.11.196",
+ "catalog_id": "733590e3f345",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:33:43Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T16:33:31Z"
+ },
+ "title_id": 60027,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 1,
+  "items": {
+   "data": [
+    "dir:C:\\Users\\<user>\\AppData\\Local\\realtimeboard-updater"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Miro for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.11.207"
+ ],
+ "package_version": "0.11.207",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Miro 0.11.207"
+  ],
+  "versions": [
+   "0.11.207"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": "Removing 'Miro 0.11.207' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\01f85b1b-f63c-544c-9e47-432831b23be6)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\RealtimeBoard\\Uninstall Miro.exe /currentuser /S\n  Uninstall exit code: 0\nMiro removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Miro for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2292",
+   "5564",
+   "6124",
+   "6384",
+   "12680",
+   "13064",
+   "13100"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling Miro for <host>\\<user>\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "4708",
+   "5100",
+   "5632",
+   "5836",
+   "6376",
+   "12872",
+   "13136"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing 'Miro 0.11.207' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\01f85b1b-f63c-544c-9e47-432831b23be6)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\RealtimeBoard\\Uninstall Miro.exe /currentuser /S\n  Uninstall exit code: 0\nMiro removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T12:43:19",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T16:43:17Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T16:42:55Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/miro_windows-859-123346.json",
+ "crosshost_of": "soak/2026-11-30/miro_windows-862-103319.json"
+}
