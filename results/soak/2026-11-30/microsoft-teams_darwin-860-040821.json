@@ -1,0 +1,111 @@
+{
+ "slug": "microsoft-teams/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:08:21",
+ "catalog_version": "26304.1206.5384.1209",
+ "catalog_id": "9eb9d10d0a52",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:08:14Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-29T23:17:39Z"
+ },
+ "title_id": 13120,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Teams\ninstaller: choices changes file '/tmp/choice_xml_Xzz' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26304.1206.5384.1209"
+ ],
+ "package_version": "26304.1206.5384.1209",
+ "context_after_install": {
+  "path": "/Applications/Microsoft Teams.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Microsoft Teams.app/Contents/MacOS/MSTeams",
+  "bundle_id": "com.microsoft.teams2",
+  "versions": [
+   "26304.1206.5384.1209"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "t.\n/Users/<user>/Library/Group Containers/*.com.microsoft.teams doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.microsoft.teams doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.microsoft.teams.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/Microsoft Teams Helper (Renderer) doesn't exist.\n/Users/<user>/Library/Logs/Microsoft Teams doesn't exist.\n/Users/<user>/Library/Preferences/com.microsoft.teams*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.teams*.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.microsoft.teams doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Teams\ninstaller: choices changes file '/tmp/choice_xml_d8d' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "59894"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.microsoft.teams2' was running; will relaunch after installation.\nQuitting application 'com.microsoft.teams2'...\nApplication 'com.microsoft.teams2' quit successfully.\ninstaller: Package name is Microsoft Teams\ninstaller: choices changes file '/tmp/choice_xml_l7Y' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.microsoft.teams2'...\nApplication 'com.microsoft.teams2' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.microsoft.teams2' was running; will relaunch after installation.",
+  "Quitting application 'com.microsoft.teams2'...",
+  "Application 'com.microsoft.teams2' quit successfully.",
+  "Relaunching application 'com.microsoft.teams2'...",
+  "Application 'com.microsoft.teams2' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "60030",
+   "path": "/Applications/Microsoft Teams.app/Contents/MacOS/MSTeams",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "emoving /Users/<user>/Library/Group Containers/UBF8T346G9.com.microsoft.teams.\n/Users/<user>/Library/HTTPStorages/com.microsoft.teams doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.microsoft.teams.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/Microsoft Teams Helper (Renderer) doesn't exist.\n/Users/<user>/Library/Logs/Microsoft Teams doesn't exist.\n/Users/<user>/Library/Preferences/com.microsoft.teams*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.microsoft.teams*.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.microsoft.teams doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:16:59",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:16:54Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T08:16:38Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-teams_darwin-860-040821.json"
+}

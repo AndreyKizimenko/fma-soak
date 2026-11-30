@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "microsoft-teams/darwin": 13120
+  "nova/darwin": 59487
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "microsoft-teams/darwin@860": true
+  "nova/darwin@860": true
  },
  "harness_pins": {}
 }
