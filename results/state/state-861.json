@@ -1,13 +1,7 @@
 {
- "harness_titles": {},
- "harness_installed": {
-  "sublime-text/windows@861": true
+ "harness_titles": {
+  "goland/windows": 59490
  },
- "harness_pins": {
-  "18520": {
-   "slug": "sublime-text/windows",
-   "version": "4.0.0.421500",
-   "at": "2026-11-30T04:31:06"
-  }
- }
+ "harness_installed": {},
+ "harness_pins": {}
 }
