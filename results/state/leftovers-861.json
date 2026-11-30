@@ -2,11 +2,11 @@
  "sql-server-management-studio/windows": {
   "slug": "sql-server-management-studio/windows",
   "plat": "windows",
-  "record": "results/soak/2026-11-30/sql-server-management-studio_windows-861-184905.json",
+  "record": "results/soak/2026-11-30/sql-server-management-studio_windows-861-191027.json",
   "items": [
    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{B8F87A96-2998-43A5-93BC-379FF776784F}"
   ],
-  "left_at": 1796080212.852541,
-  "due": 1796082012.852541
+  "left_at": 1796081263.5372922,
+  "due": 1796083063.5372922
  }
 }

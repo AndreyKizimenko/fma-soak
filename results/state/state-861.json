@@ -1,11 +1,9 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "sql-server-management-studio/windows": 60307
+  "miro/windows": 60027
  },
  "harness_installed": {
-  "docker/windows@861": true,
-  "sql-server-management-studio/windows@861": true
+  "docker/windows@861": true
  },
  "harness_pins": {}
 }
