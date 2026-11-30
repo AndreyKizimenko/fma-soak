@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-30",
+ "platform": "windows",
+ "host": 862,
+ "day_seed": "2026-11-30-windows",
+ "picks": [
+  {
+   "slug": "1password/windows",
+   "why": "priority twice_daily: last cycled 15 h ago",
+   "started": "2026-11-30T04:38:45",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/1password_windows-862-043845.json",
+   "cleanup": "kept: not added by the harness"
+  }
+ ]
+}

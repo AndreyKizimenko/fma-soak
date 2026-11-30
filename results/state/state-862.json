@@ -1,6 +1,6 @@
 {
- "harness_titles": {
-  "microsoft-dotnet-sdk-9/windows": 59198
- },
- "harness_installed": {}
+ "harness_titles": {},
+ "harness_installed": {
+  "slack/windows@862": true
+ }
 }
