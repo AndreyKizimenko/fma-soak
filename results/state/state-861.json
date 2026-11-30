@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "foxit-pdf-reader/windows": 60128
+  "fellow/windows": 60154
  },
  "harness_installed": {
-  "foxit-pdf-reader/windows@861": true
+  "fellow/windows@861": true
  },
  "harness_pins": {}
 }
