@@ -371,6 +371,22 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/usage-app_darwin-860-133432.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "utm/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:34:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/utm_darwin-860-133446.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "unclutter/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:43:21",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/unclutter_darwin-860-134321.json",
+   "cleanup": "removed"
   }
  ]
 }
