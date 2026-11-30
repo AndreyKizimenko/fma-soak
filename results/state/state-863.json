@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "python-3.13-arm64/windows": 59567
- },
- "harness_installed": {
-  "python-3.13-arm64/windows@863": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }
