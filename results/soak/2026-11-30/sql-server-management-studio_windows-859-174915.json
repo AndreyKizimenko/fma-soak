@@ -1,0 +1,113 @@
+{
+ "slug": "sql-server-management-studio/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T17:49:15",
+ "catalog_version": "22.12.1",
+ "catalog_id": "a503dead54df",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T21:49:13Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T21:48:38Z"
+ },
+ "title_id": 60307,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 23,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 355,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "22.12.1"
+ ],
+ "package_version": "22.12.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release"
+  ],
+  "names": [
+   "SQL Server Management Studio 22"
+  ],
+  "versions": [
+   "22.12.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 78,
+ "first_uninstall_output_tail": "st in the repository.\r\nWarning: [1df0:0003][2026-11-30T21:58:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [1df0:0003][2026-11-30T21:58:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [1df0:0003][2026-11-30T21:58:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [1df0:0003][2026-11-30T21:58:11] Setup expects one or more channel manifest in the repository.\r\n[1df0:0011][2026-11-30T21:58:11] ManifestVerifier Result: Success\r\n[1df0:0016][2026-11-30T21:58:11] ManifestVerifier Result: Success\r\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 185,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "12852"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 123,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nInstall exit code: 1\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "1852"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 108,
+ "second_uninstall_output_tail": "cts one or more channel manifest in the repository.\r\nWarning: [0988:001b][2026-11-30T22:08:07] Setup expects one or more channel manifest in the repository.\r\n[0988:0013][2026-11-30T22:08:07] ManifestVerifier Result: Success\r\n[0988:0010][2026-11-30T22:08:07] ManifestVerifier Result: Success\r\n[0988:0001][2026-11-30T22:08:07] Failed to delete temporary cache directory 'C:\\WINDOWS\\SystemTemp\\0plten4p.e2n'. Error: The process cannot access the file 'w4derq1r.json' because it is being used by another process.\r\n[0988:0001][2026-11-30T22:08:07] ManifestVerifier Result: Success\r\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-30T18:08:51",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T22:08:49Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T22:08:26Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-859-174915-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-859-174915-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sql-server-management-studio_windows-859-174915.json"
+}
