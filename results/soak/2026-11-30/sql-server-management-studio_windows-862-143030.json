@@ -1,0 +1,114 @@
+{
+ "slug": "sql-server-management-studio/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T14:30:30",
+ "catalog_version": "22.12.1",
+ "catalog_id": "a503dead54df",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T18:30:27Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T18:30:13Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60145,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 23,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 355,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "22.12.1"
+ ],
+ "package_version": "22.12.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release"
+  ],
+  "names": [
+   "SQL Server Management Studio 22"
+  ],
+  "versions": [
+   "22.12.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 108,
+ "first_uninstall_output_tail": "://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/9134db3156c43b8214eb271fb8a63e9f106b4a1b4c32f27c7c37ee394a9b90d2/SSMS.vsman' using engine 'WebClient'\r\n[3210:001e][2026-11-30T18:40:10] ManifestVerifier Result: Success\r\n[3210:001e][2026-11-30T18:40:10] Download of 'https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/9134db3156c43b8214eb271fb8a63e9f106b4a1b4c32f27c7c37ee394a9b90d2/SSMS.vsman' succeeded using engine 'WebClient'\r\n[3210:001e][2026-11-30T18:40:10] ManifestVerifier Result: Success\r\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 216,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "5152"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nInstall exit code: 1\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "7864"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 93,
+ "second_uninstall_output_tail": "32f27c7c37ee394a9b90d2/SSMS.vsman\" and using the channel URI \"https://aka.ms/ssms/22/release/channel\".\r\n[3818:0016][2026-11-30T18:50:10] Download requested: https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/9134db3156c43b8214eb271fb8a63e9f106b4a1b4c32f27c7c37ee394a9b90d2/SSMS.vsman\r\n[3818:001b][2026-11-30T18:50:10] Attempting download 'https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/9134db3156c43b8214eb271fb8a63e9f106b4a1b4c32f27c7c37ee394a9b90d2/SSMS.vsman' using engine 'WebClient'\r\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-30T14:50:41",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T18:50:39Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T18:50:27Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-862-143030-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-862-143030-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sql-server-management-studio_windows-862-143030.json"
+}
