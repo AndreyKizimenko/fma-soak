@@ -1,0 +1,93 @@
+{
+ "slug": "eclipse-temurin-jre-8/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T07:17:26",
+ "catalog_version": "8.0.514.1",
+ "catalog_id": "8637f83e647a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T11:17:25Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T11:16:56Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 59559,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (EC:44) [11:18:18:510]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (EC:44) [11:18:18:510]: Destroying RemoteAPI object.\r\nMSI (s) (EC:CC) [11:18:18:512]: Custom Action Manager thread ending.\r\nMSI (c) (6C:98) [11:18:18:514]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (6C:98) [11:18:18:514]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  11:18:18 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  11:18:18 ===",
+  "=== Verbose logging stopped: 11/30/2026  11:18:18 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.0.514.1"
+ ],
+ "package_version": "8.0.514.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.514.1-hotspot\\"
+  ],
+  "names": [
+   "Eclipse Temurin JRE with Hotspot 8u514-b01 (x64)"
+  ],
+  "versions": [
+   "8.0.514.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (EC:40) [11:20:26:529]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (EC:40) [11:20:26:529]: Destroying RemoteAPI object.\r\nMSI (s) (EC:A4) [11:20:26:529]: Custom Action Manager thread ending.\r\nMSI (c) (9C:40) [11:20:26:533]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (9C:40) [11:20:26:533]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  11:20:26 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  11:20:26 ===",
+  "=== Verbose logging stopped: 11/30/2026  11:20:26 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T07:22:31",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T11:22:31Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T11:22:18Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/eclipse-temurin-jre-8_windows-862-071726.json"
+}

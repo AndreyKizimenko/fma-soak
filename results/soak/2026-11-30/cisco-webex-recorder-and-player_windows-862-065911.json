@@ -1,0 +1,93 @@
+{
+ "slug": "cisco-webex-recorder-and-player/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T06:59:11",
+ "catalog_version": "45.6.4.8",
+ "catalog_id": "2a0d315faa85",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T10:59:07Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T10:58:45Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 59547,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (A0:24) [11:00:00:714]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (A0:24) [11:00:00:714]: Destroying RemoteAPI object.\r\nMSI (s) (A0:60) [11:00:00:714]: Custom Action Manager thread ending.\r\nMSI (c) (60:18) [11:00:00:717]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (60:18) [11:00:00:717]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  11:00:00 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  11:00:00 ===",
+  "=== Verbose logging stopped: 11/30/2026  11:00:00 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "45.6.4.8"
+ ],
+ "package_version": "45.6.4.8",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Webex Recorder and Player"
+  ],
+  "versions": [
+   "45.6.4.8"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (EC:44) [11:15:11:079]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (EC:44) [11:15:11:079]: Destroying RemoteAPI object.\r\nMSI (s) (EC:D0) [11:15:11:081]: Custom Action Manager thread ending.\r\nMSI (c) (20:08) [11:15:11:084]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (20:08) [11:15:11:084]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  11:15:11 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  11:15:11 ===",
+  "=== Verbose logging stopped: 11/30/2026  11:15:11 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T07:17:20",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T11:17:07Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T11:16:56Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cisco-webex-recorder-and-player_windows-862-065911.json"
+}

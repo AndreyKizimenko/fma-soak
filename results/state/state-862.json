@@ -1,6 +1,8 @@
 {
  "harness_titles": {
-  "cisco-webex-recorder-and-player/windows": 59547
+  "kiro/windows": 59561
  },
- "harness_installed": {}
+ "harness_installed": {
+  "kiro/windows@862": true
+ }
 }
