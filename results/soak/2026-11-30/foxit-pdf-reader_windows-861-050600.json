@@ -1,0 +1,26 @@
+{
+ "slug": "foxit-pdf-reader/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T05:06:00",
+ "catalog_version": "2026.2.1.39815",
+ "catalog_id": "1b905017f688",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T09:05:52Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T09:02:11Z"
+ },
+ "title_id": 59527,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+ "finished": "2026-11-30T05:06:36",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T09:06:28Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T09:02:11Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/foxit-pdf-reader_windows-861-050600.json"
+}
