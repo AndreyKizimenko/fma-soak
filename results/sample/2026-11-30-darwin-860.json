@@ -331,6 +331,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keepassxc_darwin-860-125130.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "melodics/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T12:58:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/melodics_darwin-860-125841.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dbeaver-community/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T13:07:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dbeaver-community_darwin-860-130805.json",
+   "cleanup": "removed"
   }
  ]
 }
