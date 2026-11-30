@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T03:28:23",
+ "built": "2026-11-30T07:42:28",
  "items": [
   {
    "issue": 55961,
@@ -1436,9 +1436,9 @@
     }
    ],
    "not_before": "2026-11-30T01:46:03",
-   "status": "pending",
-   "record": null,
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/goland_windows-861-043313.json",
+   "since": "2026-11-30T07:42:28"
   },
   {
    "issue": 57554,
@@ -1467,9 +1467,9 @@
     }
    ],
    "not_before": "2026-11-30T01:46:03",
-   "status": "pending",
-   "record": null,
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/intellij-idea_windows-861-044654.json",
+   "since": "2026-11-30T07:42:28"
   },
   {
    "issue": 57555,
@@ -3931,7 +3931,7 @@
    ],
    "not_before": "2026-11-30T02:27:37",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/devtoys_windows-861-050237.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4020,7 +4020,7 @@
    ],
    "not_before": "2026-11-30T02:29:19",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/transmission_darwin-865-035549.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4125,7 +4125,7 @@
    ],
    "not_before": "2026-11-30T02:29:19",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/elmedia-player_darwin-865-035551.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4146,7 +4146,7 @@
    ],
    "not_before": "2026-11-30T02:28:20",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/infix-pdf-editor_windows-861-050313.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4167,7 +4167,7 @@
    ],
    "not_before": "2026-11-30T02:27:37",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/protopie_windows-861-050347.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4209,7 +4209,7 @@
    ],
    "not_before": "2026-11-30T01:35:12",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/logi-options+_darwin-865-035552.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4229,9 +4229,9 @@
     }
    ],
    "not_before": "2026-11-30T01:37:37",
-   "status": "pending",
-   "record": null,
-   "since": "2026-11-30T03:28:23"
+   "status": "still broken",
+   "record": "soak/2026-11-30/visual-paradigm_darwin-860-034344.json",
+   "since": "2026-11-30T07:42:28"
   },
   {
    "issue": 60052,
@@ -4271,9 +4271,9 @@
     }
    ],
    "not_before": "2026-11-27T23:33:21",
-   "status": "pending",
-   "record": null,
-   "since": "2026-11-30T03:28:23"
+   "status": "fixed",
+   "record": "soak/2026-11-30/xnconvert_windows-859-033114.json",
+   "since": "2026-11-30T07:42:28"
   },
   {
    "issue": 60114,
@@ -4293,7 +4293,7 @@
    ],
    "not_before": "2026-11-30T01:38:18",
    "status": "pending",
-   "record": null,
+   "record": "soak/2026-11-30/adobe-creative-cloud_darwin-865-035553.json",
    "since": "2026-11-30T03:28:23"
   }
  ]

@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 5452,
+ "current_runs": 5736,
  "regressions": [],
  "catalog": [
   {
@@ -95,13 +95,12 @@
    "baseline": "findings",
    "current": "findings",
    "baseline_record": "soak/2026-11-17/docker_windows-862-044543.json",
-   "current_record": "soak/2026-11-29/docker_windows-862-060239.json",
+   "current_record": "soak/2026-11-30/docker_windows-862-054221.json",
    "findings": [
-    "S6: reinstall over the open app: the install over the open app ended as failed_install",
-    "leftover: the uninstall left 1 item the install created, still there 40 min later: dir:C:\\Program Files\\Docker"
+    "S6: reinstall over the open app: the install over the open app ended as failed_install"
    ],
    "triaged": [],
-   "why": "new failure shape S6, leftover",
+   "why": "new failure shape S6",
    "reproduced": true,
    "cause": "catalog: 4.99.0 -> 4.100.1",
    "check": null,
@@ -507,7 +506,7 @@
    "baseline": "pass",
    "current": "findings",
    "baseline_record": "soak/2026-11-17/signal_windows-861-131803.json",
-   "current_record": "soak/2026-11-28/signal_windows-861-223253.json",
+   "current_record": "soak/2026-11-30/signal_windows-861-042246.json",
    "findings": [
     "S4: self-service changed by pinning (#59238): True -> False"
    ],
@@ -593,7 +592,7 @@
    "baseline": "findings",
    "current": "findings",
    "baseline_record": "soak/2026-11-17/sublime-text_windows-861-133217.json",
-   "current_record": "soak/2026-11-28/sublime-text_windows-861-224113.json",
+   "current_record": "soak/2026-11-30/sublime-text_windows-861-043056.json",
    "findings": [
     "S4: self-service changed by pinning (#59238): True -> False"
    ],
@@ -666,7 +665,7 @@
    "baseline": "findings",
    "current": "findings",
    "baseline_record": "soak/2026-11-17/python-3.13-arm64_windows-864-043634.json",
-   "current_record": "soak/2026-11-23/python-3.13-arm64_windows-864-002353.json",
+   "current_record": "soak/2026-11-30/python-3.13-arm64_windows-864-040257.json",
    "findings": [
     "S1: inventory never reported the app after install + refetch"
    ],
@@ -711,29 +710,7 @@
    "passes_elsewhere": []
   }
  ],
- "host_only": [
-  {
-   "app": "p4v/darwin@865",
-   "kind": "lifecycle",
-   "baseline": "pass",
-   "current": "findings",
-   "baseline_record": "soak/2026-11-17/p4v_darwin-865-012221.json",
-   "current_record": "soak/2026-11-26/p4v_darwin-865-085400.json",
-   "findings": [
-    "add: add failed 500: x509: certificate has expired or is not yet valid: current time 2026-11-26T12:54:02Z is after 2026-11-25T23:59:59Z"
-   ],
-   "triaged": [],
-   "why": "passed on the baseline",
-   "reproduced": true,
-   "cause": null,
-   "check": null,
-   "passed_on_current": null,
-   "baseline_elsewhere": [],
-   "passes_elsewhere": [
-    860
-   ]
-  }
- ],
+ "host_only": [],
  "fixed": [
   {
    "app": "1password/windows@864",
@@ -762,6 +739,16 @@
    "current": "pass",
    "baseline_record": "soak/2026-11-16/bitwarden_windows-862-201710.json",
    "current_record": "soak/2026-11-23/bitwarden_windows-862-210025.json",
+   "findings": [],
+   "triaged": []
+  },
+  {
+   "app": "brave-browser/windows@859",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-17/brave-browser_windows-859-051337.json",
+   "current_record": "soak/2026-11-30/brave-browser_windows-859-043845.json",
    "findings": [],
    "triaged": []
   },
@@ -856,16 +843,6 @@
    "triaged": []
   },
   {
-   "app": "hides/darwin@865",
-   "kind": "lifecycle",
-   "baseline": "findings",
-   "current": "pass",
-   "baseline_record": "soak/2026-11-16/hides_darwin-865-075912.json",
-   "current_record": "soak/2026-11-23/hides_darwin-865-093747.json",
-   "findings": [],
-   "triaged": []
-  },
-  {
    "app": "netron/darwin@860",
    "kind": "lifecycle",
    "baseline": "findings",
@@ -881,7 +858,7 @@
    "baseline": "findings",
    "current": "pass",
    "baseline_record": "soak/2026-11-16/powershell-arm64_windows-864-190611.json",
-   "current_record": "soak/2026-11-26/powershell-arm64_windows-864-074819.json",
+   "current_record": "soak/2026-11-30/powershell-arm64_windows-864-033123.json",
    "findings": [],
    "triaged": []
   },
@@ -912,16 +889,6 @@
    "current": "pass",
    "baseline_record": "soak/2026-11-16/tower_windows-862-071612.json",
    "current_record": "soak/2026-11-27/tower_windows-862-135612.json",
-   "findings": [],
-   "triaged": []
-  },
-  {
-   "app": "transmission/darwin@865",
-   "kind": "lifecycle",
-   "baseline": "findings",
-   "current": "pass",
-   "baseline_record": "soak/2026-11-16/transmission_darwin-865-220823.json",
-   "current_record": "soak/2026-11-24/transmission_darwin-865-114113.json",
    "findings": [],
    "triaged": []
   },
@@ -966,6 +933,6 @@
    "triaged": []
   }
  ],
- "compared": 371,
+ "compared": 382,
  "canaries_not_yet_on_current": []
 }

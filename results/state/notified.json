@@ -687,6 +687,14 @@
   "tailscale-app/darwin@1935|leftover"
  ],
  "2026-11-30": [
-  "microsoft-dotnet-sdk-9/windows@861|S1"
+  "blender-arm64/windows@863|S1",
+  "chatgpt/darwin@1968|S1",
+  "docker/windows@862|S6",
+  "microsoft-dotnet-sdk-9/windows@859|S1",
+  "microsoft-dotnet-sdk-9/windows@861|S1",
+  "microsoft-dotnet-sdk-9/windows@862|S1",
+  "python-3.13-arm64/windows@864|S1",
+  "sublime-text/windows@861|S1",
+  "visual-paradigm/darwin@860|add"
  ]
 }

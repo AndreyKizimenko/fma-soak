@@ -1,0 +1,53 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/docker.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_uninstall.ps1"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "c1de0ce4a8",
+   "date": "2026-11-24",
+   "title": "Install DevToys, Webex and Docker Desktop where users can run them (#59708)"
+  },
+  {
+   "sha": "7d33110476",
+   "date": "2026-05-14",
+   "title": "Update Fleet-maintained apps (#45503)"
+  },
+  {
+   "sha": "746ecb4166",
+   "date": "2026-04-08",
+   "title": "Update Cursor and Docker metadata (#43256)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 53287,
+   "state": "open",
+   "title": "Duplicate Docker FMA"
+  },
+  {
+   "number": 59066,
+   "state": "open",
+   "title": "Clear `fleetctl package --type=msi` error when Docker isn't running"
+  },
+  {
+   "number": 27767,
+   "state": "open",
+   "title": "Fleet-maintained apps for Windows: installing Docker on Windows requires a reboot"
+  },
+  {
+   "number": 42691,
+   "state": "open",
+   "title": "Clean up docker image publishing behavior"
+  },
+  {
+   "number": 50503,
+   "state": "open",
+   "title": "Generate Windows .msi fleetd installers in pure Go (remove fleetdm/wix Docker dependency)"
+  }
+ ]
+}

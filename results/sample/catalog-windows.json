@@ -518,7 +518,5 @@
   "zotero/windows": null,
   "zulip/windows": null
  },
- "removed": [
-  "windsurf/windows"
- ]
+ "removed": []
 }

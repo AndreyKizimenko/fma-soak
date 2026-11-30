@@ -1,0 +1,39 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/visual-paradigm/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/visual-paradigm.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "503851ac38",
+   "date": "2026-11-30",
+   "title": "Point Visual Paradigm (macOS) at the vendor's rolling 18.1 download (#60129)"
+  },
+  {
+   "sha": "c6899a65fe",
+   "date": "2026-11-19",
+   "title": "Unfreeze 16 Fleet-maintained apps that pass validation (#59297)"
+  },
+  {
+   "sha": "2b77376bcb",
+   "date": "2026-10-10",
+   "title": "Update Fleet-maintained apps (#55319)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 60013,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned"
+  },
+  {
+   "number": 60052,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned inst"
+  }
+ ]
+}
