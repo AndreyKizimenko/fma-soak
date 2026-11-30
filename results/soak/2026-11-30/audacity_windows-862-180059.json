@@ -1,0 +1,93 @@
+{
+ "slug": "audacity/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T18:00:59",
+ "catalog_version": "4.0.2.263060742",
+ "catalog_id": "0989d7d7ff3a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T22:00:57Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T22:00:42Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60314,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "147287035 \r\nMSI (s) (C8:9C) [22:01:50:842]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C8:9C) [22:01:50:842]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (5C:14) [22:01:50:844]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (5C:14) [22:01:50:846]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  22:01:50 ===\r\n\r\nNo Audacity 3.x install found\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  22:01:50 ===",
+  "=== Verbose logging stopped: 11/30/2026  22:01:50 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.0.2.263060742"
+ ],
+ "package_version": "4.0.2.263060742",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Audacity 4\\"
+  ],
+  "names": [
+   "Audacity 4.0"
+  ],
+  "versions": [
+   "4.0.2.263060742"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 47,
+ "first_uninstall_output_tail": "Uninstalled {6CECECEA-CC25-46AF-AACE-DD7EA6FB83D3}\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "147287035 \r\nMSI (s) (C8:DC) [22:05:02:095]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C8:DC) [22:05:02:095]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (60:18) [22:05:02:097]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (60:18) [22:05:02:099]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  22:05:02 ===\r\n\r\nNo Audacity 3.x install found\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  22:05:02 ===",
+  "=== Verbose logging stopped: 11/30/2026  22:05:02 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstalled {6CECECEA-CC25-46AF-AACE-DD7EA6FB83D3}\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T18:07:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T22:07:11Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T22:06:59Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/audacity_windows-862-180059.json"
+}

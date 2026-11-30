@@ -1,8 +1,6 @@
 {
  "harness_titles": {
-  "audacity/windows": 60314
+  "audiveris/windows": 60320
  },
- "harness_installed": {
-  "audacity/windows@862": true
- }
+ "harness_installed": {}
 }

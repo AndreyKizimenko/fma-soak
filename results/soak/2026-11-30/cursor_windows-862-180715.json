@@ -1,0 +1,133 @@
+{
+ "slug": "cursor/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T18:07:15",
+ "catalog_version": "3.32.10",
+ "catalog_id": "789cfe96bdb1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T22:07:13Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T22:06:59Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 35197,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 93,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.32.10"
+ ],
+ "package_version": "3.32.10",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\cursor\\"
+  ],
+  "names": [
+   "Cursor"
+  ],
+  "versions": [
+   "3.32.10"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\cursor\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1544",
+   "4308",
+   "6940",
+   "9528",
+   "10604",
+   "11240",
+   "11636",
+   "12320",
+   "12600",
+   "13372"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 93,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping Cursor (PID 1544) before installing.\nStopping Cursor (PID 4308) before installing.\nStopping Cursor (PID 6940) before installing.\nStopping Cursor (PID 9528) before installing.\nStopping Cursor (PID 10604) before installing.\nStopping Cursor (PID 11240) before installing.\nStopping Cursor (PID 11636) before installing.\nStopping Cursor (PID 12320) before installing.\nStopping Cursor (PID 12600) before installing.\nStopping Cursor (PID 13372) before installing.\nStopping Cursor (PID 15048) before installing.\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping Cursor (PID 1544) before installing.",
+  "Stopping Cursor (PID 4308) before installing.",
+  "Stopping Cursor (PID 6940) before installing.",
+  "Stopping Cursor (PID 9528) before installing.",
+  "Stopping Cursor (PID 10604) before installing.",
+  "Stopping Cursor (PID 11240) before installing.",
+  "Stopping Cursor (PID 11636) before installing.",
+  "Stopping Cursor (PID 12320) before installing.",
+  "Stopping Cursor (PID 12600) before installing.",
+  "Stopping Cursor (PID 13372) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "5444",
+   "5680",
+   "6940",
+   "9048",
+   "10084",
+   "12956",
+   "13700",
+   "14188",
+   "14820"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\cursor\\unins000.exe\nUninstall args: /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T18:18:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T22:18:11Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T22:17:48Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cursor_windows-862-180715.json"
+}
