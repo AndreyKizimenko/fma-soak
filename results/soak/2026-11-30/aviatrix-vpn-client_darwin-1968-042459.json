@@ -1,0 +1,123 @@
+{
+ "slug": "aviatrix-vpn-client/darwin",
+ "host": 1968,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:24:59",
+ "catalog_version": "3.0.2",
+ "catalog_id": "efe49a6c1bc8",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:24:55Z",
+  "restarted": "2026-11-30T07:25:16.629455Z",
+  "software_updated": "2026-11-30T08:24:17Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 59481,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 4,
+  "left": 1,
+  "items": {
+   "data": [
+    "/Library/Application Support/Tunnelblick"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Aviatrix VPN Client\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.0.2"
+ ],
+ "package_version": "3.0.2",
+ "context_after_install": {
+  "path": "/Applications/Aviatrix VPN Client.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Aviatrix VPN Client.app/Contents/MacOS/Aviatrix VPN Client",
+  "bundle_id": "org.pythonmac.unspecified.AviatrixVPNClient",
+  "versions": [
+   "3.0.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "atrix.VPNClient\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.Aviatrix.VPNClient' on '/'.\nremoving /Library/Application Support/Aviatrix VPN Client.\n/Users/<user>/Library/Aviatrix doesn't exist.\n/Users/<user>/Library/Logs/AviatrixVPNC doesn't exist.\n/Users/<user>/Library/Preferences/org.pythonmac.unspecified.AviatrixVPNClient.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.pythonmac.unspecified.AviatrixVPNClient.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Aviatrix VPN Client\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3908"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'org.pythonmac.unspecified.AviatrixVPNClient' was running; will relaunch after installation.\nQuitting application 'org.pythonmac.unspecified.AviatrixVPNClient'...\nApplication 'org.pythonmac.unspecified.AviatrixVPNClient' quit successfully.\ninstaller: Package name is Aviatrix VPN Client\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'org.pythonmac.unspecified.AviatrixVPNClient'...\nApplication 'org.pythonmac.unspecified.AviatrixVPNClient' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'org.pythonmac.unspecified.AviatrixVPNClient' was running; will relaunch after installation.",
+  "Quitting application 'org.pythonmac.unspecified.AviatrixVPNClient'...",
+  "Application 'org.pythonmac.unspecified.AviatrixVPNClient' quit successfully.",
+  "Relaunching application 'org.pythonmac.unspecified.AviatrixVPNClient'...",
+  "Application 'org.pythonmac.unspecified.AviatrixVPNClient' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "4802",
+   "path": "/Applications/Aviatrix VPN Client.app/Contents/MacOS/Aviatrix VPN Client",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "-files \"com.Aviatrix.VPNClient\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.Aviatrix.VPNClient' on '/'.\nremoving /Library/Application Support/Aviatrix VPN Client.\nremoving /Users/<user>/Library/Aviatrix.\nremoving /Users/<user>/Library/Logs/AviatrixVPNC.\nremoving /Users/<user>/Library/Preferences/org.pythonmac.unspecified.AviatrixVPNClient.plist.\n/Users/<user>/Library/Saved Application State/org.pythonmac.unspecified.AviatrixVPNClient.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:35:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:35:52Z",
+  "restarted": "2026-11-30T07:25:16.629455Z",
+  "software_updated": "2026-11-30T08:35:12Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aviatrix-vpn-client_darwin-1968-042459.json"
+}

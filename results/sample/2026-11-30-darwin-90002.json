@@ -1,0 +1,72 @@
+{
+ "date": "2026-11-30",
+ "platform": "darwin",
+ "host": 90002,
+ "day_seed": "2026-11-30-darwin",
+ "picks": [
+  {
+   "slug": "chatgpt/darwin",
+   "why": "priority daily: last cycled 26 h ago",
+   "started": "2026-11-30T03:32:43",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/chatgpt_darwin-1968-035846.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "aviatrix-vpn-client/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:24:59",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aviatrix-vpn-client_darwin-1968-042459.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "kiro-cli/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:35:57",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/kiro-cli_darwin-1968-043557.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "kitty/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:47:28",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/kitty_darwin-1968-044728.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cork/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:56:44",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cork_darwin-1968-045644.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "proton-mail-bridge/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:07:27",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proton-mail-bridge_darwin-1968-050727.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pronotes/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:08:06",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pronotes_darwin-1968-050806.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "preform/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:08:41",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/preform_darwin-1968-050842.json",
+   "cleanup": "removed"
+  }
+ ]
+}

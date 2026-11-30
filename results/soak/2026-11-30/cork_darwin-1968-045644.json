@@ -1,0 +1,117 @@
+{
+ "slug": "cork/darwin",
+ "host": 1968,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:56:44",
+ "catalog_version": "2.1.2.1",
+ "catalog_id": "acdf5808ef73",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:56:43Z",
+  "restarted": "2026-11-30T07:25:16.629455Z",
+  "software_updated": "2026-11-30T08:56:10Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 59511,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.1.2.1"
+ ],
+ "package_version": "2.1.2.1",
+ "context_after_install": {
+  "path": "/Applications/Cork.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Cork.app/Contents/MacOS/Cork",
+  "bundle_id": "eu.davidbures.cork",
+  "versions": [
+   "2.1.2.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Documents/Cork doesn't exist.\n/Users/<user>/Library/Application Support/Cork doesn't exist.\n/Users/<user>/Library/Caches/com.davidbures.cork doesn't exist.\n/Users/<user>/Library/Caches/eu.davidbures.cork doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.davidbures.cork doesn't exist.\n/Users/<user>/Library/HTTPStorages/eu.davidbures.cork doesn't exist.\n/Users/<user>/Library/Preferences/com.davidbures.cork.plist doesn't exist.\n/Users/<user>/Library/Preferences/eu.davidbures.cork.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.davidbures.cork.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "64332"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'eu.davidbures.cork' was running; will relaunch after installation.\nQuitting application 'eu.davidbures.cork'...\nApplication 'eu.davidbures.cork' quit successfully.\nRelaunching application 'eu.davidbures.cork'...\nApplication 'eu.davidbures.cork' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'eu.davidbures.cork' was running; will relaunch after installation.",
+  "Quitting application 'eu.davidbures.cork'...",
+  "Application 'eu.davidbures.cork' quit successfully.",
+  "Relaunching application 'eu.davidbures.cork'...",
+  "Application 'eu.davidbures.cork' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "66264",
+   "path": "/Applications/Cork.app/Contents/MacOS/Cork",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/Users/<user>/Documents/Cork doesn't exist.\nremoving /Users/<user>/Library/Application Support/Cork.\n/Users/<user>/Library/Caches/com.davidbures.cork doesn't exist.\nremoving /Users/<user>/Library/Caches/eu.davidbures.cork.\n/Users/<user>/Library/HTTPStorages/com.davidbures.cork doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/eu.davidbures.cork.\n/Users/<user>/Library/Preferences/com.davidbures.cork.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/eu.davidbures.cork.plist.\n/Users/<user>/Library/Saved Application State/com.davidbures.cork.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T05:07:24",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T09:07:22Z",
+  "restarted": "2026-11-30T07:25:16.629455Z",
+  "software_updated": "2026-11-30T09:06:42Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cork_darwin-1968-045644.json"
+}
