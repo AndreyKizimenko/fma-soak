@@ -315,6 +315,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-azure-storage-explorer_darwin-860-111617.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "notepadexe/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T12:44:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/notepadexe_darwin-860-124441.json",
+   "cleanup": "removed"
   }
  ]
 }
