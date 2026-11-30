@@ -1,6 +1,7 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "tableau-reader/windows": 60172
  },
  "harness_installed": {},
  "harness_pins": {}
