@@ -1,0 +1,84 @@
+{
+ "slug": "blender-arm64/windows",
+ "host": 863,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:42:49",
+ "catalog_version": "5.3.0",
+ "catalog_id": "35346694df50",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:42:37Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-30T08:42:26Z"
+ },
+ "title_id": 59498,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 33,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "7:997]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (B0:5C) [08:44:07:997]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (B0:5C) [08:44:07:997]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A4:DC) [08:44:07:997]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A4:DC) [08:44:07:997]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  8:44:07 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  8:44:07 ===",
+  "=== Verbose logging stopped: 11/30/2026  8:44:07 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "5.3.0",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "5:671]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (D8:E4) [09:01:35:671]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (D8:E4) [09:01:35:671]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (24:7C) [09:01:35:671]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (24:7C) [09:01:35:671]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  9:01:35 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  9:01:35 ===",
+  "=== Verbose logging stopped: 11/30/2026  9:01:35 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall": "skipped: no app path or name to open",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-30T05:03:18",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T09:03:10Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-11-30T09:02:57Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/blender-arm64_windows-863-044249-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/blender-arm64_windows-863-044249-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/blender-arm64_windows-863-044249.json"
+}
