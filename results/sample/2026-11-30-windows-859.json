@@ -355,6 +355,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nodejs-24_windows-859-154120.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "datagrip/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:48:17",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/datagrip_windows-859-154817.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "db-browser-for-sqlite/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:01:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/db-browser-for-sqlite_windows-859-160138.json",
+   "cleanup": "removed"
   }
  ]
 }

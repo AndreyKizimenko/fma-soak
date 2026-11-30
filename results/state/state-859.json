@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "datagrip/windows": 60240
+  "cyberduck-cli/windows": 60262
  },
  "harness_installed": {
-  "datagrip/windows@859": true
+  "cyberduck-cli/windows@859": true
  },
  "harness_pins": {}
 }
