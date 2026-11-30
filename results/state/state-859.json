@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "certify-the-web/windows": 60059
+  "aws-sam-cli/windows": 60066
  },
  "harness_installed": {
-  "certify-the-web/windows@859": true
+  "aws-sam-cli/windows@859": true
  },
  "harness_pins": {}
 }

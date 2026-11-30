@@ -211,6 +211,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/front_windows-859-125514.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "certify-the-web/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T13:05:26",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/certify-the-web_windows-859-130547.json",
+   "cleanup": "removed"
   }
  ]
 }
