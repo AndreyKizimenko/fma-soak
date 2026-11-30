@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "lightburn/darwin": 60244
+  "loop/darwin": 60258
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "lightburn/darwin@860": true
+  "loop/darwin@860": true
  },
  "harness_pins": {}
 }

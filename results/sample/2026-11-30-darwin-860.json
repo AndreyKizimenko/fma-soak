@@ -499,6 +499,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/launchbar_darwin-860-154344.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "lightburn/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:51:15",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lightburn_darwin-860-155115.json",
+   "cleanup": "removed"
   }
  ]
 }
