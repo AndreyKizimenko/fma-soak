@@ -51,6 +51,38 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/batfi_darwin-860-044758.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "openboard/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:54:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/openboard_darwin-860-045419.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rocket/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:01:41",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rocket_darwin-860-050141.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rsyncui/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:02:16",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rsyncui_darwin-860-050216.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "iina/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T05:02:50",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/iina_darwin-860-050250.json",
+   "cleanup": "removed"
   }
  ]
 }
