@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "balenaetcher/windows": 20143
+  "bambu-studio/windows": 60089
  },
  "harness_installed": {
-  "balenaetcher/windows@862": true
+  "bambu-studio/windows@862": true
  }
 }
