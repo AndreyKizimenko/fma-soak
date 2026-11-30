@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "sql-server-management-studio/windows": 60307
+ },
  "harness_installed": {
-  "viscosity/windows@859": true
+  "sql-server-management-studio/windows@859": true
  },
  "harness_pins": {}
 }
