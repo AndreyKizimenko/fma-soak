@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "avs-media-player/windows": 60351
+  "azul-zulu-25-jdk/windows": 60374
  },
  "harness_installed": {
-  "avs-media-player/windows@862": true
+  "azul-zulu-25-jdk/windows@862": true
  }
 }
