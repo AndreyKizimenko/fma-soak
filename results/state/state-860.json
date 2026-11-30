@@ -1,7 +1,7 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "antinote/darwin": 59771
+  "exifrenamer/darwin": 59782
  },
  "harness_installed": {
   "herdr/darwin@860": true
