@@ -1,0 +1,100 @@
+{
+ "slug": "draftable-desktop/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:08:05",
+ "catalog_version": "26.11.1",
+ "catalog_id": "9c40ffc52359",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:08:05Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T17:07:18Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60062,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 7,
+  "left": 2,
+  "items": {
+   "data": [
+    "dir:C:\\Users\\<user>\\AppData\\Local\\DraftableDesktop",
+    "dir:C:\\Users\\<user>\\AppData\\Local\\DraftableDesktop"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (04:38) [17:10:11:102]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (04:38) [17:10:11:106]: Destroying RemoteAPI object.\r\nMSI (s) (04:90) [17:10:11:106]: Custom Action Manager thread ending.\r\nMSI (c) (74:D8) [17:10:11:110]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (74:D8) [17:10:11:112]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  17:10:11 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  17:10:11 ===",
+  "=== Verbose logging stopped: 11/30/2026  17:10:11 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26.11.1"
+ ],
+ "package_version": "26.11.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files (x86)\\Draftable\\Draftable Desktop\\"
+  ],
+  "names": [
+   "Draftable Desktop"
+  ],
+  "versions": [
+   "26.11.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 47,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (04:90) [17:14:03:024]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (04:90) [17:14:03:028]: Destroying RemoteAPI object.\r\nMSI (s) (04:B8) [17:14:03:028]: Custom Action Manager thread ending.\r\nMSI (c) (6C:20) [17:14:03:030]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (6C:20) [17:14:03:032]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  17:14:03 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  17:14:02 ===",
+  "=== Verbose logging stopped: 11/30/2026  17:14:03 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 62,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:16:50",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:16:47Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T17:16:25Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/draftable-desktop_windows-862-130805.json"
+}

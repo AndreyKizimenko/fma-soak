@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "spotify/windows": 18519
+  "ultimaker-cura/windows": 60071
  },
  "harness_installed": {
-  "spotify/windows@862": true
+  "ultimaker-cura/windows@862": true
  }
 }
