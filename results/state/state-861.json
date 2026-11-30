@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "thorium/windows": 25880
+  "foxit-pdf-reader/windows": 60128
  },
  "harness_installed": {
-  "thorium/windows@861": true
+  "foxit-pdf-reader/windows@861": true
  },
  "harness_pins": {}
 }
