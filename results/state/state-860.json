@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "mindmac/darwin": 60130
+  "dockside/darwin": 60153
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "mindmac/darwin@860": true
+  "dockside/darwin@860": true
  },
  "harness_pins": {}
 }

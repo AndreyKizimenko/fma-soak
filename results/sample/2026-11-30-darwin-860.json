@@ -411,6 +411,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/notunes_darwin-860-141103.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "mindmac/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:17:11",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mindmac_darwin-860-141711.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dockdoor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:23:50",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dockdoor_darwin-860-142350.json",
+   "cleanup": "removed"
   }
  ]
 }
