@@ -1,0 +1,104 @@
+{
+ "date": "2026-11-30",
+ "platform": "darwin",
+ "host": 90004,
+ "day_seed": "2026-11-30-darwin",
+ "picks": [
+  {
+   "slug": "spotify/darwin",
+   "why": "priority daily: last cycled 27 h ago",
+   "started": "2026-11-30T03:32:49",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/spotify_darwin-1971-033249.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "apparency/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:45:40",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/apparency_darwin-1971-034540.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "asset-catalog-tinkerer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:55:31",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/asset-catalog-tinkerer_darwin-1971-035531.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ibm-notifier/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:06:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ibm-notifier_darwin-1971-040616.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sqlpro-for-mysql/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:15:37",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sqlpro-for-mysql_darwin-1971-041537.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "privileges/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:25:32",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/privileges_darwin-1971-042532.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pulsar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:37:18",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pulsar_darwin-1971-043718.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "phoenix-slides/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:48:43",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/phoenix-slides_darwin-1971-044843.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sqlpro-for-sqlite/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:59:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sqlpro-for-sqlite_darwin-1971-045919.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "canva/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:10:05",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/canva_darwin-1971-051005.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sketch/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T05:10:40",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sketch_darwin-1971-051040.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "firealpaca/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T05:11:17",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firealpaca_darwin-1971-051118.json",
+   "cleanup": "removed"
+  }
+ ]
+}
