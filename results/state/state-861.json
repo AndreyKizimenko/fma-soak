@@ -3,8 +3,6 @@
   "miro/windows": 60027,
   "azul-zulu-25-jre/windows": 60257
  },
- "harness_installed": {
-  "azul-zulu-25-jre/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
