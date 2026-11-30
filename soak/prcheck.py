@@ -22,7 +22,8 @@ head commit already checked is skipped until the PR gets a new one (results/stat
 
   python3 prcheck.py plan --out plan.json     static checks + drafts, and the host-cycle plan for prhost.py
   python3 prcheck.py run                      every open PR with manifest changes
-  python3 prcheck.py run --pr 60108 --force   one PR, again even if its head was checked
+  python3 prcheck.py run --pr 60108 --force   one PR, again even if its head was checked (static
+                                               checks and host cycles)
   python3 prcheck.py run --no-download        skip the installer download (static checks only)
 """
 import argparse, datetime, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.request
@@ -274,7 +275,8 @@ def host_done(h):
     return h is not None and (h.get("outcome") != "running" or h.get("attempt", 1) >= MAX_ATTEMPTS)
 
 
-def check_pr(pr, do_download=True, dl=download, get=fetch, base_of=merge_base):
+def check_pr(pr, do_download=True, dl=download, get=fetch, base_of=merge_base, redo_host=False):
+    """redo_host (--force): drop this head's earlier host results, so the cycle runs again from attempt 1."""
     mb = base_of(pr["base"], pr["head"])
     apps = []
     for f in sorted(pr["files"], key=lambda f: f["path"]):
@@ -287,6 +289,11 @@ def check_pr(pr, do_download=True, dl=download, get=fetch, base_of=merge_base):
         elif plat not in HOST_PLATFORMS:
             h = f"not run: no {plat} host for PR checks is set up"
         else:
+            if redo_host:
+                try:
+                    os.remove(os.path.join(HOST_DIR, f"{pr['number']}-{pr['head'][:10]}-{app}_{plat}.json"))
+                except FileNotFoundError:
+                    pass
             h = host_result(pr, slug)
         a = check_app(slug, old, new, dl, do_download, host=h)
         a["path"] = f["path"]
@@ -325,7 +332,7 @@ def run(numbers=None, force=False, do_download=True, plan_out=None):
         if not force and st.get(key, {}).get("head") == pr["head"] and not st[key].get("host_pending"):
             print(f"#{pr['number']}: head {pr['head'][:10]} already checked ({st[key]['verdict']})")
             continue
-        apps = check_pr(pr, do_download)
+        apps = check_pr(pr, do_download, redo_host=force)
         checked.append((pr, apps))
         v = pr_verdict(apps)
         os.makedirs(DRAFTS, exist_ok=True)

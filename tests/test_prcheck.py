@@ -184,6 +184,13 @@ class Host(unittest.TestCase):
         self.assertFalse(a["host_pending"])
         self.assertIn("didn't finish", self.host([a], "foo/darwin")["detail"])
 
+    def test_force_redoes_a_final_host_result(self):
+        self.write("foo/darwin", outcome="findings (reproduced on retry)", findings=["[install] x"], attempt=1)
+        self.assertFalse(next(a for a in self.apps(self.PR) if a["slug"] == "foo/darwin")["host_pending"])
+        apps = P.check_pr(self.PR, dl=ok_dl, get=self.get, base_of=lambda b, h: "m" * 40, redo_host=True)
+        self.assertTrue(next(a for a in apps if a["slug"] == "foo/darwin")["host_pending"])
+        self.assertIsNone(P.host_result(self.PR, "foo/darwin"))  # attempt count starts over
+
     def test_platform_without_host_not_pending(self):
         with mock.patch.object(P, "HOST_PLATFORMS", {"darwin"}):
             apps = self.apps(self.PR)
