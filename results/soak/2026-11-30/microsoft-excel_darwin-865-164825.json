@@ -1,0 +1,25 @@
+{
+ "slug": "microsoft-excel/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:48:25",
+ "catalog_version": "16.115.2",
+ "catalog_id": "3d72e9515bbc",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:48:15Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T20:27:52Z"
+ },
+ "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+ "finished": "2026-11-30T16:48:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:48:25Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T20:27:52Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-excel_darwin-865-164825.json",
+ "crosshost_of": "soak/2026-11-30/microsoft-excel_darwin-1981-150418.json"
+}

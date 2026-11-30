@@ -3275,6 +3275,1102 @@
    "outcome": "skipped: host low on disk (3.79 GB free of 99.48, below disk.min_gb 5)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/anka-virtualization_darwin-865-122627.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "priority twice_daily: last cycled 32 h ago",
+   "started": "2026-11-30T16:48:28",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/slack_darwin-865-164828.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "brave-browser/darwin",
+   "why": "priority twice_weekly: last cycled 110 h ago",
+   "started": "2026-11-30T16:48:29",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/brave-browser_darwin-865-164830.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "libreoffice/darwin",
+   "why": "priority twice_weekly: last cycled 100 h ago",
+   "started": "2026-11-30T16:48:31",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/libreoffice_darwin-865-164831.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "logi-options+/darwin",
+   "why": "priority twice_weekly: last cycled 92 h ago",
+   "started": "2026-11-30T16:48:32",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/logi-options+_darwin-865-164832.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "microsoft-teams/darwin",
+   "why": "priority twice_daily: last cycled 13 h ago",
+   "started": "2026-11-30T16:48:33",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-teams_darwin-865-164833.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "windows-app/darwin",
+   "why": "priority twice_weekly: last cycled 86 h ago",
+   "started": "2026-11-30T16:48:34",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/windows-app_darwin-865-164834.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "wireshark-app/darwin",
+   "why": "priority twice_weekly: last cycled 86 h ago",
+   "started": "2026-11-30T16:48:36",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/wireshark-app_darwin-865-164836.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "simple-comic/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:37",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/simple-comic_darwin-865-164837.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "nordvpn/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:39",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nordvpn_darwin-865-164839.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "okta-advanced-server-access/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:40",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/okta-advanced-server-access_darwin-865-164840.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "omnigraffle/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:42",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/omnigraffle_darwin-865-164842.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "nightfall/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:43",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nightfall_darwin-865-164843.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "openlens/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:45",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/openlens_darwin-865-164845.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "optimus-player/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:46",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/optimus-player_darwin-865-164846.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "fantastical/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T16:48:47",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fantastical_darwin-865-164848.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "command-tab-plus/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:49",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/command-tab-plus_darwin-865-164849.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "companion/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:51",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/companion_darwin-865-164851.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "cursr/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:52",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cursr_darwin-865-164852.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "darkmodebuddy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:54",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/darkmodebuddy_darwin-865-164854.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "postgres-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:55",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/postgres-app_darwin-865-164855.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "pppc-utility/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:57",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pppc-utility_darwin-865-164857.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "lunatask/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:48:58",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lunatask_darwin-865-164858.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "hammerspoon/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:00",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hammerspoon_darwin-865-164900.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "hex-fiend/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:01",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hex-fiend_darwin-865-164901.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "grammarly-desktop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:03",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/grammarly-desktop_darwin-865-164903.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "hides/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:04",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hides_darwin-865-164904.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "hidock/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:06",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hidock_darwin-865-164906.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "home-assistant/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:07",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/home-assistant_darwin-865-164907.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "intellidock/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:09",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/intellidock_darwin-865-164909.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "jabra-direct/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:10",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/jabra-direct_darwin-865-164911.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "proxifier/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:12",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proxifier_darwin-865-164912.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "advanced-renamer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:13",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/advanced-renamer_darwin-865-164913.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "airdroid/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:15",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/airdroid_darwin-865-164915.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "aldente/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:16",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aldente_darwin-865-164916.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "fission/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:18",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fission_darwin-865-164918.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "disk-drill/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:19",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/disk-drill_darwin-865-164919.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "eaglefiler/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:21",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/eaglefiler_darwin-865-164921.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "p4v/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:22",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/p4v_darwin-865-164922.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "webex/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:24",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/webex_darwin-865-164924.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zeplin/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:25",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zeplin_darwin-865-164925.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "versions/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:27",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/versions_darwin-865-164927.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "protonvpn/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:28",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/protonvpn_darwin-865-164928.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "fork/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:30",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fork_darwin-865-164930.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "mimestream/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:31",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mimestream_darwin-865-164931.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "mindmanager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:33",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mindmanager_darwin-865-164933.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "piezo/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:34",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/piezo_darwin-865-164934.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "plex-media-server/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:36",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/plex-media-server_darwin-865-164936.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "plugdata/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:37",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/plugdata_darwin-865-164937.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "clop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:38",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/clop_darwin-865-164939.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "fetch-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:40",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fetch-app_darwin-865-164940.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "file-juicer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:42",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/file-juicer_darwin-865-164942.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "firefly-shimmer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:43",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefly-shimmer_darwin-865-164943.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "free-download-manager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:45",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/free-download-manager_darwin-865-164945.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "geany/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:46",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/geany_darwin-865-164946.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zotero/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:48",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zotero_darwin-865-164948.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "magicquit/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:49",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/magicquit_darwin-865-164949.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "sourcetree/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:51",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sourcetree_darwin-865-164951.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "superwhisper/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:52",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/superwhisper_darwin-865-164952.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "gitfinder/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:54",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gitfinder_darwin-865-164954.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "xquartz/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:55",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/xquartz_darwin-865-164955.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "ndi-tools/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:57",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ndi-tools_darwin-865-164957.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "appcleaner/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:49:58",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/appcleaner_darwin-865-164958.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "archaeology/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:00",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/archaeology_darwin-865-165000.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "asana/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:01",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/asana_darwin-865-165001.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "citrix-workspace/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:03",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/citrix-workspace_darwin-865-165003.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "julia-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:04",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/julia-app_darwin-865-165004.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "keka/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:06",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/keka_darwin-865-165006.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "xnapper/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:07",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/xnapper_darwin-865-165007.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "rize/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:09",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rize_darwin-865-165009.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "rocket-chat/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:10",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rocket-chat_darwin-865-165010.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "pearcleaner/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:11",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pearcleaner_darwin-865-165012.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "locationsimulator/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:13",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/locationsimulator_darwin-865-165013.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "lulu/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:14",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lulu_darwin-865-165015.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "pcoipclient/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:16",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pcoipclient_darwin-865-165016.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "origami-studio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:17",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/origami-studio_darwin-865-165018.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "pastebot/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:19",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pastebot_darwin-865-165019.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "processspy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:20",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/processspy_darwin-865-165021.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "mos/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:22",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mos_darwin-865-165022.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "nextcloud-talk/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:23",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nextcloud-talk_darwin-865-165023.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "pycharm/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:25",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pycharm_darwin-865-165025.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "microsoft-365-copilot/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:26",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-365-copilot_darwin-865-165026.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "modern-csv/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:28",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/modern-csv_darwin-865-165028.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "dbvisualizer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:29",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dbvisualizer_darwin-865-165029.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "devin-desktop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:31",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/devin-desktop_darwin-865-165031.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "easydict/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:32",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/easydict_darwin-865-165032.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "gitup-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:34",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gitup-app_darwin-865-165034.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "godot/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:35",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/godot_darwin-865-165036.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "trex/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:37",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/trex_darwin-865-165037.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "rocketman-choices-packager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:38",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rocketman-choices-packager_darwin-865-165038.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "rustdesk/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:40",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rustdesk_darwin-865-165040.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "dbeaverultimate/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:41",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dbeaverultimate_darwin-865-165041.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "lapce/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:43",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lapce_darwin-865-165043.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "lastpass/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:44",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lastpass_darwin-865-165044.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "claude-devtools/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:46",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/claude-devtools_darwin-865-165046.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "coderunner/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:47",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/coderunner_darwin-865-165047.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "bunch/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:49",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bunch_darwin-865-165049.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "busycontacts/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:50",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/busycontacts_darwin-865-165050.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "cacher/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:52",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cacher_darwin-865-165052.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "radio-silence/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:53",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/radio-silence_darwin-865-165053.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "rowel/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:55",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rowel_darwin-865-165055.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "royal-tsx/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:56",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/royal-tsx_darwin-865-165056.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "securesafe/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:58",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/securesafe_darwin-865-165058.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "beekeeper-studio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:50:59",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/beekeeper-studio_darwin-865-165059.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "bleunlock/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:01",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bleunlock_darwin-865-165101.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "tex-live-utility/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:02",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tex-live-utility_darwin-865-165102.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "wispr-flow/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:04",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/wispr-flow_darwin-865-165104.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "workflowy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:05",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/workflowy_darwin-865-165105.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zappy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:06",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zappy_darwin-865-165106.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "via/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:08",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/via_darwin-865-165108.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "updf/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:09",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/updf_darwin-865-165110.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "activedock/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:11",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/activedock_darwin-865-165111.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "memory/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:13",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/memory_darwin-865-165113.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "memoryanalyzer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:14",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/memoryanalyzer_darwin-865-165114.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "merlin-project/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:16",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/merlin-project_darwin-865-165116.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zettlr/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:17",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zettlr_darwin-865-165118.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "anytype/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:19",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/anytype_darwin-865-165119.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "atext/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:20",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/atext_darwin-865-165120.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "mactracker/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:22",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mactracker_darwin-865-165122.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "transmission/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:23",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/transmission_darwin-865-165123.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "tower/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:25",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tower_darwin-865-165125.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "tidal/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:27",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tidal_darwin-865-165127.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "thaw/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:28",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/thaw_darwin-865-165128.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "tor-browser/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:29",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tor-browser_darwin-865-165130.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "lunasea/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:31",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/lunasea_darwin-865-165131.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "monitorcontrol/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:33",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/monitorcontrol_darwin-865-165133.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "colour-contrast-analyser/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:34",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/colour-contrast-analyser_darwin-865-165134.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "snapmotion/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:36",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/snapmotion_darwin-865-165136.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "shapr3d/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:37",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/shapr3d_darwin-865-165137.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "transmit/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:39",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/transmit_darwin-865-165139.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "actual/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:40",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/actual_darwin-865-165140.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "taskbar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:42",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/taskbar_darwin-865-165142.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "calibre/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:43",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/calibre_darwin-865-165143.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "8x8-work/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:45",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/8x8-work_darwin-865-165145.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "amie/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:46",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amie_darwin-865-165146.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "badgeify/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:47",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/badgeify_darwin-865-165147.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "anydesk/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:49",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/anydesk_darwin-865-165149.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "anka-virtualization/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:51:50",
+   "outcome": "skipped: host low on disk (3.76 GB free of 99.48, below disk.min_gb 5)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/anka-virtualization_darwin-865-165150.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
