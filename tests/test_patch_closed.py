@@ -19,7 +19,7 @@ class PatchOn(unittest.TestCase):
         method, path, body = self.calls[0]
         self.assertEqual((method, path), ("POST", f"/fleets/{P.R.FID}/policies"))
         self.assertEqual(body["type"], "patch")
-        self.assertEqual(body["patch_software_title_id"], 18027)
+        self.assertNotIn("patch_software_title_id", body)  # Fleet 5 rejects it (422)
         self.assertEqual(body["software_title_id"], 18027)
         self.assertTrue(body["patch_when_closed"] and body["continuous_automations_enabled"])
         self.assertFalse(body["notify_before_patching"] or body["patch_deadline"])

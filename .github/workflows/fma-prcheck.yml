@@ -6,7 +6,7 @@
 #            collaborator, prcheck.host_apps_per_run per platform
 #   macos    a throwaway Fleet on this macOS runner (pipeline/prserver.sh) serves each PR's manifest as an FMA; the
 #            runner enrolls itself and runs the soak's lifecycle cycle on it (soak/prhost.py darwin). Nothing here
-#            touches qa.fleetdm.com beyond reading its /version (the build under test is the soak's).
+#            touches qa.fleetdm.com (the build under test is the soak's, from results/state/fleet-build.json).
 #   windows  the PR's .exe/.msi as a custom package in the PR-checks fleet on qa.fleetdm.com (vars.FMA_PR_FLEET_ID),
 #            cycled on that fleet's Windows host (vars.FMA_PR_HOST_WINDOWS); off while either variable is empty
 #   drafts   re-renders the drafts with the host results (prcheck.py refresh)
@@ -51,7 +51,7 @@ jobs:
       darwin: ${{ steps.plan.outputs.darwin }}
       windows: ${{ steps.plan.outputs.windows }}
     env:
-      FMA_SOAK_TOKEN: unused   # the plan reads GitHub and the instance's public /version only
+      FMA_SOAK_TOKEN: unused   # the plan reads GitHub and the results branch only
       GH_TOKEN: ${{ github.token }}
       FMA_PR_HOST_PLATFORMS: ${{ (vars.FMA_PR_FLEET_ID != '' && vars.FMA_PR_HOST_WINDOWS != '') && 'darwin,windows' || 'darwin' }}
     steps:
@@ -93,7 +93,8 @@ jobs:
       - name: The soak's build
         id: rev
         run: |
-          v=$(curl -fsS "$FLEET_URL/version")
+          # the soak's build, as its token-holding job saved it (Fleet 5 removed the public root /version)
+          v=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/results/results/state/fleet-build.json")
           echo "ref=$(jq -r .revision <<<"$v")" >> "$GITHUB_OUTPUT"; echo "ver=$(jq -r .version <<<"$v")" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { repository: fleetdm/fleet, ref: "${{ steps.rev.outputs.ref }}", path: fleetsrc, persist-credentials: false }

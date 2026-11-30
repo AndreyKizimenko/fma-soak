@@ -44,7 +44,7 @@ up)
   openssl rand -hex 10 > $ST/adminpw
   $CTL config set --config $ST/ctl.yml --address http://localhost:$PORT >/dev/null
   $CTL setup --config $ST/ctl.yml --email qa-pipe@example.com --name "QA pipeline" --password "Qa-$(cat $ST/adminpw)!" --org-name qa-pipe >/dev/null
-  echo "up: http://localhost:$PORT ($(curl -s localhost:$PORT/version | python3 -c 'import json,sys;v=json.load(sys.stdin);print(v["version"], v["revision"][:10])'))"
+  echo "up: http://localhost:$PORT ($(curl -s -H "Authorization: Bearer $(awk '/token:/{print $2}' $ST/ctl.yml)" localhost:$PORT/api/latest/fleet/version | python3 -c 'import json,sys;v=json.load(sys.stdin);print(v["version"], v["revision"][:10])'))"
   ;;
 down)
   for f in server origin; do [ -f $ST/$f.pid ] && kill $(cat $ST/$f.pid) 2>/dev/null || true; done

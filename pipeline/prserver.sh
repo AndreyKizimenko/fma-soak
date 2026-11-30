@@ -49,7 +49,7 @@ up)
   SECRET=$(api $URL/api/latest/fleet/fleets/$FID/secrets | python3 -c 'import json,sys;print(json.load(sys.stdin)["secrets"][0]["secret"])')
   # the workflow masks the token and secret before sourcing this (add-mask), so they never reach the log
   { echo "PR_FLEET_ID=$FID"; echo "PR_TOKEN=$TOKEN"; echo "PR_ENROLL_SECRET=$SECRET"; } > $ST/env
-  echo "up: $URL ($(curl -s --cacert $ST/cert.pem $URL/version | python3 -c 'import json,sys;v=json.load(sys.stdin);print(v["version"], v["revision"][:10])')), fleet $FID"
+  echo "up: $URL ($(api $URL/api/latest/fleet/version | python3 -c 'import json,sys;v=json.load(sys.stdin);print(v["version"], v["revision"][:10])')), fleet $FID"
   ;;
 enroll)
   source $ST/env

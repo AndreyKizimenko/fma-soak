@@ -668,7 +668,9 @@ TESTS = [test_newest_version_active, test_script_only_refresh, test_admin_script
 
 def main():
     k = sys.argv[sys.argv.index("-k") + 1] if "-k" in sys.argv else ""
-    ver = json.load(urllib.request.urlopen("http://localhost:8120/version"))
+    # the API's /version: Fleet 5 removed the public root /version (410 Gone)
+    ver = json.load(urllib.request.urlopen(urllib.request.Request("http://localhost:8120/api/latest/fleet/version",
+                                                                  headers={"Authorization": "Bearer " + token()})))
     fid = fleet_id()
     results = []
     for t in TESTS:

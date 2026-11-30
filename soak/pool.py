@@ -36,7 +36,7 @@ def ours(host, hostname=None):
     """The host record, if it is one of ours (and, with hostname, that exact runner); otherwise None."""
     st, d = R.api("GET", f"/hosts/{host}")
     h = d.get("host") if st == 200 else None
-    if not h or h.get("team_id") != R.FID or h["id"] in static_hosts() or not NAME.match(h.get("hostname", "")):
+    if not h or h.get("fleet_id", h.get("team_id")) != R.FID or h["id"] in static_hosts() or not NAME.match(h.get("hostname", "")):
         return None
     if hostname and h["hostname"].removesuffix(".local") != hostname:
         return None

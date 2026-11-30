@@ -86,7 +86,7 @@ def patch_on(tid):
     """Turn on patch + patch when closed the way the Deploy modal does (DeployModal.tsx, 5790b6cafd): create the patch
     policy through the policies API, with software_title_id so it gets the install automation."""
     return R.api("POST", f"/fleets/{R.FID}/policies", {
-        "type": "patch", "patch_software_title_id": tid, "software_title_id": tid,
+        "type": "patch", "software_title_id": tid,
         "patch_when_closed": True, "notify_before_patching": False, "patch_deadline": False,
         "continuous_automations_enabled": True})
 

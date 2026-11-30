@@ -1,13 +1,14 @@
 # L1 update-pipeline suite (pipeline/, fleetdm/fleet#55961) every night, against three builds:
 #   release  the latest fleet-v* release tag: the baseline customers have now
-#   rc       the revision the soak instance runs (GET $FLEET_URL/version), so the soak and L1 judge the same build
+#   rc       the revision the soak instance runs (results/state/fleet-build.json on the results branch, which the soak
+#            saves from the API's /version), so the soak and L1 judge the same build
 #   main     fleetdm/fleet main, so a pipeline regression shows up before it reaches a release candidate
 # The compare job lists tests that pass on the release and fail on rc or main: regressions, the release blockers.
 # Each target builds fleet + fleetctl at that revision, starts a throwaway server (own MySQL and Redis containers,
 # filesystem installer store) with the local fake FMA origin, runs the suite, and saves pipeline-<date>-<rev>.json/.md
 # on the `results` branch. A new failure, or a known-open bug's test that starts passing, opens or comments on the
 # "L1 pipeline needs a look" issue here (emails the owner); a standing result doesn't repeat.
-# Nothing here touches the soak instance beyond reading its /version.
+# Nothing here touches the soak instance.
 name: FMA L1 pipeline
 
 on:
@@ -56,7 +57,8 @@ jobs:
             ref=$(git ls-remote --tags --refs https://github.com/fleetdm/fleet 'fleet-v4.*' | awk -F/ '{print $3}' \
                   | grep -E '^fleet-v[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1); ver=${ref#fleet-v}
           elif [[ "$TARGET" == rc ]]; then
-            v=$(curl -fsS "$FLEET_URL/version"); ref=$(jq -r .revision <<<"$v"); ver=$(jq -r .version <<<"$v")
+            # the soak's build, as its token-holding job saved it (Fleet 5 removed the public root /version)
+            v=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/results/results/state/fleet-build.json"); ref=$(jq -r .revision <<<"$v"); ver=$(jq -r .version <<<"$v")
           else
             ref=main; ver=main
           fi

@@ -89,7 +89,7 @@ def setup(plat):
         pol = find_policy(slug)
         if not pol:
             code, d = R.api("POST", f"/fleets/{R.FID}/policies",
-                            {"type": "patch", "patch_software_title_id": tid, "software_title_id": tid,
+                            {"type": "patch", "software_title_id": tid,
                              "name": f"{POLICY_PREFIX}{slug}"})
             if code >= 300:
                 print(f"{key}: patch policy create failed {code}: {d.get('message')}")

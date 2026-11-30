@@ -53,9 +53,10 @@ class Fleet:
                 return e.code, {"message": raw[:300].decode(errors="replace")}
 
     def version(self):
-        req = urllib.request.Request(CFG["instance"].rstrip("/") + "/version", headers={"User-Agent": "fleet-qa-fma-soak"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            v = json.load(r)
+        # the API's /version: Fleet 5 removed the public root /version (410 Gone)
+        st, v = self.call("GET", "/version", timeout=30)
+        if st != 200:
+            raise RuntimeError(f"GET /version returned {st}: {v.get('message') if isinstance(v, dict) else v}")
         return f"{v.get('version')} ({v.get('revision', '')[:10]})"
 
     def fma_row(self, slug, name, fleet_id):

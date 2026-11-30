@@ -131,9 +131,30 @@ def catalog_id(v):
     return hashlib.sha256(json.dumps(keep, sort_keys=True).encode()).hexdigest()[:12]
 
 
+BUILD_FILE = os.path.join(WS, "results", "state", "fleet-build.json")
+
+
 def build():
-    with urllib.request.urlopen(urllib.request.Request(CFG["instance"].rstrip("/") + "/version", headers={"User-Agent": "fleet-qa"}), timeout=30) as r:
-        v = json.load(r)
+    """The instance's build, "<version> (<revision[:10]>)". Fleet 5 removed the public root /version (410 Gone), so
+    ask the API's /version (needs the token) and keep it in results/state/fleet-build.json. The results branch is
+    public, so jobs without the soak token (PR-checks plan and drafts, L1's rc target) read the soak's build from
+    there. Without a working token, fall back to that saved file."""
+    st, v = api("GET", "/version", timeout=30, tries=2)
+    if st == 200 and isinstance(v, dict) and v.get("revision"):
+        keep = {"version": v["version"], "revision": v["revision"]}
+        try:
+            old = json.load(open(BUILD_FILE))
+        except Exception:
+            old = {}
+        if {k: old.get(k) for k in keep} != keep:
+            os.makedirs(os.path.dirname(BUILD_FILE), exist_ok=True)
+            json.dump({**keep, "seen": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")},
+                      open(BUILD_FILE, "w"), indent=1)
+    else:
+        try:
+            v = json.load(open(BUILD_FILE))
+        except Exception:
+            raise RuntimeError(f"GET /version returned {st}: {v.get('message') if isinstance(v, dict) else v}")
     return f"{v['version']} ({v['revision'][:10]})"
 
 

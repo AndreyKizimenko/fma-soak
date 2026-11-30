@@ -165,3 +165,33 @@ class StaleInventoryDisruption(unittest.TestCase):
         r = self.rec("2026-11-19T14:31:35Z", "2026-11-19T14:31:35Z")
         r["first_install_status"] = None
         self.assertEqual(runner.disruption(r), [])
+
+
+class Build(unittest.TestCase):
+    """Fleet 5 removed the public root /version (410); build() asks the API and keeps the answer on the results branch."""
+
+    def setUp(self):
+        import tempfile
+        self.dir = tempfile.mkdtemp()
+        p = mock.patch.object(runner, "BUILD_FILE", os.path.join(self.dir, "state", "fleet-build.json"))
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_api_answer_is_returned_and_saved(self):
+        with mock.patch.object(runner, "api", return_value=(200, {"version": "5.0.0-rc.1", "revision": "25457173c7dc630f"})) as api:
+            self.assertEqual(runner.build(), "5.0.0-rc.1 (25457173c7)")
+        self.assertEqual(api.call_args[0][:2], ("GET", "/version"))
+        import json
+        saved = json.load(open(runner.BUILD_FILE))
+        self.assertEqual((saved["version"], saved["revision"]), ("5.0.0-rc.1", "25457173c7dc630f"))
+
+    def test_without_a_working_token_the_saved_build_is_used(self):
+        with mock.patch.object(runner, "api", return_value=(200, {"version": "5.0.0-rc.1", "revision": "25457173c7dc630f"})):
+            runner.build()
+        with mock.patch.object(runner, "api", return_value=(401, {"message": "Authentication required"})):
+            self.assertEqual(runner.build(), "5.0.0-rc.1 (25457173c7)")
+
+    def test_no_answer_and_nothing_saved_raises(self):
+        with mock.patch.object(runner, "api", return_value=(410, {"message": "Gone"})):
+            with self.assertRaises(RuntimeError):
+                runner.build()

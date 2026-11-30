@@ -179,7 +179,7 @@ def download_to(url, want, max_mb, dest_dir):
 def upload(path, install_script, uninstall_script):
     """POST /software/package (multipart, like the UI) into the PR-checks fleet. (title id, None) or (None, why)."""
     b = uuid.uuid4().hex
-    fields = {"fleet_id": R.FID, "team_id": R.FID, "install_script": install_script, "uninstall_script": uninstall_script}
+    fields = {"fleet_id": R.FID, "install_script": install_script, "uninstall_script": uninstall_script}
     body = b"".join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in fields.items())
     body += (f'--{b}\r\nContent-Disposition: form-data; name="software"; filename="{os.path.basename(path)}"\r\n'
              f"Content-Type: application/octet-stream\r\n\r\n").encode() + open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
