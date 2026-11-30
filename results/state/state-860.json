@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "dockview/darwin": 60163
+  "munki/darwin": 60177
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "dockview/darwin@860": true
+  "munki/darwin@860": true
  },
  "harness_pins": {}
 }
