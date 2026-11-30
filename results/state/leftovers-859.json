@@ -1,12 +1,12 @@
 {
- "druva-insync/windows": {
-  "slug": "druva-insync/windows",
+ "tableau-prep/windows": {
+  "slug": "tableau-prep/windows",
   "plat": "windows",
-  "record": "results/soak/2026-11-30/druva-insync_windows-859-110145.json",
+  "record": "results/soak/2026-11-30/tableau-prep_windows-859-122249.json",
   "items": [
-   "dir:C:\\Program Files\\Druva"
+   "dir:C:\\Program Files\\Tableau"
   ],
-  "left_at": 1796051302.8835146,
-  "due": 1796053102.8835146
+  "left_at": 1796056425.6891737,
+  "due": 1796058225.6891737
  }
 }

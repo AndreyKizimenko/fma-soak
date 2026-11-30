@@ -9,6 +9,10 @@
   {
    "shape": "S2",
    "msg": "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Druva inSync Client Service' could not be restarted."
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 73 min later: dir:C:\\Program Files\\Druva"
   }
  ],
  "host_at_start": {
@@ -32,7 +36,15 @@
     "dir:C:\\Program Files\\Druva"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 11:38 before reporting"
+  "recheck": {
+   "at": "2026-11-30T12:21:42",
+   "minutes": 73,
+   "result": "still there: 1",
+   "still": [
+    "dir:C:\\Program Files\\Druva"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",

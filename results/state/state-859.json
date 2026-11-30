@@ -1,5 +1,9 @@
 {
- "harness_titles": {},
- "harness_installed": {},
+ "harness_titles": {
+  "miro/windows": 60027
+ },
+ "harness_installed": {
+  "miro/windows@859": true
+ },
  "harness_pins": {}
 }
