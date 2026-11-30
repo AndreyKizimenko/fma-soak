@@ -339,6 +339,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/box-drive_windows-862-135650.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-remote-help/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:05:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-remote-help_windows-862-140546.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "proxifier/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:13:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proxifier_windows-862-141353.json",
+   "cleanup": "removed"
   }
  ]
 }
