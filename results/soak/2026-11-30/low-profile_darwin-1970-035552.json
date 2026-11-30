@@ -1,0 +1,118 @@
+{
+ "slug": "low-profile/darwin",
+ "host": 1970,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T03:55:52",
+ "catalog_version": "5.0.0",
+ "catalog_id": "254983c215cc",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:55:44Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T07:55:10Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 59468,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Low.Profile.5.0.0\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "5.0.0"
+ ],
+ "package_version": "5.0.0",
+ "context_after_install": {
+  "path": "/Applications/Low Profile.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Low Profile.app/Contents/MacOS/Low Profile",
+  "bundle_id": "com.ninxsoft.lowprofile",
+  "versions": [
+   "5.0.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": " | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.ninxsoft.pkg.lowprofile\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.ninxsoft.pkg.lowprofile' on '/'.\n/Users/<user>/Library/Caches/com.ninxsoft.lowprofile doesn't exist.\n/Users/<user>/Library/Preferences/com.ninxsoft.lowprofile.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.ninxsoft.lowprofile.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Low.Profile.5.0.0\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "61021"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.ninxsoft.lowprofile' was running; will relaunch after installation.\nQuitting application 'com.ninxsoft.lowprofile'...\nApplication 'com.ninxsoft.lowprofile' quit successfully.\ninstaller: Package name is Low.Profile.5.0.0\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.ninxsoft.lowprofile'...\nApplication 'com.ninxsoft.lowprofile' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.ninxsoft.lowprofile' was running; will relaunch after installation.",
+  "Quitting application 'com.ninxsoft.lowprofile'...",
+  "Application 'com.ninxsoft.lowprofile' quit successfully.",
+  "Relaunching application 'com.ninxsoft.lowprofile'...",
+  "Application 'com.ninxsoft.lowprofile' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "61812",
+   "path": "/Applications/Low Profile.app/Contents/MacOS/Low Profile",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": " \"s|^|//|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.ninxsoft.pkg.lowprofile\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.ninxsoft.pkg.lowprofile' on '/'.\nremoving /Users/<user>/Library/Caches/com.ninxsoft.lowprofile.\nremoving /Users/<user>/Library/Preferences/com.ninxsoft.lowprofile.plist.\n/Users/<user>/Library/Saved Application State/com.ninxsoft.lowprofile.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "502 error code: 502\n"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:05:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:05:54Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T08:05:33Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/low-profile_darwin-1970-035552.json"
+}

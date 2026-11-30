@@ -1,0 +1,27 @@
+{
+ "slug": "sensei/darwin",
+ "host": 1970,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T05:06:24",
+ "catalog_version": "2.1.3",
+ "catalog_id": "4c9a8a1fe1b2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T09:06:19Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T09:04:52Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 59528,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+ "finished": "2026-11-30T05:06:56",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T09:06:46Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T09:04:52Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sensei_darwin-1970-050624.json"
+}

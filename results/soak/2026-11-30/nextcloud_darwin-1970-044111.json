@@ -1,0 +1,117 @@
+{
+ "slug": "nextcloud/darwin",
+ "host": 1970,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:41:11",
+ "catalog_version": "35.0.3",
+ "catalog_id": "b2201edaf7a6",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:41:07Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T08:40:38Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 20349,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Nextcloud Client\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "35.0.3"
+ ],
+ "package_version": "35.0.3",
+ "context_after_install": {
+  "path": "/Applications/Nextcloud.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Nextcloud.app/Contents/MacOS/Nextcloud",
+  "bundle_id": "com.nextcloud.desktopclient",
+  "versions": [
+   "35.0.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "s/<user>/Library/Application Support/Nextcloud doesn't exist.\n/Users/<user>/Library/Caches/Nextcloud doesn't exist.\nremoving /Users/<user>/Library/Containers/com.nextcloud.desktopclient.FileProviderExt.\nremoving /Users/<user>/Library/Containers/com.nextcloud.desktopclient.FinderSyncExt.\n/Users/<user>/Library/Group Containers/com.nextcloud.desktopclient doesn't exist.\nremoving /Users/<user>/Library/Group Containers/NKUJUXUJ3B.com.nextcloud.desktopclient.\n/Users/<user>/Library/Preferences/com.nextcloud.desktopclient.plist doesn't exist.\n/Users/<user>/Library/Preferences/Nextcloud doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Nextcloud Client\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "45741"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.nextcloud.desktopclient' was running; will relaunch after installation.\nQuitting application 'com.nextcloud.desktopclient'...\nApplication 'com.nextcloud.desktopclient' quit successfully.\ninstaller: Package name is Nextcloud Client\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.nextcloud.desktopclient'...\nApplication 'com.nextcloud.desktopclient' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.nextcloud.desktopclient' was running; will relaunch after installation.",
+  "Quitting application 'com.nextcloud.desktopclient'...",
+  "Application 'com.nextcloud.desktopclient' quit successfully.",
+  "Relaunching application 'com.nextcloud.desktopclient'...",
+  "Application 'com.nextcloud.desktopclient' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "46851",
+   "path": "/Applications/Nextcloud.app/Contents/MacOS/Nextcloud",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "s/<user>/Library/Application Support/Nextcloud doesn't exist.\n/Users/<user>/Library/Caches/Nextcloud doesn't exist.\nremoving /Users/<user>/Library/Containers/com.nextcloud.desktopclient.FileProviderExt.\nremoving /Users/<user>/Library/Containers/com.nextcloud.desktopclient.FinderSyncExt.\n/Users/<user>/Library/Group Containers/com.nextcloud.desktopclient doesn't exist.\nremoving /Users/<user>/Library/Group Containers/NKUJUXUJ3B.com.nextcloud.desktopclient.\n/Users/<user>/Library/Preferences/com.nextcloud.desktopclient.plist doesn't exist.\n/Users/<user>/Library/Preferences/Nextcloud doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:52:03",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:51:55Z",
+  "restarted": "2026-11-30T07:21:54.01326Z",
+  "software_updated": "2026-11-30T08:51:32Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nextcloud_darwin-1970-044111.json"
+}
