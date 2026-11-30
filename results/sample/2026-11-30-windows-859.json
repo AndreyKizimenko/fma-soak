@@ -115,6 +115,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/grammarly-desktop_windows-859-100647.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "anydesk/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T10:13:05",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/anydesk_windows-859-101305.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "google-credential-provider-for-windows/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T10:21:56",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-credential-provider-for-windows_windows-859-102156.json",
+   "cleanup": "removed"
   }
  ]
 }

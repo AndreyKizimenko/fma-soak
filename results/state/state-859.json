@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "anydesk/windows": 59812
+  "tableplus/windows": 59826
  },
  "harness_installed": {
-  "anydesk/windows@859": true
+  "tableplus/windows@859": true
  },
  "harness_pins": {}
 }
