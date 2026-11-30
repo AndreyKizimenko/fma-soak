@@ -203,6 +203,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rubymine_windows-859-111528.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "front/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T12:55:13",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/front_windows-859-125514.json",
+   "cleanup": "removed"
   }
  ]
 }

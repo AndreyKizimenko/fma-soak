@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "resharper/windows": 60037
+  "certify-the-web/windows": 60059
  },
  "harness_installed": {
-  "resharper/windows@859": true
+  "certify-the-web/windows@859": true
  },
  "harness_pins": {}
 }
