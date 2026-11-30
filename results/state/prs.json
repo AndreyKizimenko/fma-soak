@@ -1381,9 +1381,7 @@
   "apps": {
    "jamovi/darwin": "fail"
   },
-  "host_pending": [
-   "jamovi/darwin"
-  ],
+  "host_pending": [],
   "detail": {
    "pr": {
     "number": 59457,
@@ -1422,16 +1420,17 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": false,
+       "detail": "findings (reproduced on retry): [add] add failed 500: mismatch in maintained app SHA256 hash (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "fail",
      "path": "ee/maintained-apps/outputs/jamovi/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T21:41:52"
  },
  "58980": {
   "head": "ac49d7d0a100817bd0f9fa65ad894a821cb7292a",
@@ -2517,15 +2516,11 @@
    "lm-studio/darwin": "pass",
    "rstudio/windows": "pass",
    "steermouse/darwin": "pass",
-   "zoom-rooms/darwin": "pass",
+   "zoom-rooms/darwin": "fail",
    "zoom/darwin": "pass",
    "zoom@government/darwin": "pass"
   },
-  "host_pending": [
-   "zoom-rooms/darwin",
-   "zoom/darwin",
-   "zoom@government/darwin"
-  ],
+  "host_pending": [],
   "detail": {
    "pr": {
     "number": 56315,
@@ -2773,13 +2768,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": false,
+       "detail": "findings (reproduced on retry): [install] second install ended as None (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
-     "verdict": "pass",
+     "verdict": "fail",
      "path": "ee/maintained-apps/outputs/zoom-rooms/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "zoom/darwin",
@@ -2804,13 +2799,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/zoom/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "zoom@government/darwin",
@@ -2835,16 +2830,17 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/zoom@government/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-29T21:41:52"
  },
  "42733": {
   "head": "66980a8bb78722374043bc4f89526c88ca57f417",
