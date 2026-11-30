@@ -1,6 +1,8 @@
 {
  "harness_titles": {
-  "intellij-idea-arm64/windows": 59477
+  "cursor-arm64/windows": 35197
  },
- "harness_installed": {}
+ "harness_installed": {
+  "cursor-arm64/windows@863": true
+ }
 }
