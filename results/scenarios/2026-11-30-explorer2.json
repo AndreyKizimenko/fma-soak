@@ -1,0 +1,34 @@
+{
+ "scenario": "second explorer.exe (#51127)",
+ "date": "2026-11-30",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "apps": [
+  {
+   "slug": "figma/windows",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/figma_windows-861-005458.json",
+   "cleanup": "kept: canary"
+  },
+  {
+   "slug": "airtable/windows",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/airtable_windows-861-010755.json",
+   "cleanup": "removed"
+  }
+ ],
+ "probe": {
+  "execution_id": "4f4ff5d3-7729-4cc6-ab0a-003500289e5d",
+  "exit_code": 0,
+  "output": "BEFORE explorer_count=1 user=<user>\r\nRUN one-explorer exit=0 secs=18 :: ScheduledTask is 'Running'\r / ScheduledTask is 'Running'. Waiting for .exe to complete...\r\r\nEXPLORER_COUNT=2\r\nRUN two-explorers exit=1 secs=122 :: powershell.exe : Register-ScheduledTask : No mapping between account names and security IDs was done.\r /     + FullyQualifiedErrorId : NativeCommandError\r /     + FullyQualifiedErrorId : HRESULT 0x80070534,Register-ScheduledTask\r\r\nSTOPPED=1 EXPLORER_COUNT=1\r\n",
+  "verdict": "teeth: pre-fix script works with one explorer.exe and fails with two",
+  "one": "RUN one-explorer exit=0 secs=18 :: ScheduledTask is 'Running'",
+  "two": "RUN two-explorers exit=1 secs=122 :: powershell.exe : Register-ScheduledTask : No mapping between account names and security IDs was done.",
+  "counts": [
+   "EXPLORER_COUNT=2",
+   "STOPPED=1 EXPLORER_COUNT=1"
+  ]
+ },
+ "extra_explorer": "EXPLORER_COUNT=2",
+ "closed_extra": "STOPPED=1 EXPLORER_COUNT=1"
+}
