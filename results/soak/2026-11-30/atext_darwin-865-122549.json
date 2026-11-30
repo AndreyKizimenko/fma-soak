@@ -1,0 +1,24 @@
+{
+ "slug": "atext/darwin",
+ "host": 865,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:25:49",
+ "catalog_version": "3.21",
+ "catalog_id": "f5a93e2e4951",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:25:45Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T16:04:39Z"
+ },
+ "outcome": "skipped: host low on disk (3.79 GB free of 99.48, below disk.min_gb 5)",
+ "finished": "2026-11-30T12:25:50",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T16:25:45Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-11-30T16:04:39Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/atext_darwin-865-122549.json"
+}
