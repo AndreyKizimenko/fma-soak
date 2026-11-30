@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "imazing/windows": 59840
+  "bulk-crap-uninstaller/windows": 59870
  },
  "harness_installed": {
-  "imazing/windows@861": true
+  "bulk-crap-uninstaller/windows@861": true
  },
  "harness_pins": {}
 }
