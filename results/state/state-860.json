@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "zed/darwin": 20318
+  "krita/darwin": 60222
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "zed/darwin@860": true
+  "krita/darwin@860": true
  },
  "harness_pins": {}
 }
