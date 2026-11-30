@@ -67,6 +67,22 @@
    "outcome": "skipped: the copy already on the host is still there after its uninstall (None)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/microsoft-dotnet-desktop-runtime-10_windows-859-212049.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "granola/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-29T21:21:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/granola_windows-859-212139.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "endnote/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-29T21:33:11",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/endnote_windows-859-213311.json",
+   "cleanup": "removed"
   }
  ]
 }
