@@ -1,10 +1,7 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "fellow/windows": 60154
+  "miro/windows": 60027
  },
- "harness_installed": {
-  "fellow/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
