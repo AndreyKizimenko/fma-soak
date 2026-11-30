@@ -1,0 +1,47 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/pritunl/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/pritunl.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "44a02f6509",
+   "date": "2026-08-31",
+   "title": "Unfreeze Pritunl (darwin) (#52162)"
+  },
+  {
+   "sha": "d138998d84",
+   "date": "2026-07-23",
+   "title": "Update Fleet-maintained apps (#49857)"
+  },
+  {
+   "sha": "45eb2e1733",
+   "date": "2025-11-17",
+   "title": "Add Pritunl as a macOS Fleet-maintained app (#35412)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 53316,
+   "state": "open",
+   "title": "Software title mismatch causes custom-deployed Pritunl package to show 0 hosts"
+  },
+  {
+   "number": 33971,
+   "state": "open",
+   "title": "Fuzzy match `.exe` packages to software title"
+  },
+  {
+   "number": 55950,
+   "state": "open",
+   "title": "Playwright: expand software package coverage"
+  },
+  {
+   "number": 33112,
+   "state": "closed",
+   "title": "Library item not recognised as installed when Inventory name differs (e.g., \u201cPritunl\u201d vs \u201c"
+  }
+ ]
+}

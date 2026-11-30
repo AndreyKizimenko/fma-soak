@@ -3,8 +3,31 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 6437,
- "regressions": [],
+ "current_runs": 6689,
+ "regressions": [
+  {
+   "app": "another-redis-desktop-manager/windows@859",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-17/another-redis-desktop-manager_windows-859-072950.json",
+   "current_record": "soak/2026-11-30/another-redis-desktop-manager_windows-859-185310.json",
+   "findings": [
+    "S6: reinstall over the open app: the install over the open app ended as None"
+   ],
+   "triaged": [
+    "environment: clean x64 control on 228 (main) passed both rounds (exit 0, detected, uninstalled clean, inventory 1.7.4); 635's exit 2 came from leftover state",
+    "environment: clean x64 control on 228 (main) passed both rounds (exit 0, detected, uninstalled clean, inventory 1.7.4); 635's exit 2 came from leftover state"
+   ],
+   "why": "new failure shape S6",
+   "reproduced": false,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  }
+ ],
  "catalog": [
   {
    "app": "adobe-acrobat-pro/windows@859",
@@ -255,6 +278,28 @@
    "passes_elsewhere": []
   },
   {
+   "app": "securesafe/darwin@860",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-15/securesafe_darwin-860-180831.json",
+   "current_record": "soak/2026-11-30/securesafe_darwin-860-181803.json",
+   "findings": [
+    "install: first install ended as pending_install",
+    "S3: first uninstall: app still on host (status None)",
+    "install: second install ended as None",
+    "S3: second uninstall: app still on host (status None)"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": true,
+   "cause": "catalog: 2.25.0 -> 2.25.4",
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  },
+  {
    "app": "twingate/windows@859",
    "kind": "lifecycle",
    "baseline": "findings",
@@ -480,6 +525,27 @@
    "passes_elsewhere": []
   },
   {
+   "app": "postman/windows@861",
+   "kind": "update_path",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-16/postman_windows-861-003006.json",
+   "current_record": "soak/2026-11-30/postman_windows-861-184226.json",
+   "findings": [
+    "S4: self-service changed by pinning (#59238): True -> False"
+   ],
+   "triaged": [
+    "filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed"
+   ],
+   "why": "passed on the baseline",
+   "reproduced": true,
+   "cause": null,
+   "check": "self-service flag across pin/unpin (a999477c)",
+   "passed_on_current": "2026-11-28T22:20:18",
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  },
+  {
    "app": "power-automate/windows@862",
    "kind": "lifecycle",
    "baseline": "pass",
@@ -695,7 +761,7 @@
    "baseline": "findings",
    "current": "pass",
    "baseline_record": "soak/2026-11-16/1password_windows-864-184827.json",
-   "current_record": "soak/2026-11-27/1password_windows-864-152657.json",
+   "current_record": "soak/2026-11-30/1password_windows-864-164805.json",
    "findings": [],
    "triaged": []
   },
@@ -805,7 +871,7 @@
    "baseline": "findings",
    "current": "pass",
    "baseline_record": "soak/2026-11-17/google-chrome_windows-861-082646.json",
-   "current_record": "soak/2026-11-29/google-chrome_windows-861-230536.json",
+   "current_record": "soak/2026-11-30/google-chrome_windows-861-164801.json",
    "findings": [],
    "triaged": []
   },
@@ -900,6 +966,6 @@
    "triaged": []
   }
  ],
- "compared": 384,
+ "compared": 388,
  "canaries_not_yet_on_current": []
 }

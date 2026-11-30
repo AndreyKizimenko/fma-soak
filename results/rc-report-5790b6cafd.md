@@ -1,10 +1,16 @@
 # RC regression report: 4.95.0-rc.2611162253 (5790b6cafd)
 
-Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build: 6437 · compared on both builds: 384
+Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build: 6689 · compared on both builds: 388
 
-**No regression suspects** in the Fleet build (passed on the baseline, or a new failure shape, failing now, same catalog). Bugs the baseline already had aren't listed: customers have those already.
+**1 regression suspect** in the Fleet build (passed on the baseline, or a new failure shape, failing now, same catalog). Bugs the baseline already had aren't listed: customers have those already.
 
-**Catalog changes (13)**: failing now, but the app's manifest or the vendor's installer changed between the two runs, so the build isn't the suspect. Not release blockers (the catalog ships on its own); they still go through triage.
+| App | Path | Why | Retry | Findings now | Triaged as |
+|---|---|---|---|---|---|
+| another-redis-desktop-manager/windows@859 | lifecycle | new failure shape S6 | — | S6: reinstall over the open app: the install over the open app ended as None | environment: clean x64 control on 228 (main) passed both rounds (exit 0, detected, uninstalled clean, inventory 1.7.4); 635's exit 2 came from leftover state; environment: clean x64 control on 228 (ma |
+
+Next: check each against the baseline's code (is the failing step in Fleet's code or the app's manifest?). Catalog causes aren't release blockers: the catalog ships on its own.
+
+**Catalog changes (14)**: failing now, but the app's manifest or the vendor's installer changed between the two runs, so the build isn't the suspect. Not release blockers (the catalog ships on its own); they still go through triage.
 
 | App | Path | What changed | Findings now | Triaged as |
 |---|---|---|---|---|
@@ -20,6 +26,7 @@ Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build
 | google-chrome/darwin@858 | lifecycle | 157.0.8103.79 -> 158.0.8127.37 | S1: inventory never reported the app after install + refetch | **new** |
 | microsoft-teams/windows@859 | lifecycle | 26288.2004.5269.3420 -> 26304.1207.5384.858 | S2: the Application event log has errors naming the app after Fleet installed and opened it: 8198 Microsoft-Windows-Security-SPP: License Activation (slui.exe) failed with the following error code: hr=0x803F7001 Command-line arguments: RuleId=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;Action=AutoActivate; | **new** |
 | nessus-agent/windows@861 | lifecycle | 11.2.3.20022 -> 11.2.4.20033 | S2: the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Tenable Nessus Agent' could not be restarted. | **new** |
+| securesafe/darwin@860 | lifecycle | 2.25.0 -> 2.25.4 | install: first install ended as pending_install<br>S3: first uninstall: app still on host (status None)<br>install: second install ended as None<br>S3: second uninstall: app still on host (status None) | **new** |
 | twingate/windows@859 | lifecycle | 20.26.280.8833 -> 20.26.302.9964 | S2: the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Twingate Service' could not be restarted. | not a bug: the 1603s on 859/861 were catalog 20.26.280.8833; 20.26.302.9964 installs, reinstalls and uninstalls clean on 861 (2/2, 2026-11-22). 629 failures are x64 on ARM. Only leftover flag is Resta |
 
 **Changed on the same build (6)**: passed on this build first, failing since, so the build isn't what changed (the host, the vendor or timing did). Not release blockers; they still go through triage.
@@ -33,13 +40,14 @@ Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build
 | onedrive/darwin@858 | lifecycle | 2026-11-18T09:37 | S1: inventory never reported the app after install + refetch | **new** |
 | slack/darwin@858 | lifecycle | 2026-11-17T21:59 | S1: inventory never reported the app after install + refetch | **new** |
 
-**No baseline for the check (9)**: every finding comes from a check added after the baseline's last run of the app, so the baseline couldn't show it. Not release blockers; they still go through triage.
+**No baseline for the check (10)**: every finding comes from a check added after the baseline's last run of the app, so the baseline couldn't show it. Not release blockers; they still go through triage.
 
 | App | Path | Check | Findings now | Triaged as |
 |---|---|---|---|---|
 | 1password/windows@861 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |
 | claude/windows@861 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |
 | firefox/windows@861 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |
+| postman/windows@861 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |
 | power-automate/windows@862 | lifecycle | Windows event-log scan (a999477c) | S2: the Application event log has errors naming the app after Fleet installed and opened it: 1000 Application Error: Faulting application name: PAD.Java.Installer.Host.exe, version: 2.74.191.26302, time stamp: 0x6ada0000 Faulting module name: KERNELBASE.dll, version: 10.0.26100.9974, time stamp: 0xa | not a bug: Power Automate's own PAD.Java.Installer.Host.exe throws an unhandled .NET exception (0xe0434352, KERNELBASE.dll) after it opens, on all x64 hosts (859/861/862, 2026-11-23/24); every Fleet s |
 | signal/windows@861 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |
 | slack/darwin@865 | update_path | self-service flag across pin/unpin (a999477c) | S4: self-service changed by pinning (#59238): True -> False | filed #59238 (open): pinning a version turns Self-service off and setting Latest turns it back on; known, stops matching when #59238 closes as fixed |

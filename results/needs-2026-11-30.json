@@ -12,7 +12,7 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/affinity/darwin.json), [affinity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/affinity.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-23 macOS FMAs: relaunch by path, retry, and log open's error, in every script (#59194); 2026-11-12 Fleet-maintained apps: relaunch Affinity (macOS) by path after an install (#58404); 2026-06-07 FMA - Affinity (#47009) \u00b7 issues mentioning it: #57957 (closed), #59149 (closed), #59193 (closed), #59094 (closed), #48248 (open)"
  },
  {
-  "app": "azul-zulu-25-jre/windows@861",
+  "app": "azul-zulu-25-jdk/windows@862",
   "shape": "S1",
   "msgs": [
    "inventory never reported the app after install + refetch"
@@ -20,7 +20,43 @@
   "retried": "reproduced on retry",
   "runs": 1,
   "other_host": null,
+  "record": "results/soak/2026-11-30/azul-zulu-25-jdk_windows-862-192319.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/azul-zulu-25-jdk/windows.json), [azul-zulu-25-jdk.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/azul-zulu-25-jdk.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-05-29 Adding multiple FMAs (#46381) \u00b7 issues mentioning it: #57139 (open)"
+ },
+ {
+  "app": "azul-zulu-25-jre/windows@859",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/azul-zulu-25-jre_windows-859-170946.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/azul-zulu-25-jre/windows.json), [azul-zulu-25-jre.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/azul-zulu-25-jre.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-05-29 Adding multiple FMAs (#46381) \u00b7 issues mentioning it: #57139 (open)"
+ },
+ {
+  "app": "azul-zulu-25-jre/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": "reproduced on 862 [record](soak/2026-11-30/azul-zulu-25-jre_windows-862-171020.json)",
   "record": "results/soak/2026-11-30/azul-zulu-25-jre_windows-861-162322.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/azul-zulu-25-jre/windows.json), [azul-zulu-25-jre.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/azul-zulu-25-jre.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-05-29 Adding multiple FMAs (#46381) \u00b7 issues mentioning it: #57139 (open)"
+ },
+ {
+  "app": "azul-zulu-25-jre/windows@862",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/azul-zulu-25-jre_windows-862-171020.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/azul-zulu-25-jre/windows.json), [azul-zulu-25-jre.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/azul-zulu-25-jre.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-05-29 Adding multiple FMAs (#46381) \u00b7 issues mentioning it: #57139 (open)"
  },
  {
@@ -91,7 +127,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 865 (skipped) [record](soak/2026-11-30/munki_darwin-865-164823.json)",
   "record": "results/soak/2026-11-30/munki_darwin-860-151153.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/munki/darwin.json), [munki.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/munki.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-19 Add Munki as a macOS Fleet-maintained app (#59183) \u00b7 issues mentioning it: #53116 (open), #7458 (open), #55977 (open), #51698 (open), #9146 (open)"
  },
@@ -168,6 +204,43 @@
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/druva-insync/windows.json), [druva-insync.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/druva-insync.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-19 Unfreeze 16 Fleet-maintained apps that pass validation (#59297); 2026-10-31 Updating all macOS Fleet-maintained app scripts (#57031); 2026-04-20 Add Druva inSync as a Windows FMA (#43817) \u00b7 issues mentioning it: #57052 (open), #52732 (open), #57051 (closed), #59093 (closed), #52612 (closed)"
  },
  {
+  "app": "another-redis-desktop-manager/windows@859",
+  "shape": "S3",
+  "msgs": [
+   "second uninstall: app still on host (status None)"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/another-redis-desktop-manager_windows-859-185310.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/another-redis-desktop-manager/windows.json), [another-redis-desktop-manager.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/another-redis-desktop-manager.json), [another-redis-desktop-manager_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/another-redis-desktop-manager_install.ps1), [another-redis-desktop-manager_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/another-redis-desktop-manager_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-05-30 FMA - Another Redis Desktop Manager (#46495) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "securesafe/darwin@860",
+  "shape": "S3",
+  "msgs": [
+   "first uninstall: app still on host (status None)",
+   "second uninstall: app still on host (status None)"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/securesafe_darwin-860-181803.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/securesafe/darwin.json), [securesafe.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/securesafe.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-06-10 Add macOS Fleet-maintained apps (S) (#47250) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "another-redis-desktop-manager/windows@859",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as None"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/another-redis-desktop-manager_windows-859-185310.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/another-redis-desktop-manager/windows.json), [another-redis-desktop-manager.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/another-redis-desktop-manager.json), [another-redis-desktop-manager_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/another-redis-desktop-manager_install.ps1), [another-redis-desktop-manager_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/another-redis-desktop-manager_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-05-30 FMA - Another Redis Desktop Manager (#46495) \u00b7 issues mentioning it: none"
+ },
+ {
   "app": "docker/windows@859",
   "shape": "S6",
   "msgs": [
@@ -240,7 +313,7 @@
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/julia-app/windows.json), [julia-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/julia-app.json), [julia-app_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/julia-app_install.ps1), [julia-app_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/julia-app_uninstall.ps1) \u00b7 last changes: 2026-06-15 Add more Windows FMAs (#47560) \u00b7 issues mentioning it: #48248 (open), #51577 (closed), #50212 (closed), #51875 (closed)"
  },
  {
-  "app": "sql-server-management-studio/windows@862",
+  "app": "sql-server-management-studio/windows@859",
   "shape": "S6",
   "msgs": [
    "reinstall over the open app: the install over the open app ended as failed_install"
@@ -248,8 +321,44 @@
   "retried": "reproduced on retry",
   "runs": 1,
   "other_host": null,
+  "record": "results/soak/2026-11-30/sql-server-management-studio_windows-859-180903.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sql-server-management-studio/windows.json), [sql-server-management-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sql-server-management-studio.json) \u00b7 last changes: 2026-11-10 Fleet-maintained apps: detect SQL Server Management Studio (Windows) as running (#57848); 2026-06-08 Add SQL Server Management Studio as a Windows FMA (#47003) \u00b7 issues mentioning it: #59566 (closed), #57555 (closed)"
+ },
+ {
+  "app": "sql-server-management-studio/windows@861",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/sql-server-management-studio_windows-861-191027.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sql-server-management-studio/windows.json), [sql-server-management-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sql-server-management-studio.json) \u00b7 last changes: 2026-11-10 Fleet-maintained apps: detect SQL Server Management Studio (Windows) as running (#57848); 2026-06-08 Add SQL Server Management Studio as a Windows FMA (#47003) \u00b7 issues mentioning it: #59566 (closed), #57555 (closed)"
+ },
+ {
+  "app": "sql-server-management-studio/windows@862",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": "reproduced on 861 [record](soak/2026-11-30/sql-server-management-studio_windows-861-191027.json)",
   "record": "results/soak/2026-11-30/sql-server-management-studio_windows-862-145053.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sql-server-management-studio/windows.json), [sql-server-management-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sql-server-management-studio.json) \u00b7 last changes: 2026-11-10 Fleet-maintained apps: detect SQL Server Management Studio (Windows) as running (#57848); 2026-06-08 Add SQL Server Management Studio as a Windows FMA (#47003) \u00b7 issues mentioning it: #59566 (closed), #57555 (closed)"
+ },
+ {
+  "app": "viscosity/windows@859",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/viscosity_windows-859-174024.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/viscosity/windows.json), [viscosity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/viscosity.json), [viscosity_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_install.ps1), [viscosity_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_uninstall.ps1) \u00b7 last changes: 2026-06-07 Add several Windows FMAs (#47037) \u00b7 issues mentioning it: #47323 (closed)"
  },
  {
   "app": "viscosity/windows@861",
@@ -259,9 +368,33 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "reproduced on 859 [record](soak/2026-11-30/viscosity_windows-859-174024.json)",
   "record": "results/soak/2026-11-30/viscosity_windows-861-151814.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/viscosity/windows.json), [viscosity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/viscosity.json), [viscosity_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_install.ps1), [viscosity_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_uninstall.ps1) \u00b7 last changes: 2026-06-07 Add several Windows FMAs (#47037) \u00b7 issues mentioning it: #47323 (closed)"
+ },
+ {
+  "app": "viscosity/windows@862",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/viscosity_windows-862-174013.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/viscosity/windows.json), [viscosity.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/viscosity.json), [viscosity_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_install.ps1), [viscosity_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/viscosity_uninstall.ps1) \u00b7 last changes: 2026-06-07 Add several Windows FMAs (#47037) \u00b7 issues mentioning it: #47323 (closed)"
+ },
+ {
+  "app": "grandperspective/darwin@1984",
+  "shape": "add",
+  "msgs": [
+   "add failed 500: net/http: TLS handshake timeout"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/grandperspective_darwin-1984-172256.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/grandperspective/darwin.json), [grandperspective.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/grandperspective.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-06-09 Add macOS Fleet-maintained apps (G) (#47232) \u00b7 issues mentioning it: none"
  },
  {
   "app": "miro/windows@862",
@@ -375,6 +508,19 @@
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/resharper/windows.json), [resharper.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/resharper.json), [resharper_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/resharper_install.ps1), [resharper_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/resharper_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-08-07 Add JetBrains ReSharper as a Windows Fleet-maintained app (#50659) \u00b7 issues mentioning it: #56431 (closed), #50567 (closed)"
  },
  {
+  "app": "securesafe/darwin@860",
+  "shape": "install",
+  "msgs": [
+   "first install ended as pending_install",
+   "second install ended as None"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/securesafe_darwin-860-181803.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/securesafe/darwin.json), [securesafe.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/securesafe.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-06-10 Add macOS Fleet-maintained apps (S) (#47250) \u00b7 issues mentioning it: none"
+ },
+ {
   "app": "tableau-prep/windows@861",
   "shape": "install",
   "msgs": [
@@ -386,6 +532,18 @@
   "other_host": "reproduced on 859 [record](soak/2026-11-30/tableau-prep_windows-859-122249.json)",
   "record": "results/soak/2026-11-30/tableau-prep_windows-861-112153.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tableau-prep/windows.json), [tableau-prep.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/tableau-prep.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-09-09 Add Tableau Prep Builder as a Windows Fleet-maintained app (#52653) \u00b7 issues mentioning it: #58319 (closed), #59532 (closed)"
+ },
+ {
+  "app": "adobe-acrobat-reader/darwin@1983",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/adobe-acrobat-reader_darwin-1983-175529.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-reader/darwin.json), [adobe-acrobat-reader.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-reader.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Fix Adobe Acrobat Reader FMA (macOS) reinstall after Adobe's updater runs (#59951); 2025-12-03 Freeze versioning on Adobe Acrobat Pro (macOS) (#36609); 2025-12-02 Update Fleet-maintained apps (#36589) \u00b7 issues mentioning it: #57681 (open), #59939 (closed), #48355 (open), #51577 (closed), #46324 (closed)"
  },
  {
   "app": "chrome-remote-desktop-host/darwin@1974",
@@ -431,8 +589,20 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-11-30/harmony-sase_darwin-860-164944.json)",
   "record": "results/soak/2026-11-30/harmony-sase_darwin-1977-154501.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/harmony-sase/darwin.json), [harmony-sase.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/harmony-sase.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-08-26 Add Harmony SASE (Perimeter 81) as a macOS Fleet-maintained app (#51733) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "harmony-sase/darwin@860",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created, still there 34 min later: /Library/LaunchDaemons/com.perimeter81.osx.HelperTool.plist"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/harmony-sase_darwin-860-164944.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/harmony-sase/darwin.json), [harmony-sase.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/harmony-sase.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-08-26 Add Harmony SASE (Perimeter 81) as a macOS Fleet-maintained app (#51733) \u00b7 issues mentioning it: none"
  },
  {
@@ -456,7 +626,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "not on 860 (pass) [record](soak/2026-11-30/microsoft-excel_darwin-860-165805.json)",
   "record": "results/soak/2026-11-30/microsoft-excel_darwin-1981-150418.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-excel/darwin.json), [microsoft-excel.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-excel.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-05-02 software categories: backend (#28479); 2025-03-12 FMAv2 ingestion functionality (#27018) \u00b7 issues mentioning it: #60113 (open), #57412 (open), #45493 (open), #50056 (closed), #49811 (closed)"
  },
@@ -488,13 +658,26 @@
   "app": "nordlayer/darwin@860",
   "shape": "leftover",
   "msgs": [
-   "the uninstall left 2 items the install created, still there 32 min later: /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant, /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.helper"
+   "the uninstall left 2 items the install created, still there 32 min later: /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant, /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.helper",
+   "the uninstall left 2 items the install created, still there 253 min later: /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant, /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.helper"
   ],
   "retried": "not retried",
   "runs": 1,
   "other_host": null,
   "record": "results/soak/2026-11-30/nordlayer_darwin-860-122915.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/nordlayer/darwin.json), [nordlayer.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/nordlayer.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-06-13 Add macOS Fleet-maintained apps (N) (#47537) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "pritunl/darwin@1984",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/pritunl-client"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/pritunl_darwin-1984-175438.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/pritunl/darwin.json), [pritunl.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/pritunl.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-08-31 Unfreeze Pritunl (darwin) (#52162); 2026-07-23 Update Fleet-maintained apps (#49857); 2025-11-17 Add Pritunl as a macOS Fleet-maintained app (#35412) \u00b7 issues mentioning it: #53316 (open), #33971 (open), #55950 (open), #33112 (closed)"
  },
  {
   "app": "tableau-prep/windows@859",
@@ -512,12 +695,25 @@
   "app": "tableau-prep/windows@862",
   "shape": "leftover",
   "msgs": [
-   "the uninstall left 1 item the install created, still there 34 min later: dir:C:\\Program Files\\Tableau"
+   "the uninstall left 1 item the install created, still there 34 min later: dir:C:\\Program Files\\Tableau",
+   "the uninstall left 1 item the install created, still there 254 min later: dir:C:\\Program Files\\Tableau"
   ],
   "retried": "not retried",
   "runs": 1,
   "other_host": null,
   "record": "results/soak/2026-11-30/tableau-prep_windows-862-122148.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tableau-prep/windows.json), [tableau-prep.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/tableau-prep.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-09-09 Add Tableau Prep Builder as a Windows Fleet-maintained app (#52653) \u00b7 issues mentioning it: #58319 (closed), #59532 (closed)"
+ },
+ {
+  "app": "tailscale-app/darwin@1984",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: sysext:io.tailscale.ipn.macsys.network-extension"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/tailscale-app_darwin-1984-171229.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale-app/darwin.json), [tailscale-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/tailscale-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-09 Fleet-maintained apps: stop Tailscale (macOS) with SIGTERM so it can be updated and uninst; 2025-11-25 Add Tailscale as a macOS FMA (#36257) \u00b7 issues mentioning it: #57920 (closed)"
  }
 ]

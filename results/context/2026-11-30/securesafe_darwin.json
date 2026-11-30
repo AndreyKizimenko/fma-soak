@@ -1,0 +1,18 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/securesafe/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/securesafe.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "cd4d45f856",
+   "date": "2026-06-10",
+   "title": "Add macOS Fleet-maintained apps (S) (#47250)"
+  }
+ ],
+ "issues": []
+}
