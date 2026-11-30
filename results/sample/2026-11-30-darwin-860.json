@@ -571,6 +571,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/markedit_darwin-860-172700.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "mattermost/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T17:32:22",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mattermost_darwin-860-173239.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pacifist/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T17:39:12",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pacifist_darwin-860-173912.json",
+   "cleanup": "removed"
   }
  ]
 }
