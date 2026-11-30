@@ -1,9 +1,10 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "sonicwall-netextender/windows": 60057
  },
  "harness_installed": {
-  "resharper/windows@861": true
+  "sonicwall-netextender/windows@861": true
  },
  "harness_pins": {}
 }
