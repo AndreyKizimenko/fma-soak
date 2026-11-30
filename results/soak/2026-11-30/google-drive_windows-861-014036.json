@@ -9,6 +9,10 @@
   {
    "shape": "install",
    "msg": "second install ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 75 min later: service:googledrivefs32452"
   }
  ],
  "host_at_start": {
@@ -32,7 +36,15 @@
     "service:googledrivefs32452"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 02:15 before reporting"
+  "recheck": {
+   "at": "2026-11-30T03:00:12",
+   "minutes": 75,
+   "result": "still there: 1",
+   "still": [
+    "service:googledrivefs32452"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",

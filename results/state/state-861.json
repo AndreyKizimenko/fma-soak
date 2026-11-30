@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "microsoft-dotnet-sdk-9/windows": 59163
- },
- "harness_installed": {
-  "microsoft-dotnet-sdk-9/windows@861": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
