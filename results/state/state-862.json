@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "kiro/windows": 59561
+  "power-bi/windows": 59568
  },
  "harness_installed": {
-  "kiro/windows@862": true
+  "power-bi/windows@862": true
  }
 }
