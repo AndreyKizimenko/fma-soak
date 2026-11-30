@@ -1,0 +1,132 @@
+{
+ "slug": "tableau-prep/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:21:48",
+ "catalog_version": "24.3.41107",
+ "catalog_id": "8d13265c1823",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:21:39Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T15:58:53Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 59917,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 6,
+  "left": 2,
+  "items": {
+   "data": [
+    "dir:C:\\ProgramData\\FLEXnet"
+   ],
+   "program_dir": [
+    "dir:C:\\Program Files\\Tableau"
+   ]
+  },
+  "recheck": "1 finding-kind item(s) left; rechecked from 13:03 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 78,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstaller version: 24.3.41107.0\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "24.3.41107"
+ ],
+ "package_version": "24.3.41107",
+ "context_after_install": {
+  "install_locations": [
+   "",
+   "C:\\Program Files\\Tableau\\Tableau Prep Builder 2024.3"
+  ],
+  "names": [
+   "Tableau Prep Builder 2024.3 (24.34.25.0210.0740)"
+  ],
+  "versions": [
+   "24.3.41107"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Uninstalling: C:\\ProgramData\\Package Cache\\{12648045-27c2-4fbb-a533-e152a9a908a9}\\tableau-setup-prep-tableau-2024-3.24.34.25.0210.0740-x64.exe\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 93,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstaller version: 24.3.41107.0\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2080",
+   "8344",
+   "10748",
+   "12908",
+   "13252"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 78,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping hyperd (PID 11596) before installing.\nStopping java (PID 12936) before installing.\nStopping Tableau Prep Builder (PID 2080) before installing.\nStopping Tableau Prep Builder (PID 6212) before installing.\nStopping Tableau Prep Builder (PID 8344) before installing.\nStopping Tableau Prep Builder (PID 10748) before installing.\nStopping Tableau Prep Builder (PID 12908) before installing.\nStopping tabminerva (PID 9976) before installing.\nInstaller version: 24.3.41107.0\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping hyperd (PID 11596) before installing.",
+  "Stopping java (PID 12936) before installing.",
+  "Stopping Tableau Prep Builder (PID 2080) before installing.",
+  "Stopping Tableau Prep Builder (PID 6212) before installing.",
+  "Stopping Tableau Prep Builder (PID 8344) before installing.",
+  "Stopping Tableau Prep Builder (PID 10748) before installing.",
+  "Stopping Tableau Prep Builder (PID 12908) before installing.",
+  "Stopping tabminerva (PID 9976) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "3052",
+   "4896",
+   "12156",
+   "13688",
+   "14492"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstalling: C:\\ProgramData\\Package Cache\\{12648045-27c2-4fbb-a533-e152a9a908a9}\\tableau-setup-prep-tableau-2024-3.24.34.25.0210.0740-x64.exe\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T12:33:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T16:33:41Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T16:33:30Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableau-prep_windows-862-122148.json",
+ "crosshost_of": "soak/2026-11-30/tableau-prep_windows-861-112153.json"
+}
