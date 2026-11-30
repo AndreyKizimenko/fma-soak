@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-30",
+ "platform": "darwin",
+ "host": 90003,
+ "day_seed": "2026-11-30-darwin",
+ "picks": [
+  {
+   "slug": "obsidian/darwin",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-30T03:32:41",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/obsidian_darwin-1969-033241.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "itsycal/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:42:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/itsycal_darwin-1969-034250.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "input-source-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:53:00",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/input-source-pro_darwin-1969-035300.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "viz/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:03:32",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/viz_darwin-1969-040332.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cleanshot/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:14:34",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cleanshot_darwin-1969-041434.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hiddenbar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:25:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hiddenbar_darwin-1969-042536.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hot/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:36:35",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hot_darwin-1969-043635.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "github-copilot-for-xcode/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:46:35",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github-copilot-for-xcode_darwin-1969-044635.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "qgis@ltr/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:57:53",
+   "outcome": "environment: installer store: the instance serves 266076160 bytes of the vendor's 1555612691 and the SHA-256 doesn't match the title's",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/qgis@ltr_darwin-1969-045753.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "google-earth-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:00:35",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-earth-pro_darwin-1969-050035.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "modern-csv/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T05:01:09",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/modern-csv_darwin-1969-050109.json",
+   "cleanup": "removed"
+  }
+ ]
+}
