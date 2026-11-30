@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "goland/windows": 59490
+  "intellij-idea/windows": 59477
  },
- "harness_installed": {},
+ "harness_installed": {
+  "intellij-idea/windows@861": true
+ },
  "harness_pins": {}
 }
