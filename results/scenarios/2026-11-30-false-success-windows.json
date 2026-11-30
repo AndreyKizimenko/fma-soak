@@ -1,0 +1,113 @@
+{
+ "date": "2026-11-30",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "burp-suite-community/windows",
+   "kind": "exe",
+   "script": "3305ee903585",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The operation attempted is not supported."
+  },
+  {
+   "slug": "aws-sam-cli/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/30/2026  5:17:35 ==="
+  },
+  {
+   "slug": "slack/windows",
+   "kind": "msix",
+   "script": "8b3c53398534",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "connect-fonts/windows",
+   "kind": "zip",
+   "script": "73eb07eb113e",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Block length does not match with its complement.\""
+  },
+  {
+   "slug": "dynalist/windows",
+   "kind": "other",
+   "script": "84dac224b1a5",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "burp-suite-professional/windows",
+   "kind": "exe",
+   "script": "3305ee903585",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The operation attempted is not supported."
+  },
+  {
+   "slug": "aws-vpn-client/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/30/2026  5:20:06 ==="
+  },
+  {
+   "slug": "windows-app/windows",
+   "kind": "msix",
+   "script": "f3e7c8478ba4",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "displaylink/windows",
+   "kind": "zip",
+   "script": "89ce2e8f0a37",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Found invalid data while decoding.\""
+  },
+  {
+   "slug": "postman/windows",
+   "kind": "other",
+   "script": "7115b8fff961",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "canva/windows",
+   "kind": "exe",
+   "script": "f0baea700c04",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942402"
+  },
+  {
+   "slug": "azul-zulu-25-jdk/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 11/30/2026  5:25:08 ==="
+  },
+  {
+   "slug": "arc/windows",
+   "kind": "msix",
+   "script": "553da38c870f",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "agent-ransack/windows",
+   "kind": "zip",
+   "script": "84fc806b0ca1",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Unknown block type. Stream might be corrupted.\""
+  },
+  {
+   "slug": "cato-enterprise-browser/windows",
+   "kind": "exe",
+   "script": "6a9124b94e38",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  }
+ ]
+}

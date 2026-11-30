@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "microsoft-teams/windows": 17024
+ },
  "harness_installed": {
-  "figma/windows@861": true
+  "microsoft-teams/windows@861": true
  },
  "harness_pins": {}
 }

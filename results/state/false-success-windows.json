@@ -65,7 +65,7 @@
   "verdict": "fails"
  },
  "agent-ransack/windows": {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "script": "84fc806b0ca1",
   "verdict": "fails"
  },
@@ -210,7 +210,7 @@
   "verdict": "fails"
  },
  "arc/windows": {
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "script": "553da38c870f",
   "verdict": "fails"
  },
@@ -259,9 +259,24 @@
   "script": "22e48c466229",
   "verdict": "fails"
  },
+ "aws-sam-cli/windows": {
+  "date": "2026-11-30",
+  "script": "22e48c466229",
+  "verdict": "fails"
+ },
  "aws-session-manager-plugin/windows": {
   "date": "2026-11-26",
   "script": "07286e2dabd2",
+  "verdict": "fails"
+ },
+ "aws-vpn-client/windows": {
+  "date": "2026-11-30",
+  "script": "22e48c466229",
+  "verdict": "fails"
+ },
+ "azul-zulu-25-jdk/windows": {
+  "date": "2026-11-30",
+  "script": "22e48c466229",
   "verdict": "fails"
  },
  "azure-data-studio/windows": {
@@ -334,6 +349,26 @@
   "script": "4b4f43b159be",
   "verdict": "fails"
  },
+ "burp-suite-community/windows": {
+  "date": "2026-11-30",
+  "script": "3305ee903585",
+  "verdict": "fails"
+ },
+ "burp-suite-professional/windows": {
+  "date": "2026-11-30",
+  "script": "3305ee903585",
+  "verdict": "fails"
+ },
+ "canva/windows": {
+  "date": "2026-11-30",
+  "script": "f0baea700c04",
+  "verdict": "fails"
+ },
+ "cato-enterprise-browser/windows": {
+  "date": "2026-11-30",
+  "script": "6a9124b94e38",
+  "verdict": "fails"
+ },
  "chatgpt/windows": {
   "date": "2026-11-26",
   "script": "c93442abb078",
@@ -350,17 +385,17 @@
   "verdict": "fails"
  },
  "connect-fonts/windows": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "script": "73eb07eb113e",
   "verdict": "fails"
  },
  "displaylink/windows": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "script": "89ce2e8f0a37",
   "verdict": "fails"
  },
  "dynalist/windows": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "script": "84dac224b1a5",
   "verdict": "fails"
  },
@@ -400,7 +435,7 @@
   "verdict": "fails"
  },
  "postman/windows": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "script": "7115b8fff961",
   "verdict": "fails"
  },
@@ -415,7 +450,7 @@
   "verdict": "skipped"
  },
  "slack/windows": {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "script": "8b3c53398534",
   "verdict": "fails"
  },
@@ -430,7 +465,7 @@
   "verdict": "fails"
  },
  "windows-app/windows": {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "script": "f3e7c8478ba4",
   "verdict": "fails"
  }
