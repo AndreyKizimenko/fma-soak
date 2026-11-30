@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "stellarium/darwin": 60109
+  "mindmac/darwin": 60130
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "stellarium/darwin@860": true
+  "mindmac/darwin@860": true
  },
  "harness_pins": {}
 }
