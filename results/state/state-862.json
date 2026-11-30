@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "rancher/windows": 60224
+  "hoppscotch/windows": 60247
  },
  "harness_installed": {
-  "rancher/windows@862": true
+  "hoppscotch/windows@862": true
  }
 }
