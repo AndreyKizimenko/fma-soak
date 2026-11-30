@@ -1,0 +1,86 @@
+{
+ "slug": "splashtop-business/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:27:40",
+ "catalog_version": "3.8.601.0",
+ "catalog_id": "71210d6411c5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:27:39Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T17:27:15Z"
+ },
+ "title_id": 60079,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstaller product code: {7594BFA5-DC54-47CF-81D3-D6E39D6FEB83}\nInstall command: msiexec /norestart /i setup.msi /qn /l*v C:\\WINDOWS\\SystemTemp\\fleet-splashtop-business-bad5121b0785428f84e8f87ac22322f6.log\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.8.601.0"
+ ],
+ "package_version": "3.8.601.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files (x86)\\Splashtop\\Splashtop Remote\\"
+  ],
+  "names": [
+   "Splashtop Business"
+  ],
+  "versions": [
+   "3.8.601.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "Uninstalling product code: {7594BFA5-DC54-47CF-81D3-D6E39D6FEB83}\nUninstall exit code: 0\nSplashtop Business is no longer present.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstaller product code: {7594BFA5-DC54-47CF-81D3-D6E39D6FEB83}\nInstall command: msiexec /norestart /i setup.msi /qn /l*v C:\\WINDOWS\\SystemTemp\\fleet-splashtop-business-e1f92b7db8b2455aa81aa5491d39399e.log\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_uninstall_output_tail": "Uninstalling product code: {7594BFA5-DC54-47CF-81D3-D6E39D6FEB83}\nUninstall exit code: 0\nSplashtop Business is no longer present.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:34:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:34:31Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T17:34:10Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/splashtop-business_windows-861-132740.json"
+}

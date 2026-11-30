@@ -187,6 +187,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/grok-bot_windows-861-131153.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-ole-db-driver-19/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:21:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-ole-db-driver-19_windows-861-132127.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "splashtop-business/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T13:27:40",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/splashtop-business_windows-861-132740.json",
+   "cleanup": "removed"
   }
  ]
 }
