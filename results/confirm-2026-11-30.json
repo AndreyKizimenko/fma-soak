@@ -1,0 +1,170 @@
+{
+ "run_at": "2026-11-30T07:14:04",
+ "audit": "audit-2026-11-30.json",
+ "fleet_build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "fleet_id": 65,
+ "results": [
+  {
+   "slug": "comet/darwin",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59549
+  },
+  {
+   "slug": "comet/windows",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59550
+  },
+  {
+   "slug": "fetch-app/darwin",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59551
+  },
+  {
+   "slug": "jamovi/darwin",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "add_failed",
+   "status": 500,
+   "message": "mismatch in maintained app SHA256 hash mismatch in maintained app SHA256 hash",
+   "error_problems": [
+    "500-level status"
+   ]
+  },
+  {
+   "slug": "rocket/darwin",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59518
+  },
+  {
+   "slug": "vanilla/darwin",
+   "audit_kind": "url_html_confirm_via_fleet",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59552
+  },
+  {
+   "slug": "allway-sync/windows",
+   "audit_kind": "url_unreachable",
+   "outcome": "add_failed",
+   "status": 500,
+   "message": "x509: certificate signed by unknown authority x509: certificate signed by unknown authority",
+   "error_problems": [
+    "500-level status",
+    "raw network/Go error in message"
+   ]
+  },
+  {
+   "slug": "klokki/darwin",
+   "audit_kind": "url_unreachable",
+   "outcome": "add_failed",
+   "status": 500,
+   "message": "x509: certificate is valid for *.web-hosting.com, web-hosting.com, not klokki.com x509: certificate is valid for *.web-hosting.com, web-hosting.com, not klokki.com",
+   "error_problems": [
+    "500-level status",
+    "raw network/Go error in message"
+   ]
+  },
+  {
+   "slug": "slicer/darwin",
+   "audit_kind": "url_unreachable",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 22939
+  },
+  {
+   "slug": "bunch/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "add_failed",
+   "status": 422,
+   "message": "Validation Failed Couldn't download maintained app installer. URL (\"https://brettterpstra.com/updates/bunch/Bunch1.4.19188.dmg\") received response status code 403.",
+   "error_problems": []
+  },
+  {
+   "slug": "crestron-airmedia-peripherals/windows",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "add_failed",
+   "status": 422,
+   "message": "Validation Failed Couldn't download maintained app installer. URL (\"https://www.crestron.com/software_files_public/am-100/airmediaperipherals64_1.11.1.164.msi\") received response status code 403.",
+   "error_problems": []
+  },
+  {
+   "slug": "crestron-airmedia/windows",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "add_failed",
+   "status": 422,
+   "message": "Validation Failed Couldn't download maintained app installer. URL (\"https://www.crestron.com/software_files_public/am-100/airmedia_windows_5.11.1.164.msi\") received response status code 403.",
+   "error_problems": []
+  },
+  {
+   "slug": "dell-display-and-peripheral-manager/windows",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59553
+  },
+  {
+   "slug": "goanywhere-openpgp-studio/windows",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59554
+  },
+  {
+   "slug": "screenflick/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59555
+  },
+  {
+   "slug": "sqlpro-for-mssql/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59556
+  },
+  {
+   "slug": "sqlpro-for-mysql/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59475
+  },
+  {
+   "slug": "sqlpro-for-postgres/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59557
+  },
+  {
+   "slug": "sqlpro-for-sqlite/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59513
+  },
+  {
+   "slug": "sqlpro-studio/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "adds_fine",
+   "removed": true,
+   "title_id": 59558
+  },
+  {
+   "slug": "twobird/darwin",
+   "audit_kind": "url_blocked_needs_manual_check",
+   "outcome": "add_failed",
+   "status": 422,
+   "message": "Validation Failed Couldn't download maintained app installer. URL (\"https://www.twobird.com/download/mac-arm64\") received response status code 403.",
+   "error_problems": []
+  }
+ ]
+}

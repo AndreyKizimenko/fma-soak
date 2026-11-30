@@ -1,0 +1,2752 @@
+{
+ "run_at": "2026-11-30T07:09:28",
+ "ref": "origin/main",
+ "sha": "eb3207d",
+ "network": true,
+ "counts": {
+  "apps": 1485,
+  "darwin": 969,
+  "windows": 516,
+  "manifests": 1485,
+  "inputs": 1485
+ },
+ "hashless": [
+  "1password/darwin",
+  "a-better-finder-rename/darwin",
+  "activedock/darwin",
+  "adlock/darwin",
+  "adobe-acrobat-pro/darwin",
+  "adobe-acrobat-reader/darwin",
+  "air-explorer/windows",
+  "airy/darwin",
+  "alcove/darwin",
+  "amadeus-pro/darwin",
+  "amadine/darwin",
+  "anyburn/windows",
+  "anydesk/darwin",
+  "anydesk/windows",
+  "archaeology/darwin",
+  "atext/darwin",
+  "audio-hijack/darwin",
+  "avast-secure-browser/darwin",
+  "aviatrix-vpn-client/darwin",
+  "avs-image-converter/windows",
+  "avs-media-player/windows",
+  "bandiview/windows",
+  "batfi/darwin",
+  "bitrix24/darwin",
+  "blurscreen/darwin",
+  "boom-3d/darwin",
+  "box-tools/darwin",
+  "browserstacklocal/windows",
+  "busycontacts/darwin",
+  "capto/darwin",
+  "cavalry/darwin",
+  "cheetah3d/darwin",
+  "chrome-remote-desktop-host/darwin",
+  "cisco-webex-recorder-and-player/windows",
+  "clockassist/windows",
+  "clockify/darwin",
+  "cloudmounter/darwin",
+  "comet/darwin",
+  "command-tab-plus/darwin",
+  "commander-one/darwin",
+  "daisydisk/darwin",
+  "default-folder-x/darwin",
+  "delinea-connection-manager/windows",
+  "dialpad/darwin",
+  "digiseal-reader/windows",
+  "disk-drill/darwin",
+  "dockfix/darwin",
+  "dockview/darwin",
+  "elevate-uc/windows",
+  "elmedia-player/darwin",
+  "endnote/windows",
+  "etrecheckpro/darwin",
+  "evernote/darwin",
+  "exifrenamer/darwin",
+  "farrago/darwin",
+  "file-juicer/darwin",
+  "firealpaca/darwin",
+  "fission/darwin",
+  "folx/darwin",
+  "free-download-manager/darwin",
+  "garmin-express/darwin",
+  "go2shell/darwin",
+  "goodsync/darwin",
+  "google-chrome-arm64/windows",
+  "google-chrome/darwin",
+  "google-chrome/windows",
+  "google-credential-provider-for-windows/windows",
+  "google-drive/darwin",
+  "google-earth-pro/darwin",
+  "google-gemini/darwin",
+  "hazeover/darwin",
+  "hides/darwin",
+  "hp-easy-admin/darwin",
+  "jabra-direct/darwin",
+  "jiggler/darwin",
+  "keeper-password-manager/darwin",
+  "klokki/darwin",
+  "lasso-app/darwin",
+  "lastpass/darwin",
+  "logi-options+/darwin",
+  "logitech-g-hub/darwin",
+  "logitune/darwin",
+  "loopback/darwin",
+  "macpilot/darwin",
+  "megasync/darwin",
+  "memory/darwin",
+  "menubar-stats/darwin",
+  "merlin-project/darwin",
+  "microsoft-office/windows",
+  "mimecast/darwin",
+  "miro/darwin",
+  "mobirise/darwin",
+  "mx-power-gadget/darwin",
+  "ndi-tools/darwin",
+  "netspot/darwin",
+  "nordpass/darwin",
+  "noun-project/darwin",
+  "novabench/darwin",
+  "nvidia-geforce-now/darwin",
+  "ocenaudio/darwin",
+  "ok-json/darwin",
+  "origami-studio/darwin",
+  "parsec/darwin",
+  "piezo/darwin",
+  "powerphotos/darwin",
+  "proxifier/darwin",
+  "purevpn/darwin",
+  "remote-buddy/darwin",
+  "retroarch/darwin",
+  "rightfont/darwin",
+  "roboform/darwin",
+  "rocket-typist/darwin",
+  "sf-symbols/darwin",
+  "slack/darwin",
+  "smartsheet/darwin",
+  "smoothscroll/darwin",
+  "smultron/darwin",
+  "sococo/darwin",
+  "sony-ps-remote-play/darwin",
+  "sound-siphon/darwin",
+  "soundsource/darwin",
+  "spotify/darwin",
+  "tabtab/darwin",
+  "teamviewer-host/windows",
+  "teamviewer/windows",
+  "termius/darwin",
+  "threema/darwin",
+  "twobird/darwin",
+  "unclutter/darwin",
+  "updf/darwin",
+  "visual-paradigm/darwin",
+  "visual-studio-code/darwin",
+  "vivaldi/darwin",
+  "vuescan/darwin",
+  "warp/darwin",
+  "webex/darwin",
+  "whatsapp/darwin",
+  "wins/darwin",
+  "wondershare-edrawmax/darwin",
+  "zeplin/darwin",
+  "zoom/darwin",
+  "zwift/darwin"
+ ],
+ "blind_spots": {
+  "1password/darwin": [
+   "no_check sha256"
+  ],
+  "4k-slideshow-maker/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "a-better-finder-rename/darwin": [
+   "no_check sha256"
+  ],
+  "ableton-live-suite/darwin": [
+   "validator skips its version check"
+  ],
+  "activedock/darwin": [
+   "no_check sha256"
+  ],
+  "adlock/darwin": [
+   "no_check sha256"
+  ],
+  "adobe-acrobat-pro/darwin": [
+   "no_check sha256"
+  ],
+  "adobe-acrobat-reader/darwin": [
+   "no_check sha256"
+  ],
+  "adobe-dng-converter/darwin": [
+   "validator skips its version check"
+  ],
+  "air-explorer/windows": [
+   "no_check sha256"
+  ],
+  "airy/darwin": [
+   "no_check sha256"
+  ],
+  "alcove/darwin": [
+   "no_check sha256"
+  ],
+  "amadeus-pro/darwin": [
+   "no_check sha256"
+  ],
+  "amadine/darwin": [
+   "no_check sha256"
+  ],
+  "anyburn/windows": [
+   "no_check sha256"
+  ],
+  "anydesk/darwin": [
+   "no_check sha256"
+  ],
+  "anydesk/windows": [
+   "no_check sha256"
+  ],
+  "archaeology/darwin": [
+   "no_check sha256"
+  ],
+  "atext/darwin": [
+   "no_check sha256"
+  ],
+  "audio-hijack/darwin": [
+   "no_check sha256"
+  ],
+  "avast-secure-browser/darwin": [
+   "no_check sha256"
+  ],
+  "aviatrix-vpn-client/darwin": [
+   "no_check sha256"
+  ],
+  "avs-image-converter/windows": [
+   "no_check sha256"
+  ],
+  "avs-media-player/windows": [
+   "no_check sha256"
+  ],
+  "bandiview/windows": [
+   "no_check sha256"
+  ],
+  "batfi/darwin": [
+   "no_check sha256"
+  ],
+  "beaver-notes/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "bitrix24/darwin": [
+   "no_check sha256"
+  ],
+  "blurscreen/darwin": [
+   "no_check sha256"
+  ],
+  "boom-3d/darwin": [
+   "no_check sha256"
+  ],
+  "box-tools/darwin": [
+   "no_check sha256"
+  ],
+  "browserstacklocal/windows": [
+   "no_check sha256"
+  ],
+  "busycontacts/darwin": [
+   "no_check sha256"
+  ],
+  "capto/darwin": [
+   "no_check sha256"
+  ],
+  "cavalry/darwin": [
+   "no_check sha256"
+  ],
+  "chatgpt/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "cheetah3d/darwin": [
+   "no_check sha256"
+  ],
+  "chrome-remote-desktop-host/darwin": [
+   "no_check sha256"
+  ],
+  "cisco-webex-recorder-and-player/windows": [
+   "no_check sha256"
+  ],
+  "clockassist/windows": [
+   "no_check sha256"
+  ],
+  "clockify/darwin": [
+   "no_check sha256"
+  ],
+  "cloudmounter/darwin": [
+   "no_check sha256"
+  ],
+  "comet/darwin": [
+   "no_check sha256"
+  ],
+  "command-tab-plus/darwin": [
+   "no_check sha256"
+  ],
+  "commander-one/darwin": [
+   "no_check sha256"
+  ],
+  "daisydisk/darwin": [
+   "no_check sha256"
+  ],
+  "default-folder-x/darwin": [
+   "no_check sha256"
+  ],
+  "delinea-connection-manager/windows": [
+   "no_check sha256"
+  ],
+  "dia/darwin": [
+   "validator skips its version check"
+  ],
+  "dialpad/darwin": [
+   "no_check sha256"
+  ],
+  "digiseal-reader/windows": [
+   "no_check sha256"
+  ],
+  "disk-drill/darwin": [
+   "no_check sha256"
+  ],
+  "docker-desktop/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "dockfix/darwin": [
+   "no_check sha256"
+  ],
+  "dockview/darwin": [
+   "no_check sha256"
+  ],
+  "druva-insync/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "elevate-uc/windows": [
+   "no_check sha256"
+  ],
+  "elgato-wave-link/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "elmedia-player/darwin": [
+   "no_check sha256"
+  ],
+  "endnote/windows": [
+   "no_check sha256"
+  ],
+  "enpass/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "etrecheckpro/darwin": [
+   "no_check sha256"
+  ],
+  "evernote/darwin": [
+   "no_check sha256"
+  ],
+  "exifrenamer/darwin": [
+   "no_check sha256"
+  ],
+  "farrago/darwin": [
+   "no_check sha256"
+  ],
+  "file-juicer/darwin": [
+   "no_check sha256"
+  ],
+  "firealpaca/darwin": [
+   "no_check sha256"
+  ],
+  "firefox@developer-edition/darwin": [
+   "validator skips its version check",
+   "ingester special-cases its cask"
+  ],
+  "firefox@nightly/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "fission/darwin": [
+   "no_check sha256"
+  ],
+  "fluidvoice/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "folx/darwin": [
+   "no_check sha256"
+  ],
+  "free-download-manager/darwin": [
+   "no_check sha256"
+  ],
+  "garmin-express/darwin": [
+   "no_check sha256"
+  ],
+  "go2shell/darwin": [
+   "no_check sha256"
+  ],
+  "gog-galaxy/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "goodsync/darwin": [
+   "no_check sha256"
+  ],
+  "google-chrome-arm64/windows": [
+   "no_check sha256"
+  ],
+  "google-chrome/darwin": [
+   "no_check sha256",
+   "ingester special-cases its cask"
+  ],
+  "google-chrome/windows": [
+   "no_check sha256"
+  ],
+  "google-credential-provider-for-windows/windows": [
+   "no_check sha256"
+  ],
+  "google-drive/darwin": [
+   "no_check sha256"
+  ],
+  "google-earth-pro/darwin": [
+   "no_check sha256"
+  ],
+  "google-gemini/darwin": [
+   "no_check sha256"
+  ],
+  "hazeover/darwin": [
+   "no_check sha256"
+  ],
+  "hides/darwin": [
+   "no_check sha256"
+  ],
+  "hp-easy-admin/darwin": [
+   "no_check sha256"
+  ],
+  "jabra-direct/darwin": [
+   "no_check sha256"
+  ],
+  "jiggler/darwin": [
+   "no_check sha256"
+  ],
+  "keeper-password-manager/darwin": [
+   "no_check sha256"
+  ],
+  "kicad/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "klokki/darwin": [
+   "no_check sha256"
+  ],
+  "lasso-app/darwin": [
+   "no_check sha256"
+  ],
+  "lastpass/darwin": [
+   "no_check sha256"
+  ],
+  "lm-studio/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "logi-options+/darwin": [
+   "no_check sha256"
+  ],
+  "logitech-g-hub/darwin": [
+   "no_check sha256",
+   "ingester special-cases its cask"
+  ],
+  "logitune/darwin": [
+   "no_check sha256",
+   "validator skips its version check"
+  ],
+  "loopback/darwin": [
+   "no_check sha256"
+  ],
+  "macpilot/darwin": [
+   "no_check sha256"
+  ],
+  "megasync/darwin": [
+   "no_check sha256"
+  ],
+  "memory/darwin": [
+   "no_check sha256"
+  ],
+  "menubar-stats/darwin": [
+   "no_check sha256"
+  ],
+  "merlin-project/darwin": [
+   "no_check sha256"
+  ],
+  "microsoft-edge/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "microsoft-office/windows": [
+   "no_check sha256"
+  ],
+  "mimecast/darwin": [
+   "no_check sha256"
+  ],
+  "mindmanager/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "miro/darwin": [
+   "no_check sha256"
+  ],
+  "mobirise/darwin": [
+   "no_check sha256"
+  ],
+  "munki/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "mx-power-gadget/darwin": [
+   "no_check sha256"
+  ],
+  "ndi-tools/darwin": [
+   "no_check sha256"
+  ],
+  "netspot/darwin": [
+   "no_check sha256"
+  ],
+  "nordpass/darwin": [
+   "no_check sha256"
+  ],
+  "noun-project/darwin": [
+   "no_check sha256"
+  ],
+  "novabench/darwin": [
+   "no_check sha256"
+  ],
+  "nvidia-geforce-now/darwin": [
+   "no_check sha256"
+  ],
+  "ocenaudio/darwin": [
+   "no_check sha256"
+  ],
+  "ok-json/darwin": [
+   "no_check sha256"
+  ],
+  "onedrive/darwin": [
+   "validator skips its version check"
+  ],
+  "origami-studio/darwin": [
+   "no_check sha256"
+  ],
+  "parsec/darwin": [
+   "no_check sha256",
+   "ingester special-cases its cask"
+  ],
+  "piezo/darwin": [
+   "no_check sha256"
+  ],
+  "powerphotos/darwin": [
+   "no_check sha256"
+  ],
+  "proxifier/darwin": [
+   "no_check sha256"
+  ],
+  "purevpn/darwin": [
+   "no_check sha256"
+  ],
+  "r/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "remote-buddy/darwin": [
+   "no_check sha256"
+  ],
+  "retroarch/darwin": [
+   "no_check sha256"
+  ],
+  "rightfont/darwin": [
+   "no_check sha256"
+  ],
+  "roboform/darwin": [
+   "no_check sha256",
+   "ingester special-cases its cask"
+  ],
+  "rocket-typist/darwin": [
+   "no_check sha256"
+  ],
+  "sf-symbols/darwin": [
+   "no_check sha256"
+  ],
+  "slack/darwin": [
+   "no_check sha256"
+  ],
+  "smartsheet/darwin": [
+   "no_check sha256"
+  ],
+  "smoothscroll/darwin": [
+   "no_check sha256"
+  ],
+  "smultron/darwin": [
+   "no_check sha256"
+  ],
+  "sococo/darwin": [
+   "no_check sha256"
+  ],
+  "sonos/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "sony-ps-remote-play/darwin": [
+   "no_check sha256"
+  ],
+  "sound-siphon/darwin": [
+   "no_check sha256"
+  ],
+  "soundsource/darwin": [
+   "no_check sha256"
+  ],
+  "spotify/darwin": [
+   "no_check sha256"
+  ],
+  "steam/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "swiftdialog/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "syncovery/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "tableau/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "tabtab/darwin": [
+   "no_check sha256"
+  ],
+  "teamviewer-host/windows": [
+   "no_check sha256"
+  ],
+  "teamviewer/windows": [
+   "no_check sha256"
+  ],
+  "teleport-suite/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "termius/darwin": [
+   "no_check sha256"
+  ],
+  "threema/darwin": [
+   "no_check sha256"
+  ],
+  "twobird/darwin": [
+   "no_check sha256"
+  ],
+  "unclutter/darwin": [
+   "no_check sha256"
+  ],
+  "updf/darwin": [
+   "no_check sha256"
+  ],
+  "visual-paradigm/darwin": [
+   "no_check sha256"
+  ],
+  "visual-studio-code/darwin": [
+   "no_check sha256"
+  ],
+  "vivaldi/darwin": [
+   "no_check sha256"
+  ],
+  "vuescan/darwin": [
+   "no_check sha256"
+  ],
+  "warp/darwin": [
+   "no_check sha256"
+  ],
+  "webex/darwin": [
+   "no_check sha256",
+   "ingester special-cases its cask"
+  ],
+  "wechat/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "wezterm/darwin": [
+   "validator skips its version check",
+   "ingester special-cases its cask"
+  ],
+  "whatsapp/darwin": [
+   "no_check sha256",
+   "validator skips its version check"
+  ],
+  "wins/darwin": [
+   "no_check sha256"
+  ],
+  "wondershare-edrawmax/darwin": [
+   "no_check sha256"
+  ],
+  "xquartz/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "zen/darwin": [
+   "ingester special-cases its cask"
+  ],
+  "zeplin/darwin": [
+   "no_check sha256"
+  ],
+  "zoom/darwin": [
+   "no_check sha256"
+  ],
+  "zwift/darwin": [
+   "no_check sha256"
+  ]
+ },
+ "checks": {
+  "duplicates": [
+   {
+    "kind": "same_name_different_slug",
+    "name": "burp suite community edition",
+    "slugs": [
+     "burp-suite-community/windows",
+     "burp-suite/darwin"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "chrome remote desktop",
+    "slugs": [
+     "chrome-remote-desktop-host/darwin",
+     "chrome-remote-desktop/windows"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "docker desktop",
+    "slugs": [
+     "docker-desktop/darwin",
+     "docker/windows"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "github desktop",
+    "slugs": [
+     "github-desktop/windows",
+     "github/darwin"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "handbrake",
+    "slugs": [
+     "handbrake-app/darwin",
+     "handbrake/windows"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "tableau desktop",
+    "slugs": [
+     "tableau-desktop/windows",
+     "tableau/darwin"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "tailscale",
+    "slugs": [
+     "tailscale-app/darwin",
+     "tailscale/windows"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "wireshark",
+    "slugs": [
+     "wireshark-app/darwin",
+     "wireshark/windows"
+    ]
+   },
+   {
+    "kind": "same_name_different_slug",
+    "name": "zen browser",
+    "slugs": [
+     "zen-browser/windows",
+     "zen/darwin"
+    ]
+   }
+  ],
+  "version_shape": [
+   {
+    "slug": "raspberry-pi-imager/darwin",
+    "kind": "version_not_numeric_start",
+    "version": "v2.0.12"
+   },
+   {
+    "slug": "smallstepagent/darwin",
+    "kind": "version_not_numeric_start",
+    "version": "v0.70.0"
+   },
+   {
+    "slug": "sublime-merge/darwin",
+    "kind": "version_not_numeric_start",
+    "version": "Build 2136"
+   },
+   {
+    "slug": "sublime-text/darwin",
+    "kind": "version_not_numeric_start",
+    "version": "Build 4215"
+   }
+  ],
+  "version_went_down": [],
+  "script_missing": [],
+  "windows_user_scope": [
+   {
+    "slug": "affinity/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Canva.Affinity"
+   },
+   {
+    "slug": "airtable/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Formagrid.Airtable"
+   },
+   {
+    "slug": "amazon-chime/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Amazon.Chime"
+   },
+   {
+    "slug": "antigravity-ide/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Google.AntigravityIDE"
+   },
+   {
+    "slug": "arc/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "TheBrowserCompany.Arc"
+   },
+   {
+    "slug": "asana/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Asana.Asana"
+   },
+   {
+    "slug": "balenaetcher/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Balena.Etcher"
+   },
+   {
+    "slug": "bdash/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "bdash-app.bdash"
+   },
+   {
+    "slug": "biscuit/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Biscuit.Biscuit"
+   },
+   {
+    "slug": "bluej/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "BlueJTeam.BlueJ"
+   },
+   {
+    "slug": "brave-browser/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Brave.Brave"
+   },
+   {
+    "slug": "canva/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Canva.Canva"
+   },
+   {
+    "slug": "chatgpt/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "OpenAI.ChatGPT"
+   },
+   {
+    "slug": "claude-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Anthropic.Claude"
+   },
+   {
+    "slug": "claude/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Anthropic.Claude"
+   },
+   {
+    "slug": "dataflare/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Dataflare.Dataflare"
+   },
+   {
+    "slug": "devtoys/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "DevToys-app.DevToys"
+   },
+   {
+    "slug": "dialpad/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Dialpad.Dialpad"
+   },
+   {
+    "slug": "discord/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Discord.Discord"
+   },
+   {
+    "slug": "dynalist/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Dynalist.Dynalist"
+   },
+   {
+    "slug": "emclient/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "eMClient.eMClient"
+   },
+   {
+    "slug": "fellow/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "FellowInsights.Fellow"
+   },
+   {
+    "slug": "figma/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Figma.Figma"
+   },
+   {
+    "slug": "firefox@nightly-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Mozilla.Firefox.Nightly.MSIX"
+   },
+   {
+    "slug": "firefox@nightly/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Mozilla.Firefox.Nightly.MSIX"
+   },
+   {
+    "slug": "fork/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Fork.Fork"
+   },
+   {
+    "slug": "franz/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "StefanMalzner.Franz"
+   },
+   {
+    "slug": "front/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "FrontApp.Front"
+   },
+   {
+    "slug": "github-desktop-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "GitHub.GitHubDesktop"
+   },
+   {
+    "slug": "github-desktop/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "GitHub.GitHubDesktop"
+   },
+   {
+    "slug": "gitkraken/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Axosoft.GitKraken"
+   },
+   {
+    "slug": "grammarly-desktop/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Grammarly.Grammarly"
+   },
+   {
+    "slug": "granola/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Granola.Granola"
+   },
+   {
+    "slug": "grok-bot/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "xAI.GrokBot"
+   },
+   {
+    "slug": "groove-omnidialer/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "GrooveLabs.OmniDialer"
+   },
+   {
+    "slug": "imageglass/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "DuongDieuPhap.ImageGlass"
+   },
+   {
+    "slug": "insomnia/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Insomnia.Insomnia"
+   },
+   {
+    "slug": "jetbrains-toolbox/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "JetBrains.Toolbox"
+   },
+   {
+    "slug": "julia-app/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Julialang.Julia"
+   },
+   {
+    "slug": "kiro/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Amazon.Kiro"
+   },
+   {
+    "slug": "loom/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Loom.Loom"
+   },
+   {
+    "slug": "microsoft-teams-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Microsoft.Teams"
+   },
+   {
+    "slug": "microsoft-teams/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Microsoft.Teams"
+   },
+   {
+    "slug": "miro/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Miro.Miro"
+   },
+   {
+    "slug": "morgen/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Morgen.Morgen"
+   },
+   {
+    "slug": "mullvad-browser/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "MullvadVPN.MullvadBrowser"
+   },
+   {
+    "slug": "nordpass/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "NordSecurity.NordPass"
+   },
+   {
+    "slug": "notesnook/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Streetwriters.Notesnook"
+   },
+   {
+    "slug": "notion-calendar/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Notion.NotionCalendar"
+   },
+   {
+    "slug": "notion/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Notion.Notion"
+   },
+   {
+    "slug": "nvm-windows/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "AuthorSoftware.NVMWindows"
+   },
+   {
+    "slug": "ollama/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Ollama.Ollama"
+   },
+   {
+    "slug": "portfolioperformance/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "buchen.portfolio"
+   },
+   {
+    "slug": "postman/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Postman.Postman"
+   },
+   {
+    "slug": "powershell-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Microsoft.PowerShell"
+   },
+   {
+    "slug": "powershell/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Microsoft.PowerShell"
+   },
+   {
+    "slug": "proton-drive/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Proton.ProtonDrive"
+   },
+   {
+    "slug": "proton-pass/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Proton.ProtonPass"
+   },
+   {
+    "slug": "proxyman/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Proxyman.Proxyman"
+   },
+   {
+    "slug": "read-ai/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "ReadAI.ReadAI"
+   },
+   {
+    "slug": "readest/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "chrox.Readest"
+   },
+   {
+    "slug": "signal/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "OpenWhisperSystems.Signal"
+   },
+   {
+    "slug": "slack-arm64/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "SlackTechnologies.Slack"
+   },
+   {
+    "slug": "slack/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "SlackTechnologies.Slack"
+   },
+   {
+    "slug": "spotify/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Spotify.Spotify"
+   },
+   {
+    "slug": "sqlectron/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "sqlectron.sqlectron-gui"
+   },
+   {
+    "slug": "telegram/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Telegram.TelegramDesktop"
+   },
+   {
+    "slug": "termius/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Termius.Termius"
+   },
+   {
+    "slug": "todoist-app/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Doist.Todoist"
+   },
+   {
+    "slug": "windows-app/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Microsoft.WindowsApp"
+   },
+   {
+    "slug": "wispr-flow/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "WisprFlow.WisprFlow"
+   },
+   {
+    "slug": "wrike/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Wrike.WrikeDesktopApp"
+   },
+   {
+    "slug": "yaak/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "Yaak.app"
+   },
+   {
+    "slug": "zed/windows",
+    "kind": "user_scope_installer",
+    "package_identifier": "ZedIndustries.Zed"
+   }
+  ],
+  "bundle_collisions": [
+   {
+    "bundle_identifier": "com.druva.insync",
+    "slugs": [
+     "druva-insync/darwin",
+     "druva-insync@govcloud/darwin"
+    ]
+   },
+   {
+    "bundle_identifier": "com.openai.codex",
+    "slugs": [
+     "chatgpt/darwin",
+     "codex-app/darwin"
+    ]
+   },
+   {
+    "bundle_identifier": "org.mozilla.firefox",
+    "slugs": [
+     "firefox/darwin",
+     "firefox@esr/darwin"
+    ]
+   },
+   {
+    "bundle_identifier": "org.qgis.qgis3",
+    "slugs": [
+     "qgis/darwin",
+     "qgis@ltr/darwin"
+    ]
+   },
+   {
+    "bundle_identifier": "us.zoom.xos",
+    "slugs": [
+     "zoom/darwin",
+     "zoom@government/darwin"
+    ]
+   }
+  ],
+  "shared_installers": [
+   {
+    "kind": "shared_installer",
+    "platform": "windows",
+    "by": "sha256",
+    "key": "f7537619ca466914042ea63e7bb53471a4ab4487b51d53e7db3389a9463a5158",
+    "slugs": [
+     "burp-suite-community/windows",
+     "burp-suite-professional/windows"
+    ]
+   }
+  ],
+  "frozen_inputs": [
+   {
+    "slug": "avast-secure-browser/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "aviatrix-vpn-client/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "box-tools/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "bunch/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "cisco-jabber/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "claude/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "crestron-airmedia-peripherals/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "0d0df96 Exit nonzero when UpgradeCode uninstall scripts can't list installed p"
+   },
+   {
+    "slug": "crestron-airmedia/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "0d0df96 Exit nonzero when UpgradeCode uninstall scripts can't list installed p"
+   },
+   {
+    "slug": "cursorsense/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "darktable/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "directory-opus/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "dockfix/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "downie/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "electronmail/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "emclient/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "evernote/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "icon-composer/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "intune-company-portal/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "itsycal/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "jamovi/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "keeper-password-manager/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "keystore-explorer/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-23",
+    "days_frozen": 7,
+    "commit": "c8db556 Update Fleet-maintained apps (#59625)"
+   },
+   {
+    "slug": "kiro-cli/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "logi-options+/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-23",
+    "days_frozen": 7,
+    "commit": "21c040a Full macOS Fleet-maintained app catalog validation (#59598)"
+   },
+   {
+    "slug": "logi-options+/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "meetingbar/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "microsoft-defender/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "nvidia-geforce-now/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "powershell-arm64/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "powershell/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "redis-pro/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "rightfont/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "dfc78f2 Update Fleet-maintained apps (#59420)"
+   },
+   {
+    "slug": "roboform/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "sigmaos/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-23",
+    "days_frozen": 7,
+    "commit": "21c040a Full macOS Fleet-maintained app catalog validation (#59598)"
+   },
+   {
+    "slug": "syncovery/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "tableau-prep/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-24",
+    "days_frozen": 6,
+    "commit": "a599602 Validating updated Fleet-maintained apps (#59844)"
+   },
+   {
+    "slug": "topaz-gigapixel-ai/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "topaz-photo-ai/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "twobird/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "typora/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-21",
+    "days_frozen": 9,
+    "commit": "0903c6d Update Fleet-maintained apps (#59544)"
+   },
+   {
+    "slug": "updf/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "usage-app/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "via/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "visual-paradigm/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-29",
+    "days_frozen": 1,
+    "commit": "503851a Point Visual Paradigm (macOS) at the vendor's rolling 18.1 download (#"
+   },
+   {
+    "slug": "weektodo/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "whispering/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "wifiman/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "wins/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "wrike/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-27",
+    "days_frozen": 3,
+    "commit": "e7911ab Fix Wrike (Windows) FMA ingestion after winget added a user-scope mani"
+   },
+   {
+    "slug": "xld/darwin",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   },
+   {
+    "slug": "xnconvert/windows",
+    "kind": "frozen_input",
+    "frozen_since": "2026-11-20",
+    "days_frozen": 10,
+    "commit": "138503a Revise Apple Business Manager overview and details (#58641)"
+   }
+  ],
+  "missing_manifest": [],
+  "behind_upstream": [
+   {
+    "slug": "boltai/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "3.1.1",
+    "upstream": "3.1.2",
+    "catalog_unchanged_days": 7,
+    "frozen": false
+   },
+   {
+    "slug": "box-tools/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "4.32",
+    "upstream": "4.33",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "cisco-jabber/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "15.2.1",
+    "upstream": "20260917083054",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "downie/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "4.13.3",
+    "upstream": "4.13.6,5305",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "duckduckgo/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "1.217.0",
+    "upstream": "1.218.0,888",
+    "catalog_unchanged_days": 7,
+    "frozen": false
+   },
+   {
+    "slug": "emclient/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "11.0.1054",
+    "upstream": "11.0.1725.0",
+    "catalog_unchanged_days": 10,
+    "frozen": true
+   },
+   {
+    "slug": "itsycal/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "0.15.15",
+    "upstream": "0.29.0",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "jamovi/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "28.17.0.0",
+    "upstream": "28.19.0.0",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "keeper-password-manager/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "18.6.6",
+    "upstream": "18.7.0",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "logi-options+/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "2.8.981479",
+    "upstream": "3.0.1024647",
+    "catalog_unchanged_days": 10,
+    "frozen": true
+   },
+   {
+    "slug": "nvidia-geforce-now/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "2.0.90.126",
+    "upstream": "2.0.90.141",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "omnissa-horizon-client/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "8.20.0",
+    "upstream": "2609-8.20.0-42259346108,CART27FQ3_MAC_2609",
+    "catalog_unchanged_days": 7,
+    "frozen": false
+   },
+   {
+    "slug": "parsec/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "150.101.1",
+    "upstream": "150-105c",
+    "catalog_unchanged_days": 7,
+    "frozen": false
+   },
+   {
+    "slug": "powershell-arm64/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "7.6.9.0",
+    "upstream": "7.7.0.0",
+    "catalog_unchanged_days": 10,
+    "frozen": true
+   },
+   {
+    "slug": "powershell/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "7.6.10.0",
+    "upstream": "7.7.0.0",
+    "catalog_unchanged_days": 10,
+    "frozen": true
+   },
+   {
+    "slug": "rightfont/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "10.2.1",
+    "upstream": "2026.2",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "splashtop-streamer/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "3.8.6.3",
+    "upstream": "3.8.6.5",
+    "catalog_unchanged_days": 10,
+    "frozen": false
+   },
+   {
+    "slug": "syncovery/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "12.9.7",
+    "upstream": "12.10.5",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "typora/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "1.14.15",
+    "upstream": "1.14.18",
+    "catalog_unchanged_days": 10,
+    "frozen": true
+   },
+   {
+    "slug": "updf/darwin",
+    "kind": "behind_upstream",
+    "source": "brew",
+    "ours": "3.0.0",
+    "upstream": "3.0.1",
+    "catalog_unchanged_days": 8,
+    "frozen": true
+   },
+   {
+    "slug": "zen-browser/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "1.24b",
+    "upstream": "1.25b",
+    "catalog_unchanged_days": 10,
+    "frozen": false
+   },
+   {
+    "slug": "zoom-rooms/windows",
+    "kind": "behind_upstream",
+    "source": "winget",
+    "ours": "7.2.5",
+    "upstream": "7.2.6",
+    "catalog_unchanged_days": 10,
+    "frozen": false
+   }
+  ],
+  "platform_divergence": [
+   {
+    "slug_base": "antigravity-ide",
+    "darwin": "2.9.0",
+    "windows": "2.8.0",
+    "winget_latest": "2.8.0"
+   },
+   {
+    "slug_base": "aws-vpn-client",
+    "darwin": "6.3.3",
+    "windows": "6.3.1",
+    "winget_latest": "6.3.1"
+   },
+   {
+    "slug_base": "binance",
+    "darwin": "2.6.1",
+    "windows": "2.1.0",
+    "winget_latest": "2.1.0"
+   },
+   {
+    "slug_base": "brave-browser",
+    "darwin": "158.1.100.59",
+    "windows": "158.1.100.58",
+    "winget_latest": "158.1.100.58"
+   },
+   {
+    "slug_base": "clockify",
+    "darwin": "2.12.11",
+    "windows": "2.4.4",
+    "winget_latest": "2.4.4"
+   },
+   {
+    "slug_base": "cmake-app",
+    "darwin": "4.5.1",
+    "windows": "4.4.4",
+    "winget_latest": "4.4.4"
+   },
+   {
+    "slug_base": "enpass",
+    "darwin": "6.12.8.2837",
+    "windows": "6.12.8.2751",
+    "winget_latest": "6.12.8.2751"
+   },
+   {
+    "slug_base": "fork",
+    "darwin": "2.70.2",
+    "windows": "2.24.0",
+    "winget_latest": "2.24.0"
+   },
+   {
+    "slug_base": "gitkraken",
+    "darwin": "12.7.0",
+    "windows": "12.6.1",
+    "winget_latest": "12.6.1"
+   },
+   {
+    "slug_base": "gog-galaxy",
+    "darwin": "2.1.13.85",
+    "windows": "2.1.10.56",
+    "winget_latest": "2.1.10.56"
+   },
+   {
+    "slug_base": "knime",
+    "darwin": "5.12.1",
+    "windows": "5.8.3",
+    "winget_latest": "5.8.3"
+   },
+   {
+    "slug_base": "notion-calendar",
+    "darwin": "1.144.0",
+    "windows": "1.133.0",
+    "winget_latest": "1.133.0"
+   },
+   {
+    "slug_base": "openvpn-connect",
+    "darwin": "3.9.1",
+    "windows": "3.9.0",
+    "winget_latest": "3.9.0"
+   },
+   {
+    "slug_base": "proton-drive",
+    "darwin": "3.1.1",
+    "windows": "3.1.0",
+    "winget_latest": "3.1.0"
+   },
+   {
+    "slug_base": "proxyman",
+    "darwin": "26.6.1",
+    "windows": "26.3.0",
+    "winget_latest": "26.3.0"
+   },
+   {
+    "slug_base": "qgis",
+    "darwin": "4.4.0",
+    "windows": "4.2.3",
+    "winget_latest": "4.2.3"
+   },
+   {
+    "slug_base": "qgis@ltr",
+    "darwin": "3.44.16",
+    "windows": "3.44.15",
+    "winget_latest": "3.44.15"
+   },
+   {
+    "slug_base": "rider",
+    "darwin": "2026.3.0.2",
+    "windows": "2026.2.4.1",
+    "winget_latest": "2026.2.4.1"
+   },
+   {
+    "slug_base": "rocket-chat",
+    "darwin": "4.19.4",
+    "windows": "4.19.3",
+    "winget_latest": "4.19.3"
+   },
+   {
+    "slug_base": "shift",
+    "darwin": "9.6.9.1283",
+    "windows": "9.6.8.1270",
+    "winget_latest": "9.6.8.1270"
+   },
+   {
+    "slug_base": "sonos",
+    "darwin": "90.0.82050",
+    "windows": "90.0.77070",
+    "winget_latest": "90.0.77070"
+   },
+   {
+    "slug_base": "standard-notes",
+    "darwin": "3.203.0",
+    "windows": "3.202.0",
+    "winget_latest": "3.202.0"
+   },
+   {
+    "slug_base": "wacom-tablet",
+    "darwin": "6.4.15-2",
+    "windows": "6.4.15-1",
+    "winget_latest": "6.4.15-1"
+   },
+   {
+    "slug_base": "zotero",
+    "darwin": "10.0.9",
+    "windows": "10.0.8",
+    "winget_latest": "10.0.8"
+   }
+  ],
+  "successor_package": [
+   {
+    "slug": "citrix-workspace-ltsr/windows",
+    "package": "Citrix.Workspace.LTSR",
+    "ours": "26.7.1.4",
+    "winget_latest": "26.7.1.4",
+    "successor": "Citrix.Workspace",
+    "successor_latest": "26.10.0.31",
+    "kind": "parent package"
+   },
+   {
+    "slug": "pycharm-ce/windows",
+    "package": "JetBrains.PyCharm.Community",
+    "ours": "2025.2.6.1",
+    "winget_latest": "2025.2.6.1",
+    "successor": "JetBrains.PyCharm",
+    "successor_latest": "2026.3.0.2",
+    "kind": "parent package"
+   },
+   {
+    "slug": "snagit/windows",
+    "package": "TechSmith.Snagit.2026",
+    "ours": "26.4.0",
+    "winget_latest": "26.4.0",
+    "successor": "TechSmith.Snagit.2027",
+    "kind": "newer release line"
+   }
+  ],
+  "dormant_source": [
+   {
+    "slug": "binance/windows",
+    "package": "BinanceTech.Binance",
+    "ours": "2.1.0",
+    "winget_latest": "2.1.0",
+    "latest_added": "2026-03-23",
+    "days": 252,
+    "macos": "binance/darwin",
+    "macos_version": "2.6.1",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "franz/windows",
+    "package": "StefanMalzner.Franz",
+    "ours": "5.11.0",
+    "winget_latest": "5.11.0",
+    "latest_added": "2025-04-22",
+    "days": 587,
+    "macos": "franz/darwin",
+    "macos_version": "6.12.0",
+    "macos_changed": "2026-11-28",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "knime/windows",
+    "package": "Knime.AnalyticsPlatform.LTS",
+    "ours": "5.8.3",
+    "winget_latest": "5.8.3",
+    "latest_added": "2026-04-28",
+    "days": 216,
+    "macos": "knime/darwin",
+    "macos_version": "5.12.1",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "mindmanager/windows",
+    "package": "Corel.MindManager.25",
+    "ours": "25.0.208.0",
+    "winget_latest": "25.0.208.0",
+    "latest_added": "2025-11-06",
+    "days": 389,
+    "macos": "mindmanager/darwin",
+    "macos_version": "26.0.111",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "notion-calendar/windows",
+    "package": "Notion.NotionCalendar",
+    "ours": "1.133.0",
+    "winget_latest": "1.133.0",
+    "latest_added": "2026-05-16",
+    "days": 198,
+    "macos": "notion-calendar/darwin",
+    "macos_version": "1.144.0",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "protopie/windows",
+    "package": "StudioXID.ProtoPie",
+    "ours": "8.3.1",
+    "winget_latest": "8.3.1",
+    "latest_added": "2024-10-14",
+    "days": 777,
+    "macos": "protopie/darwin",
+    "macos_version": "9.0.0",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "raspberry-pi-imager/windows",
+    "package": "RaspberryPiFoundation.RaspberryPiImager",
+    "ours": "2.0.8",
+    "winget_latest": "2.0.8",
+    "latest_added": "2026-04-09",
+    "days": 235,
+    "macos": "raspberry-pi-imager/darwin",
+    "macos_version": "v2.0.12",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "sonos/windows",
+    "package": "Sonos.Controller",
+    "ours": "90.0.77070",
+    "winget_latest": "90.0.77070",
+    "latest_added": "2026-05-27",
+    "days": 187,
+    "macos": "sonos/darwin",
+    "macos_version": "90.0.82050",
+    "macos_changed": "2026-11-23",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "tableau-desktop/windows",
+    "package": "Tableau.Desktop",
+    "ours": "24.3.965",
+    "winget_latest": "24.3.965",
+    "latest_added": "2025-03-06",
+    "days": 634,
+    "macos": "tableau/darwin",
+    "macos_version": "2026.3.2",
+    "macos_changed": "2026-11-24",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "tableau-prep/windows",
+    "package": "Tableau.PrepBuilder",
+    "ours": "24.3.41107",
+    "winget_latest": "24.3.41107",
+    "latest_added": "2025-03-06",
+    "days": 634,
+    "macos": "tableau-prep/darwin",
+    "macos_version": "2026.3.1",
+    "macos_changed": "2026-11-24",
+    "signal": "macOS moved since"
+   },
+   {
+    "slug": "wechat/windows",
+    "package": "Tencent.WeChat",
+    "ours": "3.9.12.57",
+    "winget_latest": "3.9.12.57",
+    "latest_added": "2025-09-03",
+    "days": 453,
+    "macos": "wechat/darwin",
+    "macos_version": "4.2.1.12",
+    "macos_changed": "2026-11-26",
+    "signal": "macOS moved since"
+   }
+  ],
+  "publisher_drift": [
+   {
+    "slug": "4k-video-downloader-plus/windows",
+    "package": "OpenMedia.4KVideoDownloaderPlus",
+    "query_publisher": "InterPromo GMBH",
+    "winget_publisher": "Open Media LLC",
+    "source": "locale",
+    "versions": [
+     "26.1.1.355"
+    ]
+   },
+   {
+    "slug": "aptakube/windows",
+    "package": "SumbitLabs.Aptakube",
+    "query_publisher": "Zandar Labs SL",
+    "winget_publisher": "Sumbit Labs Limited",
+    "source": "locale",
+    "versions": [
+     "1.23.1",
+     "1.23.0",
+     "1.22.3"
+    ]
+   },
+   {
+    "slug": "bandicam/windows",
+    "package": "BandicamCompany.Bandicam",
+    "query_publisher": "Bandicam.com",
+    "winget_publisher": "Bandicam",
+    "source": "locale",
+    "versions": [
+     "27.0.7.2687",
+     "27.0.6.2686",
+     "8.3.1.2537"
+    ]
+   },
+   {
+    "slug": "clockify/windows",
+    "package": "Clockify.Clockify",
+    "query_publisher": "CAKE.com Inc.",
+    "winget_publisher": "COING Inc.",
+    "source": "locale",
+    "versions": [
+     "2.4.4"
+    ]
+   },
+   {
+    "slug": "evernote/windows",
+    "package": "Evernote.Evernote",
+    "query_publisher": "Bending Spoons US Inc.",
+    "winget_publisher": "Evernote Corporation",
+    "source": "locale",
+    "versions": [
+     "11.44.6",
+     "11.43.4",
+     "11.42.3"
+    ]
+   },
+   {
+    "slug": "ironpython/windows",
+    "package": "Microsoft.IronPython.3",
+    "query_publisher": ".NET Foundation",
+    "winget_publisher": "IronPython Team",
+    "source": "locale",
+    "versions": [
+     "3.4.0.0001"
+    ]
+   },
+   {
+    "slug": "podman-desktop/windows",
+    "package": "RedHat.Podman-Desktop",
+    "query_publisher": "Podman Desktop",
+    "winget_publisher": "RedHat",
+    "source": "locale",
+    "versions": [
+     "1.31.0",
+     "1.30.7",
+     "1.30.5"
+    ]
+   },
+   {
+    "slug": "reqable/windows",
+    "package": "Reqable.Reqable",
+    "query_publisher": "Reqable Inc.",
+    "winget_publisher": "Reqqable Inc.",
+    "source": "locale",
+    "versions": [
+     "3.3.15",
+     "3.3.14",
+     "3.3.13"
+    ]
+   },
+   {
+    "slug": "spyder/windows",
+    "package": "Spyder.Spyder",
+    "query_publisher": "Spyder-IDE",
+    "winget_publisher": "Spyder Project Contributors and others",
+    "source": "locale",
+    "versions": [
+     "6.1.8",
+     "6.1.7",
+     "6.1.6"
+    ]
+   },
+   {
+    "slug": "tableau-desktop/windows",
+    "package": "Tableau.Desktop",
+    "query_publisher": "Salesforce, Inc",
+    "winget_publisher": "Tableau Software, LLC",
+    "source": "locale",
+    "versions": [
+     "24.3.965",
+     "24.3.853",
+     "24.3.746"
+    ]
+   },
+   {
+    "slug": "tableau-prep/windows",
+    "package": "Tableau.PrepBuilder",
+    "query_publisher": "Salesforce, Inc",
+    "winget_publisher": "Tableau Software, LLC",
+    "source": "locale",
+    "versions": [
+     "24.3.41107",
+     "24.3.40794",
+     "24.3.40568"
+    ]
+   },
+   {
+    "slug": "tableau-reader/windows",
+    "package": "Tableau.Reader",
+    "query_publisher": "Salesforce, Inc",
+    "winget_publisher": "Tableau Software, LLC",
+    "source": "locale",
+    "versions": [
+     "25.1.463",
+     "24.3.425",
+     "24.2.1060"
+    ]
+   },
+   {
+    "slug": "vim/windows",
+    "package": "vim.vim",
+    "query_publisher": "The Vim Project",
+    "winget_publisher": "Bram Moolenaar et al.",
+    "source": "locale",
+    "versions": [
+     "9.2.1310",
+     "9.2.1186",
+     "9.2.1176"
+    ]
+   },
+   {
+    "slug": "yaak/windows",
+    "package": "Yaak.app",
+    "query_publisher": "Yaak",
+    "winget_publisher": "Mountain Loop Labs",
+    "source": "locale",
+    "versions": [
+     "2026.9.1",
+     "2026.9.0",
+     "2026.8.1"
+    ]
+   },
+   {
+    "slug": "zoom-rooms/windows",
+    "package": "Zoom.ZoomRooms",
+    "query_publisher": "Zoom Communications, Inc.",
+    "winget_publisher": "Zoom Video Communications, Inc.",
+    "source": "locale",
+    "versions": [
+     "7.2.5",
+     "7.2.0",
+     "7.1.7"
+    ]
+   },
+   {
+    "slug": "zoom-vdi-universal-plugin/windows",
+    "package": "Zoom.ZoomVDIUniversalPlugin",
+    "query_publisher": "Zoom Communications, Inc.",
+    "winget_publisher": "Zoom Video Communications, Inc.",
+    "source": "locale",
+    "versions": [
+     "7.0.27210",
+     "7.0.27170",
+     "6.6.27190"
+    ]
+   }
+  ],
+  "url_dead": [],
+  "url_html_confirm_via_fleet": [
+   {
+    "slug": "comet/darwin",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://www.perplexity.ai/rest/browser/download?channel=stable&platform=mac_arm64",
+    "status": "HTML page instead of an installer"
+   },
+   {
+    "slug": "comet/windows",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://www.perplexity.ai/rest/browser/download?platform=win_x64&channel=stable",
+    "status": "HTML page instead of an installer"
+   },
+   {
+    "slug": "fetch-app/darwin",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://fetchsoftworks.com/fetch/download/Fetch_5.8.3.zip",
+    "status": "HTML page instead of an installer"
+   },
+   {
+    "slug": "jamovi/darwin",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://www.jamovi.org/downloads/jamovi-28.17.0.0-macos-arm64.dmg",
+    "status": "HTML page instead of an installer"
+   },
+   {
+    "slug": "rocket/darwin",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://macrelease.matthewpalmer.net/distribution/appcasts/Rocket-88.dmg",
+    "status": 404
+   },
+   {
+    "slug": "vanilla/darwin",
+    "kind": "url_html_confirm_via_fleet",
+    "url": "https://macrelease.matthewpalmer.net/distribution/appcasts/Vanilla-82.dmg",
+    "status": 404
+   }
+  ],
+  "url_unreachable": [
+   {
+    "slug": "allway-sync/windows",
+    "kind": "url_unreachable",
+    "url": "https://allwaysync.com/content/download/allwaysync-x64-22-0-1.msi",
+    "status": "ERR curl exit 60"
+   },
+   {
+    "slug": "klokki/darwin",
+    "kind": "url_unreachable",
+    "url": "https://klokki.com/download/Klokki.dmg",
+    "status": "ERR curl exit 60"
+   },
+   {
+    "slug": "slicer/darwin",
+    "kind": "url_unreachable",
+    "url": "https://slicer-packages.kitware.com/api/v1/item/6aa2063bce9de556d30132d8/download",
+    "status": "ERR curl exit 28"
+   }
+  ],
+  "url_blocked_needs_manual_check": [
+   {
+    "slug": "bunch/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://brettterpstra.com/updates/bunch/Bunch1.4.19188.dmg",
+    "status": 403
+   },
+   {
+    "slug": "crestron-airmedia-peripherals/windows",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://www.crestron.com/software_files_public/am-100/airmediaperipherals64_1.11.1.164.msi",
+    "status": 403
+   },
+   {
+    "slug": "crestron-airmedia/windows",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://www.crestron.com/software_files_public/am-100/airmedia_windows_5.11.1.164.msi",
+    "status": 403
+   },
+   {
+    "slug": "dell-display-and-peripheral-manager/windows",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://dl.dell.com/FOLDER14474164M/1/DDPM-Setup_2.2.2.8.exe",
+    "status": 403
+   },
+   {
+    "slug": "goanywhere-openpgp-studio/windows",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://static.goanywhere.com/releases/goanywhere/openpgpstudio/gapgpstudio1_2_3_windows-x64.exe",
+    "status": 403
+   },
+   {
+    "slug": "screenflick/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://store.araelium.com/screenflick/downloads/versions/Screenflick3.3.3.zip",
+    "status": 403
+   },
+   {
+    "slug": "sqlpro-for-mssql/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.2026.331.dmg",
+    "status": 403
+   },
+   {
+    "slug": "sqlpro-for-mysql/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.2026.331.dmg",
+    "status": 403
+   },
+   {
+    "slug": "sqlpro-for-postgres/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.2026.331.dmg",
+    "status": 403
+   },
+   {
+    "slug": "sqlpro-for-sqlite/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.2026.331.dmg",
+    "status": 403
+   },
+   {
+    "slug": "sqlpro-studio/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://d3fwkemdw8spx3.cloudfront.net/studio/SQLProStudio.2026.331.dmg",
+    "status": 403
+   },
+   {
+    "slug": "twobird/darwin",
+    "kind": "url_blocked_needs_manual_check",
+    "url": "https://www.twobird.com/download/mac-arm64",
+    "status": 403
+   }
+  ],
+  "hash_problems": [],
+  "hashless_drift": [
+   {
+    "slug": "twobird/darwin",
+    "kind": "download_failed",
+    "error": "curl exit 22"
+   }
+  ]
+ },
+ "history_ref": "6cca3e8e3e",
+ "scripts_hardcoding_version": 68,
+ "freshness_errors": [
+  {
+   "slug": "cleanmymac/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "druva-insync/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "druva-insync@govcloud/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "microsoft-defender/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "xcreds/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "zoom-rooms/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  },
+  {
+   "slug": "zoom@government/darwin",
+   "source": "brew",
+   "error": "ERR HTTPError"
+  }
+ ],
+ "winget_health_errors": [],
+ "winget_quiet": [
+  {
+   "slug": "allway-sync/windows",
+   "package": "Botkind.AllwaySync",
+   "ours": "22.0.1",
+   "winget_latest": "22.0.1",
+   "latest_added": "2023-05-02",
+   "days": 1308,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "amazon-corretto-24/windows",
+   "package": "Amazon.Corretto.24.JDK",
+   "ours": "24.0.2.12",
+   "winget_latest": "24.0.2.12",
+   "latest_added": "2025-07-16",
+   "days": 502,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "cherry-keys/windows",
+   "package": "CHERRY.CHERRYKEYS",
+   "ours": "1.0.7",
+   "winget_latest": "1.0.7",
+   "latest_added": "2025-03-11",
+   "days": 629,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "cinc/windows",
+   "package": "CINCSoftware.Workstation",
+   "ours": "23.5.1040",
+   "winget_latest": "23.5.1040",
+   "latest_added": "2023-06-07",
+   "days": 1272,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "devpod/windows",
+   "package": "LoftLabs.DevPod",
+   "ours": "0.6.15",
+   "winget_latest": "0.6.15",
+   "latest_added": "2025-03-10",
+   "days": 630,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "dupeguru/windows",
+   "package": "DupeGuru.DupeGuru",
+   "ours": "4.3.1",
+   "winget_latest": "4.3.1",
+   "latest_added": "2022-07-09",
+   "days": 1605,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "dymo-id/windows",
+   "package": "DYMO.DYMOID",
+   "ours": "1.5.1.71",
+   "winget_latest": "1.5.1.71",
+   "latest_added": "2025-04-26",
+   "days": 583,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "dynalist/windows",
+   "package": "Dynalist.Dynalist",
+   "ours": "1.0.6",
+   "winget_latest": "1.0.6",
+   "latest_added": "2021-12-14",
+   "days": 1812,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "fortify/windows",
+   "package": "PeculiarVentures.Fortify",
+   "ours": "2.1.0",
+   "winget_latest": "2.1.0",
+   "latest_added": "2025-05-22",
+   "days": 557,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "garmin-basecamp/windows",
+   "package": "Garmin.BaseCamp",
+   "ours": "4.7.5.0",
+   "winget_latest": "4.7.5.0",
+   "latest_added": "2023-06-15",
+   "days": 1264,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "goanywhere-openpgp-studio/windows",
+   "package": "Fortra.GoAnywhereOpenPGPStudio",
+   "ours": "1.2.3",
+   "winget_latest": "1.2.3",
+   "latest_added": "2025-04-05",
+   "days": 604,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "gpodder/windows",
+   "package": "gPodder.gPodder",
+   "ours": "3.11.5",
+   "winget_latest": "3.11.5",
+   "latest_added": "2025-05-26",
+   "days": 553,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "grepwin/windows",
+   "package": "StefansTools.grepWin",
+   "ours": "2.1.1434",
+   "winget_latest": "2.1.1434",
+   "latest_added": "2025-09-25",
+   "days": 431,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "imazing-heic-converter/windows",
+   "package": "DigiDNA.iMazingHEICConverter",
+   "ours": "1.0.14.0",
+   "winget_latest": "1.0.14.0",
+   "latest_added": "2022-07-06",
+   "days": 1608,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "infix-pdf-editor/windows",
+   "package": "Iceni.InfixPDFEditor",
+   "ours": "7.7.0.0",
+   "winget_latest": "7.7.0.0",
+   "latest_added": "2025-04-27",
+   "days": 582,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "install4j/windows",
+   "package": "ej-technologies.install4j.11",
+   "ours": "11.0.5",
+   "winget_latest": "11.0.5",
+   "latest_added": "2025-08-05",
+   "days": 482,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "ironpython/windows",
+   "package": "Microsoft.IronPython.3",
+   "ours": "3.4.2.1000",
+   "winget_latest": "3.4.2.1000",
+   "latest_added": "2025-04-27",
+   "days": 582,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "lenovo-suhelper/windows",
+   "package": "Lenovo.SUHelper",
+   "ours": "1.0.0.22",
+   "winget_latest": "1.0.0.22",
+   "latest_added": "2025-08-26",
+   "days": 461,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "logitech-unifying-software/windows",
+   "package": "Logitech.UnifyingSoftware",
+   "ours": "2.52.33",
+   "winget_latest": "2.52.33",
+   "latest_added": "2022-04-25",
+   "days": 1680,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "make-me-admin/windows",
+   "package": "pseymour.MakeMeAdmin",
+   "ours": "2.4.1",
+   "winget_latest": "2.4.1",
+   "latest_added": "2025-11-14",
+   "days": 381,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "microsoft-office/windows",
+   "package": "Microsoft.Office",
+   "ours": "16.0.20228.20124",
+   "winget_latest": "2010",
+   "latest_added": "2025-07-16",
+   "days": 502,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "mremoteng/windows",
+   "package": "mRemoteNG.mRemoteNG",
+   "ours": "1.76.20.24615",
+   "winget_latest": "1.76.20.24615",
+   "latest_added": "2021-07-17",
+   "days": 1962,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "plantronics-hub/windows",
+   "package": "Poly.PlantronicsHub",
+   "ours": "3.25.54307.37251",
+   "winget_latest": "3.25.54307.37251",
+   "latest_added": "2024-05-13",
+   "days": 931,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "tableau-reader/windows",
+   "package": "Tableau.Reader",
+   "ours": "25.1.463",
+   "winget_latest": "25.1.463",
+   "latest_added": "2025-03-19",
+   "days": 621,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "vagrant/windows",
+   "package": "Hashicorp.Vagrant",
+   "ours": "2.4.9",
+   "winget_latest": "2.4.9",
+   "latest_added": "2025-08-21",
+   "days": 466,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "vc-redist-2013-x64/windows",
+   "package": "Microsoft.VCRedist.2013.x64",
+   "ours": "12.0.40664.0",
+   "winget_latest": "12.0.40664.0",
+   "latest_added": "2022-09-30",
+   "days": 1522,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "winzip/windows",
+   "package": "Corel.WinZip",
+   "ours": "29.0.16416",
+   "winget_latest": "29.0.16416",
+   "latest_added": "2025-09-10",
+   "days": 446,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "yarn/windows",
+   "package": "Yarn.Yarn",
+   "ours": "1.22.22",
+   "winget_latest": "1.22.22",
+   "latest_added": "2024-05-30",
+   "days": 914,
+   "signal": "no macOS counterpart"
+  },
+  {
+   "slug": "yubico-yubikey-manager/windows",
+   "package": "Yubico.YubikeyManager",
+   "ours": "1.2.6",
+   "winget_latest": "1.2.6",
+   "latest_added": "2024-04-04",
+   "days": 970,
+   "signal": "no macOS counterpart"
+  }
+ ],
+ "hashed_today": [
+  "010-editor/windows",
+  "4k-video-downloader/darwin",
+  "acorn/darwin",
+  "adobe-creative-cloud/darwin",
+  "affinity-designer@1/darwin",
+  "agent-ransack/windows",
+  "airserver/darwin",
+  "aldente/darwin",
+  "amazon-corretto-11/windows",
+  "amazon-corretto-jre-8/windows",
+  "amie/darwin",
+  "antigravity-ide/windows",
+  "app-fair/darwin",
+  "arduino-ide/darwin",
+  "audiveris/windows",
+  "aws-vpn-client/windows",
+  "background-music/darwin",
+  "bandicam/windows",
+  "beekeeper-studio/windows",
+  "beyond-compare/windows"
+ ],
+ "hashless_hashed_today": [
+  "a-better-finder-rename/darwin",
+  "alcove/darwin",
+  "atext/darwin",
+  "batfi/darwin",
+  "capto/darwin",
+  "cloudmounter/darwin",
+  "dialpad/darwin",
+  "endnote/windows",
+  "fission/darwin",
+  "google-chrome/darwin",
+  "hides/darwin",
+  "lastpass/darwin",
+  "memory/darwin",
+  "mx-power-gadget/darwin",
+  "ocenaudio/darwin",
+  "purevpn/darwin",
+  "slack/darwin",
+  "soundsource/darwin",
+  "twobird/darwin",
+  "warp/darwin"
+ ]
+}

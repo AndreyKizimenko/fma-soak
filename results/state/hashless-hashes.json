@@ -20,14 +20,14 @@
   "1.7.7": {
    "sha256": "17c481ffa9af91fc76e2ba9995f96750538bf171e5eb2be602c07255f4d944e5",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "atext/darwin": {
   "3.21": {
    "sha256": "b2bf1d2d40300b056825b2ca7023b447d4436d30088cd08293311faad59da77c",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "batfi/darwin": {
@@ -40,13 +40,18 @@
    "sha256": "9c617072cec338ec272a04c109b82cb0c342a8654d0d5b148b82de08e4d3418f",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-22"
+  },
+  "4.2.0": {
+   "sha256": "be8d70cf93b3b0b2ea8e1df89c9293628706595153bda2e0d213a59c9fa21f63",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  },
  "capto/darwin": {
   "2.1.6": {
    "sha256": "4b5f7c4cead5ddbfd4a28f7e9f0a954f941a52fe974af08495b15076a58e9d90",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "cloudmounter/darwin": {
@@ -54,6 +59,11 @@
    "sha256": "65a63c7361e0ad6a602af105c1fb3a2cb42fe1e6ad5cb5d220855ab619e2cd08",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-22"
+  },
+  "4.19": {
+   "sha256": "8a77ae188df4c21bc506b017b6263dba8a54773d23a4bdafa0e3b43912fa471e",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  },
  "dialpad/darwin": {
@@ -71,20 +81,25 @@
    "sha256": "e51b32554cad474b3a9ef56dc4c8e5b76f586aff4c51c3c312c2de429cda3113",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-22"
+  },
+  "2611.1.1": {
+   "sha256": "75360972c3a1661ec1e9b108468de1a0bf99cdf28f3f6319af80660c56dcdc7a",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  },
  "endnote/windows": {
   "22.4.1.20759": {
    "sha256": "5218010b378c627787d2807a1c884fe0a36af57381871b6f4ff4d266ae29a64b",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "fission/darwin": {
   "2.9.5": {
    "sha256": "ec35f8d8928862c7f973f021e8e8c312ef88833676e5347861d75f85bb6fc71e",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "google-chrome/windows": {
@@ -239,7 +254,7 @@
   "12.36": {
    "sha256": "5bcf670732acceecab4a5b1a03a7a35017a8b7f1de092edb5b455a5837e3bb72",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-23"
+   "last_seen": "2026-11-30"
   }
  },
  "amadeus-pro/darwin": {
@@ -1245,7 +1260,7 @@
   "9.48.0": {
    "sha256": "8344cb3de993cf5a63b0d869f5d0c74056e0ddf39532476bba3d235ccac1029e",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "sirimote/darwin": {
@@ -1298,7 +1313,7 @@
   "0.2026.11.18.08.17.06": {
    "sha256": "2b21b90a3010a724baf9f5a3a1ff97e34c538c505d098b6f9439e755b7f54fb1",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   }
  },
  "zwift/darwin": {
@@ -1405,34 +1420,39 @@
    "sha256": "c8e6eaa794526109bd2a965d3a160424f93809f872440f683403d4bd0cedc332",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22"
+  },
+  "158.0.8127.89": {
+   "sha256": "a5504eb77c5d4edf420fe73a893449874ce18567e8100f79c789ece12c295d02",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  },
  "hides/darwin": {
   "7.4.1": {
    "sha256": "bfe833d9f1d36c134f5e78c0e7bb1e2750404a64dc96d27c020f6e6da686a4f4",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "lastpass/darwin": {
   "4.116.0": {
    "sha256": "e57596149e25c5edc4f4997e12b553f1e02b790824cc9cf6ef3f270b5488ef8e",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "memory/darwin": {
   "2023.11": {
    "sha256": "68b9f675ebe9e9063e7d0817f6aa72d2f7e58ebe40575b75e9d37d88086b877c",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "mx-power-gadget/darwin": {
   "1.6.4": {
    "sha256": "56d7f26b89775f209c1c325850353a09fb2643a96d97b9b17515f47fec5f50b7",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "ocenaudio/darwin": {
@@ -1440,6 +1460,11 @@
    "sha256": "377f9c3e90b7c4bb27f6f07a42dbe84cacfa133d65ce9b17275386f86274af0b",
    "first_seen": "2026-11-07",
    "last_seen": "2026-11-22"
+  },
+  "3.22.3": {
+   "sha256": "177dd610c48e01e141953a93d56fc3b86a5b394147f181ae84781f5ccf4109f3",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  },
  "remote-buddy/darwin": {
@@ -1474,7 +1499,7 @@
   "4.53.292": {
    "sha256": "14ed9f6cf870043583475501da91b2a0871dc71122093733aa2ec29dca7d9005",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "soundsource/darwin": {
@@ -1486,7 +1511,7 @@
   "6.2.0": {
    "sha256": "e0d63ca156d1606127b2cda84e6a47702830859712b48ccce5395172c00663bf",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-30"
   }
  },
  "webex/darwin": {
