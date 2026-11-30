@@ -9,6 +9,10 @@
   {
    "shape": "leftover",
    "msg": "the uninstall left 2 items the install created, still there 32 min later: /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant, /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.helper"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 2 items the install created, still there 253 min later: /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant, /Library/PrivilegedHelperTools/com.nordvpn.macos.teams.helper"
   }
  ],
  "host_at_start": {
@@ -37,8 +41,8 @@
    ]
   },
   "recheck": {
-   "at": "2026-11-30T13:07:36",
-   "minutes": 32,
+   "at": "2026-11-30T16:49:09",
+   "minutes": 253,
    "result": "still there: 2",
    "still": [
     "/Library/PrivilegedHelperTools/com.nordvpn.macos.teams.assistant",

@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "loop/darwin": 60258
+  "microsoft-excel/darwin": 12364
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "loop/darwin@860": true
+  "microsoft-excel/darwin@860": true
  },
  "harness_pins": {}
 }
