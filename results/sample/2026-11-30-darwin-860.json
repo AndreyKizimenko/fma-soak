@@ -131,6 +131,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/biscuit_darwin-860-082356.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "robofont/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:30:23",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/robofont_darwin-860-083024.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "texshop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:38:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/texshop_darwin-860-083827.json",
+   "cleanup": "removed"
   }
  ]
 }
