@@ -1,0 +1,116 @@
+{
+ "slug": "microsoft-dotnet-sdk-9/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T03:40:18",
+ "catalog_version": "9.0.321",
+ "catalog_id": "21f8bfc953df",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:40:16Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T07:40:01Z"
+ },
+ "title_id": 59198,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 30,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 138,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "9.0.321",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Microsoft .NET SDK 9.0.321 (x64)"
+  ],
+  "versions": [
+   "9.3.2126.52810"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 122,
+ "first_uninstall_output_tail": "Uninstalling 'Microsoft .NET SDK 9.0.321 (x64)' via C:\\ProgramData\\Package Cache\\{3d2ddadb-f20a-46c8-8085-b961053126b7}\\dotnet-sdk-9.0.321-win-x64.exe\n  Exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 122,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1396",
+   "2376"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 16,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2376",
+   "path": "C:\\ProgramData\\Package Cache\\{3d2ddadb-f20a-46c8-8085-b961053126b7}\\dotnet-sdk-9.0.321-win-x64.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "1396",
+   "path": "C:\\ProgramData\\Package Cache\\{3d2ddadb-f20a-46c8-8085-b961053126b7}\\dotnet-sdk-9.0.321-win-x64.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 122,
+ "second_uninstall_output_tail": "Uninstalling 'Microsoft .NET SDK 9.0.321 (x64)' via C:\\ProgramData\\Package Cache\\{3d2ddadb-f20a-46c8-8085-b961053126b7}\\dotnet-sdk-9.0.321-win-x64.exe\n  Exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-11-30T04:09:14",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:09:14Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T08:08:50Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/microsoft-dotnet-sdk-9_windows-859-034018-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/microsoft-dotnet-sdk-9_windows-859-034018-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-dotnet-sdk-9_windows-859-034018.json"
+}
