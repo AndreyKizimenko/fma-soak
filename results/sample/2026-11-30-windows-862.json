@@ -11,6 +11,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/1password_windows-862-043845.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/windows",
+   "why": "priority twice_daily: last cycled 15 h ago",
+   "started": "2026-11-30T04:44:06",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/slack_windows-862-044406.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "github-desktop/windows",
+   "why": "priority daily: last cycled 26 h ago",
+   "started": "2026-11-30T04:50:02",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github-desktop_windows-862-045002.json",
+   "cleanup": "removed"
   }
  ]
 }

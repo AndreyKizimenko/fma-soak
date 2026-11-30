@@ -1,6 +1,8 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "obs/windows": 59512
+ },
  "harness_installed": {
-  "slack/windows@862": true
+  "obs/windows@862": true
  }
 }
