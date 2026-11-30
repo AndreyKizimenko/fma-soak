@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "autopsy/windows": 60338
+  "avs-media-player/windows": 60351
  },
  "harness_installed": {
-  "autopsy/windows@862": true
+  "avs-media-player/windows@862": true
  }
 }
