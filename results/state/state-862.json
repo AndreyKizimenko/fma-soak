@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "ultimaker-cura/windows": 60071
+  "balenaetcher/windows": 20143
  },
  "harness_installed": {
-  "ultimaker-cura/windows@862": true
+  "balenaetcher/windows@862": true
  }
 }
