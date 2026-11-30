@@ -1,0 +1,29 @@
+{
+ "slug": "jamovi/darwin",
+ "host": 1,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T21:13:31",
+ "catalog_version": "28.18.0.0",
+ "catalog_id": "4463b2da8709",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 500: mismatch in maintained app SHA256 hash"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T01:13:17Z",
+  "restarted": "2026-11-29T23:27:46.18377Z",
+  "software_updated": "2026-11-30T01:12:09Z"
+ },
+ "outcome": "findings",
+ "finished": "2026-11-29T21:23:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T01:23:17Z",
+  "restarted": "2026-11-29T23:27:46.18377Z",
+  "software_updated": "2026-11-30T01:12:09Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/jamovi_darwin-1-211331.json"
+}

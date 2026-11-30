@@ -1,0 +1,87 @@
+{
+ "slug": "zoom-rooms/darwin",
+ "host": 1,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T19:57:51",
+ "catalog_version": "7.2.5.14499",
+ "catalog_id": "c00a4019d0fc",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "second install ended as None"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-29T23:57:07Z",
+  "restarted": "2026-11-29T23:27:46.18377Z",
+  "software_updated": "2026-11-29T23:49:18Z"
+ },
+ "title_id": 687,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": true,
+  "seconds": 254,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Zoom Rooms\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.2.5 (14499)"
+ ],
+ "package_version": "7.2.5.14499",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 30,
+ "first_uninstall_output_tail": "nce.app/Contents\" 2>/dev/null || :\nForgot package 'us.zoom.pkg.zp' on '/'.\n/Users/<user>/Library/Application Support/ZoomPresence doesn't exist.\n/Users/<user>/Library/Caches/us.zoom.ZoomPresence doesn't exist.\n/Users/<user>/Library/HTTPStorages/us.zoom.ZoomPresence doesn't exist.\n/Users/<user>/Library/HTTPStorages/us.zoom.ZoomPresence.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.ZoomPresence.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/us.zoom.ZoomPresence.savedState doesn't exist.\n/Users/<user>/Library/WebKit/us.zoom.ZoomPresence doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 0,
+ "second_install_error": "",
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 15,
+ "second_uninstall_output_tail": "s.zoom.pkg.zp' found at '/'.\nNo receipt for 'us.zoom.pkg.zp' found at '/'.\n/Users/<user>/Library/Application Support/ZoomPresence doesn't exist.\n/Users/<user>/Library/Caches/us.zoom.ZoomPresence doesn't exist.\n/Users/<user>/Library/HTTPStorages/us.zoom.ZoomPresence doesn't exist.\n/Users/<user>/Library/HTTPStorages/us.zoom.ZoomPresence.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.ZoomPresence.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/us.zoom.ZoomPresence.savedState doesn't exist.\n/Users/<user>/Library/WebKit/us.zoom.ZoomPresence doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: False",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: False"
+ ],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-29T20:18:59",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T00:18:11Z",
+  "restarted": "2026-11-29T23:27:46.18377Z",
+  "software_updated": "2026-11-30T00:10:34Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/zoom-rooms_darwin-1-195751.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-11-29/zoom-rooms_darwin-1-193431.json"
+}

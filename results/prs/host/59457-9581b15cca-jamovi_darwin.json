@@ -1,0 +1,14 @@
+{
+ "pr": 59457,
+ "head": "9581b15ccabb0c1769a2d101292eba078ea2ddbe",
+ "slug": "jamovi/darwin",
+ "outcome": "findings (reproduced on retry)",
+ "findings": [
+  "[add] add failed 500: mismatch in maintained app SHA256 hash"
+ ],
+ "record": "results/prs/ws/results/soak/2026-11-29/jamovi_darwin-1-212334.json",
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "where": "GitHub macOS runner (throwaway Fleet 4.95.0-rc.2611162253 (5790b6cafd)), not MDM-enrolled",
+ "attempt": 1,
+ "at": "2026-11-29T21:33:37"
+}

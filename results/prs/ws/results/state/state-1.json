@@ -6,7 +6,10 @@
   "cursorsense/darwin": 696,
   "cycling74-max/darwin": 697,
   "lm-studio/darwin": 698,
-  "steermouse/darwin": 699
+  "steermouse/darwin": 699,
+  "zoom-rooms/darwin": 687,
+  "zoom/darwin": 689,
+  "zoom@government/darwin": 689
  },
  "harness_installed": {}
 }
