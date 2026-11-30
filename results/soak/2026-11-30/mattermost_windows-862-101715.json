@@ -1,0 +1,93 @@
+{
+ "slug": "mattermost/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:17:15",
+ "catalog_version": "6.4.0",
+ "catalog_id": "969bdd686c4e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:17:13Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T14:16:48Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 59816,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (98:7C) [14:18:23:952]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (98:7C) [14:18:23:952]: Destroying RemoteAPI object.\r\nMSI (s) (98:EC) [14:18:23:952]: Custom Action Manager thread ending.\r\nMSI (c) (AC:D4) [14:18:23:957]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (AC:D4) [14:18:23:958]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  14:18:23 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  14:18:23 ===",
+  "=== Verbose logging stopped: 11/30/2026  14:18:23 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "6.4.0.0"
+ ],
+ "package_version": "6.4.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Mattermost"
+  ],
+  "versions": [
+   "6.4.0.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 17,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (98:4C) [14:20:34:897]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (98:4C) [14:20:34:898]: Destroying RemoteAPI object.\r\nMSI (s) (98:F0) [14:20:34:898]: Custom Action Manager thread ending.\r\nMSI (c) (B4:F8) [14:20:34:900]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B4:F8) [14:20:34:902]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  14:20:34 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  14:20:34 ===",
+  "=== Verbose logging stopped: 11/30/2026  14:20:34 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:22:48",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:22:47Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T14:22:24Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mattermost_windows-862-101715.json"
+}
