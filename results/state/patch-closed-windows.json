@@ -144,6 +144,12 @@
    "started": "2026-11-29T01:05:03+00:00",
    "outcome": "skipped: installing 4.0.0.421500 ended as installed",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-28/sublime-text_windows-861-210503.json"
+  },
+  {
+   "slug": "1password/windows",
+   "started": "2026-11-30T00:03:15+00:00",
+   "outcome": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/1password_windows-861-200315.json"
   }
  ]
 }
