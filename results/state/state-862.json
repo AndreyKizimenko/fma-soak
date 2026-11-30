@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "jabra-direct/windows": 60191
+  "rancher/windows": 60224
  },
  "harness_installed": {
-  "jabra-direct/windows@862": true
+  "rancher/windows@862": true
  }
 }

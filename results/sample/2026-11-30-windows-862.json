@@ -379,6 +379,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/splashtop-streamer_windows-862-150900.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "jabra-direct/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T15:15:57",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/jabra-direct_windows-862-151557.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "garmin-basecamp/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:24:04",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/garmin-basecamp_windows-862-152405.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tortoisegit/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:31:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tortoisegit_windows-862-153141.json",
+   "cleanup": "removed"
   }
  ]
 }
