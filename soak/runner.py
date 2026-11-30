@@ -1516,12 +1516,38 @@ def record_path(rec):
                         f"{rec['slug'].replace('/', '_')}-{rec['host']}-{rec['started'][11:19].replace(':', '')}.json")
 
 
+def after_cycle(rec):
+    """Run the host-side script config.after_cycle_scripts names for this slug and host (Chrome's orphaned MSI
+    registration on Windows on ARM). With the app gone afterwards, it no longer counts as harness-installed, so
+    cleanup_leftovers and the leftover alert stop chasing it. Never costs the cycle."""
+    conf = CFG.get("after_cycle_scripts", {}).get(rec["slug"])
+    if not conf or rec["host"] not in conf.get("hosts", []) or "title_id" not in rec:
+        return
+    host, out = rec["host"], {"script": conf["script"]}
+    try:
+        res = run_script(host, open(os.path.join(WS, conf["script"])).read(), timeout=600)
+        out.update(exit_code=res.get("exit_code"), output=(res.get("output") or res.get("error") or "")[-600:])
+        if res.get("exit_code") == 0:
+            exists_q = catalog_manifest(rec["slug"])["versions"][0]["queries"]["exists"]
+            out["present_after"] = gone = present(host, exists_q)
+            if gone is False:
+                state = load_state(host)
+                if state["harness_installed"].pop(f"{rec['slug']}@{host}", None) is not None:
+                    save_state(state, host)
+    except Exception as e:
+        out["error"] = f"{type(e).__name__}: {e}"
+    rec["after_cycle_script"] = out
+    print(f"   after-cycle {conf['script']} on {host}: exit {out.get('exit_code')}" + (f" ({out['error']})" if out.get("error") else ""))
+
+
 def finish(rec):
     if rec.get("restore_after") and "restore_install_status" not in rec:
         try:
             restore(rec)
         except Exception as e:
             rec["restore_install_status"] = f"error: {type(e).__name__}: {e}"
+    if "after_cycle_script" not in rec:
+        after_cycle(rec)
     rec.update(scrub_all({k: v for k, v in rec.items() if k not in ("record", "retry_of")}))
     rec["finished"] = datetime.datetime.now().isoformat(timespec="seconds")
     if rec.get("host_at_start"):

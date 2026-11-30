@@ -229,6 +229,10 @@
    }
   }
  },
+ "after_cycle_scripts": {
+  "_doc": "runner.after_cycle: a host-side script run after every cycle of slug on these hosts (exit 0 = clean). Chrome: Google's x64 MSI leaves an orphaned registration on Windows on ARM.",
+  "google-chrome/windows": {"script": "soak/cleanup-chrome-orphan.ps1", "hosts": [629, 863, 864]}
+ },
  "known_environment": {
   "010-editor/windows@629": "Windows on ARM: x64-only installer; this app's test runs on 635, where replacing the existing copy is approved (replace_preexisting.allow, 2026-11-08).",
   "010-editor/windows@863": "Windows on ARM: x64-only installer; this app's test runs on 635, where replacing the existing copy is approved (replace_preexisting.allow, 2026-11-08).",
@@ -261,9 +265,9 @@
   "8x8-work/windows@629": "Windows on ARM: x64-only installer; this app's test runs on 635, where replacing the existing copy is approved (replace_preexisting.allow, 2026-11-08).",
   "8x8-work/windows@863": "Windows on ARM: x64-only installer; this app's test runs on 635, where replacing the existing copy is approved (replace_preexisting.allow, 2026-11-08).",
   "8x8-work/windows@864": "Windows on ARM: x64-only installer; this app's test runs on 635, where replacing the existing copy is approved (replace_preexisting.allow, 2026-11-08).",
-  "google-chrome/windows@629": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. Run soak/cleanup-chrome-orphan.ps1 on the host after each cycle (removes only the orphaned MSI registration).",
-  "google-chrome/windows@863": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. Run soak/cleanup-chrome-orphan.ps1 on the host after each cycle (removes only the orphaned MSI registration).",
-  "google-chrome/windows@864": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. Run soak/cleanup-chrome-orphan.ps1 on the host after each cycle (removes only the orphaned MSI registration).",
+  "google-chrome/windows@629": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. The runner runs soak/cleanup-chrome-orphan.ps1 after each cycle (after_cycle_scripts; removes only the orphaned MSI registration).",
+  "google-chrome/windows@863": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. The runner runs soak/cleanup-chrome-orphan.ps1 after each cycle (after_cycle_scripts; removes only the orphaned MSI registration).",
+  "google-chrome/windows@864": "Windows on ARM: Google's x64 Chrome enterprise MSI installs only Google Updater + an MSI entry, never Chrome itself (reproduced outside Fleet by hand, 2026-10-29); uninstall always fails and leaves an orphaned registration. The runner runs soak/cleanup-chrome-orphan.ps1 after each cycle (after_cycle_scripts; removes only the orphaned MSI registration).",
   "docker/windows@629": "Windows on ARM VM has no nested virtualization; Docker Desktop can't register.",
   "docker/windows@863": "Windows on ARM VM has no nested virtualization; Docker Desktop can't register.",
   "docker/windows@864": "Windows on ARM VM has no nested virtualization; Docker Desktop can't register.",
