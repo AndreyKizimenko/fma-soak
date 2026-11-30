@@ -1,0 +1,139 @@
+{
+ "slug": "google-drive/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T20:58:42",
+ "catalog_version": "134.0.1.0",
+ "catalog_id": "d31c4056dba9",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T00:58:32Z",
+  "restarted": "2026-11-30T00:36:09.136955Z",
+  "software_updated": "2026-11-30T00:53:57Z"
+ },
+ "title_id": 59008,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "134.0.1.0"
+ ],
+ "package_version": "134.0.1.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Google\\Drive File Stream\\134.0.1.0\\GoogleDriveFS.exe"
+  ],
+  "names": [
+   "Google Drive"
+  ],
+  "versions": [
+   "134.0.1.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Google\\Drive File Stream\\134.0.1.0\\uninstall.exe\nUninstall args: --silent --force_stop\n2026-11-30T01:01:16.053ZI [11104:NonCelloThread] i18n.cc:343:InitializeI18n I18n initialized with en\r\nUninstall exit code: 3010\nUninstall succeeded. Restart the host before installing Google Drive again.\n",
+ "first_uninstall_exit_code": 0,
+ "restarts_in_cycle": [
+  {
+   "after": "first_uninstall",
+   "result": "restarted",
+   "at": "2026-11-30T01:17:13+00:00"
+  },
+  {
+   "after": "second_uninstall",
+   "result": "restarted",
+   "at": "2026-11-30T01:39:05+00:00"
+  }
+ ],
+ "restarted_after": [
+  "first_uninstall",
+  "second_uninstall"
+ ],
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2860",
+   "8012"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 107,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nInstall exit code: 1638\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "8012",
+   "path": "C:\\Program Files\\Google\\Drive File Stream\\134.0.1.0\\GoogleDriveFS.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "2860",
+   "path": "C:\\Program Files\\Google\\Drive File Stream\\134.0.1.0\\GoogleDriveFS.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\Google\\Drive File Stream\\134.0.1.0\\uninstall.exe\nUninstall args: --silent --force_stop\n2026-11-30T01:23:04.372ZI [9396:NonCelloThread] i18n.cc:343:InitializeI18n I18n initialized with en\r\nUninstall exit code: 3010\nUninstall succeeded. Restart the host before installing Google Drive again.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "environment: host unreliable during the cycle (restarted at 2026-11-30T01:07:12.67347Z)",
+ "finished": "2026-11-29T21:39:29",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T01:39:28Z",
+  "restarted": "2026-11-30T01:07:12.67347Z",
+  "software_updated": "2026-11-30T01:23:29Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-11-30T01:07:12.67347Z"
+ ],
+ "evidence": {
+  "library": "results/soak/2026-11-29/evidence/google-drive_windows-861-205842-library.png",
+  "inventory": "results/soak/2026-11-29/evidence/google-drive_windows-861-205842-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/google-drive_windows-861-205842.json"
+}
