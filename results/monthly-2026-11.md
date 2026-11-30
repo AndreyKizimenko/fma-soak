@@ -2,9 +2,9 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 4.94.0-rc.2610272345 (937e87458c), 4.94.0-rc.2610282316 (7dcab65fcd), 4.95.0-rc.2611162253 (5790b6cafd)
 
-**1. Runs** — 17098 cycles: pass 8181, findings 3152, flaky 651, environment 1147, harness 357, skipped 3610
+**1. Runs** — 17127 cycles: pass 8198, findings 3155, flaky 651, environment 1154, harness 357, skipped 3612
 
-**2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 919/919, twice_daily 5/10 on time, daily 13/15 on time, twice_weekly 24/25 on time; windows 515/515 (100.0%), quarter 1/1 this week 454/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
+**2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 0/919, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 24/25 on time; windows 515/515 (100.0%), quarter 1/1 this week 6/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
 
 **3. Escapes caught or confirmed**
 
@@ -197,17 +197,17 @@
 | #59598 | merged | Full macOS Fleet-maintained app catalog validation |
 | #59708 | merged | Install DevToys, Webex and Docker Desktop where users can run them |
 | #59709 | merged | Fix four Fleet-maintained app identifiers that don't match the installer |
-| #59740 | open | Fleet-maintained apps: Elmedia Player (macOS) never shows an installed version after install |
-| #59834 | open | Fleet-maintained apps: Infix PDF Editor (Windows) install hangs after the app is already installed, and stays pending |
-| #59835 | open | Fleet-maintained apps: ProtoPie (Windows) installs into the SYSTEM profile instead of the signed-in user's |
+| #59740 | closed | Fleet-maintained apps: Elmedia Player (macOS) never shows an installed version after install |
+| #59834 | closed | Fleet-maintained apps: Infix PDF Editor (Windows) install hangs after the app is already installed, and stays pending |
+| #59835 | closed | Fleet-maintained apps: ProtoPie (Windows) installs into the SYSTEM profile instead of the signed-in user's |
 | #59843 | merged | Fix Evernote (Windows) installs that always fail with exit code 2 |
-| #59961 | open | Fleet-maintained apps: Evernote (Windows) install never finishes while the app is open, and the old copy keeps running |
-| #60012 | open | Fleet-maintained apps: Logi Options+ (macOS) installs 2.9.1013853 while the catalog lists 3.0.1024647, so its patch policy can't pass |
-| #60013 | open | Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned installer URL returns 404 |
-| #60052 | open | Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned installer URL returns 404 |
-| #60053 | open | Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes |
+| #59961 | closed | Fleet-maintained apps: Evernote (Windows) install never finishes while the app is open, and the old copy keeps running |
+| #60012 | closed | Fleet-maintained apps: Logi Options+ (macOS) installs 2.9.1013853 while the catalog lists 3.0.1024647, so its patch policy can't pass |
+| #60013 | closed | Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned installer URL returns 404 |
+| #60052 | closed | Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned installer URL returns 404 |
+| #60053 | closed | Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes |
 | #60113 | open | Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing LaunchDaemon behind |
-| #60114 | open | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
+| #60114 | closed | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
 
 **4. Build changes**
 

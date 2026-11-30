@@ -522,5 +522,41 @@
  "59579": {
   "closedAt": "2026-11-24T13:27:15Z",
   "stateReason": "COMPLETED"
+ },
+ "59740": {
+  "closedAt": "2026-11-30T05:29:34Z",
+  "stateReason": "COMPLETED"
+ },
+ "59834": {
+  "closedAt": "2026-11-30T05:28:33Z",
+  "stateReason": "COMPLETED"
+ },
+ "59835": {
+  "closedAt": "2026-11-30T05:27:54Z",
+  "stateReason": "COMPLETED"
+ },
+ "59961": {
+  "closedAt": "2026-11-30T04:46:18Z",
+  "stateReason": "COMPLETED"
+ },
+ "60012": {
+  "closedAt": "2026-11-30T04:35:31Z",
+  "stateReason": "COMPLETED"
+ },
+ "60013": {
+  "closedAt": "2026-11-30T04:37:52Z",
+  "stateReason": "COMPLETED"
+ },
+ "60052": {
+  "closedAt": "2026-11-30T04:43:07Z",
+  "stateReason": "COMPLETED"
+ },
+ "60053": {
+  "closedAt": "2026-11-30T04:47:24Z",
+  "stateReason": "COMPLETED"
+ },
+ "60114": {
+  "closedAt": "2026-11-30T04:38:29Z",
+  "stateReason": "COMPLETED"
  }
 }

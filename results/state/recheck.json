@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T23:02:34",
+ "built": "2026-11-30T03:28:23",
  "items": [
   {
    "issue": 55961,
@@ -1428,12 +1428,17 @@
      "number": 58359,
      "url": "https://github.com/fleetdm/fleet/pull/58359",
      "merged": "2026-11-11T06:32:12Z"
+    },
+    {
+     "number": 60132,
+     "url": "https://github.com/fleetdm/fleet/pull/60132",
+     "merged": "2026-11-30T04:46:03Z"
     }
    ],
-   "not_before": "2026-11-11T03:32:12",
-   "status": "fixed",
-   "record": "soak/2026-11-12/goland_windows-629-210650.json",
-   "since": "2026-11-13T00:12:40"
+   "not_before": "2026-11-30T01:46:03",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
   },
   {
    "issue": 57554,
@@ -1454,12 +1459,17 @@
      "number": 58359,
      "url": "https://github.com/fleetdm/fleet/pull/58359",
      "merged": "2026-11-11T06:32:12Z"
+    },
+    {
+     "number": 60132,
+     "url": "https://github.com/fleetdm/fleet/pull/60132",
+     "merged": "2026-11-30T04:46:03Z"
     }
    ],
-   "not_before": "2026-11-11T03:32:12",
-   "status": "fixed",
-   "record": "soak/2026-11-12/intellij-idea_windows-629-212050.json",
-   "since": "2026-11-13T00:12:40"
+   "not_before": "2026-11-30T01:46:03",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
   },
   {
    "issue": 57555,
@@ -3912,12 +3922,17 @@
      "number": 59708,
      "url": "https://github.com/fleetdm/fleet/pull/59708",
      "merged": "2026-11-24T13:20:06Z"
+    },
+    {
+     "number": 60134,
+     "url": "https://github.com/fleetdm/fleet/pull/60134",
+     "merged": "2026-11-30T05:27:37Z"
     }
    ],
-   "not_before": "2026-11-24T10:20:06",
-   "status": "fixed",
-   "record": "soak/2026-11-24/devtoys_windows-861-123726.json",
-   "since": "2026-11-24T15:29:43"
+   "not_before": "2026-11-30T02:27:37",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
   },
   {
    "issue": 59571,
@@ -3996,12 +4011,17 @@
      "number": 59709,
      "url": "https://github.com/fleetdm/fleet/pull/59709",
      "merged": "2026-11-24T13:22:43Z"
+    },
+    {
+     "number": 60135,
+     "url": "https://github.com/fleetdm/fleet/pull/60135",
+     "merged": "2026-11-30T05:29:19Z"
     }
    ],
-   "not_before": "2026-11-24T10:22:43",
-   "status": "fixed",
-   "record": "soak/2026-11-24/transmission_darwin-865-114113.json",
-   "since": "2026-11-24T15:29:43"
+   "not_before": "2026-11-30T02:29:19",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
   },
   {
    "issue": 59576,
@@ -4086,6 +4106,195 @@
    "status": "fixed",
    "record": "soak/2026-11-24/displaylink_darwin-865-120652.json",
    "since": "2026-11-24T15:29:43"
+  },
+  {
+   "issue": 59740,
+   "title": "Fleet-maintained apps: Elmedia Player (macOS) never shows an installed version after install",
+   "slug": "elmedia-player/darwin",
+   "platform": "darwin",
+   "host": 865,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60135,
+     "url": "https://github.com/fleetdm/fleet/pull/60135",
+     "merged": "2026-11-30T05:29:19Z"
+    }
+   ],
+   "not_before": "2026-11-30T02:29:19",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 59834,
+   "title": "Fleet-maintained apps: Infix PDF Editor (Windows) install hangs after the app is already installed, and stays pending",
+   "slug": "infix-pdf-editor/windows",
+   "platform": "windows",
+   "host": null,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60133,
+     "url": "https://github.com/fleetdm/fleet/pull/60133",
+     "merged": "2026-11-30T05:28:20Z"
+    }
+   ],
+   "not_before": "2026-11-30T02:28:20",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 59835,
+   "title": "Fleet-maintained apps: ProtoPie (Windows) installs into the SYSTEM profile instead of the signed-in user's",
+   "slug": "protopie/windows",
+   "platform": "windows",
+   "host": 861,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60134,
+     "url": "https://github.com/fleetdm/fleet/pull/60134",
+     "merged": "2026-11-30T05:27:37Z"
+    }
+   ],
+   "not_before": "2026-11-30T02:27:37",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 59961,
+   "title": "Fleet-maintained apps: Evernote (Windows) install never finishes while the app is open, and the old copy keeps running",
+   "slug": "evernote/windows",
+   "platform": "windows",
+   "host": null,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60132,
+     "url": "https://github.com/fleetdm/fleet/pull/60132",
+     "merged": "2026-11-30T04:46:03Z"
+    }
+   ],
+   "not_before": "2026-11-30T01:46:03",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60012,
+   "title": "Fleet-maintained apps: Logi Options+ (macOS) installs 2.9.1013853 while the catalog lists 3.0.1024647, so its patch policy can't pass",
+   "slug": "logi-options+/darwin",
+   "platform": "darwin",
+   "host": null,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60127,
+     "url": "https://github.com/fleetdm/fleet/pull/60127",
+     "merged": "2026-11-30T04:35:12Z"
+    }
+   ],
+   "not_before": "2026-11-30T01:35:12",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60013,
+   "title": "Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned installer URL returns 404",
+   "slug": "visual-paradigm/darwin",
+   "platform": "darwin",
+   "host": 860,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60129,
+     "url": "https://github.com/fleetdm/fleet/pull/60129",
+     "merged": "2026-11-30T04:37:37Z"
+    }
+   ],
+   "not_before": "2026-11-30T01:37:37",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60052,
+   "title": "Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned installer URL returns 404",
+   "slug": "windsurf/windows",
+   "platform": "windows",
+   "host": 861,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60131,
+     "url": "https://github.com/fleetdm/fleet/pull/60131",
+     "merged": "2026-11-30T04:42:49Z"
+    }
+   ],
+   "not_before": "2026-11-30T01:42:49",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60053,
+   "title": "Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes",
+   "slug": "xnconvert/windows",
+   "platform": "windows",
+   "host": 859,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60087,
+     "url": "https://github.com/fleetdm/fleet/pull/60087",
+     "merged": "2026-11-28T02:33:21Z"
+    }
+   ],
+   "not_before": "2026-11-27T23:33:21",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60114,
+   "title": "Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind",
+   "slug": "adobe-creative-cloud/darwin",
+   "platform": "darwin",
+   "host": 1778,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-11-30T03:28:23",
+   "fix_prs": [
+    {
+     "number": 60130,
+     "url": "https://github.com/fleetdm/fleet/pull/60130",
+     "merged": "2026-11-30T04:38:18Z"
+    }
+   ],
+   "not_before": "2026-11-30T01:38:18",
+   "status": "pending",
+   "record": null,
+   "since": "2026-11-30T03:28:23"
   }
  ]
 }

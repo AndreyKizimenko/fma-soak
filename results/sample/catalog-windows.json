@@ -144,6 +144,7 @@
   "dell-command-update/windows": null,
   "dell-display-and-peripheral-manager/windows": null,
   "descript/windows": null,
+  "devin-desktop/windows": "2026-11-30",
   "devolutions-launcher/windows": null,
   "devolutions-workspace/windows": null,
   "devpod/windows": null,
@@ -490,7 +491,6 @@
   "windirstat/windows": null,
   "windows-app/windows": null,
   "windscribe/windows": "2026-11-20",
-  "windsurf/windows": null,
   "winlogbeat/windows": null,
   "winrar/windows": null,
   "winscp/windows": null,
@@ -518,5 +518,7 @@
   "zotero/windows": null,
   "zulip/windows": null
  },
- "removed": []
+ "removed": [
+  "windsurf/windows"
+ ]
 }

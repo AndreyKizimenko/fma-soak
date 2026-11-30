@@ -1,10 +1,10 @@
 # RC regression report: 4.95.0-rc.2611162253 (5790b6cafd)
 
-Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build: 5423 · compared on both builds: 371
+Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build: 5452 · compared on both builds: 371
 
 **No regression suspects** in the Fleet build (passed on the baseline, or a new failure shape, failing now, same catalog). Bugs the baseline already had aren't listed: customers have those already.
 
-**Catalog changes (14)**: failing now, but the app's manifest or the vendor's installer changed between the two runs, so the build isn't the suspect. Not release blockers (the catalog ships on its own); they still go through triage.
+**Catalog changes (13)**: failing now, but the app's manifest or the vendor's installer changed between the two runs, so the build isn't the suspect. Not release blockers (the catalog ships on its own); they still go through triage.
 
 | App | Path | What changed | Findings now | Triaged as |
 |---|---|---|---|---|
@@ -17,7 +17,6 @@ Baseline: **4.94.0-rc.2610272345 (937e87458c)** · app runs on the current build
 | evernote/windows@859 | lifecycle | 11.42.3 -> 11.43.4 | S6: reinstall over the open app: the install over the open app ended as failed_install | filed #59961: install over the open app hangs to the script's 3-minute bound and fails; the post-#59843 script never stops Evernote.exe (859/861/862, 5/5) |
 | evernote/windows@862 | lifecycle | 11.42.3 -> 11.43.4 | S6: reinstall over the open app: the install over the open app ended as failed_install | filed #59961: install over the open app hangs to the script's 3-minute bound and fails; the post-#59843 script never stops Evernote.exe (859/861/862, 5/5) |
 | firefox/darwin@858 | lifecycle | 160.0 -> 160.0.1 | S1: inventory never reported the app after install + refetch | **new** |
-| firefox/windows@861 | lifecycle | 160.0 -> 160.0.1 | leftover: the uninstall left 5 items the install created, still there 36 min later: task:\SoftLanding\S-1-5-21-931869457-683489797-4032596054-1000\ActionCenterDeferralTask-{a1b10658-102b-4dc7-8c77-154cb797dacf}, task:\SoftLanding\S-1-5-21-931869457-683489797-4032596054-1000\ActionCenterRefreshForExp | **new** |
 | google-chrome/darwin@858 | lifecycle | 157.0.8103.79 -> 158.0.8127.37 | S1: inventory never reported the app after install + refetch | **new** |
 | microsoft-teams/windows@859 | lifecycle | 26288.2004.5269.3420 -> 26304.1207.5384.858 | S2: the Application event log has errors naming the app after Fleet installed and opened it: 8198 Microsoft-Windows-Security-SPP: License Activation (slui.exe) failed with the following error code: hr=0x803F7001 Command-line arguments: RuleId=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;Action=AutoActivate; | **new** |
 | nessus-agent/windows@861 | lifecycle | 11.2.3.20022 -> 11.2.4.20033 | S2: the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Tenable Nessus Agent' could not be restarted. | **new** |

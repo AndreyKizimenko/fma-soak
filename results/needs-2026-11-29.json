@@ -67,7 +67,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 861 (pass) [record](soak/2026-11-30/microsoft-teams_windows-861-012958.json)",
   "record": "results/soak/2026-11-29/microsoft-teams_windows-859-210948.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-teams/windows.json), [microsoft-teams.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/microsoft-teams.json), [microsoft-teams_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/microsoft-teams_install.ps1), [microsoft-teams_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/microsoft-teams_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/5790b6cafd/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-11-13 Fleet-maintained apps: register a newer MSIX already on the host for the signed-in user (W; 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-11-06 Microsoft Teams (Windows): don't fail uninstall when Teams is only left for signed-out use \u00b7 issues mentioning it: #58659 (open), #33031 (open), #42082 (open), #59820 (open), #49522 (open)"
  },
