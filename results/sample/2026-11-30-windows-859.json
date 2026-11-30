@@ -51,6 +51,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/webstorm_windows-859-051240.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "7-zip/windows",
+   "why": "priority twice_daily: last cycled 15 h ago",
+   "started": "2026-11-30T08:55:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/7-zip_windows-859-085542.json",
+   "cleanup": "removed"
   }
  ]
 }
