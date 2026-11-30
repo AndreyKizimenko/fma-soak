@@ -1716,14 +1716,14 @@
  },
  "56851": {
   "head": "3aec176d95eca6cf7196c1de88db178252e60f06",
-  "verdict": "fail",
-  "checked": "2026-11-29T13:36:56",
+  "verdict": "warn",
+  "checked": "2026-11-30T12:52:04",
   "title": "Support both x64 and ARM64 Windows FMA builds in one fleet",
   "author": "allenhouchins",
   "association": "MEMBER",
   "apps": {
    "7-zip-arm64/windows": "pass",
-   "blender-arm64/windows": "fail",
+   "blender-arm64/windows": "pass",
    "claude-arm64/windows": "pass",
    "cursor-arm64/windows": "pass",
    "docker-arm64/windows": "pass",
@@ -1747,7 +1747,32 @@
    "vlc-arm64/windows": "pass",
    "zoom-arm64/windows": "pass"
   },
-  "host_pending": [],
+  "host_pending": [
+   "7-zip-arm64/windows",
+   "blender-arm64/windows",
+   "claude-arm64/windows",
+   "cursor-arm64/windows",
+   "docker-arm64/windows",
+   "firefox-arm64/windows",
+   "firefox@esr-arm64/windows",
+   "git-arm64/windows",
+   "github-desktop-arm64/windows",
+   "google-chrome-arm64/windows",
+   "intellij-idea-arm64/windows",
+   "microsoft-teams-arm64/windows",
+   "notepad++-arm64/windows",
+   "notepad++/windows",
+   "phpstorm-arm64/windows",
+   "powershell-arm64/windows",
+   "powertoys-arm64/windows",
+   "putty-arm64/windows",
+   "python-3.13-arm64/windows",
+   "slack-arm64/windows",
+   "tortoisegit-arm64/windows",
+   "visual-studio-code-arm64/windows",
+   "vlc-arm64/windows",
+   "zoom-arm64/windows"
+  ],
   "detail": {
    "pr": {
     "number": 56851,
@@ -1779,12 +1804,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/7-zip-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "blender-arm64/windows",
@@ -1804,18 +1829,18 @@
       },
       {
        "check": "installer",
-       "ok": false,
-       "detail": "download failed: HTTP 403"
+       "ok": true,
+       "detail": "downloads, SHA-256 matches (226.6 MB)"
       },
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
-     "verdict": "fail",
+     "verdict": "pass",
      "path": "ee/maintained-apps/outputs/blender-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "claude-arm64/windows",
@@ -1841,12 +1866,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/claude-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "cursor-arm64/windows",
@@ -1872,12 +1897,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cursor-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "docker-arm64/windows",
@@ -1903,12 +1928,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/docker-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "firefox-arm64/windows",
@@ -1934,12 +1959,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/firefox-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "firefox@esr-arm64/windows",
@@ -1965,12 +1990,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/firefox@esr-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "git-arm64/windows",
@@ -1996,12 +2021,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/git-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "github-desktop-arm64/windows",
@@ -2027,12 +2052,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/github-desktop-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "google-chrome-arm64/windows",
@@ -2058,12 +2083,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "warn",
      "path": "ee/maintained-apps/outputs/google-chrome-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "intellij-idea-arm64/windows",
@@ -2089,12 +2114,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/intellij-idea-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "microsoft-teams-arm64/windows",
@@ -2120,12 +2145,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/microsoft-teams-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "notepad++-arm64/windows",
@@ -2151,12 +2176,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/notepad++-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "notepad++/windows",
@@ -2183,12 +2208,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/notepad++/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "phpstorm-arm64/windows",
@@ -2214,12 +2239,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/phpstorm-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "powershell-arm64/windows",
@@ -2245,12 +2270,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/powershell-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "powertoys-arm64/windows",
@@ -2276,12 +2301,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/powertoys-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "putty-arm64/windows",
@@ -2307,12 +2332,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/putty-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "python-3.13-arm64/windows",
@@ -2338,12 +2363,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/python-3.13-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "slack-arm64/windows",
@@ -2369,12 +2394,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/slack-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "tortoisegit-arm64/windows",
@@ -2400,12 +2425,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/tortoisegit-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "visual-studio-code-arm64/windows",
@@ -2431,12 +2456,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/visual-studio-code-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "vlc-arm64/windows",
@@ -2462,12 +2487,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/vlc-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     },
     {
      "slug": "zoom-arm64/windows",
@@ -2493,12 +2518,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "not run: no windows host for PR checks is set up"
+       "detail": "pending: queued for the next host run"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/zoom-arm64/windows.json",
-     "host_pending": false
+     "host_pending": true
     }
    ]
   }
