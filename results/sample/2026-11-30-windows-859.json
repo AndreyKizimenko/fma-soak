@@ -331,6 +331,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/geany_windows-859-151302.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "wispr-flow/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T15:21:14",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/wispr-flow_windows-859-152115.json",
+   "cleanup": "removed"
   }
  ]
 }

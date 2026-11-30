@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "wispr-flow/windows": 60195
+  "shotcut/windows": 60204
  },
  "harness_installed": {
-  "wispr-flow/windows@859": true
+  "shotcut/windows@859": true
  },
  "harness_pins": {}
 }
