@@ -1,0 +1,118 @@
+{
+ "slug": "notion-calendar/darwin",
+ "host": 1974,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T09:05:37",
+ "catalog_version": "1.144.0",
+ "catalog_id": "ca96bd6243db",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T13:05:36Z",
+  "restarted": "2026-11-30T11:44:38.567315Z",
+  "software_updated": "2026-11-30T13:04:53Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 59747,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.144.0"
+ ],
+ "package_version": "1.144.0",
+ "context_after_install": {
+  "path": "/Applications/Notion Calendar.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Notion Calendar.app/Contents/MacOS/Notion Calendar",
+  "bundle_id": "com.cron.electron",
+  "versions": [
+   "1.144.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.cron.electron.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/Notion Calendar doesn't exist.\n/Users/<user>/Library/Preferences/com.cron.electron.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.cron.electron.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "76481"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.cron.electron' was running; will relaunch after installation.\nQuitting application 'com.cron.electron'...\nApplication 'com.cron.electron' quit successfully.\nRelaunching application 'com.cron.electron'...\nApplication 'com.cron.electron' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.cron.electron' was running; will relaunch after installation.",
+  "Quitting application 'com.cron.electron'...",
+  "Application 'com.cron.electron' quit successfully.",
+  "Relaunching application 'com.cron.electron'...",
+  "Application 'com.cron.electron' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "77616",
+   "path": "/Applications/Notion Calendar.app/Contents/MacOS/Notion Calendar",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.cron.electron.sfl3.\nremoving /Users/<user>/Library/Application Support/Notion Calendar.\nremoving /Users/<user>/Library/Preferences/com.cron.electron.plist.\n/Users/<user>/Library/Saved Application State/com.cron.electron.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T09:15:18",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T13:15:12Z",
+  "restarted": "2026-11-30T11:44:38.567315Z",
+  "software_updated": "2026-11-30T13:14:37Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/notion-calendar_darwin-1974-090537.json"
+}
