@@ -99,6 +99,38 @@
    "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-chrome-arm64_windows-864-122237.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "1password/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-30T16:48:05",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/1password_windows-864-164805.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-30T16:53:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/slack_windows-864-165338.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "visual-studio-code-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:58:40",
+   "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code-arm64_windows-864-165840.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "google-chrome-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:58:44",
+   "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-chrome-arm64_windows-864-165844.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
