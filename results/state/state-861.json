@@ -1,8 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "tableau-reader/windows": 60172
+  "viscosity/windows": 60179
  },
- "harness_installed": {},
+ "harness_installed": {
+  "viscosity/windows@861": true
+ },
  "harness_pins": {}
 }
