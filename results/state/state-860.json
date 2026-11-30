@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "krita/darwin": 60222
+  "lightburn/darwin": 60244
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "krita/darwin@860": true
+  "lightburn/darwin@860": true
  },
  "harness_pins": {}
 }
