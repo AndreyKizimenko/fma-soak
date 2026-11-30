@@ -1,0 +1,26 @@
+{
+ "slug": "amazon-corretto-8/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:14:19",
+ "catalog_version": "1.8.0.514",
+ "catalog_id": "e30ba7f7c0c3",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:14:11Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T20:12:46Z"
+ },
+ "title_id": 60280,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+ "finished": "2026-11-30T16:14:52",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:14:43Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T20:12:46Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amazon-corretto-8_windows-859-161419.json"
+}
