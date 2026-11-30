@@ -3,7 +3,7 @@
   "miro/windows": 60027
  },
  "harness_installed": {
-  "zoom/windows@861": true
+  "docker/windows@861": true
  },
  "harness_pins": {}
 }
