@@ -3,7 +3,7 @@
  "current_rev": "5790b6cafd",
  "baseline": "4.94.0-rc.2610272345 (937e87458c)",
  "baseline_rev": "937e87458c",
- "current_runs": 6079,
+ "current_runs": 6437,
  "regressions": [],
  "catalog": [
   {
@@ -564,29 +564,6 @@
    "passes_elsewhere": []
   },
   {
-   "app": "sonos/windows@862",
-   "kind": "lifecycle",
-   "baseline": "pass",
-   "current": "findings",
-   "baseline_record": "soak/2026-11-16/sonos_windows-862-053803.json",
-   "current_record": "soak/2026-11-26/sonos_windows-862-151008.json",
-   "findings": [
-    "S2: the Application event log has errors naming the app after Fleet installed and opened it: 0 SonosLibraryService: Service cannot be started. The handle is invalid"
-   ],
-   "triaged": [
-    "not a bug: intermittent 'handle is invalid' event-log error after install; install, uninstall and patch all pass"
-   ],
-   "why": "passed on the baseline",
-   "reproduced": true,
-   "cause": null,
-   "check": "Windows event-log scan (a999477c)",
-   "passed_on_current": null,
-   "baseline_elsewhere": [],
-   "passes_elsewhere": [
-    859
-   ]
-  },
-  {
    "app": "sublime-text/windows@861",
    "kind": "update_path",
    "baseline": "findings",
@@ -778,7 +755,7 @@
    "baseline": "findings",
    "current": "pass",
    "baseline_record": "soak/2026-11-16/db-browser-for-sqlite_windows-859-022132.json",
-   "current_record": "soak/2026-11-27/db-browser-for-sqlite_windows-859-005926.json",
+   "current_record": "soak/2026-11-30/db-browser-for-sqlite_windows-859-160138.json",
    "findings": [],
    "triaged": []
   },

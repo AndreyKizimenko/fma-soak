@@ -1,0 +1,16 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/harmony-sase/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/harmony-sase.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "0606e09a0e",
+   "date": "2026-08-26",
+   "title": "Add Harmony SASE (Perimeter 81) as a macOS Fleet-maintained app (#51733)"
+  }
+ ],
+ "issues": []
+}

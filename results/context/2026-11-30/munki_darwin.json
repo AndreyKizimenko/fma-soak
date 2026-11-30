@@ -1,0 +1,45 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/munki/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/munki.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/5790b6cafd/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "e14a31c448",
+   "date": "2026-11-19",
+   "title": "Add Munki as a macOS Fleet-maintained app (#59183)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 53116,
+   "state": "open",
+   "title": "Custom host vitals dafault value"
+  },
+  {
+   "number": 7458,
+   "state": "open",
+   "title": "Public freemium munki server"
+  },
+  {
+   "number": 55977,
+   "state": "open",
+   "title": "Expose a host's applied Fleet labels on the device itself"
+  },
+  {
+   "number": 51698,
+   "state": "open",
+   "title": "Optional grace period for policy compliance on newly enrolled hosts"
+  },
+  {
+   "number": 9146,
+   "state": "open",
+   "title": "Provide a signed and publicly accessible build of Munki"
+  }
+ ]
+}
