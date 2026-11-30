@@ -1,7 +1,8 @@
 {
  "harness_titles": {},
  "harness_installed": {
-  "spokenly/darwin@865": true
+  "spokenly/darwin@865": true,
+  "whatsapp/darwin@865": true
  },
  "harness_pins": {}
 }
