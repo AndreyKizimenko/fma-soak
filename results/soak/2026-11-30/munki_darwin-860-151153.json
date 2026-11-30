@@ -1,0 +1,122 @@
+{
+ "slug": "munki/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:11:53",
+ "catalog_version": "7.4.2.5904",
+ "catalog_id": "139f07d1078b",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "patched query fails right after installing 7.4.2.5904: the patch policy would flag an up-to-date host"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:11:53Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T19:11:32Z"
+ },
+ "title_id": 60177,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 12,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Munki - Software Management for macOS\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.4.2.5904"
+ ],
+ "package_version": "7.4.2.5904",
+ "context_after_install": {
+  "path": "/Applications/Managed Software Center.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Managed Software Center.app/Contents/MacOS/Managed Software Center",
+  "bundle_id": "com.googlecode.munki.ManagedSoftwareCenter",
+  "versions": [
+   "7.4.2.5904"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "ooglecode.munki.app_usage\nForgot package 'com.googlecode.munki.app_usage' on '/'.\n/Library/LaunchDaemons/com.googlecode.munki.appusaged.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.authrestartd.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.logouthelper.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-install.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-manualcheck.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Munki - Software Management for macOS\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3335"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.googlecode.munki.ManagedSoftwareCenter' was running; will relaunch after installation.\nQuitting application 'com.googlecode.munki.ManagedSoftwareCenter'...\nApplication 'com.googlecode.munki.ManagedSoftwareCenter' quit successfully.\ninstaller: Package name is Munki - Software Management for macOS\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.googlecode.munki.ManagedSoftwareCenter'...\nApplication 'com.googlecode.munki.ManagedSoftwareCenter' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.googlecode.munki.ManagedSoftwareCenter' was running; will relaunch after installation.",
+  "Quitting application 'com.googlecode.munki.ManagedSoftwareCenter'...",
+  "Application 'com.googlecode.munki.ManagedSoftwareCenter' quit successfully.",
+  "Relaunching application 'com.googlecode.munki.ManagedSoftwareCenter'...",
+  "Application 'com.googlecode.munki.ManagedSoftwareCenter' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "3421",
+   "path": "/Applications/Managed Software Center.app/Contents/MacOS/Managed Software Center",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "ooglecode.munki.app_usage\nForgot package 'com.googlecode.munki.app_usage' on '/'.\n/Library/LaunchDaemons/com.googlecode.munki.appusaged.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.authrestartd.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.logouthelper.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-check.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-install.plist doesn't exist.\n/Library/LaunchDaemons/com.googlecode.munki.managedsoftwareupdate-manualcheck.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T15:19:37",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:19:37Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T19:19:16Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/munki_darwin-860-151153-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/munki_darwin-860-151153-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/munki_darwin-860-151153.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/munki_darwin-860-150359.json"
+}
