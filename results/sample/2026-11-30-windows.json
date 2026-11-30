@@ -315,6 +315,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aws-cli_windows-861-154933.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "azul-zulu-25-jre/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T16:02:15",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azul-zulu-25-jre_windows-861-162322.json",
+   "cleanup": "removed"
   }
  ]
 }
