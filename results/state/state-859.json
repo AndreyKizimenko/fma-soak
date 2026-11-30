@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "smartsheet/windows": 60129
+  "obs/windows": 60142
  },
- "harness_installed": {},
+ "harness_installed": {
+  "obs/windows@859": true
+ },
  "harness_pins": {}
 }
