@@ -1,4 +1,8 @@
 {
- "harness_titles": {},
- "harness_installed": {}
+ "harness_titles": {
+  "adobe-acrobat-pro/windows": 27169
+ },
+ "harness_installed": {
+  "adobe-acrobat-pro/windows@862": true
+ }
 }
