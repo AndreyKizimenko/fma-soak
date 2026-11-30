@@ -1,0 +1,117 @@
+{
+ "slug": "hazeover/darwin",
+ "host": 1977,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:03:21",
+ "catalog_version": "1.10",
+ "catalog_id": "36dfd2a37134",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:03:19Z",
+  "restarted": "2026-11-30T16:20:39.903435Z",
+  "software_updated": "2026-11-30T19:02:46Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 60176,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_KLAKI8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.10"
+ ],
+ "package_version": "1.10",
+ "context_after_install": {
+  "path": "/Applications/HazeOver.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/HazeOver.app/Contents/MacOS/HazeOver",
+  "bundle_id": "com.pointum.hazeover",
+  "versions": [
+   "1.10"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Removing launchctl service com.pointum.hazeover.launcher\n/Users/<user>/Library/Caches/com.pointum.hazeover doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.pointum.hazeover doesn't exist.\n/Users/<user>/Library/Preferences/com.pointum.hazeover.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_6I3tAN</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "19553"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_dFioUQ</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.pointum.hazeover' was running; will relaunch after installation.\nQuitting application 'com.pointum.hazeover'...\nApplication 'com.pointum.hazeover' quit successfully.\nRelaunching application 'com.pointum.hazeover'...\nApplication 'com.pointum.hazeover' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.pointum.hazeover' was running; will relaunch after installation.",
+  "Quitting application 'com.pointum.hazeover'...",
+  "Application 'com.pointum.hazeover' quit successfully.",
+  "Relaunching application 'com.pointum.hazeover'...",
+  "Application 'com.pointum.hazeover' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "20500",
+   "path": "/Applications/HazeOver.app/Contents/MacOS/HazeOver",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Removing launchctl service com.pointum.hazeover.launcher\nremoving /Users/<user>/Library/Caches/com.pointum.hazeover.\nremoving /Users/<user>/Library/HTTPStorages/com.pointum.hazeover.\nremoving /Users/<user>/Library/Preferences/com.pointum.hazeover.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T15:13:20",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:13:11Z",
+  "restarted": "2026-11-30T16:20:39.903435Z",
+  "software_updated": "2026-11-30T19:12:59Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hazeover_darwin-1977-150321.json"
+}

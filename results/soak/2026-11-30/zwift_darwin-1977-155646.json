@@ -1,0 +1,111 @@
+{
+ "slug": "zwift/darwin",
+ "host": 1977,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:56:46",
+ "catalog_version": "1.2.0",
+ "catalog_id": "8bc4155a78ad",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:56:43Z",
+  "restarted": "2026-11-30T16:20:39.903435Z",
+  "software_updated": "2026-11-30T19:56:01Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 60249,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "untable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Zwift\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.2.0"
+ ],
+ "package_version": "1.2.0",
+ "context_after_install": {
+  "path": "/Applications/Zwift.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Zwift.app/Contents/MacOS/ZwiftLauncher-OSX",
+  "bundle_id": "com.zwift.ZwiftLauncher",
+  "versions": [
+   "1.2.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "pkgutil --pkg-info-plist \"com.zwift.ZwiftLauncher\"\nsudo pkgutil --only-files --files \"com.zwift.ZwiftLauncher\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.zwift.ZwiftLauncher\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Zwift.app\" 2>/dev/null || :\nForgot package 'com.zwift.ZwiftLauncher' on '/'.\n/Users/<user>/Library/Application Support/Zwift doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "untable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Zwift\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "13853"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "ng>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.zwift.ZwiftLauncher' was running; will relaunch after installation.\nQuitting application 'com.zwift.ZwiftLauncher'...\nApplication 'com.zwift.ZwiftLauncher' quit successfully.\ninstaller: Package name is Zwift\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.zwift.ZwiftLauncher'...\nApplication 'com.zwift.ZwiftLauncher' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.zwift.ZwiftLauncher' was running; will relaunch after installation.",
+  "Quitting application 'com.zwift.ZwiftLauncher'...",
+  "Application 'com.zwift.ZwiftLauncher' quit successfully.",
+  "Relaunching application 'com.zwift.ZwiftLauncher'...",
+  "Application 'com.zwift.ZwiftLauncher' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": null,
+ "open_reinstall_running_note": "host didn't answer the process query after the install",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "pkgutil --pkg-info-plist \"com.zwift.ZwiftLauncher\"\nsudo pkgutil --only-files --files \"com.zwift.ZwiftLauncher\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.zwift.ZwiftLauncher\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Zwift.app\" 2>/dev/null || :\nForgot package 'com.zwift.ZwiftLauncher' on '/'.\nremoving /Users/<user>/Library/Application Support/Zwift.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T16:07:36",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:07:35Z",
+  "restarted": "2026-11-30T16:20:39.903435Z",
+  "software_updated": "2026-11-30T20:07:15Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zwift_darwin-1977-155646.json"
+}
