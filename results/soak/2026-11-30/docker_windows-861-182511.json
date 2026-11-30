@@ -1,0 +1,113 @@
+{
+ "slug": "docker/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "47ed09c9f629",
+ "started": "2026-11-30T18:25:11",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "upgrade to 4.101.0 with the app open: the install over the open app ended as failed_install"
+  },
+  {
+   "shape": "install",
+   "msg": "upgrade over 4.100.1 ended as failed_install"
+  },
+  {
+   "shape": "uninstall",
+   "msg": "app still on host after cleanup uninstall"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T22:25:07Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T22:24:42Z"
+ },
+ "title_id": 22809,
+ "cached_versions": [
+  "4.100.1",
+  "4.101.0"
+ ],
+ "active_before": "4.101.0",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "4.100.1",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 46,
+ "old_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\nDocker Desktop 4.100.1 registered in HKLM.\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "install_locations": [
+   "C:\\Program Files\\Docker\\Docker"
+  ],
+  "names": [
+   "Docker Desktop"
+  ],
+  "versions": [
+   "4.100.1"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "4.101.0",
+ "self_service_after_unpin": false,
+ "upgrade_before_open": {
+  "exit": 0,
+  "pids": [
+   "1688"
+  ],
+  "note": null
+ },
+ "app_during_upgrade": "open",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "failed_install",
+ "upgrade_install_seconds": 138,
+ "upgrade_install_output_tail": "Installing software...\nFailed\nDocker Desktop 4.100.1 is already installed; installing over it.\nInstall exit code: -6\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_processes_after": [
+  {
+   "pid": "1688",
+   "path": "C:\\Program Files\\Docker\\Docker\\Docker Desktop Installer.exe",
+   "on_disk": "1"
+  }
+ ],
+ "upgrade_patched_query_passes": false,
+ "context_upgraded": {
+  "install_locations": [
+   "C:\\Program Files\\Docker\\Docker"
+  ],
+  "names": [
+   "Docker Desktop"
+  ],
+  "versions": [
+   "4.100.1"
+  ]
+ },
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": "failed_uninstall",
+ "cleanup_uninstall_seconds": 336,
+ "cleanup_uninstall_output_tail": "Found Docker Desktop registry at: HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Docker Desktop\nUninstall command: C:\\Program Files\\Docker\\Docker\\Docker Desktop Installer.exe\nUninstall args: uninstall\n\nscript execution error: exit status 1",
+ "cleanup_uninstall_exit_code": -1,
+ "outcome": "findings",
+ "finished": "2026-11-30T18:35:57",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T22:35:57Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T22:26:20Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/docker_windows-861-182511-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/docker_windows-861-182511-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/docker_windows-861-182511.json"
+}
