@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "microsoft-office/windows": 59756
+  "teamviewer-host/windows": 59780
  },
  "harness_installed": {
-  "microsoft-office/windows@859": true
+  "teamviewer-host/windows@859": true
  },
  "harness_pins": {}
 }
