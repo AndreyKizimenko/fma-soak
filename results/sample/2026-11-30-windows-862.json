@@ -107,6 +107,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cryptomator_windows-862-072233.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "kiro/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T07:28:16",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/kiro_windows-862-072816.json",
+   "cleanup": "removed"
   }
  ]
 }
