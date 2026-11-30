@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "foxit-pdf-editor/windows": 59786
+ },
  "harness_installed": {
-  "docker/windows@861": true
+  "foxit-pdf-editor/windows@861": true
  },
  "harness_pins": {}
 }

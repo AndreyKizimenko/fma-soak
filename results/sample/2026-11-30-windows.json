@@ -75,6 +75,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fork_windows-861-050638.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "ollama/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T09:45:07",
+   "outcome": "environment: installer store: the instance serves 61210624 bytes of the vendor's 1953925384 and the SHA-256 doesn't match the title's",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ollama_windows-861-094529.json",
+   "cleanup": "removed"
   }
  ]
 }
