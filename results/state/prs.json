@@ -83,7 +83,7 @@
     }
    ]
   },
-  "refreshed": "2026-11-30T12:50:07"
+  "refreshed": "2026-11-30T12:52:59"
  },
  "59722": {
   "head": "4aa9053375ba8324d73903a494bc89f4a29ce46f",
@@ -1748,7 +1748,6 @@
    "zoom-arm64/windows": "pass"
   },
   "host_pending": [
-   "7-zip-arm64/windows",
    "blender-arm64/windows",
    "claude-arm64/windows",
    "cursor-arm64/windows",
@@ -1804,12 +1803,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url( (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/7-zip-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "blender-arm64/windows",
@@ -2526,7 +2525,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-11-30T12:52:59"
  },
  "56315": {
   "head": "83f7f3a1cbdcd80fae4c60f56c044fb40cfa207e",
@@ -2869,7 +2869,7 @@
     }
    ]
   },
-  "refreshed": "2026-11-30T12:50:07"
+  "refreshed": "2026-11-30T12:52:59"
  },
  "42733": {
   "head": "66980a8bb78722374043bc4f89526c88ca57f417",
