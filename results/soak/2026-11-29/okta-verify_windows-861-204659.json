@@ -1,0 +1,90 @@
+{
+ "slug": "okta-verify/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-29T20:46:59",
+ "catalog_version": "7.2.3.0",
+ "catalog_id": "e00f0a87853a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T00:46:52Z",
+  "restarted": "2026-11-30T00:13:43.70468Z",
+  "software_updated": "2026-11-30T00:30:00Z"
+ },
+ "title_id": 59009,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 9,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.2.3.0"
+ ],
+ "package_version": "7.2.3.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Okta Verify"
+  ],
+  "versions": [
+   "7.2.3.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "Uninstall command: C:\\ProgramData\\Package Cache\\{F2C7A101-12E5-4B89-862D-7540F8288331}\\OktaVerifySetup.exe\nUninstall args: /uninstall /quiet\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 61,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-29T20:54:21",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T00:54:20Z",
+  "restarted": "2026-11-30T00:36:09.136955Z",
+  "software_updated": "2026-11-30T00:53:57Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-11-30T00:36:09.136955Z"
+ ],
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/okta-verify_windows-861-204659.json"
+}
