@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "tableau-prep/darwin": 60097
+  "stellarium/darwin": 60109
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "tableau-prep/darwin@860": true
+  "stellarium/darwin@860": true
  },
  "harness_pins": {}
 }

@@ -1,0 +1,111 @@
+{
+ "slug": "tableau-prep/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:50:02",
+ "catalog_version": "2026.3.1",
+ "catalog_id": "b094fc2d7c1e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:50:01Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T17:49:38Z"
+ },
+ "title_id": 60097,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 138,
+ "first_install_output_tail": "\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\ninstaller: Package name is Tableau Prep Builder\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.3.1"
+ ],
+ "package_version": "2026.3.1",
+ "context_after_install": {
+  "path": "/Applications/Tableau Prep Builder (Apple silicon) 2026.3.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Tableau Prep Builder (Apple silicon) 2026.3.app/Contents/MacOS/Tableau Prep Builder",
+  "bundle_id": "com.tableausoftware.tableauprep",
+  "versions": [
+   "2026.3.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": " Prep Repository doesn't exist.\n/Users/<user>/Library/Application Support/Tableau Prep Builder 2026.3.2 doesn't exist.\n/Users/<user>/Library/Caches/com.tableau.caching doesn't exist.\n/Users/<user>/Library/Preferences/com.tableau.Tableau-Prep-tableau-2026-3.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tableausoftware.tableauprep.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tableausoftware.tabminerva.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tableausoftware.tableauprep.savedState doesn't exist.\n/Users/<user>/Library/Tableau doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 138,
+ "second_install_output_tail": "\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\ninstaller: Package name is Tableau Prep Builder\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "59681"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 154,
+ "open_reinstall_output_tail": "<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'com.tableausoftware.tableauprep' was running; will relaunch after installation.\nQuitting application 'com.tableausoftware.tableauprep'...\nApplication 'com.tableausoftware.tableauprep' quit successfully.\ninstaller: Package name is Tableau Prep Builder\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.tableausoftware.tableauprep'...\nApplication 'com.tableausoftware.tableauprep' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.tableausoftware.tableauprep' was running; will relaunch after installation.",
+  "Quitting application 'com.tableausoftware.tableauprep'...",
+  "Application 'com.tableausoftware.tableauprep' quit successfully.",
+  "Relaunching application 'com.tableausoftware.tableauprep'...",
+  "Application 'com.tableausoftware.tableauprep' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "59895",
+   "path": "/Applications/Tableau Prep Builder (Apple silicon) 2026.3.app/Contents/MacOS/Tableau Prep Builder",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "er>/Documents/My Tableau Prep Repository.\n/Users/<user>/Library/Application Support/Tableau Prep Builder 2026.3.2 doesn't exist.\nremoving /Users/<user>/Library/Caches/com.tableau.caching.\n/Users/<user>/Library/Preferences/com.tableau.Tableau-Prep-tableau-2026-3.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tableausoftware.tableauprep.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tableausoftware.tabminerva.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tableausoftware.tableauprep.savedState doesn't exist.\nremoving /Users/<user>/Library/Tableau.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T14:03:16",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T18:03:07Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T18:03:05Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tableau-prep_darwin-860-135002.json"
+}
