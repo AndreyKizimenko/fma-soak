@@ -1,11 +1,10 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "macsyzones/darwin": 60292
+  "mattermost/darwin": 20383
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "macsyzones/darwin@860": true
+  "herdr/darwin@860": true
  },
  "harness_pins": {}
 }
