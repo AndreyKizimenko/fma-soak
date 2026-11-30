@@ -1,8 +1,6 @@
 {
  "harness_titles": {
-  "firefox@developer-edition-arm64/windows": 59469
+  "intellij-idea-arm64/windows": 59477
  },
- "harness_installed": {
-  "firefox@developer-edition-arm64/windows@863": true
- }
+ "harness_installed": {}
 }
