@@ -1,0 +1,115 @@
+{
+ "slug": "sql-server-management-studio/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T14:50:53",
+ "catalog_version": "22.12.1",
+ "catalog_id": "a503dead54df",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T18:50:53Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T18:50:27Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60145,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 24,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 185,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "22.12.1"
+ ],
+ "package_version": "22.12.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Microsoft SQL Server Management Studio 22\\Release"
+  ],
+  "names": [
+   "SQL Server Management Studio 22"
+  ],
+  "versions": [
+   "22.12.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 77,
+ "first_uninstall_output_tail": "st in the repository.\r\nWarning: [0af0:0005][2026-11-30T18:57:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [0af0:0005][2026-11-30T18:57:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [0af0:0005][2026-11-30T18:57:11] Setup expects one or more channel manifest in the repository.\r\nWarning: [0af0:0005][2026-11-30T18:57:11] Setup expects one or more channel manifest in the repository.\r\n[0af0:001c][2026-11-30T18:57:11] ManifestVerifier Result: Success\r\n[0af0:0017][2026-11-30T18:57:11] ManifestVerifier Result: Success\r\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 185,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "14028"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 124,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nInstall exit code: 1\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "7856"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 109,
+ "second_uninstall_output_tail": "ts one or more channel manifest in the repository.\r\nWarning: [355c:0005][2026-11-30T19:08:07] Setup expects one or more channel manifest in the repository.\r\nWarning: [355c:0005][2026-11-30T19:08:07] Setup expects one or more channel manifest in the repository.\r\nWarning: [355c:0012][2026-11-30T19:08:07] Setup expects one or more channel manifest in the repository.\r\nWarning: [355c:0012][2026-11-30T19:08:07] Setup expects one or more channel manifest in the repository.\r\nWarning: [355c:0012][2026-11-30T19:08:07] Setup expects one or more channel manifest in the repository.\r\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T15:08:45",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:08:45Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T19:08:20Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-862-145053-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/sql-server-management-studio_windows-862-145053-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sql-server-management-studio_windows-862-145053.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sql-server-management-studio_windows-862-143030.json"
+}

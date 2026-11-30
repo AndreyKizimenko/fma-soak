@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "sql-server-management-studio/windows": 60145
+  "jabra-direct/windows": 60191
  },
  "harness_installed": {
-  "sql-server-management-studio/windows@862": true
+  "jabra-direct/windows@862": true
  }
 }
