@@ -5,7 +5,8 @@
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true
+  "securesafe/darwin@860": true,
+  "1password/darwin@860": true
  },
  "harness_pins": {}
 }
