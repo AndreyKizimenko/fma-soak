@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "clockassist/windows": 59019
+  "logi-options+/windows": 59138
  },
  "harness_installed": {
-  "clockassist/windows@859": true
+  "logi-options+/windows@859": true
  },
  "harness_pins": {}
 }

@@ -91,6 +91,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/clockassist_windows-859-214220.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "obsidian/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-29T23:06:15",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/obsidian_windows-859-230615.json",
+   "cleanup": "removed"
   }
  ]
 }
