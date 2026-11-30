@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "proton-drive/windows": 59701
+  "dupeguru/windows": 59711
  },
  "harness_installed": {
-  "proton-drive/windows@862": true
+  "dupeguru/windows@862": true
  }
 }
