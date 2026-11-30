@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "bulk-crap-uninstaller/windows": 59870
+  "tableau-prep/windows": 59893
  },
  "harness_installed": {
-  "bulk-crap-uninstaller/windows@861": true
+  "tableau-prep/windows@861": true
  },
  "harness_pins": {}
 }
