@@ -33,7 +33,7 @@
  "59907": {
   "head": "b06a91153b17313f1ec2d236485bff1b07750210",
   "verdict": "fail",
-  "checked": "2026-11-29T13:32:09",
+  "checked": "2026-11-30T10:16:15",
   "title": "Add Nessus Agent (macOS) Fleet-maintained app",
   "author": "harrisonravazzolo",
   "association": "MEMBER",
@@ -80,8 +80,7 @@
      "host_pending": false
     }
    ]
-  },
-  "refreshed": "2026-11-29T18:21:28"
+  }
  },
  "59722": {
   "head": "4aa9053375ba8324d73903a494bc89f4a29ce46f",
