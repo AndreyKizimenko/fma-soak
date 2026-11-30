@@ -11,6 +11,14 @@
    "outcome": "environment: host needs a restart (first_uninstall: exit code: 3010)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-drive_windows-861-014036.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-reader/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-30T01:45:51",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/adobe-acrobat-reader_windows-861-014551.json",
+   "cleanup": "removed"
   }
  ]
 }
