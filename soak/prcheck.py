@@ -24,6 +24,7 @@ head commit already checked is skipped until the PR gets a new one (results/stat
   python3 prcheck.py run                      every open PR with manifest changes
   python3 prcheck.py run --pr 60108 --force   one PR, again even if its head was checked (static
                                                checks and host cycles)
+  python3 prcheck.py plan --out p.json --pr 56315 --force --app cursorsense/darwin   one app's host cycle again
   python3 prcheck.py run --no-download        skip the installer download (static checks only)
 """
 import argparse, datetime, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.request
@@ -276,7 +277,8 @@ def host_done(h):
 
 
 def check_pr(pr, do_download=True, dl=download, get=fetch, base_of=merge_base, redo_host=False):
-    """redo_host (--force): drop this head's earlier host results, so the cycle runs again from attempt 1."""
+    """redo_host (--force): drop this head's earlier host results, so the cycle runs again from attempt 1. True for
+    every app, or a set of slugs (--app) for only those."""
     mb = base_of(pr["base"], pr["head"])
     apps = []
     for f in sorted(pr["files"], key=lambda f: f["path"]):
@@ -289,7 +291,7 @@ def check_pr(pr, do_download=True, dl=download, get=fetch, base_of=merge_base, r
         elif plat not in HOST_PLATFORMS:
             h = f"not run: no {plat} host for PR checks is set up"
         else:
-            if redo_host:
+            if redo_host is True or (redo_host and slug in redo_host):
                 try:
                     os.remove(os.path.join(HOST_DIR, f"{pr['number']}-{pr['head'][:10]}-{app}_{plat}.json"))
                 except FileNotFoundError:
@@ -308,10 +310,12 @@ def priority(a):
     return 0 if "new app" in ch else 1 if re.search(r"script|query|installer URL|SHA-256|upgrade code", ch) else 2
 
 
-def plan_items(checked):
-    """[(pr, apps)] -> {"darwin": [...], "windows": [...]} for prhost.py, PER_RUN per platform, by priority."""
+def plan_items(checked, only=None):
+    """[(pr, apps)] -> {"darwin": [...], "windows": [...]} for prhost.py, PER_RUN per platform, by priority. only: a
+    set of slugs (--app); other pending apps wait for a later run."""
     out = {"darwin": [], "windows": []}
-    cands = sorted(((priority(a), pr["number"], pr, a) for pr, apps in checked for a in apps if a["host_pending"]),
+    cands = sorted(((priority(a), pr["number"], pr, a) for pr, apps in checked for a in apps
+                    if a["host_pending"] and (not only or a["slug"] in only)),
                    key=lambda t: t[:2])
     for _, _, pr, a in cands:
         plat = a["slug"].split("/")[1]
@@ -320,7 +324,7 @@ def plan_items(checked):
     return out
 
 
-def run(numbers=None, force=False, do_download=True, plan_out=None):
+def run(numbers=None, force=False, do_download=True, plan_out=None, only=None):
     """Checks each PR head not yet final, writes its draft, and (plan_out) the host-cycle plan. A head is final once
     every app it can host-cycle has a final host result; until then each run re-renders its draft."""
     st = load_state()
@@ -332,7 +336,7 @@ def run(numbers=None, force=False, do_download=True, plan_out=None):
         if not force and st.get(key, {}).get("head") == pr["head"] and not st[key].get("host_pending"):
             print(f"#{pr['number']}: head {pr['head'][:10]} already checked ({st[key]['verdict']})")
             continue
-        apps = check_pr(pr, do_download, redo_host=force)
+        apps = check_pr(pr, do_download, redo_host=(set(only) if only else True) if force else False)
         checked.append((pr, apps))
         v = pr_verdict(apps)
         os.makedirs(DRAFTS, exist_ok=True)
@@ -350,7 +354,7 @@ def run(numbers=None, force=False, do_download=True, plan_out=None):
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(st, open(STATE, "w"), indent=1)
     if plan_out:
-        plan = plan_items(checked)
+        plan = plan_items(checked, set(only) if only else None)
         json.dump(plan, open(plan_out, "w"), indent=1)
         print(f"host plan: {len(plan['darwin'])} macOS, {len(plan['windows'])} Windows -> {plan_out}")
         return plan
@@ -389,6 +393,8 @@ if __name__ == "__main__":
         r.add_argument("--pr", type=int, action="append")
         r.add_argument("--force", action="store_true")
         r.add_argument("--no-download", action="store_true")
+        r.add_argument("--app", action="append", help="only this app (slug like zoom/darwin): with --force, only its "
+                       "host cycle is redone; the plan holds only it")
         if name == "plan":
             r.add_argument("--out", required=True)
             r.add_argument("--github-output", help="also write darwin=N / windows=N here ($GITHUB_OUTPUT)")
@@ -396,7 +402,9 @@ if __name__ == "__main__":
     if a.cmd == "refresh":
         refresh()
         sys.exit(0)
-    plan = run(a.pr, a.force, not a.no_download, getattr(a, "out", None))
+    if a.app and any(not re.fullmatch(r"[a-z0-9@._-]+/(darwin|windows)", x) for x in a.app):
+        sys.exit("--app takes a slug like zoom/darwin")
+    plan = run(a.pr, a.force, not a.no_download, getattr(a, "out", None), a.app)
     if plan and getattr(a, "github_output", None):
         with open(a.github_output, "a") as f:
             f.write(f"darwin={len(plan['darwin'])}\nwindows={len(plan['windows'])}\n")

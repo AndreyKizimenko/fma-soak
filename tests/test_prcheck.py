@@ -191,6 +191,18 @@ class Host(unittest.TestCase):
         self.assertTrue(next(a for a in apps if a["slug"] == "foo/darwin")["host_pending"])
         self.assertIsNone(P.host_result(self.PR, "foo/darwin"))  # attempt count starts over
 
+    def test_force_one_app_only(self):
+        self.write("foo/darwin", outcome="pass", attempt=1)
+        self.write("bar/windows", outcome="pass", attempt=1)
+        apps = P.check_pr(self.PR, dl=ok_dl, get=self.get, base_of=lambda b, h: "m" * 40, redo_host={"bar/windows"})
+        self.assertEqual([a["slug"] for a in apps if a["host_pending"]], ["bar/windows"])
+        self.assertIsNotNone(P.host_result(self.PR, "foo/darwin"))
+        apps = self.apps(self.PR)
+        for a in apps:
+            a["host_pending"] = True
+        plan = P.plan_items([(self.PR, apps)], {"foo/darwin"})
+        self.assertEqual(([i["slug"] for i in plan["darwin"]], plan["windows"]), (["foo/darwin"], []))
+
     def test_platform_without_host_not_pending(self):
         with mock.patch.object(P, "HOST_PLATFORMS", {"darwin"}):
             apps = self.apps(self.PR)
