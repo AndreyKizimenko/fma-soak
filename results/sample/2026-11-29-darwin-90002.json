@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/linear_darwin-1945-190439.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "notion/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T20:14:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/notion_darwin-1956-201429.json",
+   "cleanup": "removed"
   }
  ]
 }
