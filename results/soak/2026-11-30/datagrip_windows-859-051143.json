@@ -1,0 +1,26 @@
+{
+ "slug": "datagrip/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T05:11:43",
+ "catalog_version": "2026.3.0.1",
+ "catalog_id": "0f5fc7b236d5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T09:11:34Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T09:10:43Z"
+ },
+ "title_id": 59539,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+ "finished": "2026-11-30T05:12:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T09:12:37Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T09:10:43Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/datagrip_windows-859-051143.json"
+}

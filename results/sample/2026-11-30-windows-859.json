@@ -19,6 +19,38 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/podman-desktop_windows-859-044828.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "knime/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:58:37",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/knime_windows-859-045837.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vc-redist-2013-x64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:11:09",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vc-redist-2013-x64_windows-859-051109.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "datagrip/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T05:11:43",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/datagrip_windows-859-051143.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "webstorm/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:12:40",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/webstorm_windows-859-051240.json",
+   "cleanup": "removed"
   }
  ]
 }
