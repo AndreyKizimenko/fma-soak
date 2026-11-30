@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "dataspell/windows": 60082
+  "dax-studio/windows": 60096
  },
  "harness_installed": {
-  "dataspell/windows@859": true
+  "dax-studio/windows@859": true
  },
  "harness_pins": {}
 }
