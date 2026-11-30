@@ -107,6 +107,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@esr-arm64_windows-863-043600.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "blender-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:42:48",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/blender-arm64_windows-863-050328.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "docker-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:23:18",
+   "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/docker-arm64_windows-863-052318.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "vlc-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:23:22",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vlc-arm64_windows-863-052322.json",
+   "cleanup": "removed"
   }
  ]
 }
