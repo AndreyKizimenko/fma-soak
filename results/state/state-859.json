@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "brave-browser/windows": 18243
+  "knime/windows": 59514
  },
  "harness_installed": {
-  "brave-browser/windows@859": true
+  "knime/windows@859": true
  },
  "harness_pins": {}
 }

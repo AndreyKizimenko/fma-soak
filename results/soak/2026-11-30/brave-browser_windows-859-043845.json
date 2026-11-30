@@ -1,0 +1,143 @@
+{
+ "slug": "brave-browser/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:38:45",
+ "catalog_version": "158.1.100.58",
+ "catalog_id": "b689431128ef",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:38:43Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T08:38:07Z"
+ },
+ "title_id": 18243,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 2,
+  "items": {
+   "task": [
+    "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-1583507874-718133821-835641035-1000Core{851F89CD-70FF-425A-B3C2-0B84B42B5E3A}",
+    "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-1583507874-718133821-835641035-1000UA{AEC913B3-7C3E-490F-8915-23F5AD4BEEE9}"
+   ]
+  },
+  "recheck": "2 finding-kind item(s) left; rechecked from 05:18 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 92,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Brave for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "158.1.100.58"
+ ],
+ "package_version": "158.1.100.58",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application"
+  ],
+  "names": [
+   "Brave"
+  ],
+  "versions": [
+   "158.1.100.58"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Brave for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1484",
+   "2748",
+   "8892",
+   "11212",
+   "11608",
+   "12284",
+   "12836"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling Brave for <host>\\<user>\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2748",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "8892",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "11212",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "1484",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "11608",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "12284",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "12836",
+   "path": "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_uninstall_output_tail": "Removing Brave (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\BraveSoftware Brave-Browser)\n  Uninstall command: C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\158.1.100.59\\Installer\\setup.exe --uninstall --force-uninstall\n  Running the uninstaller as <host>\\<user>\n  Uninstall exit code: 19\nBrave removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:48:26",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:48:19Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T08:48:02Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/brave-browser_windows-859-043845.json"
+}
