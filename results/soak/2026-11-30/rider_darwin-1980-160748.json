@@ -1,0 +1,27 @@
+{
+ "slug": "rider/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T16:07:48",
+ "catalog_version": "2026.3.0.2",
+ "catalog_id": "630710697b8e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T20:07:45Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T20:07:03Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60266,
+ "title_added_by_harness": true,
+ "outcome": "environment: installer store: the instance serves 700645376 bytes of the vendor's 2290602640 and the SHA-256 doesn't match the title's",
+ "finished": "2026-11-30T16:09:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:09:07Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T20:07:03Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rider_darwin-1980-160748.json"
+}

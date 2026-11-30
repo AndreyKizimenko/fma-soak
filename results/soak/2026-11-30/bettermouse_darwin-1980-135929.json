@@ -1,0 +1,121 @@
+{
+ "slug": "bettermouse/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:59:29",
+ "catalog_version": "1.7",
+ "catalog_id": "5bae1acab4a5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:59:23Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T17:58:40Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60105,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.7"
+ ],
+ "package_version": "1.7",
+ "context_after_install": {
+  "path": "/Applications/BetterMouse.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/BetterMouse.app/Contents/MacOS/BetterMouse",
+  "bundle_id": "com.naotanhaocan.BetterMouse",
+  "versions": [
+   "1.7"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/BetterMouse doesn't exist.\n/Users/<user>/Library/Caches/com.naotanhaocan.BetterMouse doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.naotanhaocan.BetterMouse* doesn't exist.\n/Users/<user>/Library/Preferences/com.naotanhaocan.BetterMouse.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.naotanhaocan.BetterMouse.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "4969"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.naotanhaocan.BetterMouse' was running; will relaunch after installation.\nQuitting application 'com.naotanhaocan.BetterMouse'...\nApplication 'com.naotanhaocan.BetterMouse' did not quit.\nLast quit error: 52:56: execution error: BetterMouse got an error: Can\u2019t continue quit. (-1708)\nStopping application 'com.naotanhaocan.BetterMouse'...\nApplication 'com.naotanhaocan.BetterMouse' stopped.\nRelaunching application 'com.naotanhaocan.BetterMouse'...\nApplication 'com.naotanhaocan.BetterMouse' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.naotanhaocan.BetterMouse' was running; will relaunch after installation.",
+  "Quitting application 'com.naotanhaocan.BetterMouse'...",
+  "Application 'com.naotanhaocan.BetterMouse' did not quit.",
+  "Last quit error: 52:56: execution error: BetterMouse got an error: Can\u2019t continue quit. (-1708)",
+  "Stopping application 'com.naotanhaocan.BetterMouse'...",
+  "Application 'com.naotanhaocan.BetterMouse' stopped.",
+  "Relaunching application 'com.naotanhaocan.BetterMouse'...",
+  "Application 'com.naotanhaocan.BetterMouse' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "6449",
+   "path": "/Applications/BetterMouse.app/Contents/MacOS/BetterMouse",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: BetterMouse got an error: Can\u2019t continue quit. (-1708)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: BetterMouse got an error: Can\u2019t continue quit. (-1708))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Users/<user>/Library/Application Support/BetterMouse doesn't exist.\n/Users/<user>/Library/Caches/com.naotanhaocan.BetterMouse doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.naotanhaocan.BetterMouse* doesn't exist.\n/Users/<user>/Library/Preferences/com.naotanhaocan.BetterMouse.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.naotanhaocan.BetterMouse.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T14:08:42",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T18:08:33Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T18:08:01Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bettermouse_darwin-1980-135929.json"
+}

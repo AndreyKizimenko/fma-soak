@@ -1,0 +1,117 @@
+{
+ "slug": "zulip/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:54:19",
+ "catalog_version": "5.14.3",
+ "catalog_id": "a82926a956fb",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:54:11Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T16:53:37Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60043,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_pE8qny</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "5.14.3"
+ ],
+ "package_version": "5.14.3",
+ "context_after_install": {
+  "path": "/Applications/Zulip.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Zulip.app/Contents/MacOS/Zulip",
+  "bundle_id": "org.zulip.zulip-electron",
+  "versions": [
+   "5.14.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "rary/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.zulip.zulip-electron.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/Zulip doesn't exist.\n/Users/<user>/Library/Caches/org.zulip.zulip-electron.helper doesn't exist.\n/Users/<user>/Library/Logs/Zulip doesn't exist.\n/Users/<user>/Library/Preferences/org.zulip.zulip-electron.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/org.zulip.zulip-electron.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.zulip.zulip-electron.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_RpwYiS</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "72554"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "int</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'org.zulip.zulip-electron' was running; will relaunch after installation.\nQuitting application 'org.zulip.zulip-electron'...\nApplication 'org.zulip.zulip-electron' quit successfully.\nRelaunching application 'org.zulip.zulip-electron'...\nApplication 'org.zulip.zulip-electron' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'org.zulip.zulip-electron' was running; will relaunch after installation.",
+  "Quitting application 'org.zulip.zulip-electron'...",
+  "Application 'org.zulip.zulip-electron' quit successfully.",
+  "Relaunching application 'org.zulip.zulip-electron'...",
+  "Application 'org.zulip.zulip-electron' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "73949",
+   "path": "/Applications/Zulip.app/Contents/MacOS/Zulip",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.zulip.zulip-electron.sfl3.\nremoving /Users/<user>/Library/Application Support/Zulip.\n/Users/<user>/Library/Caches/org.zulip.zulip-electron.helper doesn't exist.\nremoving /Users/<user>/Library/Logs/Zulip.\n/Users/<user>/Library/Preferences/org.zulip.zulip-electron.helper.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/org.zulip.zulip-electron.plist.\n/Users/<user>/Library/Saved Application State/org.zulip.zulip-electron.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:04:39",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:04:31Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T17:03:58Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zulip_darwin-1980-125419.json"
+}

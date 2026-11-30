@@ -1,0 +1,117 @@
+{
+ "slug": "qspace-pro/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:58:00",
+ "catalog_version": "7.0.4",
+ "catalog_id": "eb45c154a30a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:57:59Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T19:57:16Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60251,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_bM5EFd</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.0.4"
+ ],
+ "package_version": "7.0.4",
+ "context_after_install": {
+  "path": "/Applications/QSpace Pro.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/QSpace Pro.app/Contents/MacOS/QSpace Pro",
+  "bundle_id": "com.jinghaoshe.qspace.pro",
+  "versions": [
+   "7.0.4"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "y/Caches/com.jinghaoshe.qspace.pro doesn't exist.\n/Users/<user>/Library/Containers/com.jinghaoshe.qspace.pro.StashShelfShareExtension doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.jinghaoshe.qspace.pro doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.jinghaoshe.qspace.pro.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/com.jinghaoshe.qspace.pro.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jinghaoshe.qspace.pro.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.jinghaoshe.qspace.pro doesn't exist.\n/Users/<user>/QSpace doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_q5AtrH</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "32917"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.jinghaoshe.qspace.pro' was running; will relaunch after installation.\nQuitting application 'com.jinghaoshe.qspace.pro'...\nApplication 'com.jinghaoshe.qspace.pro' quit successfully.\nRelaunching application 'com.jinghaoshe.qspace.pro'...\nApplication 'com.jinghaoshe.qspace.pro' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.jinghaoshe.qspace.pro' was running; will relaunch after installation.",
+  "Quitting application 'com.jinghaoshe.qspace.pro'...",
+  "Application 'com.jinghaoshe.qspace.pro' quit successfully.",
+  "Relaunching application 'com.jinghaoshe.qspace.pro'...",
+  "Application 'com.jinghaoshe.qspace.pro' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "34020",
+   "path": "/Applications/QSpace Pro.app/Contents/MacOS/QSpace Pro",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Caches/com.jinghaoshe.qspace.pro.\n/Users/<user>/Library/Containers/com.jinghaoshe.qspace.pro.StashShelfShareExtension doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.jinghaoshe.qspace.pro.\n/Users/<user>/Library/HTTPStorages/com.jinghaoshe.qspace.pro.binarycookies doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.jinghaoshe.qspace.pro.plist.\n/Users/<user>/Library/Saved Application State/com.jinghaoshe.qspace.pro.savedState doesn't exist.\nremoving /Users/<user>/Library/WebKit/com.jinghaoshe.qspace.pro.\n/Users/<user>/QSpace doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T16:07:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T20:07:35Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T20:07:03Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/qspace-pro_darwin-1980-155800.json"
+}

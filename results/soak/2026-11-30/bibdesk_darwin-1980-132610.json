@@ -1,0 +1,117 @@
+{
+ "slug": "bibdesk/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:26:10",
+ "catalog_version": "1.9.14",
+ "catalog_id": "9cfc30f04db4",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:26:01Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T17:25:28Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60077,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "y>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_FOvkWW</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.9.14"
+ ],
+ "package_version": "1.9.14",
+ "context_after_install": {
+  "path": "/Applications/BibDesk.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/BibDesk.app/Contents/MacOS/BibDesk",
+  "bundle_id": "edu.ucsd.cs.mmccrack.bibdesk",
+  "versions": [
+   "1.9.14"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "n Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/edu.ucsd.cs.mmccrack.bibdesk.sfl* doesn't exist.\n/Users/<user>/Library/Caches/com.apple.helpd/SDMHelpData/Other/English/HelpSDMIndexFile/edu.ucsd.cs.mmccrack.bibdesk.help* doesn't exist.\n/Users/<user>/Library/Caches/edu.ucsd.cs.mmccrack.bibdesk doesn't exist.\n/Users/<user>/Library/Cookies/edu.ucsd.cs.mmccrack.bibdesk.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/edu.ucsd.cs.mmccrack.bibdesk doesn't exist.\n/Users/<user>/Library/Preferences/edu.ucsd.cs.mmccrack.bibdesk.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "y>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_3I8ZYR</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "37549"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "ng>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'edu.ucsd.cs.mmccrack.bibdesk' was running; will relaunch after installation.\nQuitting application 'edu.ucsd.cs.mmccrack.bibdesk'...\nApplication 'edu.ucsd.cs.mmccrack.bibdesk' quit successfully.\nRelaunching application 'edu.ucsd.cs.mmccrack.bibdesk'...\nApplication 'edu.ucsd.cs.mmccrack.bibdesk' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'edu.ucsd.cs.mmccrack.bibdesk' was running; will relaunch after installation.",
+  "Quitting application 'edu.ucsd.cs.mmccrack.bibdesk'...",
+  "Application 'edu.ucsd.cs.mmccrack.bibdesk' quit successfully.",
+  "Relaunching application 'edu.ucsd.cs.mmccrack.bibdesk'...",
+  "Application 'edu.ucsd.cs.mmccrack.bibdesk' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "38541",
+   "path": "/Applications/BibDesk.app/Contents/MacOS/BibDesk",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/edu.ucsd.cs.mmccrack.bibdesk.sfl3.\n/Users/<user>/Library/Caches/com.apple.helpd/SDMHelpData/Other/English/HelpSDMIndexFile/edu.ucsd.cs.mmccrack.bibdesk.help* doesn't exist.\n/Users/<user>/Library/Caches/edu.ucsd.cs.mmccrack.bibdesk doesn't exist.\n/Users/<user>/Library/Cookies/edu.ucsd.cs.mmccrack.bibdesk.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/edu.ucsd.cs.mmccrack.bibdesk.\nremoving /Users/<user>/Library/Preferences/edu.ucsd.cs.mmccrack.bibdesk.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T13:35:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:35:47Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T17:35:14Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bibdesk_darwin-1980-132610.json"
+}

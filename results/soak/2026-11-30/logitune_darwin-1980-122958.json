@@ -1,0 +1,138 @@
+{
+ "slug": "logitune/darwin",
+ "host": 1980,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T12:29:58",
+ "catalog_version": "3.14.72",
+ "catalog_id": "427f20eadc13",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T16:29:53Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T16:24:35Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60025,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 9,
+  "left": 1,
+  "items": {
+   "data": [
+    "/Users/<user>/Library/Preferences/com.logitech.logitune.plist"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Logi Tune\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.15.96"
+ ],
+ "package_version": "3.14.72",
+ "context_after_install": {
+  "path": "/Applications/Logi Tune.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Logi Tune.app/Contents/MacOS/LogiTune",
+  "bundle_id": "com.logitech.logitune",
+  "versions": [
+   "3.15.96"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": "00007 <blob>=\"logitune Safe Storage\"\n    0x00000008 <blob>=<NULL>\n    \"acct\"<blob>=\"logitune Key\"\n    \"cdat\"<timedate>=0x32303236313133303136333035395A00  \"20261130163059Z\\000\"\n    \"crtr\"<uint32>=<NULL>\n    \"cusi\"<sint32>=<NULL>\n    \"desc\"<blob>=<NULL>\n    \"gena\"<blob>=<NULL>\n    \"icmt\"<blob>=<NULL>\n    \"invi\"<sint32>=<NULL>\n    \"mdat\"<timedate>=0x32303236313133303136333035395A00  \"20261130163059Z\\000\"\n    \"nega\"<sint32>=<NULL>\n    \"prot\"<blob>=<NULL>\n    \"scrp\"<sint32>=<NULL>\n    \"svce\"<blob>=\"logitune Safe Storage\"\n    \"type\"<uint32>=<NULL>\nForgot package 'com.logitech.pkg.logitune' on '/'.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Logi Tune\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "25089",
+   "25091",
+   "25098",
+   "25100"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nQuitting application 'com.logitech.logitune'...\nApplication 'com.logitech.logitune' quit successfully.\ninstaller: Package name is Logi Tune\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Quitting application 'com.logitech.logitune'...",
+  "Application 'com.logitech.logitune' quit successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "28979",
+   "path": "/Applications/Logi Tune.app/Contents/MacOS/LogiTuneCrashpadHandler",
+   "on_disk": "1"
+  },
+  {
+   "pid": "28982",
+   "path": "/Applications/Logi Tune.app/Contents/MacOS/LogiTuneUpdater",
+   "on_disk": "1"
+  },
+  {
+   "pid": "28991",
+   "path": "/Applications/Logi Tune.app/Contents/MacOS/LogiTuneAgent",
+   "on_disk": "1"
+  },
+  {
+   "pid": "28994",
+   "path": "/Applications/Logi Tune.app/Contents/MacOS/LogiTune",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "33408",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "00007 <blob>=\"logitune Safe Storage\"\n    0x00000008 <blob>=<NULL>\n    \"acct\"<blob>=\"logitune Key\"\n    \"cdat\"<timedate>=0x32303236313133303136333631315A00  \"20261130163611Z\\000\"\n    \"crtr\"<uint32>=<NULL>\n    \"cusi\"<sint32>=<NULL>\n    \"desc\"<blob>=<NULL>\n    \"gena\"<blob>=<NULL>\n    \"icmt\"<blob>=<NULL>\n    \"invi\"<sint32>=<NULL>\n    \"mdat\"<timedate>=0x32303236313133303136333631315A00  \"20261130163611Z\\000\"\n    \"nega\"<sint32>=<NULL>\n    \"prot\"<blob>=<NULL>\n    \"scrp\"<sint32>=<NULL>\n    \"svce\"<blob>=\"logitune Safe Storage\"\n    \"type\"<uint32>=<NULL>\nForgot package 'com.logitech.pkg.logitune' on '/'.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T12:41:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T16:41:47Z",
+  "restarted": "2026-11-30T16:20:11.979784Z",
+  "software_updated": "2026-11-30T16:41:23Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/logitune_darwin-1980-122958.json"
+}
