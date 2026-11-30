@@ -1,0 +1,129 @@
+{
+ "slug": "dante-controller/darwin",
+ "host": 1975,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:46:36",
+ "catalog_version": "4.18.1.1",
+ "catalog_id": "bb249855bf86",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:46:35Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T14:46:13Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 59849,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 7,
+  "left": 2,
+  "items": {
+   "data": [
+    "/Library/Application Support/Audinate",
+    "/Library/Preferences/com.audinate.dante.install"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "y>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk9</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk9\" ejected.\ninstaller: Package name is Dante Controller\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.18.1.1"
+ ],
+ "package_version": "4.18.1.1",
+ "context_after_install": {
+  "path": "/Applications/Dante Controller.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Dante Controller.app/Contents/MacOS/Dante Controller",
+  "bundle_id": "com.audinate.dante.DanteController",
+  "versions": [
+   "4.18.1.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": " /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.audinate.dante.pkg.DanteUpdater\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Dante Updater.app\" 2>/dev/null || :\nForgot package 'com.audinate.dante.pkg.DanteUpdater' on '/'.\n/Users/<user>/Library/Application Support/Dante Controller doesn't exist.\n/Users/<user>/Library/Preferences/com.audinate.dante.controller.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.audinate.dante.DanteController.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "y>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk9</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk9\" ejected.\ninstaller: Package name is Dante Controller\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "84880"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "ed-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk9\" ejected.\nApplication 'com.audinate.dante.DanteController' was running; will relaunch after installation.\nQuitting application 'com.audinate.dante.DanteController'...\nApplication 'com.audinate.dante.DanteController' quit successfully.\ninstaller: Package name is Dante Controller\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.audinate.dante.DanteController'...\nApplication 'com.audinate.dante.DanteController' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.audinate.dante.DanteController' was running; will relaunch after installation.",
+  "Quitting application 'com.audinate.dante.DanteController'...",
+  "Application 'com.audinate.dante.DanteController' quit successfully.",
+  "Relaunching application 'com.audinate.dante.DanteController'...",
+  "Application 'com.audinate.dante.DanteController' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "86570",
+   "path": "/Applications/Dante Controller.app/Contents/MacOS/Dante Controller",
+   "on_disk": "1"
+  },
+  {
+   "pid": "86915",
+   "path": "/Applications/Dante Controller.app/Contents/MacOS/DanteControllerAgent",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "args -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.audinate.dante.pkg.DanteUpdater\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Dante Updater.app\" 2>/dev/null || :\nForgot package 'com.audinate.dante.pkg.DanteUpdater' on '/'.\nremoving /Users/<user>/Library/Application Support/Dante Controller.\nremoving /Users/<user>/Library/Preferences/com.audinate.dante.controller.plist.\n/Users/<user>/Library/Saved Application State/com.audinate.dante.DanteController.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:59:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:58:59Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T14:58:36Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dante-controller_darwin-1975-104636.json"
+}

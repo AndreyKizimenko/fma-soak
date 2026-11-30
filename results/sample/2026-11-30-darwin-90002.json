@@ -67,6 +67,174 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/preform_darwin-1968-050842.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "proton-mail-bridge/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T07:48:01",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proton-mail-bridge_darwin-1975-074801.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pronotes/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:00:48",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pronotes_darwin-1975-080048.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "preform/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:10:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/preform_darwin-1975-081050.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dropbox/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:29:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dropbox_darwin-1975-082929.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ferdium/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:38:54",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ferdium_darwin-1975-083854.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "framer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:50:20",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/framer_darwin-1975-085020.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "4k-youtube-to-mp3/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T08:59:31",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/4k-youtube-to-mp3_darwin-1975-085931.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "activitywatch/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:09:55",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/activitywatch_darwin-1975-090955.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "adguard/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:20:23",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/adguard_darwin-1975-092023.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "aircall/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:30:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/aircall_darwin-1975-093015.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "groove-omnidialer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:40:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/groove-omnidialer_darwin-1975-094011.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "portfolioperformance/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:50:58",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/portfolioperformance_darwin-1975-095058.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "powerphotos/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:02:17",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/powerphotos_darwin-1975-100217.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "reqable/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T10:13:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/reqable_darwin-1975-101336.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "epic-games/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:24:52",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/epic-games_darwin-1975-102452.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "etrecheckpro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:35:58",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/etrecheckpro_darwin-1975-103558.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dante-controller/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:46:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dante-controller_darwin-1975-104636.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "db-browser-for-sqlite/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:59:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/db-browser-for-sqlite_darwin-1975-105910.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dbeaverlite/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:09:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dbeaverlite_darwin-1975-110951.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "deckset/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:25:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/deckset_darwin-1975-112539.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ssh-config-editor/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:37:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ssh-config-editor_darwin-1975-113739.json",
+   "cleanup": "removed"
   }
  ]
 }

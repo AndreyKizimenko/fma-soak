@@ -1,0 +1,117 @@
+{
+ "slug": "pronotes/darwin",
+ "host": 1975,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T08:00:48",
+ "catalog_version": "0.7.8.2",
+ "catalog_id": "400845687746",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T12:00:46Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T11:59:56Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 59695,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.7.8.2"
+ ],
+ "package_version": "0.7.8.2",
+ "context_after_install": {
+  "path": "/Applications/ProNotes.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/ProNotes.app/Contents/MacOS/ProNotes",
+  "bundle_id": "com.dexterleng.ProNotes",
+  "versions": [
+   "0.7.8.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Caches/com.dexterleng.ProNotes doesn't exist.\n/Users/<user>/Library/Preferences/com.dexterleng.ProNotes.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.dexterleng.ProNotes.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.dexterleng.ProNotes doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "40497"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.dexterleng.ProNotes' was running; will relaunch after installation.\nQuitting application 'com.dexterleng.ProNotes'...\nApplication 'com.dexterleng.ProNotes' quit successfully.\nRelaunching application 'com.dexterleng.ProNotes'...\nApplication 'com.dexterleng.ProNotes' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.dexterleng.ProNotes' was running; will relaunch after installation.",
+  "Quitting application 'com.dexterleng.ProNotes'...",
+  "Application 'com.dexterleng.ProNotes' quit successfully.",
+  "Relaunching application 'com.dexterleng.ProNotes'...",
+  "Application 'com.dexterleng.ProNotes' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "41273",
+   "path": "/Applications/ProNotes.app/Contents/MacOS/ProNotes",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/Users/<user>/Library/Caches/com.dexterleng.ProNotes doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.dexterleng.ProNotes.plist.\n/Users/<user>/Library/Saved Application State/com.dexterleng.ProNotes.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.dexterleng.ProNotes doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T08:10:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T12:10:31Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T12:09:58Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pronotes_darwin-1975-080048.json"
+}

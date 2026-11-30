@@ -1,0 +1,125 @@
+{
+ "slug": "powerphotos/darwin",
+ "host": 1975,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T10:02:17",
+ "catalog_version": "3.5.1",
+ "catalog_id": "2c68f055eadb",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T14:02:17Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T14:01:44Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 59800,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.5.1"
+ ],
+ "package_version": "3.5.1",
+ "context_after_install": {
+  "path": "/Applications/PowerPhotos.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/PowerPhotos.app/Contents/MacOS/PowerPhotos",
+  "bundle_id": "com.fatcatsoftware.PowerPhotos",
+  "versions": [
+   "3.5.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "ary/Caches/com.fatcatsoftware.PowerPhotos doesn't exist.\n/Users/<user>/Library/Caches/com.plausiblelabs.crashreporter.data/com.fatcatsoftware.PowerPhotos doesn't exist.\n/Users/<user>/Library/Group Containers/8NQ43ND65V.com.fatcatsoftware.PowerPhotosLibraryList doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.fatcatsoftware.PowerPhotos doesn't exist.\n/Users/<user>/Library/Logs/PowerPhotos doesn't exist.\n/Users/<user>/Library/Preferences/com.fatcatsoftware.PowerPhotos.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.fatcatsoftware.PowerPhotos.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "92987"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.fatcatsoftware.PowerPhotos' was running; will relaunch after installation.\nQuitting application 'com.fatcatsoftware.PowerPhotos'...\nApplication 'com.fatcatsoftware.PowerPhotos' did not quit.\nLast quit error: 52:56: execution error: PowerPhotos got an error: Can\u2019t continue quit. (-1708)\nStopping application 'com.fatcatsoftware.PowerPhotos'...\nApplication 'com.fatcatsoftware.PowerPhotos' stopped.\nRelaunching application 'com.fatcatsoftware.PowerPhotos'...\nApplication 'com.fatcatsoftware.PowerPhotos' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.fatcatsoftware.PowerPhotos' was running; will relaunch after installation.",
+  "Quitting application 'com.fatcatsoftware.PowerPhotos'...",
+  "Application 'com.fatcatsoftware.PowerPhotos' did not quit.",
+  "Last quit error: 52:56: execution error: PowerPhotos got an error: Can\u2019t continue quit. (-1708)",
+  "Stopping application 'com.fatcatsoftware.PowerPhotos'...",
+  "Application 'com.fatcatsoftware.PowerPhotos' stopped.",
+  "Relaunching application 'com.fatcatsoftware.PowerPhotos'...",
+  "Application 'com.fatcatsoftware.PowerPhotos' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "94383",
+   "path": "/Applications/PowerPhotos.app/Contents/MacOS/PowerPhotos",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: PowerPhotos got an error: Can\u2019t continue quit. (-1708)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: PowerPhotos got an error: Can\u2019t continue quit. (-1708))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Library/Caches/com.fatcatsoftware.PowerPhotos doesn't exist.\n/Users/<user>/Library/Caches/com.plausiblelabs.crashreporter.data/com.fatcatsoftware.PowerPhotos doesn't exist.\n/Users/<user>/Library/Group Containers/8NQ43ND65V.com.fatcatsoftware.PowerPhotosLibraryList doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.fatcatsoftware.PowerPhotos doesn't exist.\nremoving /Users/<user>/Library/Logs/PowerPhotos.\n/Users/<user>/Library/Preferences/com.fatcatsoftware.PowerPhotos.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.fatcatsoftware.PowerPhotos.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T10:13:35",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T14:13:25Z",
+  "restarted": "2026-11-30T11:44:05.064959Z",
+  "software_updated": "2026-11-30T14:12:53Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/powerphotos_darwin-1975-100217.json"
+}
