@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "obs/windows": 60142
+  "yubico-yubikey-manager/windows": 60164
  },
  "harness_installed": {
-  "obs/windows@859": true
+  "yubico-yubikey-manager/windows@859": true
  },
  "harness_pins": {}
 }

@@ -275,6 +275,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/eclipse-temurin-jdk-8_windows-859-142238.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "obs/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T14:29:22",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/obs_windows-859-142922.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sourcetree/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:40:11",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sourcetree_windows-859-144011.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "steam/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T14:45:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/steam_windows-859-144524.json",
+   "cleanup": "removed"
   }
  ]
 }
