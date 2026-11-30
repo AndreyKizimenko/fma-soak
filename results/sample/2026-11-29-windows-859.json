@@ -99,6 +99,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/obsidian_windows-859-230615.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "logi-options+/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-29T23:15:29",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/logi-options+_windows-859-231529.json",
+   "cleanup": "removed"
   }
  ]
 }

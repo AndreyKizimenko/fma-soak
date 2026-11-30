@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "logi-options+/windows": 59138
- },
- "harness_installed": {
-  "logi-options+/windows@859": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
