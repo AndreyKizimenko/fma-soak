@@ -83,6 +83,14 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/iina_darwin-860-050250.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "visual-studio-code/darwin",
+   "why": "priority twice_daily: last cycled 13 h ago",
+   "started": "2026-11-30T07:46:26",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code_darwin-860-074626.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
