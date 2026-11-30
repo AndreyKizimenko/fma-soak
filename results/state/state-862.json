@@ -1,8 +1,6 @@
 {
- "harness_titles": {
-  "ibm-semeru-jdk-11/windows": 60263
- },
+ "harness_titles": {},
  "harness_installed": {
-  "ibm-semeru-jdk-11/windows@862": true
+  "azul-zulu-25-jre/windows@862": true
  }
 }
