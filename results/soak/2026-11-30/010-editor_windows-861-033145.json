@@ -1,0 +1,92 @@
+{
+ "slug": "010-editor/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "75b286bbfa44",
+ "started": "2026-11-30T03:31:45",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:31:40Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:27:16Z"
+ },
+ "title_id": 16683,
+ "cached_versions": [
+  "17.0.1",
+  "17.0.2"
+ ],
+ "active_before": "17.0.2",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "17.0.1",
+ "self_service_after_pin": false,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 31,
+ "old_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "install_locations": [
+   "C:\\Program Files\\010 Editor\\"
+  ],
+  "names": [
+   "010 Editor 17.0.1 (64-bit)"
+  ],
+  "versions": [
+   "17.0.1"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "17.0.2",
+ "self_service_after_unpin": false,
+ "app_during_upgrade": "closed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 46,
+ "upgrade_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [],
+ "upgrade_processes_after": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "install_locations": [
+   "C:\\Program Files\\010 Editor\\"
+  ],
+  "names": [
+   "010 Editor 17.0.2 (64-bit)"
+  ],
+  "versions": [
+   "17.0.2"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 0,
+  "pids": [
+   "1948"
+  ],
+  "note": null
+ },
+ "upgrade_after_starts": true,
+ "upgrade_after_close": "0",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 16,
+ "cleanup_uninstall_output_tail": "Uninstall command: C:\\Program Files\\010 Editor\\unins000.exe\nUninstall args: /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nUninstall exit code: 0\n",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "pass",
+ "finished": "2026-11-30T03:36:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T07:36:44Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:36:54Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/010-editor_windows-861-033145.json"
+}

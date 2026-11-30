@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "rtools/windows": 59195
- },
+ "harness_titles": {},
  "harness_installed": {
-  "rtools/windows@861": true
+  "8x8-work/windows@861": true
  },
  "harness_pins": {}
 }

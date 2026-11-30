@@ -1,0 +1,105 @@
+{
+ "slug": "8x8-work/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "kind": "update_path",
+ "catalog_id": "89f10e151936",
+ "started": "2026-11-30T03:36:54",
+ "findings": [
+  {
+   "shape": "S4",
+   "msg": "self-service changed by pinning (#59238): False -> True"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:36:44Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:36:54Z"
+ },
+ "title_id": 20023,
+ "cached_versions": [
+  "8.38.4",
+  "8.38.5"
+ ],
+ "active_before": "8.38.5",
+ "self_service_before_pin": false,
+ "pin_older_status": 200,
+ "active_after_pin": "8.38.4",
+ "self_service_after_pin": true,
+ "old_install_request": 202,
+ "old_install_status": "installed",
+ "old_install_seconds": 61,
+ "old_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:D4) [07:37:47:805]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:D4) [07:37:47:809]: Destroying RemoteAPI object.\r\nMSI (s) (C4:E8) [07:37:47:809]: Custom Action Manager thread ending.\r\nMSI (c) (DC:04) [07:37:47:813]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (DC:04) [07:37:47:813]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  7:37:47 ===\r\n\r\n",
+ "old_install_error_markers": [],
+ "old_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  7:37:47 ===",
+  "=== Verbose logging stopped: 11/30/2026  7:37:47 ==="
+ ],
+ "old_patched_query_passes": false,
+ "context_old": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "8x8 Work"
+  ],
+  "versions": [
+   "8.38.4.1"
+  ]
+ },
+ "pin_latest_status": 200,
+ "pin_latest_statuses": [
+  200
+ ],
+ "active_after_unpin": "8.38.5",
+ "self_service_after_unpin": false,
+ "app_during_upgrade": "closed",
+ "upgrade_install_request": 202,
+ "upgrade_install_status": "installed",
+ "upgrade_install_seconds": 47,
+ "upgrade_install_output_tail": ") (C4:D4) [07:39:36:668]: Post-install cleanup: removing installer folder 'C:\\WINDOWS\\Installer\\{F8D6C3E1-B0FA-4136-BE50-46DBB3D9986D}\\' (if empty)\r\nMSI (s) (C4:D4) [07:39:36:668]: Note: 1: 2318 2:  \r\nMSI (s) (C4:D4) [07:39:36:670]: Destroying RemoteAPI object.\r\nMSI (s) (C4:1C) [07:39:36:670]: Custom Action Manager thread ending.\r\nMSI (c) (D8:A4) [07:39:36:671]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (D8:A4) [07:39:36:674]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  7:39:36 ===\r\n\r\n",
+ "upgrade_install_error_markers": [],
+ "upgrade_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  7:39:36 ===",
+  "=== Verbose logging stopped: 11/30/2026  7:39:36 ==="
+ ],
+ "upgrade_processes_after": [],
+ "upgrade_patched_query_passes": true,
+ "context_upgraded": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "8x8 Work"
+  ],
+  "versions": [
+   "8.38.5.1"
+  ]
+ },
+ "upgrade_after_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "upgrade_after_starts": false,
+ "upgrade_after_running_note": "couldn't open the app; not judged",
+ "cleanup_uninstall_request": 202,
+ "cleanup_uninstall_status": null,
+ "cleanup_uninstall_seconds": 31,
+ "cleanup_uninstall_output_tail": "",
+ "cleanup_uninstall_exit_code": 0,
+ "outcome": "findings",
+ "finished": "2026-11-30T03:41:45",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T07:41:36Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:41:34Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/8x8-work_windows-861-033654-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/8x8-work_windows-861-033654-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/8x8-work_windows-861-033654.json"
+}
