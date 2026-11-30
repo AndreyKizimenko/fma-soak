@@ -1,10 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "exifrenamer/darwin": 59782
+  "cog-app/darwin": 59798
  },
  "harness_installed": {
-  "herdr/darwin@860": true
+  "herdr/darwin@860": true,
+  "cog-app/darwin@860": true
  },
  "harness_pins": {}
 }
