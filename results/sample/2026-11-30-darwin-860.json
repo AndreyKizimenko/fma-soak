@@ -603,6 +603,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/smultron_darwin-860-185032.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "1password/darwin",
+   "why": "priority twice_daily: last cycled 11 h ago",
+   "started": "2026-11-30T18:56:47",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/1password_darwin-860-185647.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "akiflow/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:03:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/akiflow_darwin-860-190353.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "amadine/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T19:11:22",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amadine_darwin-860-191122.json",
+   "cleanup": "removed"
   }
  ]
 }
