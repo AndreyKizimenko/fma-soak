@@ -1,6 +1,8 @@
 {
  "harness_titles": {
-  "devin-desktop/windows": 59541
+  "cisco-webex-recorder-and-player/windows": 59547
  },
- "harness_installed": {}
+ "harness_installed": {
+  "cisco-webex-recorder-and-player/windows@862": true
+ }
 }

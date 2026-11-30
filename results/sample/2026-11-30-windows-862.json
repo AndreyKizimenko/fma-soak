@@ -59,6 +59,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vlc_windows-862-062809.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "devin-desktop/windows",
+   "why": "new to the catalog",
+   "started": "2026-11-30T06:35:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/devin-desktop_windows-862-063538.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "box-tools/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T06:47:04",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/box-tools_windows-862-064704.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bruno/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T06:53:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bruno_windows-862-065339.json",
+   "cleanup": "removed"
   }
  ]
 }
