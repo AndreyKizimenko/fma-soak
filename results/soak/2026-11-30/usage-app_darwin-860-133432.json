@@ -1,0 +1,34 @@
+{
+ "slug": "usage-app/darwin",
+ "host": 860,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T13:34:32",
+ "catalog_version": "1.4.6",
+ "catalog_id": "ec83a668563b",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 422: Validation Failed: Couldn't download maintained app installer. URL (\"https://mediaatelier.com/Usage/Usage_1.4.6.dmg\") received response status code 403."
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T17:34:25Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T17:33:53Z"
+ },
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T13:34:35",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T17:34:35Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T17:33:53Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/usage-app_darwin-860-133432-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/usage-app_darwin-860-133432-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/usage-app_darwin-860-133432.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/usage-app_darwin-860-133417.json"
+}
