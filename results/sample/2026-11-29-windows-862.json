@@ -107,6 +107,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/granola_windows-862-193314.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "tailscale/windows",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T20:03:22",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/tailscale_windows-862-200322.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "git/windows",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-29T20:09:52",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-29/git_windows-862-200953.json",
+   "cleanup": "removed"
   }
  ]
 }
