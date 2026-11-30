@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "box-drive/darwin": 13114
+  "bruno/darwin": 59872
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "box-drive/darwin@860": true
+  "bruno/darwin@860": true
  },
  "harness_pins": {}
 }

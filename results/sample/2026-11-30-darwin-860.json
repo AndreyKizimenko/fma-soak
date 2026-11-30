@@ -259,6 +259,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/topaz-gigapixel-ai_darwin-860-103521.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "box-drive/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:43:16",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/box-drive_darwin-860-104316.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bricklink-studio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:50:48",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bricklink-studio_darwin-860-105048.json",
+   "cleanup": "removed"
   }
  ]
 }
