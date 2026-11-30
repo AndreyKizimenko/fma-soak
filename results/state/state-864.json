@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "firefox-arm64/windows": 59488
- },
- "harness_installed": {
-  "firefox-arm64/windows@864": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }
