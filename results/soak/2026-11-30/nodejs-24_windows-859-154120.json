@@ -1,0 +1,92 @@
+{
+ "slug": "nodejs-24/windows",
+ "host": 859,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:41:20",
+ "catalog_version": "24.22.3",
+ "catalog_id": "12d5314e5036",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:41:17Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T19:41:03Z"
+ },
+ "title_id": 20554,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (48:E8) [19:42:37:568]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (48:E8) [19:42:37:574]: Destroying RemoteAPI object.\r\nMSI (s) (48:54) [19:42:37:574]: Custom Action Manager thread ending.\r\nMSI (c) (40:F4) [19:42:37:576]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (40:F4) [19:42:37:578]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:42:37 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:42:37 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:42:37 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "24.22.3"
+ ],
+ "package_version": "24.22.3",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Node.js"
+  ],
+  "versions": [
+   "24.22.3"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "dows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (48:E8) [19:45:33:787]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (48:E8) [19:45:33:789]: Destroying RemoteAPI object.\r\nMSI (s) (48:34) [19:45:33:789]: Custom Action Manager thread ending.\r\nMSI (c) (44:64) [19:45:33:793]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (44:64) [19:45:33:795]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:45:33 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:45:33 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:45:33 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 62,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T15:48:14",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:48:13Z",
+  "restarted": "2026-11-28T00:39:47.753261Z",
+  "software_updated": "2026-11-30T19:47:50Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nodejs-24_windows-859-154120.json"
+}

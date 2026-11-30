@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "shotcut/windows": 60204
+  "datagrip/windows": 60240
  },
  "harness_installed": {
-  "shotcut/windows@859": true
+  "datagrip/windows@859": true
  },
  "harness_pins": {}
 }
