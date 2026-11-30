@@ -163,6 +163,46 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-ads-editor_windows-859-104946.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "druva-insync/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T10:55:31",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/druva-insync_windows-859-110145.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "eclipse-temurin-jdk-11/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:08:33",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/eclipse-temurin-jdk-11_windows-859-110856.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "transmission/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:14:21",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/transmission_windows-859-111421.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "arc/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T11:14:54",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/arc_windows-859-111454.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rubymine/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T11:15:28",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rubymine_windows-859-111528.json",
+   "cleanup": "removed"
   }
  ]
 }

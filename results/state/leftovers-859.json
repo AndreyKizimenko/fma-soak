@@ -1,14 +1,12 @@
 {
- "google-credential-provider-for-windows/windows": {
-  "slug": "google-credential-provider-for-windows/windows",
+ "druva-insync/windows": {
+  "slug": "druva-insync/windows",
   "plat": "windows",
-  "record": "results/soak/2026-11-30/google-credential-provider-for-windows_windows-859-102156.json",
+  "record": "results/soak/2026-11-30/druva-insync_windows-859-110145.json",
   "items": [
-   "service:GoogleUpdaterInternalService151.0.7910.0",
-   "service:GoogleUpdaterService151.0.7910.0",
-   "task:\\GoogleSystem\\GoogleUpdater\\GoogleUpdaterTaskSystem151.0.7910.0{DB92D009-363F-4A6B-A4AF-B36EF3A9D5DB}"
+   "dir:C:\\Program Files\\Druva"
   ],
-  "left_at": 1796048827.6306732,
-  "due": 1796050627.6306732
+  "left_at": 1796051302.8835146,
+  "due": 1796053102.8835146
  }
 }
