@@ -1,0 +1,119 @@
+{
+ "slug": "gyazo/darwin",
+ "host": 1983,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T18:54:53",
+ "catalog_version": "11.3.0",
+ "catalog_id": "e6bd867fa74f",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T22:54:53Z",
+  "restarted": "2026-11-30T20:57:23.483674Z",
+  "software_updated": "2026-11-30T22:54:19Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 60365,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 7,
+  "left": 1,
+  "items": {
+   "data": [
+    "/Users/<user>/Library/Preferences/com.apple.universalaccessAuthWarning.plist"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 138,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Gyazo\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "11.3.0"
+ ],
+ "package_version": "11.3.0",
+ "context_after_install": {
+  "path": "/Applications/Gyazo Menu.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Gyazo Menu.app/Contents/MacOS/Gyazo Menu",
+  "bundle_id": "com.gyazo.menu",
+  "versions": [
+   "11.3.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "ications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.gyazo.pkg\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Gyazo.app\" 2>/dev/null || :\nForgot package 'com.gyazo.pkg' on '/'.\nremoving /Users/<user>/Library/Caches/com.gyazo.gif.\n/Users/<user>/Library/Caches/com.gyazo.mac doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.gyazo.gif.plist.\nremoving /Users/<user>/Library/Preferences/com.gyazo.mac.plist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 155,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Gyazo\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "97251"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 154,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nQuitting application 'com.gyazo.menu'...\nApplication 'com.gyazo.menu' quit successfully.\ninstaller: Package name is Gyazo\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.gyazo.menu'...\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Quitting application 'com.gyazo.menu'...",
+  "Application 'com.gyazo.menu' quit successfully.",
+  "Relaunching application 'com.gyazo.menu'..."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "1598",
+   "path": "/Applications/Gyazo Menu.app/Contents/MacOS/Gyazo Menu",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "ications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.gyazo.pkg\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Gyazo.app\" 2>/dev/null || :\nForgot package 'com.gyazo.pkg' on '/'.\nremoving /Users/<user>/Library/Caches/com.gyazo.gif.\n/Users/<user>/Library/Caches/com.gyazo.mac doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.gyazo.gif.plist.\nremoving /Users/<user>/Library/Preferences/com.gyazo.mac.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T19:12:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T23:11:59Z",
+  "restarted": "2026-11-30T20:57:23.483674Z",
+  "software_updated": "2026-11-30T23:11:46Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gyazo_darwin-1983-185453.json"
+}

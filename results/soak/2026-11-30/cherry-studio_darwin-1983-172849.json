@@ -1,0 +1,117 @@
+{
+ "slug": "cherry-studio/darwin",
+ "host": 1983,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T17:28:49",
+ "catalog_version": "2.2.6",
+ "catalog_id": "e5a3a1ba0a8e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T21:28:49Z",
+  "restarted": "2026-11-30T20:57:23.483674Z",
+  "software_updated": "2026-11-30T21:27:56Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 60298,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_nl70di</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.2.6"
+ ],
+ "package_version": "2.2.6",
+ "context_after_install": {
+  "path": "/Applications/Cherry Studio.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Cherry Studio.app/Contents/MacOS/Cherry Studio",
+  "bundle_id": "com.kangfenmao.CherryStudio",
+  "versions": [
+   "2.2.6"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "y/Application Support/CherryStudio doesn't exist.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.kangfenmao.cherrystudio.sfl* doesn't exist.\n/Users/<user>/Library/Caches/cherrystudio-updater doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.kangfenmao.CherryStudio doesn't exist.\n/Users/<user>/Library/Logs/CherryStudio doesn't exist.\n/Users/<user>/Library/Preferences/com.kangfenmao.CherryStudio.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.kangfenmao.CherryStudio.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 17,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_CtPxGd</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "69418"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "tring>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.kangfenmao.CherryStudio' was running; will relaunch after installation.\nQuitting application 'com.kangfenmao.CherryStudio'...\nApplication 'com.kangfenmao.CherryStudio' quit successfully.\nRelaunching application 'com.kangfenmao.CherryStudio'...\nApplication 'com.kangfenmao.CherryStudio' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.kangfenmao.CherryStudio' was running; will relaunch after installation.",
+  "Quitting application 'com.kangfenmao.CherryStudio'...",
+  "Application 'com.kangfenmao.CherryStudio' quit successfully.",
+  "Relaunching application 'com.kangfenmao.CherryStudio'...",
+  "Application 'com.kangfenmao.CherryStudio' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "70922",
+   "path": "/Applications/Cherry Studio.app/Contents/MacOS/Cherry Studio",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/CherryStudio.\nremoving /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.kangfenmao.cherrystudio.sfl3.\n/Users/<user>/Library/Caches/cherrystudio-updater doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.kangfenmao.CherryStudio doesn't exist.\nremoving /Users/<user>/Library/Logs/CherryStudio.\nremoving /Users/<user>/Library/Preferences/com.kangfenmao.CherryStudio.plist.\n/Users/<user>/Library/Saved Application State/com.kangfenmao.CherryStudio.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T17:39:19",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T21:39:11Z",
+  "restarted": "2026-11-30T20:57:23.483674Z",
+  "software_updated": "2026-11-30T21:38:48Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cherry-studio_darwin-1983-172849.json"
+}
