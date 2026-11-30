@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "knime/windows": 59514
- },
+ "harness_titles": {},
  "harness_installed": {
-  "knime/windows@859": true
+  "docker/windows@859": true
  },
  "harness_pins": {}
 }
