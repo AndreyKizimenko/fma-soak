@@ -1,0 +1,104 @@
+{
+ "date": "2026-11-30",
+ "platform": "darwin",
+ "host": 90001,
+ "day_seed": "2026-11-30-darwin",
+ "picks": [
+  {
+   "slug": "ente-auth/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:32:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ente-auth_darwin-1967-033239.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "equinox/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:43:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/equinox_darwin-1967-034319.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "godspeed/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T03:53:32",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/godspeed_darwin-1967-035333.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fluidvoice/darwin",
+   "why": "validator blind spot (ingester special-cases its cask)",
+   "started": "2026-11-30T04:04:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fluidvoice_darwin-1967-040415.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "nvidia-geforce-now/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:15:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nvidia-geforce-now_darwin-1967-041539.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "beaver-notes/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:26:44",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/beaver-notes_darwin-1967-042644.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "beyond-compare/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:36:16",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/beyond-compare_darwin-1967-043616.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hive-app/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T04:46:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hive-app_darwin-1967-044619.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fluid/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T04:56:20",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/fluid_darwin-1967-045621.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "freefilesync/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:07:00",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/freefilesync_darwin-1967-050700.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "diffusionbee/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:07:37",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/diffusionbee_darwin-1967-050737.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "drawio/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T05:08:20",
+   "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/drawio_darwin-1967-050820.json",
+   "cleanup": "removed"
+  }
+ ]
+}

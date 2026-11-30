@@ -1,0 +1,119 @@
+{
+ "slug": "beyond-compare/darwin",
+ "host": 1967,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:36:16",
+ "catalog_version": "5.2.8.33052",
+ "catalog_id": "bc6ae30a14e8",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:36:10Z",
+  "restarted": "2026-11-30T07:28:53.162314Z",
+  "software_updated": "2026-11-30T08:35:24Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 13103,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "5.2.8.33052"
+ ],
+ "package_version": "5.2.8.33052",
+ "context_after_install": {
+  "path": "/Applications/Beyond Compare.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Beyond Compare.app/Contents/MacOS/BCompare",
+  "bundle_id": "com.ScooterSoftware.BeyondCompare",
+  "versions": [
+   "5.2.8.33052"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Generated/Beyond Compare Help* doesn't exist.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/com.ScooterSoftware.BeyondCompare.help* doesn't exist.\n/Users/<user>/Library/Caches/com.ScooterSoftware.BeyondCompare doesn't exist.\nremoving /Users/<user>/Library/Containers/com.ScooterSoftware.BeyondCompare.BCFinder.\n/Users/<user>/Library/HTTPStorages/com.ScooterSoftware.BeyondCompare doesn't exist.\n/Users/<user>/Library/Preferences/com.ScooterSoftware.BeyondCompare.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.ScooterSoftware.BeyondCompare.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "31753"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.ScooterSoftware.BeyondCompare' was running; will relaunch after installation.\nQuitting application 'com.ScooterSoftware.BeyondCompare'...\nApplication 'com.ScooterSoftware.BeyondCompare' quit successfully.\nRelaunching application 'com.ScooterSoftware.BeyondCompare'...\nApplication 'com.ScooterSoftware.BeyondCompare' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.ScooterSoftware.BeyondCompare' was running; will relaunch after installation.",
+  "Quitting application 'com.ScooterSoftware.BeyondCompare'...",
+  "Application 'com.ScooterSoftware.BeyondCompare' quit successfully.",
+  "Relaunching application 'com.ScooterSoftware.BeyondCompare'...",
+  "Application 'com.ScooterSoftware.BeyondCompare' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "32638",
+   "path": "/Applications/Beyond Compare.app/Contents/MacOS/BCompare",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "pple.helpd/Generated/Beyond Compare Help* doesn't exist.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/com.ScooterSoftware.BeyondCompare.help* doesn't exist.\nremoving /Users/<user>/Library/Caches/com.ScooterSoftware.BeyondCompare.\nremoving /Users/<user>/Library/Containers/com.ScooterSoftware.BeyondCompare.BCFinder.\nremoving /Users/<user>/Library/HTTPStorages/com.ScooterSoftware.BeyondCompare.\n/Users/<user>/Library/Preferences/com.ScooterSoftware.BeyondCompare.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.ScooterSoftware.BeyondCompare.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:46:16",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:46:13Z",
+  "restarted": "2026-11-30T07:28:53.162314Z",
+  "software_updated": "2026-11-30T08:45:35Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/beyond-compare_darwin-1967-043616.json"
+}

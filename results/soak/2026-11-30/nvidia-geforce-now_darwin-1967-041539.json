@@ -1,0 +1,122 @@
+{
+ "slug": "nvidia-geforce-now/darwin",
+ "host": 1967,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T04:15:39",
+ "catalog_version": "2.0.90.126",
+ "catalog_id": "68bc283e60d2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T08:15:34Z",
+  "restarted": "2026-11-30T07:28:53.162314Z",
+  "software_updated": "2026-11-30T08:14:57Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 59476,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_Ywk3Rw</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.0.90.138"
+ ],
+ "package_version": "2.0.90.126",
+ "context_after_install": {
+  "path": "/Applications/GeForceNOW.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/GeForceNOW.app/Contents/MacOS/GeForceNOW",
+  "bundle_id": "com.nvidia.gfnpc.mall",
+  "versions": [
+   "2.0.90.138"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "ia.nvcontainer doesn't exist.\n/Users/<user>/Library/Caches/NVIDIA/GeForceNOW doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.nvidia.gfnpc.mall doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/GeForceNOWContainer*.crash doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.gfnpc.mall.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.gfnpc.mall.helper.renderer.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.nvcontainer.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.nvidia.gfnpc.mall.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_uWjUpz</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "93993"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": ">\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_21eN9O</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.nvidia.gfnpc.mall' was running; will relaunch after installation.\nQuitting application 'com.nvidia.gfnpc.mall'...\nApplication 'com.nvidia.gfnpc.mall' quit successfully.\nRelaunching application 'com.nvidia.gfnpc.mall'...\nApplication 'com.nvidia.gfnpc.mall' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.nvidia.gfnpc.mall' was running; will relaunch after installation.",
+  "Quitting application 'com.nvidia.gfnpc.mall'...",
+  "Application 'com.nvidia.gfnpc.mall' quit successfully.",
+  "Relaunching application 'com.nvidia.gfnpc.mall'...",
+  "Application 'com.nvidia.gfnpc.mall' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "95306",
+   "path": "/Applications/GeForceNOW.app/Contents/MacOS/GeForceNOW",
+   "on_disk": "1"
+  },
+  {
+   "pid": "95330",
+   "path": "/Applications/GeForceNOW.app/Contents/MacOS/GeForceNOWContainer.app/Contents/MacOS/GeForceNOWContainer",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": ".nvidia.nvcontainer doesn't exist.\nremoving /Users/<user>/Library/Caches/NVIDIA/GeForceNOW.\n/Users/<user>/Library/HTTPStorages/com.nvidia.gfnpc.mall doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/GeForceNOWContainer*.crash doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.gfnpc.mall.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.gfnpc.mall.helper.renderer.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.nvidia.nvcontainer.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.nvidia.gfnpc.mall.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T04:26:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T08:26:34Z",
+  "restarted": "2026-11-30T07:28:53.162314Z",
+  "software_updated": "2026-11-30T08:25:52Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nvidia-geforce-now_darwin-1967-041539.json"
+}
