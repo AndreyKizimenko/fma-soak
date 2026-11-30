@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "prisma-browser/darwin": 59811
+  "topaz-photo-ai/darwin": 59827
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "prisma-browser/darwin@860": true
+  "topaz-photo-ai/darwin@860": true
  },
  "harness_pins": {}
 }
