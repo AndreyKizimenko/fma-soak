@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-30",
+ "platform": "windows",
+ "host": 861,
+ "day_seed": "2026-11-30-windows",
+ "picks": [
+  {
+   "slug": "google-drive/windows",
+   "why": "priority twice_daily: last cycled 223 h ago",
+   "started": "2026-11-30T01:40:36",
+   "outcome": "environment: host needs a restart (first_uninstall: exit code: 3010)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-drive_windows-861-014036.json",
+   "cleanup": "removed"
+  }
+ ]
+}
