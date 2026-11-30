@@ -427,6 +427,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amazon-dcv-client_windows-859-184019.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "amazon-workspaces/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T18:45:47",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amazon-workspaces_windows-859-184547.json",
+   "cleanup": "removed"
   }
  ]
 }

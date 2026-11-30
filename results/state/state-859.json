@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "amazon-workspaces/windows": 60350
+  "another-redis-desktop-manager/windows": 60358
  },
  "harness_installed": {
-  "amazon-workspaces/windows@859": true
+  "another-redis-desktop-manager/windows@859": true
  },
  "harness_pins": {}
 }
