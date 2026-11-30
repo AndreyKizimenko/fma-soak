@@ -1,8 +1,4 @@
 {
- "harness_titles": {
-  "chatbox/windows": 59033
- },
- "harness_installed": {
-  "chatbox/windows@862": true
- }
+ "harness_titles": {},
+ "harness_installed": {}
 }
