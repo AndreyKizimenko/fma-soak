@@ -1,0 +1,113 @@
+{
+ "slug": "hoppscotch/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T15:52:30",
+ "catalog_version": "26.11.0",
+ "catalog_id": "694efd075f63",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T19:52:27Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T19:52:03Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60247,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 32,
+ "first_install_output_tail": ":390]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (AC:90) [19:53:19:390]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (AC:90) [19:53:19:391]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A4:00) [19:53:19:393]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A4:00) [19:53:19:393]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:53:19 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:53:19 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:53:19 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26.11.0"
+ ],
+ "package_version": "26.11.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Hoppscotch\\"
+  ],
+  "names": [
+   "Hoppscotch"
+  ],
+  "versions": [
+   "26.11.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 17,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": ":707]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (AC:4C) [19:55:24:710]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (AC:4C) [19:55:24:710]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (68:58) [19:55:24:712]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (68:58) [19:55:24:714]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:55:24 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:55:24 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:55:24 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "4696"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 32,
+ "open_reinstall_output_tail": ":626]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (AC:4C) [19:56:58:626]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (AC:4C) [19:56:58:628]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (D4:6C) [19:56:58:630]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (D4:6C) [19:56:58:632]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 11/30/2026  19:56:58 ===\r\n\r\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "=== Logging stopped: 11/30/2026  19:56:58 ===",
+  "=== Verbose logging stopped: 11/30/2026  19:56:58 ==="
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "4696",
+   "path": "C:\\Program Files\\Hoppscotch\\hoppscotch-desktop.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T15:59:43",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T19:59:43Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T19:59:19Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hoppscotch_windows-862-155230.json"
+}
