@@ -1,0 +1,87 @@
+{
+ "slug": "rtools/windows",
+ "host": 861,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T03:12:59",
+ "catalog_version": "4.5.6768",
+ "catalog_id": "3c95be4cf5d1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T07:12:56Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:12:34Z"
+ },
+ "title_id": 59195,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 230,
+ "first_install_output_tail": "Installing software...\nSuccess\nRemoving leftover folder C:\\rtools45 before installing.\nInstalling... (65 seconds, registered: False)\nInstalling... (125 seconds, registered: False)\nInstalling... (185 seconds, registered: True)\nInstall exit code: 0 after 185 seconds\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.5.6768"
+ ],
+ "package_version": "4.5.6768",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\rtools45\\"
+  ],
+  "names": [
+   "Rtools 4.5 (6768-6492)"
+  ],
+  "versions": [
+   "4.5.6768"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 61,
+ "first_uninstall_output_tail": "Uninstall command: C:\\rtools45\\unins000.exe\nUninstall args: /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 229,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling... (64 seconds, registered: False)\nInstalling... (124 seconds, registered: False)\nInstalling... (184 seconds, registered: False)\nInstall exit code: 0 after 199 seconds\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 0, 'pids': [], 'note': None})",
+ "open_reinstall_before_close": "0",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 61,
+ "second_uninstall_output_tail": "Uninstall command: C:\\rtools45\\unins000.exe\nUninstall args: /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T03:27:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T07:27:40Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-11-30T07:27:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rtools_windows-861-031259.json"
+}
