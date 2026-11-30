@@ -203,6 +203,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/resharper_windows-862-095431.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "requestly/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T09:59:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/requestly_windows-862-095946.json",
+   "cleanup": "removed"
   }
  ]
 }

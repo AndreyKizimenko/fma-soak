@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "requestly/windows": 59797
+  "remote-desktop-manager/windows": 59809
  },
  "harness_installed": {
-  "requestly/windows@862": true
+  "remote-desktop-manager/windows@862": true
  }
 }
