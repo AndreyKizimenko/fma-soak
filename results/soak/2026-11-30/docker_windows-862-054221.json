@@ -1,0 +1,114 @@
+{
+ "slug": "docker/windows",
+ "host": 862,
+ "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "started": "2026-11-30T05:42:21",
+ "catalog_version": "4.100.1",
+ "catalog_id": "60227c024218",
+ "findings": [
+  {
+   "shape": "S6",
+   "msg": "reinstall over the open app: the install over the open app ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-11-30T09:42:19Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T09:41:47Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 22809,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\nDocker Desktop 4.100.1 registered in HKLM.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.100.1"
+ ],
+ "package_version": "4.100.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Docker\\Docker"
+  ],
+  "names": [
+   "Docker Desktop"
+  ],
+  "versions": [
+   "4.100.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "Found Docker Desktop registry at: HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Docker Desktop\nUninstall command: C:\\Program Files\\Docker\\Docker\\Docker Desktop Installer.exe\nUninstall args: uninstall\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 77,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\nDocker Desktop 4.100.1 registered in HKLM.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "13704"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "failed_install",
+ "open_reinstall_seconds": 1555,
+ "open_reinstall_output_tail": "Installing software...\nFailed\nDocker Desktop 4.100.1 is already installed; installing over it.\nThe installer did not finish within 8 minutes. See C:\\ProgramData\\DockerDesktop\\install-log-admin.txt.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "13704",
+   "path": "C:\\Program Files\\Docker\\Docker\\Docker Desktop Installer.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Found Docker Desktop registry at: HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Docker Desktop\nUninstall command: C:\\Program Files\\Docker\\Docker\\Docker Desktop Installer.exe\nUninstall args: uninstall\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T06:17:28",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-11-30T10:17:25Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-11-30T10:17:03Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/docker_windows-862-054221-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/docker_windows-862-054221-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/docker_windows-862-054221.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/docker_windows-862-050820.json"
+}

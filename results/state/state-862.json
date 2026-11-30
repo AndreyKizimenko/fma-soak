@@ -1,6 +1,8 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "vlc/windows": 17659
+ },
  "harness_installed": {
-  "docker/windows@862": true
+  "vlc/windows@862": true
  }
 }
