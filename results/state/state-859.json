@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "todoist-app/windows": 60175
+  "wispr-flow/windows": 60195
  },
  "harness_installed": {
-  "todoist-app/windows@859": true
+  "wispr-flow/windows@859": true
  },
  "harness_pins": {}
 }

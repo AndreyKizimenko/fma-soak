@@ -315,6 +315,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/wave_windows-859-145701.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "todoist-app/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:02:51",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/todoist-app_windows-859-150252.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "geany/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T15:13:01",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/geany_windows-859-151302.json",
+   "cleanup": "removed"
   }
  ]
 }
