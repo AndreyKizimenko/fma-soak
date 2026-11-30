@@ -1,4 +1,8 @@
 {
- "harness_titles": {},
- "harness_installed": {}
+ "harness_titles": {
+  "beekeeper-studio/windows": 20645
+ },
+ "harness_installed": {
+  "beekeeper-studio/windows@862": true
+ }
 }
