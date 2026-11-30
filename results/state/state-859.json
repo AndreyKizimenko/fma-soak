@@ -1,5 +1,9 @@
 {
- "harness_titles": {},
- "harness_installed": {},
+ "harness_titles": {
+  "microsoft-teams/windows": 17024
+ },
+ "harness_installed": {
+  "microsoft-teams/windows@859": true
+ },
  "harness_pins": {}
 }
