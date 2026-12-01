@@ -1,12 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "qgis@ltr/windows": 60596,
-  "grammarly-desktop/windows": 60808
+  "qgis@ltr/windows": 60596
  },
  "harness_installed": {
-  "qgis@ltr/windows@861": true,
-  "grammarly-desktop/windows@861": true
+  "qgis@ltr/windows@861": true
  },
  "harness_pins": {}
 }

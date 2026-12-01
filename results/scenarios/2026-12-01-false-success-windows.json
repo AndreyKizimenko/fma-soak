@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-01",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "certify-the-web/windows",
+   "kind": "exe",
+   "script": "c69520fb1571",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "azul-zulu-25-jre/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 12/1/2026  5:22:24 ==="
+  },
+  {
+   "slug": "claude-arm64/windows",
+   "kind": "msix",
+   "script": "668d9da26f81",
+   "verdict": "skipped",
+   "detail": "already on the host"
+  },
+  {
+   "slug": "lenovo-suhelper/windows",
+   "kind": "zip",
+   "script": "4f29389b9428",
+   "verdict": "fails",
+   "detail": "exit 1: SUHelperSetup.exe not found in the zip."
+  },
+  {
+   "slug": "dynalist/windows",
+   "kind": "other",
+   "script": "84dac224b1a5",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "chatbox/windows",
+   "kind": "exe",
+   "script": "dd2de84731ed",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "azure-cli/windows",
+   "kind": "msi",
+   "script": "20a8820c1852",
+   "verdict": "fails",
+   "detail": "exit 1620: Install exit code: 1620"
+  },
+  {
+   "slug": "claude/windows",
+   "kind": "msix",
+   "script": "668d9da26f81",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "paint-dot-net/windows",
+   "kind": "zip",
+   "script": "b5fec5b9732b",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Found invalid data while decoding.\""
+  },
+  {
+   "slug": "postman/windows",
+   "kind": "other",
+   "script": "7115b8fff961",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "citrix-workspace-ltsr/windows",
+   "kind": "exe",
+   "script": "b77f357888f9",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "azure-functions-core-tools/windows",
+   "kind": "msi",
+   "script": "49fc2740d916",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 12/1/2026  5:29:27 ==="
+  },
+  {
+   "slug": "firefox@nightly-arm64/windows",
+   "kind": "msix",
+   "script": "55154fb6e0ea",
+   "verdict": "skipped",
+   "detail": "already on the host"
+  },
+  {
+   "slug": "adobe-acrobat-pro/windows",
+   "kind": "zip",
+   "script": "eff7ec3245fd",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Found invalid data while decoding.\""
+  },
+  {
+   "slug": "citrix-workspace/windows",
+   "kind": "exe",
+   "script": "4925eff71055",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  }
+ ]
+}
