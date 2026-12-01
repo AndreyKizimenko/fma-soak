@@ -1,6 +1,8 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "microsoft-teams/windows": 17024
+ },
  "harness_installed": {
-  "qgis@ltr/windows@862": true
+  "microsoft-teams/windows@862": true
  }
 }

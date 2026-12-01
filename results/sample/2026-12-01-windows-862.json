@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-01",
+ "platform": "windows",
+ "host": 862,
+ "day_seed": "2026-12-01-windows",
+ "picks": [
+  {
+   "slug": "openvpn-connect/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-12-01T01:20:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/openvpn-connect_windows-862-012047.json",
+   "cleanup": "removed"
+  }
+ ]
+}

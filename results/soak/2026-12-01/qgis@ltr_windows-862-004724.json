@@ -1,0 +1,105 @@
+{
+ "slug": "qgis@ltr/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:47:24",
+ "catalog_version": "3.44.15",
+ "catalog_id": "9c6c1a7bcdec",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:47:20Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T04:21:50Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60596,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 2,
+  "left": 1,
+  "items": {
+   "program_dir": [
+    "dir:C:\\Program Files\\QGIS 3.44.15"
+   ]
+  },
+  "recheck": "1 finding-kind item(s) left; rechecked from 01:50 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 472,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (70:D8) [04:55:38:851]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (70:D8) [04:55:38:857]: Destroying RemoteAPI object.\r\nMSI (s) (70:10) [04:55:38:858]: Custom Action Manager thread ending.\r\nMSI (c) (EC:48) [04:55:38:861]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (EC:48) [04:55:38:863]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  4:55:38 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  4:55:38 ===",
+  "=== Verbose logging stopped: 12/1/2026  4:55:38 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "3.44.15",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "QGIS 3.44.15 'Solothurn'"
+  ],
+  "versions": [
+   "3.44.15"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": "failed_uninstall",
+ "first_uninstall_seconds": 320,
+ "first_uninstall_output_tail": "Uninstalling QGIS 3.44.15 'Solothurn' ({E39B4920-F79A-1014-863B-E5879587D155})\n\nscript execution error: exit status 1",
+ "first_uninstall_exit_code": -1,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 122,
+ "second_install_output_tail": "[05:19:20:200]: Failed to grab execution mutex. System error 258.\r\nMSI (c) (58:28) [05:19:20:208]: Cloaking enabled.\r\nMSI (c) (58:28) [05:19:20:208]: Attempting to enable all disabled privileges before calling Install on Server\r\nMSI (c) (58:28) [05:19:20:218]: Incrementing counter to disable shutdown. Counter after increment: 0\r\nMSI (c) (58:28) [05:19:20:220]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (58:28) [05:19:20:222]: MainEngineThread is returning 1618\r\n=== Verbose logging stopped: 12/1/2026  5:19:20 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Verbose logging stopped: 12/1/2026  5:19:20 ==="
+ ],
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "No QGIS LTR installation found; nothing to uninstall.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (different on retry)",
+ "finished": "2026-12-01T01:20:32",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:20:29Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T05:20:07Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-01/evidence/qgis@ltr_windows-862-004724-library.png",
+  "inventory": "results/soak/2026-12-01/evidence/qgis@ltr_windows-862-004724-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/qgis@ltr_windows-862-004724.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/qgis@ltr_windows-862-004643.json",
+ "crosshost_of": "soak/2026-12-01/qgis@ltr_windows-861-000919.json"
+}
