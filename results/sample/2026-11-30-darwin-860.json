@@ -1309,6 +1309,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code_darwin-860-204433.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "commander-one/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:54:00",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/commander-one_darwin-860-211547.json",
+   "cleanup": "removed"
   }
  ]
 }
