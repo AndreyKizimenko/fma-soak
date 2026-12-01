@@ -737,6 +737,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/binance_windows-861-224428.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "bluej/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:55:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bluej_windows-861-225542.json",
+   "cleanup": "removed"
   }
  ]
 }

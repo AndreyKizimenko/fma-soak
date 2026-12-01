@@ -1,10 +1,11 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "bluej/windows": 60551
+  "browserstacklocal/windows": 60566
  },
  "harness_installed": {
-  "docker/windows@861": true
+  "docker/windows@861": true,
+  "browserstacklocal/windows@861": true
  },
  "harness_pins": {}
 }
