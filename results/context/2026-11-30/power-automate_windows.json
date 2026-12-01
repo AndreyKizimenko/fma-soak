@@ -1,0 +1,33 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/power-automate/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/power-automate.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "591a86f17d",
+   "date": "2026-06-04",
+   "title": "Add multiple Windows FMAs (#46794)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 37326,
+   "state": "closed",
+   "title": "But wait, there's more: Windows FMA's"
+  },
+  {
+   "number": 9253,
+   "state": "closed",
+   "title": "CIS Items 2.9.x - System Settings / Battery (Energy Saver)"
+  }
+ ]
+}

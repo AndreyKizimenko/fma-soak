@@ -1,0 +1,45 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sonos/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/sonos.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "42a3703533",
+   "date": "2026-06-16",
+   "title": "Add Sonos as a macOS & Windows FMA (#47671)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 43592,
+   "state": "open",
+   "title": "Historical reporting: track fleet data over time for compliance and rollout metrics"
+  },
+  {
+   "number": 57230,
+   "state": "open",
+   "title": "Zoom (macOS) 'up to date' policy passes when installed version includes build number in pa"
+  },
+  {
+   "number": 57701,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Sonos (Windows) install always fails with exit code 1619"
+  },
+  {
+   "number": 55320,
+   "state": "open",
+   "title": "Fleet-maintained app patch policies keep an outdated query after a same-version patch quer"
+  },
+  {
+   "number": 57008,
+   "state": "closed",
+   "title": "Fleet-maintained apps: MEGAsync (macOS) patch policy fails on up-to-date hosts"
+  }
+ ]
+}

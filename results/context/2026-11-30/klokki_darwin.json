@@ -1,0 +1,34 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/klokki/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/klokki.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "f75fb5c0be",
+   "date": "2026-11-11",
+   "title": "Use Klokki's top-level bundle ID for its FMA (#58352)"
+  },
+  {
+   "sha": "15fedbaed9",
+   "date": "2026-06-10",
+   "title": "Add macOS Fleet-maintained apps (K) (#47316)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58227,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Klokki (macOS) never shows an installed version and its patch polic"
+  },
+  {
+   "number": 59093,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Druva inSync (macOS) never shows an installed version (catalog bund"
+  }
+ ]
+}

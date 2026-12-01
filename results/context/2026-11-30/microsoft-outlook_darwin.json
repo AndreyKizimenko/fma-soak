@@ -1,0 +1,42 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-outlook/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-outlook.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "8ef4854b84",
+   "date": "2025-11-14",
+   "title": "Add Microsoft Outlook as a macOS FMA (#35409)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 52186,
+   "state": "open",
+   "title": "Setup experience fails to download large apps"
+  },
+  {
+   "number": 21351,
+   "state": "open",
+   "title": "Add Outlook calendar integration to Maintenance Windows feature"
+  },
+  {
+   "number": 59084,
+   "state": "open",
+   "title": "Stream server-side software installer downloads directly to S3 / Azure Blob storage"
+  },
+  {
+   "number": 56989,
+   "state": "open",
+   "title": "Android setup experience installs no apps when one app's configuration can't be resolved"
+  },
+  {
+   "number": 58659,
+   "state": "open",
+   "title": "Fleet-maintained apps: Microsoft Teams (Windows) shows as installed on hosts that only hav"
+  }
+ ]
+}

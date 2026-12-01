@@ -1,0 +1,24 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/enpass/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/enpass.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "ead251ceda",
+   "date": "2026-11-02",
+   "title": "Fix and update Fleet-maintained apps (#57207)"
+  },
+  {
+   "sha": "c00b0fcc5f",
+   "date": "2026-06-10",
+   "title": "Add macOS Fleet-maintained apps (E) (#47373)"
+  }
+ ],
+ "issues": []
+}

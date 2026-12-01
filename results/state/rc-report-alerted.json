@@ -1,5 +1,9 @@
 {
  "5790b6cafd": [
   "another-redis-desktop-manager/windows@859 (lifecycle)"
+ ],
+ "25457173c7": [
+  "azul-zulu-25-jdk/windows@861 (lifecycle)",
+  "klokki/darwin@860 (lifecycle)"
  ]
 }

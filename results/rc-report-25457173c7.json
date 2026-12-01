@@ -1,0 +1,75 @@
+{
+ "current": "5.0.0-rc.2611301918 (25457173c7)",
+ "current_rev": "25457173c7",
+ "baseline": "4.95.0-rc.2611162253 (5790b6cafd)",
+ "baseline_rev": "5790b6cafd",
+ "current_runs": 350,
+ "regressions": [
+  {
+   "app": "azul-zulu-25-jdk/windows@861",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-24/azul-zulu-25-jdk_windows-861-191012.json",
+   "current_record": "soak/2026-11-30/azul-zulu-25-jdk_windows-861-203656.json",
+   "findings": [
+    "install: second install ended as None"
+   ],
+   "triaged": [],
+   "why": "new failure shape install",
+   "reproduced": true,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  },
+  {
+   "app": "klokki/darwin@860",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-23/klokki_darwin-860-211129.json",
+   "current_record": "soak/2026-11-30/klokki_darwin-860-233035.json",
+   "findings": [
+    "add: add failed 500: x509: certificate is valid for *.web-hosting.com, web-hosting.com, not klokki.com"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": true,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  }
+ ],
+ "catalog": [
+  {
+   "app": "3dxware-10/windows@862",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-23/3dxware-10_windows-862-042908.json",
+   "current_record": "soak/2026-11-30/3dxware-10_windows-862-203220.json",
+   "findings": [
+    "leftover: the uninstall left 2 items the install created, still there 35 min later: service:KMJHidMini, service:KMJShim"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": false,
+   "cause": "catalog: 10.9.15.753 -> 10.9.16.13",
+   "check": "uninstall leftovers, phase 2 (6c6c7bca)",
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  }
+ ],
+ "same_build": [],
+ "new_check": [],
+ "elsewhere": [],
+ "host_only": [],
+ "fixed": [],
+ "compared": 208,
+ "canaries_not_yet_on_current": []
+}
