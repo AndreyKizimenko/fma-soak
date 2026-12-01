@@ -4518,6 +4518,13 @@
       "msg_contains": "io.tailscale.ipn.macsys.network-extension",
       "verdict": "by design: sysext stays listed as activated_waiting_for_user (never approved, inert) after the app is removed; the cask's uninstall doesn't touch it and a script can't remove a sysext. 865 'clean' only because it was already in snapshot 0",
       "added": "2026-11-29"
+    },
+    {
+      "app": "infix-pdf-editor/windows",
+      "shape": "S6",
+      "msg_contains": "over the open app ended as failed_install",
+      "verdict": "filed #60279: install over the open app exits 5 and Infix.exe keeps running; Inno Setup script (/VERYSILENT /SUPPRESSMSGBOXES /NORESTART) has no close step (861/862 on 4.95 RC, 859 on 5.0 RC, every open-app attempt)",
+      "added": "2026-12-01"
     }
   ]
 }
