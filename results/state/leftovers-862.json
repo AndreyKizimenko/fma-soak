@@ -1,15 +1,4 @@
 {
- "3dxware-10/windows": {
-  "slug": "3dxware-10/windows",
-  "plat": "windows",
-  "record": "results/soak/2026-11-30/3dxware-10_windows-862-203220.json",
-  "items": [
-   "service:KMJHidMini",
-   "service:KMJShim"
-  ],
-  "left_at": 1796086127.3970368,
-  "due": 1796087927.3970368
- },
  "omnissa-horizon-client/windows": {
   "slug": "omnissa-horizon-client/windows",
   "plat": "windows",

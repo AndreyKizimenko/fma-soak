@@ -1,0 +1,131 @@
+{
+ "slug": "zoom-rooms/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:58:39",
+ "catalog_version": "7.2.6",
+ "catalog_id": "2426d2a95b94",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:58:38Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T00:58:24Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60446,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 91,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall command: msiexec.exe /i \"C:\\WINDOWS\\SystemTemp\\3250431148\\zoomrooms-7.2.6.8765-x64.msi\" /passive /norestart ACCEPTGDPR=true SILENT=true AUTOSTART=false ZLAUNCHAPP=0\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.2.6",
+  "7.2.6.8765"
+ ],
+ "package_version": "7.2.6",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\ZoomRooms\\bin"
+  ],
+  "names": [
+   "Zoom Rooms"
+  ],
+  "versions": [
+   "7.2.6.8765"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 108,
+ "first_uninstall_output_tail": "Selected entry DisplayName: Zoom Rooms Installer\nUninstall command: MsiExec.exe\nUninstall args: /X {37C7CB32-D786-4E82-9927-2D372C140BE5} /qn /norestart\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 109,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall command: msiexec.exe /i \"C:\\WINDOWS\\SystemTemp\\3370732395\\zoomrooms-7.2.6.8765-x64.msi\" /passive /norestart ACCEPTGDPR=true SILENT=true AUTOSTART=false ZLAUNCHAPP=0\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "6896",
+   "10336",
+   "12480",
+   "12992",
+   "13168"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 107,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall command: msiexec.exe /i \"C:\\WINDOWS\\SystemTemp\\693362303\\zoomrooms-7.2.6.8765-x64.msi\" /passive /norestart ACCEPTGDPR=true SILENT=true AUTOSTART=false ZLAUNCHAPP=0\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "12480",
+   "path": "C:\\Program Files\\ZoomRooms\\bin\\ZoomRooms.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "6896",
+   "path": "C:\\Program Files\\ZoomRooms\\bin\\ZoomRooms.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10336",
+   "path": "C:\\Program Files\\ZoomRooms\\bin\\ZoomRooms.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "13168",
+   "path": "C:\\Program Files\\ZoomRooms\\bin\\ZoomRooms.exe",
+   "on_disk": "1"
+  },
+  {
+   "pid": "12992",
+   "path": "C:\\Program Files\\ZoomRooms\\bin\\ZoomRooms.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 107,
+ "second_uninstall_output_tail": "Selected entry DisplayName: Zoom Rooms Installer\nUninstall command: MsiExec.exe\nUninstall args: /X {37C7CB32-D786-4E82-9927-2D372C140BE5} /qn /norestart\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:15:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:15:08Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T01:14:54Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/zoom-rooms_windows-862-205839.json"
+}
