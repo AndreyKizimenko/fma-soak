@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "another-redis-desktop-manager/windows": 60358
+  "azul-zulu-25-jdk/windows": 60374
  },
  "harness_installed": {
-  "another-redis-desktop-manager/windows@859": true
+  "azul-zulu-25-jdk/windows@859": true
  },
  "harness_pins": {}
 }
