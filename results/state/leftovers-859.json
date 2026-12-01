@@ -2,11 +2,11 @@
  "qgis@ltr/windows": {
   "slug": "qgis@ltr/windows",
   "plat": "windows",
-  "record": "results/soak/2026-12-01/qgis@ltr_windows-859-004627.json",
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-859-012114.json",
   "items": [
    "dir:C:\\Program Files\\QGIS 3.44.15"
   ],
-  "left_at": 1796102463.621888,
-  "due": 1796104263.621888
+  "left_at": 1796104447.2142751,
+  "due": 1796106247.2142751
  }
 }
