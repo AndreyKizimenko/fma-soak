@@ -1,0 +1,88 @@
+{
+ "slug": "azul-zulu-25-jdk/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:36:56",
+ "catalog_version": "25.38.201",
+ "catalog_id": "3a34dece08cf",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as None"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:36:55Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T00:36:21Z"
+ },
+ "title_id": 60374,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C0:C8) [00:38:11:561]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C0:C8) [00:38:11:563]: Destroying RemoteAPI object.\r\nMSI (s) (C0:04) [00:38:11:563]: Custom Action Manager thread ending.\r\nMSI (c) (A4:30) [00:38:11:567]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A4:30) [00:38:11:567]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  0:38:11 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  0:38:11 ===",
+  "=== Verbose logging stopped: 12/1/2026  0:38:11 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "25.38.201",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Zulu\\zulu-25\\"
+  ],
+  "names": [
+   "Azul Zulu JDK 25.38.201 (25.0.5.1), 64-bit"
+  ],
+  "versions": [
+   "25.38.201"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Exit 0\r\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 400,
+ "second_install_error": "Bad request: Couldn't install software. Software title is not available for install. Please add software package or App Store app to install.",
+ "second_present_after_install": false,
+ "second_uninstall_request": 400,
+ "second_uninstall_error": "Bad request: Couldn't uninstall software. Software title is not available for uninstall. Please add software package to install/uninstall.",
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-11-30T20:55:31",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T00:55:31Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T00:54:45Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/azul-zulu-25-jdk_windows-861-203656-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/azul-zulu-25-jdk_windows-861-203656-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azul-zulu-25-jdk_windows-861-203656.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azul-zulu-25-jdk_windows-861-201555.json",
+ "crosshost_of": "soak/2026-11-30/azul-zulu-25-jdk_windows-862-192319.json"
+}
