@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "teleport-connect/windows": 60836
+  "sqlectron/windows": 60851
  },
  "harness_installed": {
-  "teleport-connect/windows@862": true
+  "sqlectron/windows@862": true
  }
 }
