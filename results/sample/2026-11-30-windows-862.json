@@ -1273,6 +1273,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tailscale_windows-862-200946.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cyberduck/windows",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-11-30T20:18:30",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cyberduck_windows-862-201830.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "7-zip/windows",
+   "why": "priority twice_daily: last cycled 12 h ago",
+   "started": "2026-11-30T20:26:06",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/7-zip_windows-862-202607.json",
+   "cleanup": "removed"
   }
  ]
 }
