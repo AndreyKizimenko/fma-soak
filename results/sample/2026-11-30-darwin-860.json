@@ -1349,6 +1349,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/whatsapp_darwin-860-215630.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "superkey/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:04:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/superkey_darwin-860-220425.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "supportcompanion/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:11:30",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/supportcompanion_darwin-860-221131.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "qlab/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:18:18",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/qlab_darwin-860-221818.json",
+   "cleanup": "removed"
   }
  ]
 }
