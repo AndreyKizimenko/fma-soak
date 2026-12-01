@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "typora/darwin": 60488
+  "superkey/darwin": 60501
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "typora/darwin@860": true
+  "superkey/darwin@860": true
  },
  "harness_pins": {}
 }

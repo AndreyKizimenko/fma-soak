@@ -1,0 +1,109 @@
+{
+ "slug": "typora/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:49:45",
+ "catalog_version": "1.14.18",
+ "catalog_id": "fde4e37e16cd",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:49:43Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T01:49:21Z"
+ },
+ "title_id": 60488,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.14.18"
+ ],
+ "package_version": "1.14.18",
+ "context_after_install": {
+  "path": "/Applications/Typora.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Typora.app/Contents/MacOS/Typora",
+  "bundle_id": "abnerworks.Typora",
+  "versions": [
+   "1.14.18"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "redfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/abnerworks.typora.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/Typora doesn't exist.\n/Users/<user>/Library/Caches/abnerworks.Typora doesn't exist.\n/Users/<user>/Library/Cookies/abnerworks.Typora.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/abnerworks.Typora doesn't exist.\n/Users/<user>/Library/Preferences/abnerworks.Typora.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/abnerworks.Typora.savedState doesn't exist.\n/Users/<user>/Library/WebKit/abnerworks.Typora doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "41539"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "/dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'abnerworks.Typora' was running; will relaunch after installation.\nQuitting application 'abnerworks.Typora'...\nApplication 'abnerworks.Typora' quit successfully.\nRelaunching application 'abnerworks.Typora'...\nApplication 'abnerworks.Typora' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'abnerworks.Typora' was running; will relaunch after installation.",
+  "Quitting application 'abnerworks.Typora'...",
+  "Application 'abnerworks.Typora' quit successfully.",
+  "Relaunching application 'abnerworks.Typora'...",
+  "Application 'abnerworks.Typora' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "41612",
+   "path": "/Applications/Typora.app/Contents/MacOS/Typora",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:56:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:56:18Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T01:56:06Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/typora_darwin-860-214945.json"
+}
