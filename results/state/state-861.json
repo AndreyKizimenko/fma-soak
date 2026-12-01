@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "read-ai/windows": 60588
+  "qgis@ltr/windows": 60596
  },
  "harness_installed": {
   "docker/windows@861": true,
-  "read-ai/windows@861": true
+  "qgis@ltr/windows@861": true
  },
  "harness_pins": {}
 }
