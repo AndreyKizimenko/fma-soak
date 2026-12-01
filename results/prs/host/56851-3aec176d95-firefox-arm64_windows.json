@@ -1,0 +1,9 @@
+{
+ "pr": 56851,
+ "head": "3aec176d95eca6cf7196c1de88db178252e60f06",
+ "slug": "firefox-arm64/windows",
+ "outcome": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url(",
+ "where": "host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package",
+ "attempt": 1,
+ "at": "2026-12-01T00:20:10"
+}
