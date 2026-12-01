@@ -4525,6 +4525,20 @@
       "msg_contains": "over the open app ended as failed_install",
       "verdict": "filed #60279: install over the open app exits 5 and Infix.exe keeps running; Inno Setup script (/VERYSILENT /SUPPRESSMSGBOXES /NORESTART) has no close step (861/862 on 4.95 RC, 859 on 5.0 RC, every open-app attempt)",
       "added": "2026-12-01"
+    },
+    {
+      "app": "infix-pdf-editor/windows",
+      "shape": "leftover",
+      "msg_contains": "Printer Control",
+      "verdict": "filed #60280: the uninstall leaves the Infix PDF Printer's 'Printer Control' service (PrintCtrl.exe, auto, LocalSystem) and HKLM Run 'PrintDisp' running; no ARP entry left (859/861/862, 4.95 + 5.0 RC)",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "infix-pdf-editor/windows",
+      "shape": "leftover",
+      "msg_contains": "PrintDisp",
+      "verdict": "filed #60280: the uninstall leaves the Infix PDF Printer's 'Printer Control' service (PrintCtrl.exe, auto, LocalSystem) and HKLM Run 'PrintDisp' running; no ARP entry left (859/861/862, 4.95 + 5.0 RC)",
+      "added": "2026-12-01"
     }
   ]
 }
