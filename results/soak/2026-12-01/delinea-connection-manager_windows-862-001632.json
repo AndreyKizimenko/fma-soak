@@ -1,0 +1,91 @@
+{
+ "slug": "delinea-connection-manager/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:16:32",
+ "catalog_version": "2.9.0.33",
+ "catalog_id": "f95ae77ad5e3",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:16:31Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T04:16:07Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60780,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 15,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C0:A4) [04:17:16:177]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C0:A4) [04:17:16:179]: Destroying RemoteAPI object.\r\nMSI (s) (C0:F0) [04:17:16:179]: Custom Action Manager thread ending.\r\nMSI (c) (70:A8) [04:17:16:181]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (70:A8) [04:17:16:183]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  4:17:16 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  4:17:16 ===",
+  "=== Verbose logging stopped: 12/1/2026  4:17:16 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.9.0.33"
+ ],
+ "package_version": "2.9.0.33",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Delinea Connection Manager"
+  ],
+  "versions": [
+   "2.9.0.33"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C0:A4) [04:19:54:480]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C0:A4) [04:19:54:480]: Destroying RemoteAPI object.\r\nMSI (s) (C0:18) [04:19:54:482]: Custom Action Manager thread ending.\r\nMSI (c) (3C:A4) [04:19:54:484]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (3C:A4) [04:19:54:484]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  4:19:54 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  4:19:54 ===",
+  "=== Verbose logging stopped: 12/1/2026  4:19:54 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstalling product code: {4E5F9A9E-4190-4F09-ACD5-4B0556C2BCCF}\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-01T00:22:03",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:22:01Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T04:21:50Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/delinea-connection-manager_windows-862-001632.json"
+}

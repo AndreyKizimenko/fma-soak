@@ -1417,6 +1417,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/tortoisesvn_windows-862-234840.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "nordvpn/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:54:56",
+   "outcome": "flaky: findings on the first run, clean on the retry",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/nordvpn_windows-862-000600.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "delinea-connection-manager/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-01T00:16:32",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/delinea-connection-manager_windows-862-001632.json",
+   "cleanup": "removed"
   }
  ]
 }
