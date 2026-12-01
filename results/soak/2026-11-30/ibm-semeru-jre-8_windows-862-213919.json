@@ -1,0 +1,93 @@
+{
+ "slug": "ibm-semeru-jre-8/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:39:19",
+ "catalog_version": "8.0.512.0",
+ "catalog_id": "f70810b5dbf4",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:39:18Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T01:38:53Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60480,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 15,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (84:A8) [01:40:04:042]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (84:A8) [01:40:04:044]: Destroying RemoteAPI object.\r\nMSI (s) (84:74) [01:40:04:046]: Custom Action Manager thread ending.\r\nMSI (c) (60:28) [01:40:04:048]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (60:28) [01:40:04:050]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  1:40:04 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  1:40:04 ===",
+  "=== Verbose logging stopped: 12/1/2026  1:40:04 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.0.512.0"
+ ],
+ "package_version": "8.0.512.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Semeru\\jre-8.0.512.0-openj9\\"
+  ],
+  "names": [
+   "IBM Semeru Runtime Open Edition (JRE) 8.0.512.0 (x64)"
+  ],
+  "versions": [
+   "8.0.512.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 61,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (84:A8) [01:43:09:915]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (84:A8) [01:43:09:915]: Destroying RemoteAPI object.\r\nMSI (s) (84:40) [01:43:09:917]: Custom Action Manager thread ending.\r\nMSI (c) (64:98) [01:43:09:919]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (64:98) [01:43:09:921]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  1:43:09 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  1:43:09 ===",
+  "=== Verbose logging stopped: 12/1/2026  1:43:09 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 61,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:46:11",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:46:09Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T01:45:48Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ibm-semeru-jre-8_windows-862-213919.json"
+}

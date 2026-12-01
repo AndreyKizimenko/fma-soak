@@ -1337,6 +1337,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/eclipse-temurin-jdk-21_windows-862-213151.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "ibm-semeru-jre-8/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:39:18",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/ibm-semeru-jre-8_windows-862-213919.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "imageglass/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:46:13",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/imageglass_windows-862-214613.json",
+   "cleanup": "removed"
   }
  ]
 }
