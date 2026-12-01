@@ -1230,6 +1230,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/intellij-idea_windows-859-225021.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "antigravity-ide/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:05:46",
+   "outcome": "flaky: findings on the first run, clean on the retry",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/antigravity-ide_windows-859-232542.json",
+   "cleanup": "removed"
   }
  ]
 }
