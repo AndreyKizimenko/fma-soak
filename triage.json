@@ -4595,8 +4595,8 @@
       "app": "aptakube/windows",
       "shape": "S6",
       "msg_contains": "after the upgrade to",
-      "before": "2026-12-01T12:00:00",
-      "verdict": "harness: on the update path starts() gets a fresh Windows target with no exe, so processes() returns [] and the close-the-renamed-old-copy guard (running.py:326) never runs; open_app hands off to the old .rbf process (pid 2684) and the check fails. Same family as the 2026-11-03 Mullvad/Brave verdicts; not fixed yet",
+      "before": "2026-12-01T13:06:00",
+      "verdict": "harness: on the update path starts() gets a fresh Windows target with no exe, so processes() returns [] and the close-the-renamed-old-copy guard (running.py:326) never runs; open_app hands off to the old .rbf process (pid 2684) and the check fails. Same family as the 2026-11-03 Mullvad/Brave verdicts; fixed in the harness (running.after_upgrade + find_exe in starts)",
       "added": "2026-12-01"
     },
     {

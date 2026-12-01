@@ -1468,7 +1468,7 @@ def update_path(slug, host):
     rec["upgrade_patched_query_passes"] = present(host, patched_q) if patched_q else None
     rec["context_upgraded"] = context(host, exists_q)
     context_findings(rec["context_upgraded"], find, f"upgrade to {newest}", slug)
-    t2 = running.target(plat, rec["context_upgraded"])
+    t2 = running.after_upgrade(plat, rec["context_upgraded"], t)
     if t2 and mode != "off" and rec.get("upgrade_install_status") == "installed":
         running.starts(host, t2, rec, find, "upgrade_after", f"after the upgrade to {newest}", seen_running=mode == "open")
     got = (rec["context_upgraded"] or {}).get("versions") or []

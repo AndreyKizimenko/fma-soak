@@ -72,6 +72,17 @@ def target(plat, ctx):
     return None
 
 
+def after_upgrade(plat, ctx, old):
+    """The target for the upgraded app. Windows: it keeps the pids open_app saw before the upgrade, so processes()
+    still finds the old copy when the installer renamed its exe while it ran, and starts() closes it before reopening
+    (Aptakube 1.23.0 -> 1.23.1 on 861, 2026-11-30: pid 2684 kept running from C:\\Config.Msi\\*.rbf, a fresh target
+    never saw it, and the reopen handed off to it and read as "doesn't stay open")."""
+    t = target(plat, ctx)
+    if t and old and plat == "windows" and old.get("pids"):
+        t["pids"] = sorted(set(old["pids"]))
+    return t
+
+
 def ps_list(xs):
     return "@(" + ", ".join("'" + x.replace("'", "''") + "'" for x in xs) + ")"
 
@@ -322,6 +333,9 @@ def judge_closed(rec, find, key, label, after):
 def starts(host, t, rec, find, key, label, seen_running):
     """Opens the app (unless it's already running from its current files) and checks it stays up, then closes it.
     A failure is a finding only if this record already saw the app start (seen_running), otherwise a note."""
+    # Windows: without the exe processes() returns [], so the old-copy check below could never fire (a fresh target
+    # after an upgrade has no exe until open_app runs)
+    find_exe(host, t)
     now = processes(host, t) or []
     if t["plat"] == "windows" and now and not any(current(p) for p in now):
         # only the old copy, running from renamed files: opening the app again just hands off to it (single-instance

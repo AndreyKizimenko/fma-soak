@@ -90,3 +90,57 @@ class WinFindSkipsInstallers(unittest.TestCase):
 
     def test_prefers_the_exe_named_like_the_program(self):
         self.assertIn("$names -contains $_.BaseName", running.WIN_FIND)
+
+
+class UpgradeReopenClosesTheOldCopy(unittest.TestCase):
+    """Aptakube 1.23.0 -> 1.23.1 on 861 (2026-11-30): the installer renamed the running exe (pid 2684 kept running from
+    C:\\Config.Msi\\*.rbf). A fresh target for the upgraded app had no exe and no pids, so starts() never saw the old
+    copy, opening the app handed off to it, and the check read "doesn't stay open"."""
+    EXE = r"C:\Program Files\Aptakube\Aptakube.exe"
+
+    def run_starts(self, t):
+        from unittest import mock
+        host = {"old": True, "new_pid": None}
+
+        def processes(h, tt):  # what osquery would answer for this target on the host
+            if not tt.get("exe"):
+                return []
+            rows = []
+            if host["old"] and "2684" in tt.get("pids", []):
+                rows.append({"pid": "2684", "path": r"C:\Config.Msi\1518fb3.rbf", "on_disk": "1", "moved": True})
+            if host["new_pid"]:
+                rows.append({"pid": host["new_pid"], "path": self.EXE, "on_disk": "1"})
+            return rows
+
+        def open_app(h, tt, rec, label):  # a single-instance app hands off to a running old copy instead of starting
+            tt["exe"] = self.EXE
+            if not host["old"]:
+                host["new_pid"] = "3100"
+            rec[f"{label}_open"] = {"pids": ["2684"] if host["old"] else ["3100"]}
+            return True
+
+        def close_app(h, tt, rec, label):
+            if tt.get("exe"):
+                host["old"] = False if label.endswith("_old") else host["old"]
+            rec[f"{label}_close"] = "0"
+
+        found, rec = [], {}
+        with mock.patch.object(running, "processes", processes), mock.patch.object(running, "open_app", open_app), \
+                mock.patch.object(running, "close_app", close_app), mock.patch.object(running.time, "sleep"), \
+                mock.patch.object(running.R, "run_script", lambda *a, **k: {"raw_output": f"TARGET={self.EXE}\r\n"}):
+            running.starts(861, t, rec, lambda kind, msg: found.append(msg), "upgrade_after", "after the upgrade",
+                           seen_running=True)
+        return rec, found
+
+    def test_old_copy_is_closed_and_the_new_build_reopens(self):
+        old = {"plat": "windows", "names": ["Aptakube"], "locations": [], "exe": self.EXE, "pids": ["2684"]}
+        t2 = running.after_upgrade("windows", {"names": ["Aptakube"], "install_locations": []}, old)
+        self.assertEqual(t2["pids"], ["2684"])
+        rec, found = self.run_starts(t2)
+        self.assertIn("upgrade_after_old_close", rec)
+        self.assertTrue(rec["upgrade_after_starts"])
+        self.assertEqual(found, [])
+
+    def test_macos_target_is_unchanged(self):
+        ctx = {"path": "/Applications/X.app", "exe": "/Applications/X.app/Contents/MacOS/X"}
+        self.assertEqual(running.after_upgrade("darwin", ctx, {"pids": ["1"]}), running.target("darwin", ctx))
