@@ -46,5 +46,27 @@ class EnsureTitleAfterProxyTimeout(unittest.TestCase):
             self.run_add(replies)
 
 
+class CatalogLookupFails(unittest.TestCase):
+    def ensure(self, replies):
+        with mock.patch.object(runner, "api", lambda *a, **k: next(replies)), mock.patch.object(runner.time, "sleep"), \
+                mock.patch.object(runner, "save_state"):
+            return runner.ensure_title(SLUG, {"harness_titles": {}}, 773)
+
+    def test_an_error_answer_is_environment_not_missing_from_the_catalog(self):
+        replies = iter([(524, {"message": "error code: 524"}), (524, {"message": "error code: 524"})])
+        with self.assertRaisesRegex(runner.AddEnvironment, "catalog lookup failed 524"):
+            self.ensure(replies)
+
+    def test_one_failed_lookup_is_retried(self):
+        replies = iter([(0, {"message": "timed out"}), catalog(41)])
+        self.assertEqual(self.ensure(replies), (41, False))
+
+    def test_a_real_200_without_the_app_is_still_a_finding(self):
+        replies = iter([(200, {"fleet_maintained_apps": []})])
+        with self.assertRaisesRegex(RuntimeError, "not in the FMA catalog") as cm:
+            self.ensure(replies)
+        self.assertNotIsInstance(cm.exception, runner.AddEnvironment)
+
+
 if __name__ == "__main__":
     unittest.main()

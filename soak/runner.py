@@ -432,7 +432,16 @@ TITLE_OVERRIDE = {}
 def ensure_title(slug, state, host):
     if slug in TITLE_OVERRIDE:
         return TITLE_OVERRIDE[slug], False
-    st, d = api("GET", f"/software/fleet_maintained_apps?fleet_id={FID}&per_page=2000")
+    for attempt in (1, 2):
+        st, d = api("GET", f"/software/fleet_maintained_apps?fleet_id={FID}&per_page=2000")
+        if st == 200 or attempt == 2:
+            break
+        time.sleep(60)
+    if st != 200:
+        # an error answer has no app list: without this check every 524 night read as "not in the FMA catalog"
+        # (dropzone/darwin, sqlectron/windows on 2026-12-01, when qa hung on authenticated requests)
+        msg = d.get("message") if isinstance(d, dict) else ""
+        raise AddEnvironment(f"environment: the FMA catalog lookup failed {st}: {msg}"[:300])
     apps = d.get("fleet_maintained_apps", [])
     row = next((a for a in apps if a["slug"] == slug), None)
     if not row:
