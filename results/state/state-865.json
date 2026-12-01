@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "logi-options+/darwin": 60813
+  "adobe-creative-cloud/darwin": 60821
  },
  "harness_installed": {
-  "logi-options+/darwin@865": true
+  "adobe-creative-cloud/darwin@865": true
  },
  "harness_pins": {}
 }

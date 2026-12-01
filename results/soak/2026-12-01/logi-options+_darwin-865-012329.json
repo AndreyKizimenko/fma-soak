@@ -1,0 +1,113 @@
+{
+ "slug": "logi-options+/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:23:29",
+ "catalog_version": "2.9.1013853",
+ "catalog_id": "1e5bba10d7d7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:23:29Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-01T05:23:17Z"
+ },
+ "title_id": 60813,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 7,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "\";\n\t\"OnDemand\" = false;\n\t\"LastExitStatus\" = 0;\n\t\"PID\" = 73948;\n\t\"Program\" = \"/Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/Frameworks/logioptionsplus_updater.app/Contents/MacOS/logioptionsplus_updater\";\n\t\"ProgramArguments\" = (\n\t\t\"/Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/Frameworks/logioptionsplus_updater.app/Contents/MacOS/logioptionsplus_updater\";\n\t);\n};\nBoot-out failed: 5: Input/output error\nBootstrap failed: 5: Input/output error\nERROR  : dpShutdown : No background queue to reset.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.9.1013853"
+ ],
+ "package_version": "2.9.1013853",
+ "context_after_install": {
+  "path": "/Applications/logioptionsplus.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/logioptionsplus.app/Contents/MacOS/logioptionsplus",
+  "bundle_id": "com.logi.optionsplus",
+  "versions": [
+   "2.9.1013853"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "brary/HTTPStorages/LogiPluginServiceNative doesn't exist.\n/Users/<user>/Library/Logs/xlog_logitech doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.cp-dev-mgr.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.lps.settings.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.optionsplus.driverhost.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.optionsplus.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.pluginservice.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.logi.optionsplus.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "\";\n\t\"OnDemand\" = false;\n\t\"LastExitStatus\" = 0;\n\t\"PID\" = 76252;\n\t\"Program\" = \"/Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/Frameworks/logioptionsplus_updater.app/Contents/MacOS/logioptionsplus_updater\";\n\t\"ProgramArguments\" = (\n\t\t\"/Library/Application Support/Logitech.localized/LogiOptionsPlus/logioptionsplus_agent.app/Contents/Frameworks/logioptionsplus_updater.app/Contents/MacOS/logioptionsplus_updater\";\n\t);\n};\nBoot-out failed: 5: Input/output error\nBootstrap failed: 5: Input/output error\nERROR  : dpShutdown : No background queue to reset.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "76970",
+   "76976"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "12-01 05:29:38.234] [info] [ArgParser.mm:200] arg name: \ns\n[2026-12-01 05:29:38.234] [info] [ArgParser.mm:164] Processed args: status: {\n    args =     {\n        \"--actions-ring\" = 1;\n        \"--analytics\" = 1;\n        \"--backlight\" = 1;\n        \"--device-recommendation\" = 1;\n        \"--dfu\" = 1;\n        \"--flow\" = 1;\n        \"--logivoice\" = 1;\n        \"--smartactions\" = 1;\n        \"--sso\" = 1;\n        \"--update\" = 1;\n    };\n    lastarg = \"--quiet\";\n    lastval = \"\";\n    status = 0;\n}\nRelaunching application 'com.logi.optionsplus'...\nApplication 'com.logi.optionsplus' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.logi.optionsplus' was running; will relaunch after installation.",
+  "Quitting application 'com.logi.optionsplus'...",
+  "Application 'com.logi.optionsplus' quit successfully.",
+  "Relaunching application 'com.logi.optionsplus'...",
+  "Application 'com.logi.optionsplus' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "77023",
+   "path": "/Applications/logioptionsplus.app/Contents/MacOS/logioptionsplus",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "brary/HTTPStorages/LogiPluginServiceNative doesn't exist.\n/Users/<user>/Library/Logs/xlog_logitech doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.cp-dev-mgr.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.lps.settings.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.optionsplus.driverhost.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.optionsplus.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.logi.pluginservice.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.logi.optionsplus.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-01T01:31:47",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:31:37Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-01T05:31:37Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/logi-options+_darwin-865-012329.json",
+ "recheck_of": 60012
+}
