@@ -19,6 +19,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/spamsieve_darwin-860-014710.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "shifty/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T01:56:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/shifty_darwin-860-015624.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pgadmin4/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T02:03:04",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/pgadmin4_darwin-860-020304.json",
+   "cleanup": "removed"
   }
  ]
 }

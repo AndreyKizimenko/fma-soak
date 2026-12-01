@@ -5,7 +5,12 @@
  "started": "2026-12-01T01:28:21",
  "catalog_version": "8.0.0.0",
  "catalog_id": "3a033006df17",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 37 min later: /Applications/Garmin Express.app"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-01T05:28:19Z",
@@ -27,7 +32,15 @@
     "/Applications/Garmin Express.app"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 02:06 before reporting"
+  "recheck": {
+   "at": "2026-12-01T02:13:24",
+   "minutes": 37,
+   "result": "still there: 1",
+   "still": [
+    "/Applications/Garmin Express.app"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -104,7 +117,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-12-01T01:36:14",
  "host_at_end": {
   "status": "online",

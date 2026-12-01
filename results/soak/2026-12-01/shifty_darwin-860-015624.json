@@ -1,0 +1,111 @@
+{
+ "slug": "shifty/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:56:24",
+ "catalog_version": "1.2",
+ "catalog_id": "6fce39e44569",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:56:23Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T05:56:01Z"
+ },
+ "title_id": 60842,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.2"
+ ],
+ "package_version": "1.2",
+ "context_after_install": {
+  "path": "/Applications/Shifty.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Shifty.app/Contents/MacOS/Shifty",
+  "bundle_id": "io.natethompson.Shifty",
+  "versions": [
+   "1.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "vice io.natethompson.ShiftyHelper\n/Users/<user>/Library/Application Scripts/io.natethompson.ShiftyHelper doesn't exist.\n/Users/<user>/Library/Application Support/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/com.crashlytics.data/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/io.fabric.sdk.mac.data/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Containers/io.natethompson.ShiftyHelper doesn't exist.\n/Users/<user>/Library/Preferences/io.natethompson.Shifty.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 15,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "56023"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'io.natethompson.Shifty' was running; will relaunch after installation.\nQuitting application 'io.natethompson.Shifty'...\nApplication 'io.natethompson.Shifty' quit successfully.\nRelaunching application 'io.natethompson.Shifty'...\nApplication 'io.natethompson.Shifty' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'io.natethompson.Shifty' was running; will relaunch after installation.",
+  "Quitting application 'io.natethompson.Shifty'...",
+  "Application 'io.natethompson.Shifty' quit successfully.",
+  "Relaunching application 'io.natethompson.Shifty'...",
+  "Application 'io.natethompson.Shifty' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "56072",
+   "path": "/Applications/Shifty.app/Contents/MacOS/Shifty",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "l service io.natethompson.ShiftyHelper\n/Users/<user>/Library/Application Scripts/io.natethompson.ShiftyHelper doesn't exist.\n/Users/<user>/Library/Application Support/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/com.crashlytics.data/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/io.fabric.sdk.mac.data/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Caches/io.natethompson.Shifty doesn't exist.\n/Users/<user>/Library/Containers/io.natethompson.ShiftyHelper doesn't exist.\nremoving /Users/<user>/Library/Preferences/io.natethompson.Shifty.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-01T02:03:02",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T06:02:53Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T06:02:41Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/shifty_darwin-860-015624.json"
+}
