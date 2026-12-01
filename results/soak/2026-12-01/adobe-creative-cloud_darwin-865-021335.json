@@ -1,0 +1,30 @@
+{
+ "slug": "adobe-creative-cloud/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T02:13:35",
+ "catalog_version": "6.11.0.478.6",
+ "catalog_id": "9b9fc5af553c",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T06:13:35Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-01T05:31:37Z"
+ },
+ "title_id": 60821,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "outcome": "skipped: the host's queue was still busy after 30 min; nothing queued",
+ "finished": "2026-12-01T02:55:55",
+ "host_at_end": {
+  "status": null,
+  "seen": null,
+  "restarted": null,
+  "software_updated": null
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/adobe-creative-cloud_darwin-865-021335.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/adobe-creative-cloud_darwin-865-013149.json",
+ "recheck_of": 60114
+}
