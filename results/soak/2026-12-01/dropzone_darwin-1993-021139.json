@@ -1,0 +1,98 @@
+{
+ "slug": "dropzone/darwin",
+ "host": 1993,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T02:11:39",
+ "catalog_version": "4.80.77",
+ "catalog_id": "d6142a035abc",
+ "findings": [
+  {
+   "shape": "harness",
+   "msg": "presence unknown after second_present_after_uninstall (host didn't answer the live query)"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T06:11:37Z",
+  "restarted": "2026-12-01T04:44:40.583517Z",
+  "software_updated": "2026-12-01T06:10:55Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60850,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": false,
+  "seconds": 436,
+  "error": "snapshot 2: host didn't answer the live query"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.80.77"
+ ],
+ "package_version": "4.80.77",
+ "context_after_install": {
+  "path": "/Applications/Dropzone 4.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Dropzone 4.app/Contents/MacOS/Dropzone 4",
+  "bundle_id": "com.aptonic.Dropzone4",
+  "versions": [
+   "4.80.77"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "aches/com.aptonic.Dropzone4 doesn't exist.\n/Users/<user>/Library/Containers/com.aptonic.Dropzone4 doesn't exist.\n/Users/<user>/Library/Containers/com.aptonic.Dropzone4.Dropzone-Share-Extension-Non-MAS doesn't exist.\n/Users/<user>/Library/Containers/com.aptonic.LaunchAtLogin doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.aptonic.Dropzone4* doesn't exist.\n/Users/<user>/Library/Preferences/com.aptonic.Dropzone4.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.aptonic.Dropzone4.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.aptonic.Dropzone4 doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": null,
+  "pids": [],
+  "note": "no result in time"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': None, 'pids': [], 'note': 'no result in time'})",
+ "open_reinstall_before_close": "502 error code: 502",
+ "second_uninstall_request": 0,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": null,
+ "second_present_after_uninstall": null,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "524 error code: 524\n",
+  "408 read tcp 10.28.161.208:8080->10.29.61.142:50840: i/o timeout",
+  "524 error code: 524\n",
+  "524 error code: 524\n"
+ ],
+ "outcome": "findings",
+ "finished": "2026-12-01T04:20:29",
+ "host_at_end": {
+  "status": null,
+  "seen": null,
+  "restarted": null,
+  "software_updated": null
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/dropzone_darwin-1993-021139.json"
+}

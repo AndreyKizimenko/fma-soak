@@ -1,0 +1,31 @@
+{
+ "slug": "dropzone/darwin",
+ "host": 1993,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T04:36:00",
+ "catalog_version": "4.80.77",
+ "catalog_id": "d6142a035abc",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "dropzone/darwin not in the FMA catalog on this instance"
+  }
+ ],
+ "host_at_start": {
+  "status": null,
+  "seen": null,
+  "restarted": null,
+  "software_updated": null
+ },
+ "pool_slot": 90003,
+ "outcome": "findings (different on retry)",
+ "finished": "2026-12-01T05:17:18",
+ "host_at_end": {
+  "status": null,
+  "seen": null,
+  "restarted": null,
+  "software_updated": null
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/dropzone_darwin-1993-043600.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/dropzone_darwin-1993-021139.json"
+}

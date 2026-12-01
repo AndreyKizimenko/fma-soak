@@ -1,0 +1,121 @@
+{
+ "slug": "redcine-x-pro/darwin",
+ "host": 1993,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:10:58",
+ "catalog_version": "65.2",
+ "catalog_id": "dc84268450df",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:10:49Z",
+  "restarted": "2026-12-01T04:44:40.583517Z",
+  "software_updated": "2026-12-01T05:10:05Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60803,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 2,
+  "left": 1,
+  "items": {
+   "data": [
+    "/Library/Application Support/red"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 77,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is REDCINE-X PRO\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "65.2"
+ ],
+ "package_version": "65.2",
+ "context_after_install": {
+  "path": "/Applications/REDCINE-X Professional/REDCINE-X PRO.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/REDCINE-X Professional/REDCINE-X PRO.app/Contents/MacOS/REDCINE-X PRO",
+  "bundle_id": "com.red.RedCineX",
+  "versions": [
+   "65.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64",
+  "cask_has_arm_build": false,
+  "note": "Intel-only on Apple Silicon, but upstream ships no Apple Silicon build (Rosetta)"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "sed \"s|^|/Library/Application Support/red/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.red.pkg.SupportLibs\" | sed \"s|^|/Library/Application Support/red/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.red.pkg.SupportLibs' on '/'.\n/Users/<user>/Library/Application Support/red doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/RED PLAYER* doesn't exist.\n/Users/<user>/Library/Saved Application State/com.red.RED-Tether.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 92,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is REDCINE-X PRO\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "64621"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 93,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\ninstaller: Package name is REDCINE-X PRO\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_running_note": "pool runner: the install closed the open app and didn't reopen it; the script didn't try to",
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "70736"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "s\" | sed \"s|^|/Library/Application Support/red/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.red.pkg.SupportLibs\" | sed \"s|^|/Library/Application Support/red/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.red.pkg.SupportLibs' on '/'.\nremoving /Users/<user>/Library/Application Support/red.\n/Users/<user>/Library/Logs/DiagnosticReports/RED PLAYER* doesn't exist.\n/Users/<user>/Library/Saved Application State/com.red.RED-Tether.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T01:25:04",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:24:55Z",
+  "restarted": "2026-12-01T04:44:40.583517Z",
+  "software_updated": "2026-12-01T05:24:22Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/redcine-x-pro_darwin-1993-011058.json"
+}

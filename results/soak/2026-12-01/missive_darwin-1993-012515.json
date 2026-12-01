@@ -1,0 +1,117 @@
+{
+ "slug": "missive/darwin",
+ "host": 1993,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:25:15",
+ "catalog_version": "11.40.0",
+ "catalog_id": "65a7b63481c9",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:25:05Z",
+  "restarted": "2026-12-01T04:44:40.583517Z",
+  "software_updated": "2026-12-01T05:24:22Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60817,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_gEUOdW</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "11.40.0"
+ ],
+ "package_version": "11.40.0",
+ "context_after_install": {
+  "path": "/Applications/Missive.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Missive.app/Contents/MacOS/Missive",
+  "bundle_id": "com.missiveapp.osx",
+  "versions": [
+   "11.40.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.missiveapp.osx.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/Missive doesn't exist.\n/Users/<user>/Library/Logs/Missive doesn't exist.\n/Users/<user>/Library/Preferences/com.missiveapp.osx.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.missiveapp.osx.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_ZgVu5A</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "91420"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "ct>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.missiveapp.osx' was running; will relaunch after installation.\nQuitting application 'com.missiveapp.osx'...\nApplication 'com.missiveapp.osx' quit successfully.\nRelaunching application 'com.missiveapp.osx'...\nApplication 'com.missiveapp.osx' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.missiveapp.osx' was running; will relaunch after installation.",
+  "Quitting application 'com.missiveapp.osx'...",
+  "Application 'com.missiveapp.osx' quit successfully.",
+  "Relaunching application 'com.missiveapp.osx'...",
+  "Application 'com.missiveapp.osx' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "92459",
+   "path": "/Applications/Missive.app/Contents/MacOS/Missive",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.missiveapp.osx.sfl3.\nremoving /Users/<user>/Library/Application Support/Missive.\nremoving /Users/<user>/Library/Logs/Missive.\nremoving /Users/<user>/Library/Preferences/com.missiveapp.osx.plist.\n/Users/<user>/Library/Saved Application State/com.missiveapp.osx.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T01:36:41",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:36:31Z",
+  "restarted": "2026-12-01T04:44:40.583517Z",
+  "software_updated": "2026-12-01T05:35:59Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/missive_darwin-1993-012515.json"
+}
