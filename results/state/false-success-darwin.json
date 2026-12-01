@@ -730,13 +730,13 @@
   "verdict": "fails"
  },
  "cisco-jabber/darwin": {
-  "date": "2026-11-21",
-  "script": "c5db5b41f6ac",
+  "date": "2026-12-01",
+  "script": "2f861831992b",
   "verdict": "fails"
  },
  "citrix-workspace/darwin": {
-  "date": "2026-11-22",
-  "script": "82fa482f27fc",
+  "date": "2026-12-01",
+  "script": "84053972d7a5",
   "verdict": "fails"
  },
  "claude-devtools/darwin": {
@@ -774,6 +774,26 @@
   "script": "425e9bd701b3",
   "verdict": "fails"
  },
+ "clion/darwin": {
+  "date": "2026-12-01",
+  "script": "3dc54d17cada",
+  "verdict": "fails"
+ },
+ "clipbook/darwin": {
+  "date": "2026-12-01",
+  "script": "902103192655",
+  "verdict": "fails"
+ },
+ "clipgrab/darwin": {
+  "date": "2026-12-01",
+  "script": "d12c00bdac11",
+  "verdict": "fails"
+ },
+ "clipy/darwin": {
+  "date": "2026-12-01",
+  "script": "898c5554670a",
+  "verdict": "fails"
+ },
  "clocker/darwin": {
   "date": "2026-11-25",
   "script": "73664b095c89",
@@ -784,14 +804,39 @@
   "script": "85d970a0805f",
   "verdict": "fails"
  },
+ "clop/darwin": {
+  "date": "2026-12-01",
+  "script": "1305a5baa7b8",
+  "verdict": "fails"
+ },
  "cloudflare-warp/darwin": {
-  "date": "2026-11-22",
-  "script": "e244960b66b3",
+  "date": "2026-12-01",
+  "script": "86817cfa01f6",
+  "verdict": "fails"
+ },
+ "cloudmounter/darwin": {
+  "date": "2026-12-01",
+  "script": "014715f1f725",
+  "verdict": "fails"
+ },
+ "cmake-app/darwin": {
+  "date": "2026-12-01",
+  "script": "f01299c69987",
+  "verdict": "fails"
+ },
+ "cmux/darwin": {
+  "date": "2026-12-01",
+  "script": "b071a932116c",
   "verdict": "fails"
  },
  "coconutbattery/darwin": {
   "date": "2026-11-25",
   "script": "502c9a21beea",
+  "verdict": "fails"
+ },
+ "codeedit/darwin": {
+  "date": "2026-12-01",
+  "script": "324266145735",
   "verdict": "fails"
  },
  "coderunner/darwin": {
@@ -817,6 +862,11 @@
  "colorsnapper/darwin": {
   "date": "2026-11-26",
   "script": "a76c2171aa0a",
+  "verdict": "fails"
+ },
+ "colour-contrast-analyser/darwin": {
+  "date": "2026-12-01",
+  "script": "ccf12eeed070",
   "verdict": "fails"
  },
  "command-tab-plus/darwin": {
@@ -885,8 +935,8 @@
   "verdict": "fails"
  },
  "dialpad/darwin": {
-  "date": "2026-11-22",
-  "script": "8d0d533c236c",
+  "date": "2026-12-01",
+  "script": "b69b4e684d34",
   "verdict": "fails"
  },
  "dictionaries/darwin": {
@@ -895,8 +945,8 @@
   "verdict": "fails"
  },
  "displaylink/darwin": {
-  "date": "2026-11-22",
-  "script": "6e601c8f5874",
+  "date": "2026-12-01",
+  "script": "fad9750f6942",
   "verdict": "fails"
  },
  "dockview/darwin": {
@@ -920,13 +970,13 @@
   "verdict": "fails"
  },
  "duo-desktop/darwin": {
-  "date": "2026-11-22",
-  "script": "b46f8ad13357",
+  "date": "2026-12-01",
+  "script": "3234d5696243",
   "verdict": "fails"
  },
  "dymo-connect/darwin": {
-  "date": "2026-11-22",
-  "script": "5834d6ce5fcb",
+  "date": "2026-12-01",
+  "script": "5005c7334233",
   "verdict": "fails"
  },
  "easyfind/darwin": {
@@ -940,8 +990,8 @@
   "verdict": "fails"
  },
  "elgato-camera-hub/darwin": {
-  "date": "2026-11-22",
-  "script": "3cfd708d25d3",
+  "date": "2026-12-01",
+  "script": "50bbde3011cf",
   "verdict": "fails"
  },
  "elgato-capture-device-utility/darwin": {
@@ -960,13 +1010,13 @@
   "verdict": "fails"
  },
  "elgato-stream-deck/darwin": {
-  "date": "2026-11-22",
-  "script": "5e93c301a0d1",
+  "date": "2026-12-01",
+  "script": "17752d1546b2",
   "verdict": "fails"
  },
  "emclient/darwin": {
-  "date": "2026-11-22",
-  "script": "1e2735c6c3d7",
+  "date": "2026-12-01",
+  "script": "62df90ad2fbf",
   "verdict": "fails"
  },
  "enpass/darwin": {
@@ -1104,6 +1154,36 @@
   "script": "48dca8e35f35",
   "verdict": "fails"
  },
+ "gitify/darwin": {
+  "date": "2026-12-01",
+  "script": "e68e27cb605c",
+  "verdict": "fails"
+ },
+ "gitkraken/darwin": {
+  "date": "2026-12-01",
+  "script": "bc79be40ed9b",
+  "verdict": "fails"
+ },
+ "gitup-app/darwin": {
+  "date": "2026-12-01",
+  "script": "92f6f53bc410",
+  "verdict": "fails"
+ },
+ "glyphs/darwin": {
+  "date": "2026-12-01",
+  "script": "1920cdddf501",
+  "verdict": "fails"
+ },
+ "godot/darwin": {
+  "date": "2026-12-01",
+  "script": "caf8767adb53",
+  "verdict": "fails"
+ },
+ "godspeed/darwin": {
+  "date": "2026-12-01",
+  "script": "4ed53e3562a0",
+  "verdict": "fails"
+ },
  "gog-galaxy/darwin": {
   "date": "2026-11-23",
   "script": "5e291c22a186",
@@ -1114,14 +1194,34 @@
   "script": "042234ef6a7c",
   "verdict": "fails"
  },
+ "grids/darwin": {
+  "date": "2026-12-01",
+  "script": "51387507d5c4",
+  "verdict": "fails"
+ },
  "gyazo/darwin": {
   "date": "2026-11-23",
   "script": "c5f2df7edb0c",
   "verdict": "fails"
  },
+ "hammerspoon/darwin": {
+  "date": "2026-12-01",
+  "script": "5599b6779b52",
+  "verdict": "fails"
+ },
  "harmony-sase/darwin": {
   "date": "2026-11-23",
   "script": "5ecc2cd84442",
+  "verdict": "fails"
+ },
+ "hey-desktop/darwin": {
+  "date": "2026-12-01",
+  "script": "75169faaea50",
+  "verdict": "fails"
+ },
+ "hiddenbar/darwin": {
+  "date": "2026-12-01",
+  "script": "e6719dfd685a",
   "verdict": "fails"
  },
  "intune-company-portal/darwin": {

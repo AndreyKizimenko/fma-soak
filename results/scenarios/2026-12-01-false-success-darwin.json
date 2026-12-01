@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-01",
+ "host": 865,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "clion/darwin",
+   "kind": "dmg",
+   "script": "3dc54d17cada",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "gitify/darwin",
+   "kind": "zip",
+   "script": "e68e27cb605c",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cisco-jabber/darwin",
+   "kind": "pkg",
+   "script": "2f861831992b",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Install_Cisco-Jabber-Mac.pkg'."
+  },
+  {
+   "slug": "clipbook/darwin",
+   "kind": "dmg",
+   "script": "902103192655",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "gitkraken/darwin",
+   "kind": "zip",
+   "script": "bc79be40ed9b",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "citrix-workspace/darwin",
+   "kind": "pkg",
+   "script": "84053972d7a5",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/CitrixWorkspaceAppUniversal26.09.0.17.pkg'."
+  },
+  {
+   "slug": "clipgrab/darwin",
+   "kind": "dmg",
+   "script": "d12c00bdac11",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "gitup-app/darwin",
+   "kind": "zip",
+   "script": "92f6f53bc410",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "cloudflare-warp/darwin",
+   "kind": "pkg",
+   "script": "86817cfa01f6",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Cloudflare_WARP_2026.9.3927.0.pkg'."
+  },
+  {
+   "slug": "clipy/darwin",
+   "kind": "dmg",
+   "script": "898c5554670a",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "glyphs/darwin",
+   "kind": "zip",
+   "script": "1920cdddf501",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "dialpad/darwin",
+   "kind": "pkg",
+   "script": "b69b4e684d34",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/dialpad.pkg'."
+  },
+  {
+   "slug": "clop/darwin",
+   "kind": "dmg",
+   "script": "1305a5baa7b8",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "godot/darwin",
+   "kind": "zip",
+   "script": "caf8767adb53",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "displaylink/darwin",
+   "kind": "pkg",
+   "script": "fad9750f6942",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/DisplayLink Manager Graphics Connectivity17.1-EXE.pkg'."
+  },
+  {
+   "slug": "cloudmounter/darwin",
+   "kind": "dmg",
+   "script": "014715f1f725",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "godspeed/darwin",
+   "kind": "zip",
+   "script": "4ed53e3562a0",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "duo-desktop/darwin",
+   "kind": "pkg",
+   "script": "3234d5696243",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/DuoDesktop-7.23.0.0.pkg'."
+  },
+  {
+   "slug": "cmake-app/darwin",
+   "kind": "dmg",
+   "script": "f01299c69987",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "grids/darwin",
+   "kind": "zip",
+   "script": "51387507d5c4",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "dymo-connect/darwin",
+   "kind": "pkg",
+   "script": "5005c7334233",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/DCDMac1.6.1.4-Arm64.pkg'."
+  },
+  {
+   "slug": "cmux/darwin",
+   "kind": "dmg",
+   "script": "b071a932116c",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hammerspoon/darwin",
+   "kind": "zip",
+   "script": "5599b6779b52",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "elgato-camera-hub/darwin",
+   "kind": "pkg",
+   "script": "50bbde3011cf",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/CameraHub_2.3.0.7295.pkg'."
+  },
+  {
+   "slug": "codeedit/darwin",
+   "kind": "dmg",
+   "script": "324266145735",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hey-desktop/darwin",
+   "kind": "zip",
+   "script": "75169faaea50",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "elgato-stream-deck/darwin",
+   "kind": "pkg",
+   "script": "17752d1546b2",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Stream_Deck_7.6.1.23033.pkg'."
+  },
+  {
+   "slug": "colour-contrast-analyser/darwin",
+   "kind": "dmg",
+   "script": "ccf12eeed070",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hiddenbar/darwin",
+   "kind": "zip",
+   "script": "e6719dfd685a",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "emclient/darwin",
+   "kind": "pkg",
+   "script": "62df90ad2fbf",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/setup.pkg'."
+  }
+ ],
+ "teeth": {
+  "verdict": "FALSE SUCCESS",
+  "detail": "install script exited 0 with a broken installer: Fleet would report Success (it copied a half-written app into /Applications; the probe removed it)",
+  "ok": true,
+  "ref": "baf34ea1900c0d1a494093da6082a1ba325880d9^1"
+ }
+}
