@@ -4,8 +4,7 @@
   "azure-cli/windows": 60470
  },
  "harness_installed": {
-  "docker/windows@861": true,
-  "azure-cli/windows@861": true
+  "docker/windows@861": true
  },
  "harness_pins": {}
 }
