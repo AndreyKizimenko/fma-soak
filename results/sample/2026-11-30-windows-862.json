@@ -1289,6 +1289,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/7-zip_windows-862-202607.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "3dxware-10/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T20:32:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/3dxware-10_windows-862-203220.json",
+   "cleanup": "removed"
   }
  ]
 }

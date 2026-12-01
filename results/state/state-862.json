@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "3dxware-10/windows": 60404
+  "omnissa-horizon-client/windows": 50043
  },
  "harness_installed": {
-  "3dxware-10/windows@862": true
+  "omnissa-horizon-client/windows@862": true
  }
 }
