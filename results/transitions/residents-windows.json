@@ -43,7 +43,8 @@
    "status": "installed",
    "at": "2026-10-29T23:38:21"
   },
-  "fleet_version": "1.23.1"
+  "fleet_version": "1.23.1",
+  "main_ahead_since": "2026-11-30T20:10:08"
  },
  "asana/windows@629": {
   "slug": "asana/windows",
@@ -97,6 +98,7 @@
    "status": "installed",
    "at": "2026-11-11T14:33:09"
   },
-  "fleet_version": "2.12.0"
+  "fleet_version": "2.12.0",
+  "main_ahead_since": "2026-11-30T20:10:18"
  }
 }
