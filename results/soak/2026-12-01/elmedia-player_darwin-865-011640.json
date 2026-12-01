@@ -1,0 +1,112 @@
+{
+ "slug": "elmedia-player/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:16:40",
+ "catalog_version": "8.24",
+ "catalog_id": "3d659201dcc1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:16:39Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-01T05:16:28Z"
+ },
+ "title_id": 60809,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_E42mDf</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk38</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk38\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.24"
+ ],
+ "package_version": "8.24",
+ "context_after_install": {
+  "path": "/Applications/Elmedia Player.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Elmedia Player.app/Contents/MacOS/Elmedia Player",
+  "bundle_id": "com.Eltima.ElmediaPlayer",
+  "versions": [
+   "8.24"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/Elmedia Player doesn't exist.\n/Users/<user>/Library/Caches/com.Eltima.ElmediaPlayer doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.Eltima.ElmediaPlayer doesn't exist.\n/Users/<user>/Library/Preferences/com.eltima.activator.xml doesn't exist.\n/Users/<user>/Library/Preferences/com.Eltima.ElmediaPlayer.LSSharedFileList.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.Eltima.ElmediaPlayer.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_ypoDM6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk38</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk38\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "72380"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "t</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk38</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk38\" ejected.\nApplication 'com.Eltima.ElmediaPlayer' was running; will relaunch after installation.\nQuitting application 'com.Eltima.ElmediaPlayer'...\nApplication 'com.Eltima.ElmediaPlayer' quit successfully.\nRelaunching application 'com.Eltima.ElmediaPlayer'...\nApplication 'com.Eltima.ElmediaPlayer' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.Eltima.ElmediaPlayer' was running; will relaunch after installation.",
+  "Quitting application 'com.Eltima.ElmediaPlayer'...",
+  "Application 'com.Eltima.ElmediaPlayer' quit successfully.",
+  "Relaunching application 'com.Eltima.ElmediaPlayer'...",
+  "Application 'com.Eltima.ElmediaPlayer' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "72454",
+   "path": "/Applications/Elmedia Player.app/Contents/MacOS/Elmedia Player",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/Elmedia Player.\nremoving /Users/<user>/Library/Caches/com.Eltima.ElmediaPlayer.\nremoving /Users/<user>/Library/HTTPStorages/com.Eltima.ElmediaPlayer.\nremoving /Users/<user>/Library/Preferences/com.eltima.activator.xml.\n/Users/<user>/Library/Preferences/com.Eltima.ElmediaPlayer.LSSharedFileList.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.Eltima.ElmediaPlayer.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-01T01:23:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:23:27Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-01T05:23:17Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/elmedia-player_darwin-865-011640.json",
+ "recheck_of": 59740
+}

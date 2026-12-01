@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "transmission/darwin": 60800
+  "logi-options+/darwin": 60813
  },
  "harness_installed": {
-  "transmission/darwin@865": true
+  "logi-options+/darwin@865": true
  },
  "harness_pins": {}
 }
