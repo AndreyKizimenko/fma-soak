@@ -673,6 +673,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/visual-studio-code_windows-861-205545.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "okta-verify/windows",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-30T21:05:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/okta-verify_windows-861-210524.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bitwarden/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-11-30T21:13:00",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bitwarden_windows-861-211300.json",
+   "cleanup": "removed"
   }
  ]
 }
