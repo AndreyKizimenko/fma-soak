@@ -1,0 +1,12 @@
+{
+ "garmin-express/darwin": {
+  "slug": "garmin-express/darwin",
+  "plat": "darwin",
+  "record": "results/soak/2026-12-01/garmin-express_darwin-860-012821.json",
+  "items": [
+   "/Applications/Garmin Express.app"
+  ],
+  "left_at": 1796103374.7645295,
+  "due": 1796105174.7645295
+ }
+}
