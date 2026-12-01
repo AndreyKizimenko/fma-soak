@@ -1206,6 +1206,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/putty_windows-859-223253.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "filebeat/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T22:37:57",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/filebeat_windows-859-223758.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "amazon-corretto-24/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:44:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/amazon-corretto-24_windows-859-224436.json",
+   "cleanup": "removed"
   }
  ]
 }

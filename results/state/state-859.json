@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "filebeat/windows": 60528
+  "intellij-idea/windows": 60541
  },
  "harness_installed": {
-  "filebeat/windows@859": true
+  "intellij-idea/windows@859": true
  },
  "harness_pins": {}
 }

@@ -1,0 +1,92 @@
+{
+ "slug": "filebeat/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T22:37:58",
+ "catalog_version": "9.5.7",
+ "catalog_id": "3c728c8910da",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T02:37:58Z",
+  "restarted": "2026-12-01T02:09:45.293322Z",
+  "software_updated": "2026-12-01T02:37:34Z"
+ },
+ "title_id": 60528,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "05:557]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (C4:94) [02:39:05:557]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:94) [02:39:05:557]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (88:5C) [02:39:05:559]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (88:5C) [02:39:05:561]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  2:39:05 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  2:39:05 ===",
+  "=== Verbose logging stopped: 12/1/2026  2:39:05 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "9.5.7"
+ ],
+ "package_version": "9.5.7",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Beats filebeat 9.5.7 (x86_64)"
+  ],
+  "versions": [
+   "9.5.7"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "55:273]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (C4:94) [02:41:55:273]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:94) [02:41:55:275]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (E0:44) [02:41:55:277]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (E0:44) [02:41:55:277]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  2:41:55 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  2:41:55 ===",
+  "=== Verbose logging stopped: 12/1/2026  2:41:55 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T22:44:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T02:44:24Z",
+  "restarted": "2026-12-01T02:09:45.293322Z",
+  "software_updated": "2026-12-01T02:44:12Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/filebeat_windows-859-223758.json"
+}
