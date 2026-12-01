@@ -1,0 +1,12 @@
+{
+ "pr": 56315,
+ "head": "b0a61f60f847b6d887ad384e7cf3b6441c7d4f38",
+ "slug": "adobe-dng-converter/darwin",
+ "outcome": "pass",
+ "findings": [],
+ "record": "results/prs/ws/results/soak/2026-12-01/adobe-dng-converter_darwin-1-010310.json",
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "where": "GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled",
+ "attempt": 1,
+ "at": "2026-12-01T01:33:52"
+}

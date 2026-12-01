@@ -1,0 +1,110 @@
+{
+ "slug": "zoom@government/darwin",
+ "host": 1,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T04:04:32",
+ "catalog_version": "7.2.5.90525",
+ "catalog_id": "3c52ebd6156b",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T08:04:17Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T08:02:11Z"
+ },
+ "title_id": 691,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": true,
+  "seconds": 215,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 30,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Zoom Workplace\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.2.5 (90525)"
+ ],
+ "package_version": "7.2.5.90525",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "esn't exist.\n/Users/<user>/Library/Preferences/us.zoom.xos.Hotkey.plist doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.xos.plist doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.ZoomAutoUpdater.plist doesn't exist.\n/Users/<user>/Library/Preferences/ZoomChat.plist doesn't exist.\n/Users/<user>/Library/Safari/PerSiteZoomPreferences.plist doesn't exist.\n/Users/<user>/Library/SafariTechnologyPreview/PerSiteZoomPreferences.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/us.zoom.xos.savedState doesn't exist.\n/Users/<user>/Library/WebKit/us.zoom.xos doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Zoom Workplace\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "32538"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nQuitting application 'us.zoom.xos'...\nApplication 'us.zoom.xos' quit successfully.\ninstaller: Package name is Zoom Workplace\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRestarting Zoom for user: <user>\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Quitting application 'us.zoom.xos'...",
+  "Application 'us.zoom.xos' quit successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "34366",
+   "path": "/Applications/zoom.us.app/Contents/MacOS/zoom.us",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 15,
+ "second_uninstall_output_tail": "esn't exist.\n/Users/<user>/Library/Preferences/us.zoom.xos.Hotkey.plist doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.xos.plist doesn't exist.\n/Users/<user>/Library/Preferences/us.zoom.ZoomAutoUpdater.plist doesn't exist.\n/Users/<user>/Library/Preferences/ZoomChat.plist doesn't exist.\n/Users/<user>/Library/Safari/PerSiteZoomPreferences.plist doesn't exist.\n/Users/<user>/Library/SafariTechnologyPreview/PerSiteZoomPreferences.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/us.zoom.xos.savedState doesn't exist.\n/Users/<user>/Library/WebKit/us.zoom.xos doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: True",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T04:32:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T08:32:47Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T08:30:53Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-12-01/zoom@government_darwin-1-040432.json"
+}

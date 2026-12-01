@@ -1,0 +1,119 @@
+{
+ "slug": "cycling74-max/darwin",
+ "host": 1,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T02:01:49",
+ "catalog_version": "9.2.1",
+ "catalog_id": "329f2084be96",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T06:01:32Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T05:59:27Z"
+ },
+ "title_id": 688,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": false,
+  "seconds": 210,
+  "error": "snapshot 1: host didn't answer the live query"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 91,
+ "first_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_OFyUkL</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "9.2.1 (b6a40ee953d)"
+ ],
+ "package_version": "9.2.1",
+ "context_after_install": {
+  "path": "/Applications/Max.app",
+  "bundle": null,
+  "executable": null,
+  "exe": "/Applications/Max.app/Contents/MacOS/Max",
+  "bundle_id": "com.cycling74.Max",
+  "versions": [
+   "9.2.1 (b6a40ee953d)"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 30,
+ "first_uninstall_output_tail": "/Users/Shared/Max 9 doesn't exist.\n/Users/<user>/Documents/Max 9 doesn't exist.\n/Users/<user>/Library/Application Support/Cycling '74 doesn't exist.\n/Users/<user>/Library/Saved Application State/com.cycling74.Max.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_6Z0y1C</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "15554"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 137,
+ "open_reinstall_output_tail": "\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.cycling74.Max' was running; will relaunch after installation.\nQuitting application 'com.cycling74.Max'...\nApplication 'com.cycling74.Max' quit successfully.\nRelaunching application 'com.cycling74.Max'...\nApplication 'com.cycling74.Max' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.cycling74.Max' was running; will relaunch after installation.",
+  "Quitting application 'com.cycling74.Max'...",
+  "Application 'com.cycling74.Max' quit successfully.",
+  "Relaunching application 'com.cycling74.Max'...",
+  "Application 'com.cycling74.Max' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": null,
+ "open_reinstall_running_note": "host didn't answer the process query after the install",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": "removing /Users/Shared/Max 9.\nremoving /Users/<user>/Documents/Max 9.\nremoving /Users/<user>/Library/Application Support/Cycling '74.\n/Users/<user>/Library/Saved Application State/com.cycling74.Max.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: True",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T02:30:28",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T06:29:32Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T06:29:28Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-12-01/cycling74-max_darwin-1-020149.json"
+}

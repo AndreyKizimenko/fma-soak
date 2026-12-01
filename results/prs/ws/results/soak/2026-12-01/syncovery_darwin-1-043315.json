@@ -1,0 +1,119 @@
+{
+ "slug": "syncovery/darwin",
+ "host": 1,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T04:33:15",
+ "catalog_version": "12.10.5",
+ "catalog_id": "a4938c423b61",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T08:32:57Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T08:30:53Z"
+ },
+ "title_id": 692,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": null,
+ "leftovers": {
+  "ok": true,
+  "seconds": 215,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 30,
+ "first_install_output_tail": "ble</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Syncovery\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "12.10.5"
+ ],
+ "package_version": "12.10.5",
+ "context_after_install": null,
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Syncovery.app\" 2>/dev/null || :\nExpanding wildcard for PKGID: com.company.Syncovery*\nProcessing com.company.Syncovery\nForgot package 'com.company.Syncovery' on '/'.\n/Users/<user>/Library/Application Support/Syncovery doesn't exist.\n/Users/<user>/Library/Logs/Syncovery doesn't exist.\n/Users/<user>/Library/Preferences/Syncovery doesn't exist.\n/Users/<user>/Library/Preferences/Syncovery.ini doesn't exist.\n/Users/<user>/Library/Saved Application State/com.company.Syncovery.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 30,
+ "second_install_output_tail": "ble</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Syncovery\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "84691"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 76,
+ "open_reinstall_output_tail": "er installation.\nQuitting application 'com.company.Syncovery'...\nApplication 'com.company.Syncovery' did not quit.\nLast quit error: 52:56: execution error: Syncovery got an error: Application isn\u2019t running. (-600)\nStopping application 'com.company.Syncovery'...\nApplication 'com.company.Syncovery' didn't stop; forcing it to quit.\nApplication 'com.company.Syncovery' stopped.\ninstaller: Package name is Syncovery\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.company.Syncovery'...\nApplication 'com.company.Syncovery' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.company.Syncovery' was running; will relaunch after installation.",
+  "Quitting application 'com.company.Syncovery'...",
+  "Application 'com.company.Syncovery' did not quit.",
+  "Last quit error: 52:56: execution error: Syncovery got an error: Application isn\u2019t running. (-600)",
+  "Stopping application 'com.company.Syncovery'...",
+  "Application 'com.company.Syncovery' didn't stop; forcing it to quit.",
+  "Application 'com.company.Syncovery' stopped.",
+  "Relaunching application 'com.company.Syncovery'...",
+  "Application 'com.company.Syncovery' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": null,
+ "open_reinstall_running_note": "host didn't answer the process query after the install",
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "87943"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": "app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/Syncovery.app\" 2>/dev/null || :\nExpanding wildcard for PKGID: com.company.Syncovery*\nProcessing com.company.Syncovery\nForgot package 'com.company.Syncovery' on '/'.\nremoving /Users/<user>/Library/Application Support/Syncovery.\n/Users/<user>/Library/Logs/Syncovery doesn't exist.\nremoving /Users/<user>/Library/Preferences/Syncovery.\nremoving /Users/<user>/Library/Preferences/Syncovery.ini.\n/Users/<user>/Library/Saved Application State/com.company.Syncovery.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "answered by the osqueryd script fallback: False",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T05:02:32",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T09:02:12Z",
+  "restarted": "2026-12-01T04:18:45.321576Z",
+  "software_updated": "2026-12-01T09:00:31Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/prs/ws/results/soak/2026-12-01/syncovery_darwin-1-043315.json"
+}

@@ -1,15 +1,16 @@
 {
  "harness_titles": {
   "nessus-agent/darwin": 692,
-  "ableton-live-suite/darwin": 694,
-  "adobe-dng-converter/darwin": 695,
-  "cursorsense/darwin": 692,
-  "cycling74-max/darwin": 697,
-  "lm-studio/darwin": 698,
-  "steermouse/darwin": 699,
+  "ableton-live-suite/darwin": 684,
+  "adobe-dng-converter/darwin": 686,
+  "cursorsense/darwin": 687,
+  "cycling74-max/darwin": 688,
+  "lm-studio/darwin": 689,
+  "steermouse/darwin": 690,
   "zoom-rooms/darwin": 688,
-  "zoom/darwin": 689,
-  "zoom@government/darwin": 689
+  "zoom/darwin": 691,
+  "zoom@government/darwin": 691,
+  "syncovery/darwin": 692
  },
  "harness_installed": {}
 }
