@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "sonos/darwin": 43510
+  "garmin-express/darwin": 60819
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "sonos/darwin@860": true
+  "garmin-express/darwin@860": true
  },
  "harness_pins": {}
 }
