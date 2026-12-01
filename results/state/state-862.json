@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "pale-moon/windows": 60830
+  "teleport-connect/windows": 60836
  },
  "harness_installed": {
-  "pale-moon/windows@862": true
+  "teleport-connect/windows@862": true
  }
 }
