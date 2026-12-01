@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "eclipse-temurin-jdk-17/windows": 60469
+  "ibm-semeru-jre-8/windows": 60480
  },
  "harness_installed": {
-  "eclipse-temurin-jdk-17/windows@862": true
+  "ibm-semeru-jre-8/windows@862": true
  }
 }
