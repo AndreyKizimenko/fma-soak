@@ -1,0 +1,26 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/garmin-express/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/garmin-express.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "e2b3c18776",
+   "date": "2026-11-26",
+   "title": "Unfreeze Garmin Express (darwin) (#59904)"
+  },
+  {
+   "sha": "6912b23efa",
+   "date": "2026-11-18",
+   "title": "Full validation run of macOS Fleet-maintained apps (#59062)"
+  },
+  {
+   "sha": "4488109874",
+   "date": "2026-10-18",
+   "title": "Unfreeze Garmin Express (darwin) (#55838)"
+  }
+ ],
+ "issues": []
+}

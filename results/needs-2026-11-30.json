@@ -127,7 +127,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-12-01/gog-galaxy_darwin-860-010117.json)",
   "record": "results/soak/2026-11-30/gog-galaxy_darwin-1988-234855.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/gog-galaxy/darwin.json), [gog-galaxy.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/gog-galaxy.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-06 Full pass of macOS Fleet-maintained apps (#57894); 2026-06-09 Add macOS Fleet-maintained apps (G) (#47232) \u00b7 issues mentioning it: #49300 (closed)"
  },
@@ -223,7 +223,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-12-01/sonos_darwin-860-012033.json)",
   "record": "results/soak/2026-11-30/sonos_darwin-1985-232709.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sonos/darwin.json), [sonos.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/sonos.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-16 Add Sonos as a macOS & Windows FMA (#47671) \u00b7 issues mentioning it: #43592 (open), #57230 (open), #57701 (closed), #55320 (open), #57008 (closed)"
  },
@@ -666,6 +666,18 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-reader/darwin.json), [adobe-acrobat-reader.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-reader.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-27 Fix Adobe Acrobat Reader FMA (macOS) reinstall after Adobe's updater runs (#59951); 2025-12-03 Freeze versioning on Adobe Acrobat Pro (macOS) (#36609); 2025-12-02 Update Fleet-maintained apps (#36589) \u00b7 issues mentioning it: #57681 (open), #59939 (closed), #48355 (open), #51577 (closed), #46324 (closed)"
  },
  {
+  "app": "antigravity-ide/windows@859",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created, still there 54 min later: dir:C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-11-30/antigravity-ide_windows-859-232542.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/antigravity-ide/windows.json), [antigravity-ide.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/antigravity-ide.json) \u00b7 last changes: 2026-11-11 Install Antigravity IDE (Windows) for the signed-in user instead of into the SYSTEM profil; 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-06-08 FMA - Antigravity IDE (#47011) \u00b7 issues mentioning it: #58197 (closed), #59835 (closed), #48248 (open), #51875 (closed)"
+ },
+ {
   "app": "chrome-remote-desktop-host/darwin@1974",
   "shape": "leftover",
   "msgs": [
@@ -697,7 +709,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 860 [record](soak/2026-12-01/garmin-express_darwin-860-012821.json)",
   "record": "results/soak/2026-11-30/garmin-express_darwin-1986-211252.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/garmin-express/darwin.json), [garmin-express.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/garmin-express.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-26 Unfreeze Garmin Express (darwin) (#59904); 2026-11-18 Full validation run of macOS Fleet-maintained apps (#59062); 2026-10-18 Unfreeze Garmin Express (darwin) (#55838) \u00b7 issues mentioning it: none"
  },
@@ -827,11 +839,12 @@
   "app": "omnissa-horizon-client/windows@862",
   "shape": "leftover",
   "msgs": [
-   "the uninstall left 3 items the install created, still there 33 min later: key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
+   "the uninstall left 3 items the install created, still there 33 min later: key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}",
+   "the uninstall left 3 items the install created, still there 228 min later: key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
   ],
   "retried": "not retried",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 861 (pass) [record](soak/2026-12-01/omnissa-horizon-client_windows-861-013343.json)",
   "record": "results/soak/2026-11-30/omnissa-horizon-client_windows-862-204849.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/omnissa-horizon-client/windows.json), [omnissa-horizon-client.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/omnissa-horizon-client.json) \u00b7 last changes: 2026-05-26 Add Omnissa Horizon Client as a Windows FMA (#46209) \u00b7 issues mentioning it: #37326 (closed), #32558 (closed), #30799 (closed)"
  },
@@ -851,7 +864,8 @@
   "app": "pritunl/darwin@860",
   "shape": "leftover",
   "msgs": [
-   "the uninstall left 1 item the install created, still there 35 min later: /Library/PrivilegedHelperTools/pritunl-client"
+   "the uninstall left 1 item the install created, still there 35 min later: /Library/PrivilegedHelperTools/pritunl-client",
+   "the uninstall left 1 item the install created, still there 270 min later: /Library/PrivilegedHelperTools/pritunl-client"
   ],
   "retried": "not retried",
   "runs": 1,

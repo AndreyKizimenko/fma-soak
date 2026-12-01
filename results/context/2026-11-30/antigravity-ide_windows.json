@@ -1,0 +1,46 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/antigravity-ide/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/antigravity-ide.json"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "346f0a0c30",
+   "date": "2026-11-11",
+   "title": "Install Antigravity IDE (Windows) for the signed-in user instead of into the SYSTEM profil"
+  },
+  {
+   "sha": "dc329a7be1",
+   "date": "2026-11-10",
+   "title": "Move Windows FMA open-query overrides into the winget input manifests (#57936)"
+  },
+  {
+   "sha": "d27c61f164",
+   "date": "2026-06-08",
+   "title": "FMA - Antigravity IDE (#47011)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58197,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Antigravity IDE (Windows) installs into the SYSTEM profile instead "
+  },
+  {
+   "number": 59835,
+   "state": "closed",
+   "title": "Fleet-maintained apps: ProtoPie (Windows) installs into the SYSTEM profile instead of the "
+  },
+  {
+   "number": 48248,
+   "state": "open",
+   "title": "Windows FMA patch policies don't distinguish per-user vs per-machine install scope, leavin"
+  },
+  {
+   "number": 51875,
+   "state": "closed",
+   "title": "Per-user Windows Fleet-maintained apps install into SYSTEM's profile, where they are unusa"
+  }
+ ]
+}

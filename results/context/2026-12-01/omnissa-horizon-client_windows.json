@@ -1,0 +1,33 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/omnissa-horizon-client/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/omnissa-horizon-client.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "d093c85799",
+   "date": "2026-05-26",
+   "title": "Add Omnissa Horizon Client as a Windows FMA (#46209)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 37326,
+   "state": "closed",
+   "title": "But wait, there's more: Windows FMA's"
+  },
+  {
+   "number": 32558,
+   "state": "closed",
+   "title": "New FMA: Omnissa Horizon Client"
+  },
+  {
+   "number": 30799,
+   "state": "closed",
+   "title": "Support macOS FMA script generation for PKGs embedded in DMGs"
+  }
+ ]
+}

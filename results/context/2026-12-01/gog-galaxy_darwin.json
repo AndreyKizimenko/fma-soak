@@ -1,0 +1,30 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/gog-galaxy/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/gog-galaxy.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "7537a401c5",
+   "date": "2026-11-06",
+   "title": "Full pass of macOS Fleet-maintained apps (#57894)"
+  },
+  {
+   "sha": "5a9f8fccc3",
+   "date": "2026-06-09",
+   "title": "Add macOS Fleet-maintained apps (G) (#47232)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 49300,
+   "state": "closed",
+   "title": "Support for auto-switching Windows runners to correct architecture"
+  }
+ ]
+}

@@ -2,9 +2,9 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 5.0.0-rc.2611301918 (25457173c7)
 
-**1. Runs** — 10 cycles: pass 7, findings 2, flaky 1
+**1. Runs** — 52 cycles: pass 29, findings 12, flaky 2, environment 7, harness 1, skipped 1
 
-**2. Coverage** — darwin 982/969 (101.3%), quarter 1/1 this week 429/919, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 20/25 on time; windows 516/515 (100.2%), quarter 1/1 this week 190/465, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
+**2. Coverage** — darwin 982/0 (None%), quarter 1/1 this week 0/0, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 19/25 on time; windows 516/0 (None%), quarter 1/1 this week 0/0, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 24/25 on time
 
 **3. Escapes caught or confirmed**
 
@@ -208,6 +208,8 @@
 | #60053 | closed | Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes |
 | #60113 | open | Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing LaunchDaemon behind |
 | #60114 | closed | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
+| #60279 | open | Fleet-maintained apps: Infix PDF Editor (Windows) install fails with exit code 5 while the app is open |
+| #60280 | open | Fleet-maintained apps: Infix PDF Editor (Windows) uninstall leaves its printer service and startup entry running |
 
 **4. Build changes**
 
@@ -220,7 +222,7 @@ TODO: what changed in the plan this month.
 **6. Close-out criteria**
 
 1. Every failure shape (S1–S6) has an automated check whose teeth were shown on a pre-fix build or script — see the coverage plan's escape matrix
-2. The whole catalog cycled at least once per platform — darwin: done, windows: done
+2. The whole catalog cycled at least once per platform — darwin: in progress, windows: in progress
 3. One real upstream transition followed end to end (L3) — yes
 4. The harness runs on GitHub Actions for a full week — not yet
 5. Every finding in the month's digests is adjudicated (filed, linked, or triaged) — check the digests

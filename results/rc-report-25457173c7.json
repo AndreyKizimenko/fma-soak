@@ -3,7 +3,7 @@
  "current_rev": "25457173c7",
  "baseline": "4.95.0-rc.2611162253 (5790b6cafd)",
  "baseline_rev": "5790b6cafd",
- "current_runs": 350,
+ "current_runs": 392,
  "regressions": [
   {
    "app": "azul-zulu-25-jdk/windows@861",
@@ -42,6 +42,45 @@
    "passed_on_current": null,
    "baseline_elsewhere": [],
    "passes_elsewhere": []
+  },
+  {
+   "app": "secretive/darwin@860",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-27/secretive_darwin-860-011507.json",
+   "current_record": "soak/2026-12-01/secretive_darwin-860-021342.json",
+   "findings": [
+    "S6: after reinstalling over the open app: the app doesn't stay open after the install, though it opened before (#32227 shape)",
+    "harness: presence unknown after second_present_after_uninstall (host didn't answer the live query)"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": false,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  },
+  {
+   "app": "sqlectron/windows@862",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-26/sqlectron_windows-862-185353.json",
+   "current_record": "soak/2026-12-01/sqlectron_windows-862-050041.json",
+   "findings": [
+    "add: sqlectron/windows not in the FMA catalog on this instance"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": false,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
   }
  ],
  "catalog": [
@@ -66,10 +105,75 @@
   }
  ],
  "same_build": [],
- "new_check": [],
+ "new_check": [
+  {
+   "app": "antigravity-ide/windows@859",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-23/antigravity-ide_windows-859-014555.json",
+   "current_record": "soak/2026-11-30/antigravity-ide_windows-859-232542.json",
+   "findings": [
+    "leftover: the uninstall left 1 item the install created, still there 54 min later: dir:C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": false,
+   "cause": null,
+   "check": "uninstall leftovers, phase 2 (6c6c7bca)",
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": []
+  }
+ ],
  "elsewhere": [],
- "host_only": [],
- "fixed": [],
- "compared": 208,
+ "host_only": [
+  {
+   "app": "omnissa-horizon-client/windows@859",
+   "kind": "lifecycle",
+   "baseline": "pass",
+   "current": "findings",
+   "baseline_record": "soak/2026-11-24/omnissa-horizon-client_windows-859-124202.json",
+   "current_record": "soak/2026-12-01/omnissa-horizon-client_windows-859-015418.json",
+   "findings": [
+    "S3: before it was installed, Fleet lists it as installed ['8.20.1.43782309723']: another app's inventory matches this title (#51299 shape)",
+    "install: second install ended as None",
+    "harness: presence unknown after first_present_after_uninstall, second_present_after_install, second_present_after_uninstall (host didn't answer the live query)"
+   ],
+   "triaged": [],
+   "why": "passed on the baseline",
+   "reproduced": false,
+   "cause": null,
+   "check": null,
+   "passed_on_current": null,
+   "baseline_elsewhere": [],
+   "passes_elsewhere": [
+    861
+   ]
+  }
+ ],
+ "fixed": [
+  {
+   "app": "elmedia-player/darwin@865",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-23/elmedia-player_darwin-865-225129.json",
+   "current_record": "soak/2026-12-01/elmedia-player_darwin-865-011640.json",
+   "findings": [],
+   "triaged": []
+  },
+  {
+   "app": "logi-options+/darwin@865",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-26/logi-options+_darwin-865-203126.json",
+   "current_record": "soak/2026-12-01/logi-options+_darwin-865-012329.json",
+   "findings": [],
+   "triaged": []
+  }
+ ],
+ "compared": 225,
  "canaries_not_yet_on_current": []
 }

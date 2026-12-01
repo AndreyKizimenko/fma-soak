@@ -533,6 +533,7 @@
   "affinity/darwin@865|install",
   "another-redis-desktop-manager/windows@859|S3",
   "another-redis-desktop-manager/windows@859|S6",
+  "antigravity-ide/windows@859|leftover",
   "azul-zulu-25-jdk/windows@859|S1",
   "azul-zulu-25-jdk/windows@861|S1",
   "azul-zulu-25-jdk/windows@861|install",
@@ -604,8 +605,21 @@
   "visual-paradigm/darwin@860|add"
  ],
  "2026-12-01": [
+  "dropzone/darwin@1993|add",
   "enpass/darwin@860|S1",
+  "garmin-express/darwin@860|leftover",
+  "gog-galaxy/darwin@860|S1",
+  "omnissa-horizon-client/windows@859|S3",
+  "omnissa-horizon-client/windows@859|install",
+  "qgis@ltr/windows@859|S1",
+  "qgis@ltr/windows@859|install",
   "qgis@ltr/windows@861|S1",
-  "qgis@ltr/windows@861|install"
+  "qgis@ltr/windows@861|install",
+  "qgis@ltr/windows@862|S1",
+  "qgis@ltr/windows@862|install",
+  "qgis@ltr/windows@862|leftover",
+  "secretive/darwin@860|S6",
+  "sonos/darwin@860|S1",
+  "sqlectron/windows@862|add"
  ]
 }

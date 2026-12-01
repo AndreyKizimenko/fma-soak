@@ -4,6 +4,8 @@
  ],
  "25457173c7": [
   "azul-zulu-25-jdk/windows@861 (lifecycle)",
-  "klokki/darwin@860 (lifecycle)"
+  "klokki/darwin@860 (lifecycle)",
+  "secretive/darwin@860 (lifecycle)",
+  "sqlectron/windows@862 (lifecycle)"
  ]
 }

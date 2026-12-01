@@ -12,7 +12,19 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/enpass/darwin.json), [enpass.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/enpass.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-02 Fix and update Fleet-maintained apps (#57207); 2026-06-10 Add macOS Fleet-maintained apps (E) (#47373) \u00b7 issues mentioning it: none"
  },
  {
-  "app": "qgis@ltr/windows@861",
+  "app": "gog-galaxy/darwin@860",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows ['2.1.13'] after installing 2.1.13.85; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/gog-galaxy_darwin-860-010117.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/gog-galaxy/darwin.json), [gog-galaxy.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/gog-galaxy.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-06 Full pass of macOS Fleet-maintained apps (#57894); 2026-06-09 Add macOS Fleet-maintained apps (G) (#47232) \u00b7 issues mentioning it: #49300 (closed)"
+ },
+ {
+  "app": "qgis@ltr/windows@859",
   "shape": "S1",
   "msgs": [
    "inventory never reported the app after install + refetch"
@@ -20,7 +32,115 @@
   "retried": "reproduced on retry",
   "runs": 1,
   "other_host": null,
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-859-012114.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
+ },
+ {
+  "app": "qgis@ltr/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": "reproduced on 859 [record](soak/2026-12-01/qgis@ltr_windows-859-012114.json)",
   "record": "results/soak/2026-12-01/qgis@ltr_windows-861-000919.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
+ },
+ {
+  "app": "qgis@ltr/windows@862",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-862-004724.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
+ },
+ {
+  "app": "sonos/darwin@860",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows ['17.2.5'] after installing 90.0.82050; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/sonos_darwin-860-012033.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sonos/darwin.json), [sonos.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/sonos.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-16 Add Sonos as a macOS & Windows FMA (#47671) \u00b7 issues mentioning it: #43592 (open), #57230 (open), #57701 (closed), #55320 (open), #57008 (closed)"
+ },
+ {
+  "app": "omnissa-horizon-client/windows@859",
+  "shape": "S3",
+  "msgs": [
+   "before it was installed, Fleet lists it as installed ['8.20.1.43782309723']: another app's inventory matches this title (#51299 shape)"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/omnissa-horizon-client_windows-859-015418.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/omnissa-horizon-client/windows.json), [omnissa-horizon-client.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/omnissa-horizon-client.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/25457173c7/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-05-26 Add Omnissa Horizon Client as a Windows FMA (#46209) \u00b7 issues mentioning it: #37326 (closed), #32558 (closed), #30799 (closed)"
+ },
+ {
+  "app": "secretive/darwin@860",
+  "shape": "S6",
+  "msgs": [
+   "after reinstalling over the open app: the app doesn't stay open after the install, though it opened before (#32227 shape)"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/secretive_darwin-860-021342.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/secretive/darwin.json), [secretive.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/secretive.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-05-20 macOS FMA: Secretive.app (#45858) \u00b7 issues mentioning it: #45765 (closed)"
+ },
+ {
+  "app": "dropzone/darwin@1993",
+  "shape": "add",
+  "msgs": [
+   "dropzone/darwin not in the FMA catalog on this instance"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/dropzone_darwin-1993-043600.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/dropzone/darwin.json), [dropzone.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/dropzone.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/25457173c7/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-06-11 Add macOS Fleet-maintained apps (D) (#47401) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "sqlectron/windows@862",
+  "shape": "add",
+  "msgs": [
+   "sqlectron/windows not in the FMA catalog on this instance"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/sqlectron_windows-862-050041.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sqlectron/windows.json), [sqlectron.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sqlectron.json), [sqlectron_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/sqlectron_install.ps1), [sqlectron_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/sqlectron_uninstall.ps1) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/25457173c7/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-11-09 Remove stranded SysWOW64 copies in per-user Windows FMA uninstall scripts (#58086); 2026-11-07 Align per-user Windows FMA uninstall scripts with Zed's template (#58010); 2026-11-04 Harden per-user Windows FMA install and uninstall scripts (L\u2013Y) (#57372) \u00b7 issues mentioning it: #48248 (open), #51875 (closed)"
+ },
+ {
+  "app": "omnissa-horizon-client/windows@859",
+  "shape": "install",
+  "msgs": [
+   "second install ended as None"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/omnissa-horizon-client_windows-859-015418.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/omnissa-horizon-client/windows.json), [omnissa-horizon-client.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/omnissa-horizon-client.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/25457173c7/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-05-26 Add Omnissa Horizon Client as a Windows FMA (#46209) \u00b7 issues mentioning it: #37326 (closed), #32558 (closed), #30799 (closed)"
+ },
+ {
+  "app": "qgis@ltr/windows@859",
+  "shape": "install",
+  "msgs": [
+   "second install ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-859-012114.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
  },
  {
@@ -31,8 +151,44 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "reproduced on 859 [record](soak/2026-12-01/qgis@ltr_windows-859-012114.json)",
   "record": "results/soak/2026-12-01/qgis@ltr_windows-861-000919.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
+ },
+ {
+  "app": "qgis@ltr/windows@862",
+  "shape": "install",
+  "msgs": [
+   "second install ended as failed_install"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-862-004724.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
+ },
+ {
+  "app": "garmin-express/darwin@860",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created, still there 37 min later: /Applications/Garmin Express.app"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/garmin-express_darwin-860-012821.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/garmin-express/darwin.json), [garmin-express.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/garmin-express.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-11-26 Unfreeze Garmin Express (darwin) (#59904); 2026-11-18 Full validation run of macOS Fleet-maintained apps (#59062); 2026-10-18 Unfreeze Garmin Express (darwin) (#55838) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "qgis@ltr/windows@862",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created, still there 32 min later: dir:C:\\Program Files\\QGIS 3.44.15"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-01/qgis@ltr_windows-862-004724.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/qgis@ltr/windows.json), [qgis@ltr.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/qgis@ltr.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/25457173c7/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-21 Add QGIS and QGIS LTR as macOS and Windows Fleet-maintained apps (#54685) \u00b7 issues mentioning it: #59577 (closed)"
  }
 ]
