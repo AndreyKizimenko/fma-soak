@@ -90,8 +90,11 @@ $owners = @(Get-CimInstance Win32_Process -Filter 'name = "explorer.exe"' | ForE
 $shellUser = ($owners | Sort-Object Created | Select-Object -First 1).User
 '''
 
-# The launchable .exe: the uninstall entry's DisplayIcon (machine and per-user hives), else the only plausible
-# .exe at the top of the install location. MSIX apps and anything without one print NO_TARGET.
+# The launchable .exe: the uninstall entry's DisplayIcon (machine and per-user hives), else the .exe at the top of
+# the install location named like the program, else the only plausible one there. MSIX apps and anything without
+# one print NO_TARGET. Installers never count: Docker's DisplayIcon is 'Docker Desktop Installer.exe', and holding
+# that open made every Docker open-app cycle on 861 an installer-vs-installer collision (triage 2026-11-29/30) and
+# left a hung uninstaller (2026-12-01).
 WIN_FIND = r'''
 $exe = $null
 $roots = @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall')
@@ -103,7 +106,7 @@ foreach ($r in $roots) {
     $p = Get-ItemProperty $k.PSPath -ErrorAction SilentlyContinue
     if ($names -contains $p.DisplayName -and $p.DisplayIcon) {
       $c = ($p.DisplayIcon -split ',')[0].Trim('"', ' ')
-      if ($c -like '*.exe' -and (Test-Path $c) -and ((Split-Path $c -Leaf) -notmatch 'unins|setup|update')) { $exe = $c; break }
+      if ($c -like '*.exe' -and (Test-Path $c) -and ((Split-Path $c -Leaf) -notmatch 'unins|setup|update|install')) { $exe = $c; break }
     }
   }
   if ($exe) { break }
@@ -111,7 +114,9 @@ foreach ($r in $roots) {
 if (-not $exe) {
   foreach ($l in $locs) {
     if (-not (Test-Path $l)) { continue }
-    $c = @(Get-ChildItem $l -Filter *.exe -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -notmatch 'unins|setup|update|crash|helper|elevat' })
+    $c = @(Get-ChildItem $l -Filter *.exe -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -notmatch 'unins|setup|update|install|crash|helper|elevat' })
+    $own = @($c | Where-Object { $names -contains $_.BaseName })
+    if ($own.Count -eq 1) { $exe = $own[0].FullName; break }
     if ($c.Count -eq 1) { $exe = $c[0].FullName; break }
   }
 }

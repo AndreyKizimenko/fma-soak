@@ -79,3 +79,14 @@ class JudgeOpen(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WinFindSkipsInstallers(unittest.TestCase):
+    """Docker's DisplayIcon is 'Docker Desktop Installer.exe'; the harness held that open as "the app" (861, 2026-11-30)."""
+
+    def test_both_filters_drop_installers(self):
+        self.assertIn("'unins|setup|update|install')", running.WIN_FIND)
+        self.assertIn("'unins|setup|update|install|crash|helper|elevat'", running.WIN_FIND)
+
+    def test_prefers_the_exe_named_like_the_program(self):
+        self.assertIn("$names -contains $_.BaseName", running.WIN_FIND)
