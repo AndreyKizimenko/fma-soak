@@ -1,0 +1,117 @@
+{
+ "slug": "nordvpn/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:54:56",
+ "catalog_version": "8.16.1.0",
+ "catalog_id": "378e4cd15643",
+ "findings": [
+  {
+   "shape": "S2",
+   "msg": "the Application event log has errors naming the app after Fleet installed and opened it: 1000 Application Error: Faulting application name: nordvpn-service.exe, version: 1.6.1.29, time stamp: 0x65680000 Faulting module name: KERNELBASE.dll, version: 10.0.26100.9974, time stamp: 0xa3ff6954 Exception code: 0xe0434352 Fault offset: 0x"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:54:55Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T03:54:41Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60769,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 10,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\nStarting NordVPN install with: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.16.1.0"
+ ],
+ "package_version": "8.16.1.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\NordVPN\\"
+  ],
+  "names": [
+   "NordVPN"
+  ],
+  "versions": [
+   "8.16.1.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\NordVPN\\unins000.exe\nUninstall args: /LOG /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nStarting NordVPN install with: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "14992"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 76,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStarting NordVPN install with: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "12876"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [
+  "1000 Application Error: Faulting application name: nordvpn-service.exe, version: 1.6.1.29, time stamp: 0x65680000 Faulting module name: KERNELBASE.dll, version: 10.0.26100.9974, time stamp: 0xa3ff6954 Exception code: 0xe0434352 Fault offset: 0x",
+  "1026 .NET Runtime: Application: nordvpn-service.exe CoreCLR Version: 8.0.3426.52217 .NET Version: 8.0.34 Description: The process was terminated due to an unhandled exception. Exception Info: System.ObjectDisposedException: Instances canno"
+ ],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\NordVPN\\unins000.exe\nUninstall args: /LOG /VERYSILENT /NORESTART\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-12-01T00:05:48",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:05:46Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T04:05:24Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-11-30/evidence/nordvpn_windows-862-235456-library.png",
+  "inventory": "results/soak/2026-11-30/evidence/nordvpn_windows-862-235456-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nordvpn_windows-862-235456.json"
+}
