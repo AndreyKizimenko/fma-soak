@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "intellij-idea/windows": 60541
+  "antigravity-ide/windows": 60565
  },
  "harness_installed": {
-  "intellij-idea/windows@859": true
+  "antigravity-ide/windows@859": true
  },
  "harness_pins": {}
 }
