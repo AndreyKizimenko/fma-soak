@@ -4539,6 +4539,96 @@
       "msg_contains": "PrintDisp",
       "verdict": "filed #60280: the uninstall leaves the Infix PDF Printer's 'Printer Control' service (PrintCtrl.exe, auto, LocalSystem) and HKLM Run 'PrintDisp' running; no ARP entry left (859/861/862, 4.95 + 5.0 RC)",
       "added": "2026-12-01"
+    },
+    {
+      "app": "garmin-express/darwin",
+      "shape": "leftover",
+      "msg_contains": "/Applications/Garmin Express.app",
+      "verdict": "filed #60347: the receipt's install-location is the bundle, so remove_receipt_files' grep '\\.app$' matches nothing and rmdir -p stops at .../Contents; Garmin Express.app left in /Applications (1986, 860 still there at 37 min, 5.0 RC)",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "antigravity-ide/windows",
+      "shape": "leftover",
+      "msg_contains": "AppData\\Local\\Programs\\Antigravity IDE",
+      "verdict": "filed #60348: vendor uninstaller exits 0 and deregisters, then the script's rd /s /q fallback can't remove the per-user install dir, so the uninstall reports failed (859, both uninstalls, still there at 54 min, 5.0 RC)",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "python-3.13-arm64/windows",
+      "shape": "S1",
+      "msg_contains": "inventory never reported the app after install",
+      "verdict": "duplicate of #50077: exists/patched queries match (presence flips with each install/uninstall on 863 and 864); only inventory title linking misses, because 'Python 3.13.x (ARM64)' has the version mid-name and unique_identifier is frozen at 3.13.15",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "nordlayer/darwin",
+      "shape": "leftover",
+      "msg_contains": "PrivilegedHelperTools/com.nordvpn.macos.teams",
+      "verdict": "by design: the vendor postinstall copies the helper/assistant binaries into /Library/PrivilegedHelperTools; the uninstall removes their LaunchDaemon plists, so the binaries left are inert. Fleet's script is the cask's stanza (same as the adobe-acrobat / office 2026-11-29 entries)",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "chrome-remote-desktop-host/darwin",
+      "shape": "leftover",
+      "msg_contains": "com.google.keystone",
+      "verdict": "not a bug: Keystone/GoogleUpdater launchd items self-clear (860: 3 keystone items gone in 38 min 2026-11-30; GoogleUpdater.wake gone within ~2.6 h on 1974); only reported on pool runners, which skip the delayed recheck. CRD's uninstall never owned them",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "dropzone/darwin",
+      "shape": "add",
+      "msg_contains": "not in the FMA catalog",
+      "before": "2026-12-01T12:00:00",
+      "verdict": "harness: qa.fleetdm.com hung on authenticated requests (524s from ~01:54 2026-12-01) and ensure_title() ignored the catalog GET's status, so the error read as 'not in catalog'; fixed in fma-soak 0a98110a. App is in apps.json on main and rc-major-fleet-v5.0.0",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "sqlectron/windows",
+      "shape": "add",
+      "msg_contains": "not in the FMA catalog",
+      "before": "2026-12-01T12:00:00",
+      "verdict": "harness: qa.fleetdm.com hung on authenticated requests (524s, UI login timeout, host_at_start None) and ensure_title() ignored the catalog GET's status; fixed in fma-soak 0a98110a. The 02:12 run on the same 5.0 build found and added it",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "aptakube/windows",
+      "shape": "S6",
+      "msg_contains": "after the upgrade to",
+      "before": "2026-12-01T12:00:00",
+      "verdict": "harness: on the update path starts() gets a fresh Windows target with no exe, so processes() returns [] and the close-the-renamed-old-copy guard (running.py:326) never runs; open_app hands off to the old .rbf process (pid 2684) and the check fails. Same family as the 2026-11-03 Mullvad/Brave verdicts; not fixed yet",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "zed/windows@861",
+      "shape": "S6",
+      "msg_contains": "doesn't stay open",
+      "before": "2026-12-01T00:00:00",
+      "verdict": "flaky: one-off on 861 (2026-11-30 10:12); the same-host retry 9 min later on the same build and Zed 1.30.2 reopened fine, and 8 of the other 9 open-reinstalls on 629/635/861 reopened (1 not judged)",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "microsoft-word/darwin@865",
+      "shape": "S6",
+      "msg_contains": "install over the open app ended as failed_install",
+      "before": "2026-11-29T00:00:00",
+      "verdict": "environment: 865 was near-full 2026-11-28 (7.25 GB at cycle start, phpstorm 'No space left on device' same day, <5 GB alert hours later); the script saw no running Word and only the upgrade over the existing install failed; S6 passed on 860 on the same build",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "tableau-prep/windows@861",
+      "shape": "install",
+      "msg_contains": "ended as failed_install",
+      "before": "2026-12-01T00:00:00",
+      "verdict": "environment: exit 1392 (ERROR_FILE_CORRUPT) twice on 861 only; the same 24.3.41107.0 installer installed with exit 0 on 862 and 859 an hour later and on 861 on 11-17/11-23, so it's local to the host (likely its Burn package cache), not #57132-class",
+      "added": "2026-12-01"
+    },
+    {
+      "app": "tableau-prep/windows",
+      "shape": "add",
+      "msg_contains": "already exists with fleet \"Long-standing VMs\"",
+      "verdict": "harness: add failed 409 'already exists with fleet \"Long-standing VMs\"' is a leftover SoftwareInstaller row from earlier testing on that fleet (#57133-class: names the add's own target fleet, not a cross-team conflict), not a Fleet bug",
+      "added": "2026-11-30"
     }
   ]
 }
