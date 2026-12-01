@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "git/windows": 17955
+  "filebeat/windows": 60528
  },
  "harness_installed": {
-  "git/windows@859": true
+  "filebeat/windows@859": true
  },
  "harness_pins": {}
 }
