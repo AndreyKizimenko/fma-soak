@@ -1,5 +1,9 @@
 {
- "harness_titles": {},
- "harness_installed": {},
+ "harness_titles": {
+  "qgis@ltr/windows": 60596
+ },
+ "harness_installed": {
+  "qgis@ltr/windows@859": true
+ },
  "harness_pins": {}
 }
