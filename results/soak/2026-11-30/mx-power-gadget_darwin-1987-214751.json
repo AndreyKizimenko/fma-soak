@@ -1,0 +1,96 @@
+{
+ "slug": "mx-power-gadget/darwin",
+ "host": 1987,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:47:51",
+ "catalog_version": "1.6.4",
+ "catalog_id": "e6f15a0cc61d",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:47:51Z",
+  "restarted": "2026-12-01T00:09:06.40387Z",
+  "software_updated": "2026-12-01T01:47:17Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60485,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.6.4"
+ ],
+ "package_version": "1.6.4",
+ "context_after_install": {
+  "path": "/Applications/Mx Power Gadget.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Mx Power Gadget.app/Contents/MacOS/Mx Power Gadget",
+  "bundle_id": "com.fabriceleyne.MxPowerGadget",
+  "versions": [
+   "1.6.4"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Caches/com.fabriceleyne.MxPowerGadget doesn't exist.\n/Users/<user>/Library/Preferences/com.fabriceleyne.MxPowerGadget.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 0, 'pids': [], 'note': None})",
+ "open_reinstall_before_close": "",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Users/<user>/Library/Caches/com.fabriceleyne.MxPowerGadget doesn't exist.\n/Users/<user>/Library/Preferences/com.fabriceleyne.MxPowerGadget.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:57:26",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:57:27Z",
+  "restarted": "2026-12-01T00:09:06.40387Z",
+  "software_updated": "2026-12-01T01:56:44Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mx-power-gadget_darwin-1987-214751.json"
+}

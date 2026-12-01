@@ -443,6 +443,166 @@
    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/opencode-desktop_darwin-1979-161307.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "whatsapp/darwin",
+   "why": "priority twice_weekly: last cycled 85 h ago",
+   "started": "2026-11-30T20:13:11",
+   "outcome": "environment: installer store: the instance answers 404 for this title's installer: the store has no file for it",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/whatsapp_darwin-1987-201311.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "notion/darwin",
+   "why": "priority daily: last cycled 24 h ago",
+   "started": "2026-11-30T20:18:01",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/notion_darwin-1987-201802.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "camunda-modeler/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T20:31:37",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/camunda-modeler_darwin-1987-203137.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cloudflare-warp/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T20:42:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cloudflare-warp_darwin-1987-204208.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "opencode-desktop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:55:06",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/opencode-desktop_darwin-1987-205506.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bettertouchtool/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T21:15:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/bettertouchtool_darwin-1987-211514.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "splice/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T21:26:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/splice_darwin-1987-212615.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "shottr/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:37:44",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/shottr_darwin-1987-213744.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "mx-power-gadget/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T21:47:51",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mx-power-gadget_darwin-1987-214751.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rewritebar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:57:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/rewritebar_darwin-1987-215729.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "requestly/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:08:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/requestly_darwin-1987-220814.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "parallels/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:23:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/parallels_darwin-1987-222329.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hey-desktop/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:34:51",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hey-desktop_darwin-1987-223451.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hp-easy-admin/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:45:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/hp-easy-admin_darwin-1987-224512.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sococo/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T22:56:06",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sococo_darwin-1987-225606.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "warp/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:08:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/warp_darwin-1987-230807.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vyprvpn/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:19:42",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vyprvpn_darwin-1987-231942.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "element/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:37:37",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/element_darwin-1987-233737.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "elgato-game-capture-hd/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:47:43",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/elgato-game-capture-hd_darwin-1987-234743.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "emclient/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:59:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/emclient_darwin-1987-235907.json",
+   "cleanup": "removed"
   }
  ]
 }

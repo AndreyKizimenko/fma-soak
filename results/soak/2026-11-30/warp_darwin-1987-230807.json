@@ -1,0 +1,125 @@
+{
+ "slug": "warp/darwin",
+ "host": 1987,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:08:07",
+ "catalog_version": "0.2026.11.18.08.17.06",
+ "catalog_id": "3279baf4d0b2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:08:04Z",
+  "restarted": "2026-12-01T00:09:06.40387Z",
+  "software_updated": "2026-12-01T03:07:42Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60567,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.2026.11.18.08.17.06"
+ ],
+ "package_version": "0.2026.11.18.08.17.06",
+ "context_after_install": {
+  "path": "/Applications/Warp.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Warp.app/Contents/MacOS/stable",
+  "bundle_id": "dev.warp.Warp-Stable",
+  "versions": [
+   "0.2026.11.18.08.17.06"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/.warp doesn't exist.\n/Users/<user>/Library/Application Scripts/2BBY89MBSN.dev.warp doesn't exist.\n/Users/<user>/Library/Application Support/dev.warp.Warp-Stable doesn't exist.\n/Users/<user>/Library/Caches/dev.warp.Warp-Stable doesn't exist.\n/Users/<user>/Library/Group Containers/2BBY89MBSN.dev.warp doesn't exist.\n/Users/<user>/Library/Logs/warp.log* doesn't exist.\n/Users/<user>/Library/Preferences/dev.warp.Warp-Stable.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/dev.warp.Warp-Stable.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "87403",
+   "87410"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'dev.warp.Warp-Stable' was running; will relaunch after installation.\nQuitting application 'dev.warp.Warp-Stable'...\nApplication 'dev.warp.Warp-Stable' quit successfully.\nRelaunching application 'dev.warp.Warp-Stable'...\nApplication 'dev.warp.Warp-Stable' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'dev.warp.Warp-Stable' was running; will relaunch after installation.",
+  "Quitting application 'dev.warp.Warp-Stable'...",
+  "Application 'dev.warp.Warp-Stable' quit successfully.",
+  "Relaunching application 'dev.warp.Warp-Stable'...",
+  "Application 'dev.warp.Warp-Stable' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "88815",
+   "path": "/Applications/Warp.app/Contents/MacOS/stable",
+   "on_disk": "1"
+  },
+  {
+   "pid": "88822",
+   "path": "/Applications/Warp.app/Contents/MacOS/stable",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/.warp.\nremoving /Users/<user>/Library/Application Scripts/2BBY89MBSN.dev.warp.\n/Users/<user>/Library/Application Support/dev.warp.Warp-Stable doesn't exist.\nremoving /Users/<user>/Library/Caches/dev.warp.Warp-Stable.\nremoving /Users/<user>/Library/Group Containers/2BBY89MBSN.dev.warp.\nremoving /Users/<user>/Library/Logs/warp.log.old.0.\nremoving /Users/<user>/Library/Logs/warp.log.\nremoving /Users/<user>/Library/Preferences/dev.warp.Warp-Stable.plist.\n/Users/<user>/Library/Saved Application State/dev.warp.Warp-Stable.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T23:19:39",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T03:19:30Z",
+  "restarted": "2026-12-01T00:09:06.40387Z",
+  "software_updated": "2026-12-01T03:19:07Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/warp_darwin-1987-230807.json"
+}
