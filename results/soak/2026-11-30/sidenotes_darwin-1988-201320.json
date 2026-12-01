@@ -1,0 +1,123 @@
+{
+ "slug": "sidenotes/darwin",
+ "host": 1988,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:13:20",
+ "catalog_version": "1.6.6",
+ "catalog_id": "32163b890a42",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:13:19Z",
+  "restarted": "2026-12-01T00:08:36.814489Z",
+  "software_updated": "2026-12-01T00:13:08Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 60397,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.6.6"
+ ],
+ "package_version": "1.6.6",
+ "context_after_install": {
+  "path": "/Applications/SideNotes.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/SideNotes.app/Contents/MacOS/SideNotes",
+  "bundle_id": "com.apptorium.SideNotes-paddle",
+  "versions": [
+   "1.6.6"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "es-paddle doesn't exist.\n/Users/<user>/Library/Application Support/SideNotes doesn't exist.\n/Users/<user>/Library/Caches/com.apptorium.SideNotes-paddle doesn't exist.\n/Users/<user>/Library/Containers/com.apptorium.SideNotes-paddle.ShareExtension--Paddle- doesn't exist.\n/Users/<user>/Library/Containers/com.apptorium.SideNotes-paddle.Widgets doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.apptorium.SideNotes-paddle* doesn't exist.\n/Users/<user>/Library/Preferences/com.apptorium.SideNotes-paddle.plist doesn't exist.\n/Users/<user>/Library/WebKit/com.apptorium.SideNotes-paddle doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 32,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "18812"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 32,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.apptorium.SideNotes-paddle' was running; will relaunch after installation.\nQuitting application 'com.apptorium.SideNotes-paddle'...\nApplication 'com.apptorium.SideNotes-paddle' did not quit.\nLast quit error: 52:56: execution error: SideNotes got an error: Can\u2019t continue quit. (-1708)\nStopping application 'com.apptorium.SideNotes-paddle'...\nApplication 'com.apptorium.SideNotes-paddle' stopped.\nRelaunching application 'com.apptorium.SideNotes-paddle'...\nApplication 'com.apptorium.SideNotes-paddle' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.apptorium.SideNotes-paddle' was running; will relaunch after installation.",
+  "Quitting application 'com.apptorium.SideNotes-paddle'...",
+  "Application 'com.apptorium.SideNotes-paddle' did not quit.",
+  "Last quit error: 52:56: execution error: SideNotes got an error: Can\u2019t continue quit. (-1708)",
+  "Stopping application 'com.apptorium.SideNotes-paddle'...",
+  "Application 'com.apptorium.SideNotes-paddle' stopped.",
+  "Relaunching application 'com.apptorium.SideNotes-paddle'...",
+  "Application 'com.apptorium.SideNotes-paddle' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "20107",
+   "path": "/Applications/SideNotes.app/Contents/MacOS/SideNotes",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: SideNotes got an error: Can\u2019t continue quit. (-1708)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: SideNotes got an error: Can\u2019t continue quit. (-1708))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "deNotes-paddle doesn't exist.\n/Users/<user>/Library/Application Support/SideNotes doesn't exist.\n/Users/<user>/Library/Caches/com.apptorium.SideNotes-paddle doesn't exist.\n/Users/<user>/Library/Containers/com.apptorium.SideNotes-paddle.ShareExtension--Paddle- doesn't exist.\n/Users/<user>/Library/Containers/com.apptorium.SideNotes-paddle.Widgets doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.apptorium.SideNotes-paddle* doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.apptorium.SideNotes-paddle.plist.\n/Users/<user>/Library/WebKit/com.apptorium.SideNotes-paddle doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T20:23:28",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T00:23:19Z",
+  "restarted": "2026-12-01T00:08:36.814489Z",
+  "software_updated": "2026-12-01T00:22:56Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sidenotes_darwin-1988-201320.json"
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "firefox@nightly/darwin",
+ "host": 1988,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:22:21",
+ "catalog_version": "163.0a1",
+ "catalog_id": "60cea75456e2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:22:19Z",
+  "restarted": "2026-12-01T00:08:36.814489Z",
+  "software_updated": "2026-12-01T03:21:46Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 20009,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": ">\n\t\t\t<string>/dev/disk5s3</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_Q0Upv8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFSX</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "163.0a1"
+ ],
+ "package_version": "163.0a1",
+ "context_after_install": {
+  "path": "/Applications/Firefox Nightly.app",
+  "bundle": "0:80 0775",
+  "executable": "0:80 0775",
+  "exe": "/Applications/Firefox Nightly.app/Contents/MacOS/firefox",
+  "bundle_id": "org.mozilla.nightly",
+  "versions": [
+   "163.0a1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "porter/firefox_* doesn't exist.\n/Users/<user>/Library/Application Support/Firefox doesn't exist.\n/Users/<user>/Library/Caches/Firefox doesn't exist.\n/Users/<user>/Library/Caches/Mozilla/updates/Applications/Firefox doesn't exist.\n/Users/<user>/Library/Caches/org.mozilla.firefox doesn't exist.\n/Users/<user>/Library/Preferences/org.mozilla.firefox.plist doesn't exist.\n/Users/<user>/Library/Preferences/org.mozilla.nightly.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.mozilla.firefox.savedState doesn't exist.\n/Users/<user>/Library/WebKit/org.mozilla.firefox doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "8802",
+   "8808",
+   "8817",
+   "8819",
+   "8820",
+   "8821",
+   "8823"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "-init: error retrieving current directory: getcwd: cannot access parent directories: Permission denied\nFirefox will reopen its windows and tabs for profile '/Users/<user>/Library/Application Support/Firefox/Profiles/c0hgv53j.default-nightly'.\nshell-init: error retrieving current directory: getcwd: cannot access parent directories: Permission denied\nCouldn't set Firefox to reopen its windows and tabs for profile '/Users/<user>/Library/Caches/Mozilla/updates/Applications/Firefox Nightly'.\nRelaunching application 'org.mozilla.nightly'...\nApplication 'org.mozilla.nightly' relaunched successfully.\n",
+ "open_reinstall_error_markers": [
+  "Permission denied"
+ ],
+ "open_reinstall_app_lines": [
+  "Application 'org.mozilla.nightly' was running; will relaunch after installation.",
+  "Quitting application 'org.mozilla.nightly'...",
+  "Application 'org.mozilla.nightly' quit successfully.",
+  "Relaunching application 'org.mozilla.nightly'...",
+  "Application 'org.mozilla.nightly' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "10823",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/firefox",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10836",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/crashhelper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10855",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/gpu-helper.app/Contents/MacOS/Firefox Nightly GPU Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10858",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10859",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10861",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10862",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10863",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10865",
+   "path": "/Applications/Firefox Nightly.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Support/CrashReporter/firefox_* doesn't exist.\nremoving /Users/<user>/Library/Application Support/Firefox.\nremoving /Users/<user>/Library/Caches/Firefox.\n/Users/<user>/Library/Caches/Mozilla/updates/Applications/Firefox doesn't exist.\n/Users/<user>/Library/Caches/org.mozilla.firefox doesn't exist.\n/Users/<user>/Library/Preferences/org.mozilla.firefox.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/org.mozilla.nightly.plist.\n/Users/<user>/Library/Saved Application State/org.mozilla.firefox.savedState doesn't exist.\n/Users/<user>/Library/WebKit/org.mozilla.firefox doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T23:32:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T03:32:28Z",
+  "restarted": "2026-12-01T00:08:36.814489Z",
+  "software_updated": "2026-12-01T03:32:16Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@nightly_darwin-1988-232221.json"
+}

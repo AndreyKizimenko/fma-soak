@@ -781,6 +781,158 @@
    "why": "quarter 1 (week of 2026-11-30)",
    "started": "2026-11-30T19:35:14",
    "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "sidenotes/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:13:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sidenotes_darwin-1988-201320.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cleanmymac/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:23:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cleanmymac_darwin-1988-202339.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "clickup/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:36:05",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/clickup_darwin-1988-203606.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "clipy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:49:13",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/clipy_darwin-1988-204913.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cmux/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:00:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/cmux_darwin-1988-210019.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "coconutbattery/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:15:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/coconutbattery_darwin-1988-211529.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "commander/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:26:20",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/commander_darwin-1988-212621.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "connect-fonts/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:38:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/connect-fonts_darwin-1988-213811.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "freefilesync/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:49:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/freefilesync_darwin-1988-214910.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "macs-fan-control/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:59:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/macs-fan-control_darwin-1988-215938.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "loopback/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:12:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/loopback_darwin-1988-221210.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "mellel/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:22:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mellel_darwin-1988-222214.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vernier-spectral-analysis/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:36:52",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/vernier-spectral-analysis_darwin-1988-223652.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "omnifocus/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:48:26",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/omnifocus_darwin-1988-224827.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "museeks/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:00:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/museeks_darwin-1988-230002.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "gemini/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:11:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gemini_darwin-1988-231119.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "firefox@nightly/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:22:21",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firefox@nightly_darwin-1988-232221.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "gog-galaxy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:32:41",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/gog-galaxy_darwin-1988-234855.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "goodsync/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T00:04:37",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/goodsync_darwin-1988-000438.json",
+   "cleanup": "removed"
   }
  ]
 }
