@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "libreoffice/windows": 60772
- },
- "harness_installed": {
-  "libreoffice/windows@859": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
