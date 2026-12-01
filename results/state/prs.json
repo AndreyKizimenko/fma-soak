@@ -1715,12 +1715,6 @@
    "zoom-arm64/windows": "pass"
   },
   "host_pending": [
-   "blender-arm64/windows",
-   "claude-arm64/windows",
-   "cursor-arm64/windows",
-   "docker-arm64/windows",
-   "firefox-arm64/windows",
-   "firefox@esr-arm64/windows",
    "git-arm64/windows",
    "github-desktop-arm64/windows",
    "google-chrome-arm64/windows",
@@ -1801,12 +1795,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 226 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/blender-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "claude-arm64/windows",
@@ -1832,12 +1826,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: msix installer can't be a custom package (qa.fleetdm.com takes .exe/.msi) (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/claude-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "cursor-arm64/windows",
@@ -1863,12 +1857,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 192 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cursor-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "docker-arm64/windows",
@@ -1894,12 +1888,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 538 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/docker-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "firefox-arm64/windows",
@@ -1925,12 +1919,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url( (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/firefox-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "firefox@esr-arm64/windows",
@@ -1956,12 +1950,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url( (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/firefox@esr-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "git-arm64/windows",
@@ -2492,7 +2486,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-01T05:13:12"
  },
  "56315": {
   "head": "b0a61f60f847b6d887ad384e7cf3b6441c7d4f38",
@@ -2514,15 +2509,7 @@
    "zoom@government/darwin": "pass"
   },
   "host_pending": [
-   "ableton-live-suite/darwin",
-   "adobe-dng-converter/darwin",
-   "cursorsense/darwin",
-   "cycling74-max/darwin",
-   "lm-studio/darwin",
-   "rstudio/windows",
-   "steermouse/darwin",
-   "zoom/darwin",
-   "zoom@government/darwin"
+   "rstudio/windows"
   ],
   "detail": {
    "pr": {
@@ -2554,13 +2541,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/ableton-live-suite/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "adobe-dng-converter/darwin",
@@ -2585,13 +2572,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/adobe-dng-converter/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "cursorsense/darwin",
@@ -2616,13 +2603,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cursorsense/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "cycling74-max/darwin",
@@ -2647,13 +2634,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/cycling74-max/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "lm-studio/darwin",
@@ -2678,13 +2665,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/lm-studio/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "rstudio/windows",
@@ -2740,13 +2727,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/steermouse/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "zoom-rooms/darwin",
@@ -2802,13 +2789,13 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/zoom/darwin.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "zoom@government/darwin",
@@ -2833,16 +2820,17 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/zoom@government/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-01T05:14:57"
  },
  "42733": {
   "head": "66980a8bb78722374043bc4f89526c88ca57f417",
@@ -3910,7 +3898,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-01T05:16:42"
  },
  "60189": {
   "head": "bb4016e7d7d53dc4d079b9ac415071c0b96317ee",
@@ -3922,9 +3911,7 @@
   "apps": {
    "syncovery/darwin": "pass"
   },
-  "host_pending": [
-   "syncovery/darwin"
-  ],
+  "host_pending": [],
   "detail": {
    "pr": {
     "number": 60189,
@@ -3963,15 +3950,16 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": true,
+       "detail": "install \u00d72, detect, inventory, uninstall: pass (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/syncovery/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-01T05:18:27"
  }
 }
