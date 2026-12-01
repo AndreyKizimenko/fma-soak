@@ -98,7 +98,7 @@ jobs:
           echo "ref=$(jq -r .revision <<<"$v")" >> "$GITHUB_OUTPUT"; echo "ver=$(jq -r .version <<<"$v")" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { repository: fleetdm/fleet, ref: "${{ steps.rev.outputs.ref }}", path: fleetsrc, persist-credentials: false }
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with: { go-version-file: fleetsrc/go.mod, cache-dependency-path: fleetsrc/go.sum }
       - name: Build fleet + fleetctl (API only; no frontend bundle)
         working-directory: fleetsrc
