@@ -1,11 +1,12 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "qgis@ltr/windows": 60596
+  "qgis@ltr/windows": 60596,
+  "brave-browser/windows": 18243
  },
  "harness_installed": {
-  "docker/windows@861": true,
-  "qgis@ltr/windows@861": true
+  "qgis@ltr/windows@861": true,
+  "brave-browser/windows@861": true
  },
  "harness_pins": {}
 }
