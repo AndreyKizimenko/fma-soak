@@ -1,13 +1,23 @@
 {
- "brave-browser/windows": {
-  "slug": "brave-browser/windows",
+ "omnissa-horizon-client/windows": {
+  "slug": "omnissa-horizon-client/windows",
   "plat": "windows",
-  "record": "results/soak/2026-12-01/brave-browser_windows-861-010353.json",
+  "record": "results/soak/2026-12-01/omnissa-horizon-client_windows-861-013343.json",
   "items": [
-   "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000Core{758B3818-2CF6-4CE7-B91F-3F1A6E2C50B6}",
-   "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000UA{9CA3228E-C246-4484-8E0F-826E9E05B2F3}"
+   "dir:C:\\Program Files\\Omnissa",
+   "dir:C:\\Program Files\\WorkspaceONE",
+   "dir:C:\\Program Files\\ZoomVDIPluginManagement",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{5B61216F-D9E5-4492-9E23-774E272EAD77}",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}",
+   "service:OmnKsmNotifier",
+   "service:ZoomCptServiceForVDIPluginMgmt",
+   "service:omnksm",
+   "service:ws1etlm",
+   "task:\\ZoomVDIMGMTTaskUser"
   ],
-  "left_at": 1796102030.7649522,
-  "due": 1796103830.7649522
+  "left_at": 1796105728.8487954,
+  "due": 1796107528.8487954
  }
 }

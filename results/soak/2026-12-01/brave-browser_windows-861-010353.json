@@ -28,7 +28,16 @@
     "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000UA{9CA3228E-C246-4484-8E0F-826E9E05B2F3}"
    ]
   },
-  "recheck": "2 finding-kind item(s) left; rechecked from 01:43 before reporting"
+  "recheck": {
+   "at": "2026-12-01T02:15:39",
+   "minutes": 62,
+   "result": "cleared: all 2 gone 62 min after the uninstall",
+   "still": [],
+   "cleared": [
+    "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000Core{758B3818-2CF6-4CE7-B91F-3F1A6E2C50B6}",
+    "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000UA{9CA3228E-C246-4484-8E0F-826E9E05B2F3}"
+   ]
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
