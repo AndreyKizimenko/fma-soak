@@ -1,0 +1,119 @@
+{
+ "slug": "jasp/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:15:48",
+ "catalog_version": "0.99.0.0",
+ "catalog_id": "a9305e800f1e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:15:45Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T04:15:13Z"
+ },
+ "title_id": 60779,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 140,
+ "first_install_output_tail": "ey>\n\t\t\t<string>EFI</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.99"
+ ],
+ "package_version": "0.99.0.0",
+ "context_after_install": {
+  "path": "/Applications/JASP.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/JASP.app/Contents/MacOS/JASP",
+  "bundle_id": "org.jaspstats.jasp",
+  "versions": [
+   "0.99"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/.JASP doesn't exist.\n/Users/<user>/Library/Application Support/JASP doesn't exist.\n/Users/<user>/Library/Caches/JASP doesn't exist.\n/Users/<user>/Library/Preferences/org.jasp-stats.JASP.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.jasp-stats.jasp.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 123,
+ "second_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_mc7Fpf</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "14765"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 138,
+ "open_reinstall_output_tail": ">\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'org.jaspstats.jasp' was running; will relaunch after installation.\nQuitting application 'org.jaspstats.jasp'...\nApplication 'org.jaspstats.jasp' did not quit.\nLast quit error: 52:56: execution error: JASP got an error: Can\u2019t continue quit. (-1708)\nStopping application 'org.jaspstats.jasp'...\nApplication 'org.jaspstats.jasp' stopped.\nRelaunching application 'org.jaspstats.jasp'...\nApplication 'org.jaspstats.jasp' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'org.jaspstats.jasp' was running; will relaunch after installation.",
+  "Quitting application 'org.jaspstats.jasp'...",
+  "Application 'org.jaspstats.jasp' did not quit.",
+  "Last quit error: 52:56: execution error: JASP got an error: Can\u2019t continue quit. (-1708)",
+  "Stopping application 'org.jaspstats.jasp'...",
+  "Application 'org.jaspstats.jasp' stopped.",
+  "Relaunching application 'org.jaspstats.jasp'...",
+  "Application 'org.jaspstats.jasp' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "15151",
+   "path": "/Applications/JASP.app/Contents/MacOS/JASP",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: JASP got an error: Can\u2019t continue quit. (-1708)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: JASP got an error: Can\u2019t continue quit. (-1708))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Users/<user>/.JASP doesn't exist.\nremoving /Users/<user>/Library/Application Support/JASP.\nremoving /Users/<user>/Library/Caches/JASP.\n/Users/<user>/Library/Preferences/org.jasp-stats.JASP.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.jasp-stats.jasp.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-01T00:28:48",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:28:48Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T04:28:37Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/jasp_darwin-860-001548.json"
+}
