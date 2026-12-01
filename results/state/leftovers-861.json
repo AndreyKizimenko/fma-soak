@@ -1,0 +1,13 @@
+{
+ "brave-browser/windows": {
+  "slug": "brave-browser/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-01/brave-browser_windows-861-010353.json",
+  "items": [
+   "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000Core{758B3818-2CF6-4CE7-B91F-3F1A6E2C50B6}",
+   "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-931869457-683489797-4032596054-1000UA{9CA3228E-C246-4484-8E0F-826E9E05B2F3}"
+  ],
+  "left_at": 1796102030.7649522,
+  "due": 1796103830.7649522
+ }
+}
