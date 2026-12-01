@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "qemu/windows": 60599
+  "nordvpn/windows": 60769
  },
  "harness_installed": {
-  "qemu/windows@862": true
+  "nordvpn/windows@862": true
  }
 }
