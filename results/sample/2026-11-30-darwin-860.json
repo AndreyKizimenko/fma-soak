@@ -1389,6 +1389,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/raindropio_darwin-860-223155.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "sf-symbols/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T22:39:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sf-symbols_darwin-860-223919.json",
+   "cleanup": "removed"
   }
  ]
 }

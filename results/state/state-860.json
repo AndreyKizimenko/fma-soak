@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "sf-symbols/darwin": 60529
+  "naps2/darwin": 60543
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "sf-symbols/darwin@860": true
+  "naps2/darwin@860": true
  },
  "harness_pins": {}
 }
