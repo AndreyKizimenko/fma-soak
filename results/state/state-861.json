@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "nodejs/windows": 20554
+  "azure-functions-core-tools/windows": 60508
  },
  "harness_installed": {
   "docker/windows@861": true,
-  "nodejs/windows@861": true
+  "azure-functions-core-tools/windows@861": true
  },
  "harness_pins": {}
 }
