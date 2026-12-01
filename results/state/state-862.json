@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "omnissa-horizon-client/windows": 50043
+  "zoom-rooms/windows": 60446
  },
  "harness_installed": {
-  "omnissa-horizon-client/windows@862": true
+  "zoom-rooms/windows@862": true
  }
 }

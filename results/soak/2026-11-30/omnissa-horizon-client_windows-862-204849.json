@@ -1,0 +1,110 @@
+{
+ "slug": "omnissa-horizon-client/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:48:49",
+ "catalog_version": "8.20.1",
+ "catalog_id": "e2594c1345ec",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:48:48Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T00:48:23Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 50043,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 11,
+  "left": 3,
+  "items": {
+   "uninstall_key": [
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
+   ]
+  },
+  "recheck": "3 finding-kind item(s) left; rechecked from 21:28 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.20.1.43782309723",
+  "8.20.1"
+ ],
+ "package_version": "8.20.1",
+ "context_after_install": {
+  "install_locations": [
+   "",
+   "C:\\Program Files\\Omnissa\\Omnissa Horizon Client\\"
+  ],
+  "names": [
+   "Omnissa Horizon Client"
+  ],
+  "versions": [
+   "8.20.1",
+   "8.20.1.43782309723"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 92,
+ "first_uninstall_output_tail": "Found 2 matching uninstall entries\nRunning: MsiExec.exe /X{85E947A4-F693-4F76-80A1-2CA134271C6B} /quiet /norestart\nmsiexec exit code: 3010\nRemoving Burn bundle registry key: Microsoft.PowerShell.Core\\Registry::HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}\nBurn bundle registry key removed\n",
+ "first_uninstall_exit_code": 0,
+ "restarts_in_cycle": [
+  {
+   "after": "first_uninstall",
+   "result": "host not in restart.hosts",
+   "at": "2026-12-01T00:53:40+00:00"
+  },
+  {
+   "after": "second_uninstall",
+   "result": "host not in restart.hosts",
+   "at": "2026-12-01T00:58:09+00:00"
+  }
+ ],
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 106,
+ "second_uninstall_output_tail": "Found 1 matching uninstall entries\nRunning: MsiExec.exe /X{85E947A4-F693-4F76-80A1-2CA134271C6B} /quiet /norestart\nmsiexec exit code: 3010\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "needs_restart": "first_uninstall: exit code: 3010",
+ "finished": "2026-11-30T20:58:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T00:58:38Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T00:58:24Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/omnissa-horizon-client_windows-862-204849.json"
+}

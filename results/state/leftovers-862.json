@@ -9,5 +9,17 @@
   ],
   "left_at": 1796086127.3970368,
   "due": 1796087927.3970368
+ },
+ "omnissa-horizon-client/windows": {
+  "slug": "omnissa-horizon-client/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-11-30/omnissa-horizon-client_windows-862-204849.json",
+  "items": [
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}",
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
+  ],
+  "left_at": 1796086718.0207818,
+  "due": 1796088518.0207818
  }
 }
