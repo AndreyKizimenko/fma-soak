@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "enpass/darwin": 60775
+  "jasp/darwin": 60779
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "enpass/darwin@860": true
+  "jasp/darwin@860": true
  },
  "harness_pins": {}
 }
