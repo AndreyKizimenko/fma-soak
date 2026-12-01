@@ -2,12 +2,11 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "rsyncui/darwin": 60563
+  "recut/darwin": 60600
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true,
-  "rsyncui/darwin@860": true
+  "securesafe/darwin@860": true
  },
  "harness_pins": {}
 }
