@@ -1,0 +1,119 @@
+{
+ "slug": "discord/darwin",
+ "host": 1985,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:26:42",
+ "catalog_version": "0.0.424",
+ "catalog_id": "b89d3f2194d8",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:26:41Z",
+  "restarted": "2026-12-01T00:08:33.936037Z",
+  "software_updated": "2026-12-01T01:26:08Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 16687,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": ">/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_myUoS5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.0.424"
+ ],
+ "package_version": "0.0.424",
+ "context_after_install": {
+  "path": "/Applications/Discord.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Discord.app/Contents/MacOS/Discord",
+  "bundle_id": "com.hnc.Discord",
+  "versions": [
+   "0.0.424"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "brary/Caches/com.hnc.Discord.ShipIt doesn't exist.\n/Users/<user>/Library/Cookies/com.hnc.Discord.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.hnc.Discord doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.hnc.Discord.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.discord.discord.ShipIt.*.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.hnc.Discord.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.hnc.Discord.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.hnc.Discord.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": ">/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_LpwWwJ</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "57858"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 66,
+ "open_reinstall_output_tail": "/string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.hnc.Discord' was running; will relaunch after installation.\nQuitting application 'com.hnc.Discord'...\nApplication 'com.hnc.Discord' quit successfully.\nRelaunching application 'com.hnc.Discord'...\nApplication 'com.hnc.Discord' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.hnc.Discord' was running; will relaunch after installation.",
+  "Quitting application 'com.hnc.Discord'...",
+  "Application 'com.hnc.Discord' quit successfully.",
+  "Relaunching application 'com.hnc.Discord'...",
+  "Application 'com.hnc.Discord' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "58936",
+   "path": "/Applications/Discord.app/Contents/MacOS/Discord",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "r>/Library/Caches/com.hnc.Discord.ShipIt doesn't exist.\n/Users/<user>/Library/Cookies/com.hnc.Discord.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.hnc.Discord doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.hnc.Discord.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.discord.discord.ShipIt.*.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.hnc.Discord.helper.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.hnc.Discord.plist.\n/Users/<user>/Library/Saved Application State/com.hnc.Discord.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:39:15",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:39:06Z",
+  "restarted": "2026-12-01T00:08:33.936037Z",
+  "software_updated": "2026-12-01T01:38:33Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/discord_darwin-1985-212642.json"
+}

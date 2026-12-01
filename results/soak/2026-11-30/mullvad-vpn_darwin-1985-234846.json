@@ -1,0 +1,117 @@
+{
+ "slug": "mullvad-vpn/darwin",
+ "host": 1985,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:48:46",
+ "catalog_version": "2026.6",
+ "catalog_id": "475361cb6fa9",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:48:44Z",
+  "restarted": "2026-12-01T00:08:33.936037Z",
+  "software_updated": "2026-12-01T03:48:02Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 60753,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Mullvad VPN\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.6"
+ ],
+ "package_version": "2026.6",
+ "context_after_install": {
+  "path": "/Applications/Mullvad VPN.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Mullvad VPN.app/Contents/MacOS/Mullvad VPN",
+  "bundle_id": "net.mullvad.vpn",
+  "versions": [
+   "2026.6"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/dev/null || :\nForgot package 'net.mullvad.vpn' on '/'.\nsudo: /Applications/Mullvad VPN.app/Contents/Resources/mullvad-setup: command not found\nremoving /etc/mullvad-vpn.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.mullvad.vpn.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/Mullvad VPN doesn't exist.\n/Users/<user>/Library/Logs/Mullvad VPN doesn't exist.\n/Users/<user>/Library/Preferences/net.mullvad.vpn.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/net.mullvad.vpn.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Mullvad VPN\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "72092"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'net.mullvad.vpn' was running; will relaunch after installation.\nQuitting application 'net.mullvad.vpn'...\nApplication 'net.mullvad.vpn' quit successfully.\ninstaller: Package name is Mullvad VPN\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'net.mullvad.vpn'...\nApplication 'net.mullvad.vpn' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'net.mullvad.vpn' was running; will relaunch after installation.",
+  "Quitting application 'net.mullvad.vpn'...",
+  "Application 'net.mullvad.vpn' quit successfully.",
+  "Relaunching application 'net.mullvad.vpn'...",
+  "Application 'net.mullvad.vpn' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "73499",
+   "path": "/Applications/Mullvad VPN.app/Contents/MacOS/Mullvad VPN",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Mullvad VPN.app\" 2>/dev/null || :\nForgot package 'net.mullvad.vpn' on '/'.\nsudo: /Applications/Mullvad VPN.app/Contents/Resources/mullvad-setup: command not found\nremoving /etc/mullvad-vpn.\nremoving /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.mullvad.vpn.sfl3.\nremoving /Users/<user>/Library/Application Support/Mullvad VPN.\nremoving /Users/<user>/Library/Logs/Mullvad VPN.\n/Users/<user>/Library/Preferences/net.mullvad.vpn.helper.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/net.mullvad.vpn.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T00:00:11",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:00:02Z",
+  "restarted": "2026-12-01T00:08:33.936037Z",
+  "software_updated": "2026-12-01T03:59:40Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mullvad-vpn_darwin-1985-234846.json"
+}

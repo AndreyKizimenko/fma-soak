@@ -951,6 +951,158 @@
    "why": "quarter 1 (week of 2026-11-30)",
    "started": "2026-11-30T19:37:07",
    "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "google-gemini/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T20:12:18",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/google-gemini_darwin-1985-201218.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-outlook/darwin",
+   "why": "priority daily: last cycled 23 h ago",
+   "started": "2026-11-30T20:25:34",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/microsoft-outlook_darwin-1985-203950.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "netiquette/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T20:54:35",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/netiquette_darwin-1985-205435.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "firealpaca/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:04:32",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/firealpaca_darwin-1985-210432.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "t3-code/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T21:15:22",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/t3-code_darwin-1985-211522.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "discord/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T21:26:42",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/discord_darwin-1985-212642.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "deezer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:39:18",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/deezer_darwin-1985-213918.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "orion/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T21:50:19",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/orion_darwin-1985-215020.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "netnewswire/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:00:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/netnewswire_darwin-1985-220007.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "threema/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T22:09:58",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/threema_darwin-1985-220958.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sqlpro-for-mssql/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:20:32",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sqlpro-for-mssql_darwin-1985-222032.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "textexpander/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:31:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/textexpander_darwin-1985-223115.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "github-copilot-app/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T22:41:42",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/github-copilot-app_darwin-1985-224142.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "omnissa-horizon-client/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T22:52:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/omnissa-horizon-client_darwin-1985-225202.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "mimecast/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T23:05:39",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mimecast_darwin-1985-230539.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sonos/darwin",
+   "why": "validator blind spot (ingester special-cases its cask)",
+   "started": "2026-11-30T23:15:53",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/sonos_darwin-1985-232709.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dockfix/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-11-30T23:38:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/dockfix_darwin-1985-233814.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "mullvad-vpn/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:48:46",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/mullvad-vpn_darwin-1985-234846.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dia/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-01T00:00:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/dia_darwin-1985-000014.json",
+   "cleanup": "removed"
   }
  ]
 }
