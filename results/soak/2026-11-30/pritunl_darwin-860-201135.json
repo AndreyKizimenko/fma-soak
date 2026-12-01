@@ -1,0 +1,120 @@
+{
+ "slug": "pritunl/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:11:35",
+ "catalog_version": "1.4.4823.50",
+ "catalog_id": "4ab4e053edb1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:11:33Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-11-30T23:34:10Z"
+ },
+ "title_id": 60393,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 3,
+  "left": 1,
+  "items": {
+   "helper": [
+    "/Library/PrivilegedHelperTools/pritunl-client"
+   ]
+  },
+  "recheck": "1 finding-kind item(s) left; rechecked from 20:49 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Pritunl\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.4.4823.50"
+ ],
+ "package_version": "1.4.4823.50",
+ "context_after_install": {
+  "path": "/Applications/Pritunl.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Pritunl.app/Contents/MacOS/Pritunl",
+  "bundle_id": "com.electron.pritunl",
+  "versions": [
+   "1.4.4823.50"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": " --only-files --files \"com.pritunl.pkg.Pritunl\" | sed \"s|^|//|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.pritunl.pkg.Pritunl\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.pritunl.pkg.Pritunl' on '/'.\n/Users/<user>/Library/Application Support/pritunl doesn't exist.\n/Users/<user>/Library/Caches/pritunl doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.pritunl* doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Pritunl\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2190"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "om.electron.pritunl' was running; will relaunch after installation.\nQuitting application 'com.electron.pritunl'...\nApplication 'com.electron.pritunl' quit successfully.\ninstaller: Package name is Pritunl\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.electron.pritunl'...\nAttempt 1 to relaunch application 'com.electron.pritunl' failed (exit 1): LSCopyApplicationURLsForBundleIdentifier() failed while trying to determine the application with bundle identifier com.electron.pritunl.\nApplication 'com.electron.pritunl' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.electron.pritunl' was running; will relaunch after installation.",
+  "Quitting application 'com.electron.pritunl'...",
+  "Application 'com.electron.pritunl' quit successfully.",
+  "Relaunching application 'com.electron.pritunl'...",
+  "Attempt 1 to relaunch application 'com.electron.pritunl' failed (exit 1): LSCopyApplicationURLsForBundleIdentifier() failed while trying to determine the applic",
+  "Application 'com.electron.pritunl' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2338",
+   "path": "/Applications/Pritunl.app/Contents/MacOS/Pritunl",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 32,
+ "second_uninstall_output_tail": "gutil --only-files --files \"com.pritunl.pkg.Pritunl\" | sed \"s|^|//|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.pritunl.pkg.Pritunl\" | sed \"s|^|//|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"//Applications\" 2>/dev/null || :\nForgot package 'com.pritunl.pkg.Pritunl' on '/'.\nremoving /Users/<user>/Library/Application Support/pritunl.\n/Users/<user>/Library/Caches/pritunl doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.electron.pritunl.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T20:19:15",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T00:19:15Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T00:18:54Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/pritunl_darwin-860-201135.json",
+ "crosshost_of": "soak/2026-11-30/pritunl_darwin-1984-175438.json"
+}

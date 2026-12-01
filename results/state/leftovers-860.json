@@ -1,0 +1,12 @@
+{
+ "pritunl/darwin": {
+  "slug": "pritunl/darwin",
+  "plat": "darwin",
+  "record": "results/soak/2026-11-30/pritunl_darwin-860-201135.json",
+  "items": [
+   "/Library/PrivilegedHelperTools/pritunl-client"
+  ],
+  "left_at": 1796084355.7584157,
+  "due": 1796086155.7584157
+ }
+}
