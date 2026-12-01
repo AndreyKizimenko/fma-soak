@@ -9,6 +9,10 @@
   {
    "shape": "leftover",
    "msg": "the uninstall left 3 items the install created, still there 33 min later: key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 3 items the install created, still there 228 min later: key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}, key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
   }
  ],
  "host_at_start": {
@@ -36,8 +40,8 @@
    ]
   },
   "recheck": {
-   "at": "2026-11-30T21:31:29",
-   "minutes": 33,
+   "at": "2026-12-01T00:46:15",
+   "minutes": 228,
    "result": "still there: 3",
    "still": [
     "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}",

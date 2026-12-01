@@ -1,8 +1,6 @@
 {
- "harness_titles": {
-  "nordvpn/windows": 60769
- },
+ "harness_titles": {},
  "harness_installed": {
-  "nordvpn/windows@862": true
+  "qgis@ltr/windows@862": true
  }
 }
