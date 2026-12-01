@@ -9,6 +9,10 @@
   {
    "shape": "leftover",
    "msg": "the uninstall left 1 item the install created, still there 35 min later: /Library/PrivilegedHelperTools/pritunl-client"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 270 min later: /Library/PrivilegedHelperTools/pritunl-client"
   }
  ],
  "host_at_start": {
@@ -33,8 +37,8 @@
    ]
   },
   "recheck": {
-   "at": "2026-11-30T20:54:00",
-   "minutes": 35,
+   "at": "2026-12-01T00:48:49",
+   "minutes": 270,
    "result": "still there: 1",
    "still": [
     "/Library/PrivilegedHelperTools/pritunl-client"

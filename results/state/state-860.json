@@ -2,12 +2,11 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "jasp/darwin": 60779
+  "gog-galaxy/darwin": 60794
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true,
-  "jasp/darwin@860": true
+  "securesafe/darwin@860": true
  },
  "harness_pins": {}
 }
