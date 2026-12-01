@@ -1,0 +1,95 @@
+{
+ "slug": "azure-cli/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:40:32",
+ "catalog_version": "2.93.0",
+ "catalog_id": "5e75e884dd86",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:40:30Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T01:40:04Z"
+ },
+ "title_id": 60470,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 169,
+ "first_install_output_tail": "\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (44:A8) [01:43:43:141]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (44:A8) [01:43:43:141]: Destroying RemoteAPI object.\r\nMSI (s) (44:B4) [01:43:43:143]: Custom Action Manager thread ending.\r\nMSI (c) (30:F4) [01:43:43:145]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (30:F4) [01:43:43:147]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  1:43:43 ===\r\n\r\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  1:43:43 ===",
+  "=== Verbose logging stopped: 12/1/2026  1:43:43 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.93.0"
+ ],
+ "package_version": "2.93.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Microsoft Azure CLI (64-bit)"
+  ],
+  "versions": [
+   "2.93.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 199,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 168,
+ "second_install_output_tail": "\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (44:88) [01:52:02:622]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (44:88) [01:52:02:622]: Destroying RemoteAPI object.\r\nMSI (s) (44:DC) [01:52:02:622]: Custom Action Manager thread ending.\r\nMSI (c) (F8:B0) [01:52:02:625]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (F8:B0) [01:52:02:627]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  1:52:02 ===\r\n\r\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  1:52:02 ===",
+  "=== Verbose logging stopped: 12/1/2026  1:52:02 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 198,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "flaky: findings on the first run, clean on the retry",
+ "finished": "2026-11-30T21:56:58",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:56:56Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T01:56:45Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azure-cli_windows-861-214032.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/azure-cli_windows-861-212401.json"
+}

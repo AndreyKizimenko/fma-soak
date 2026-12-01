@@ -1,0 +1,92 @@
+{
+ "slug": "nextcloud/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T21:57:00",
+ "catalog_version": "35.0.5",
+ "catalog_id": "57ff7ac96ef7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T01:56:59Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T01:56:45Z"
+ },
+ "title_id": 60492,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (44:A0) [01:58:29:851]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (44:A0) [01:58:29:858]: Destroying RemoteAPI object.\r\nMSI (s) (44:D0) [01:58:29:858]: Custom Action Manager thread ending.\r\nMSI (c) (B4:58) [01:58:29:861]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B4:58) [01:58:29:861]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  1:58:29 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  1:58:29 ===",
+  "=== Verbose logging stopped: 12/1/2026  1:58:29 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "35.0.5.20261130"
+ ],
+ "package_version": "35.0.5",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Nextcloud"
+  ],
+  "versions": [
+   "35.0.5.20261130"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 61,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (44:A0) [02:01:51:814]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (44:A0) [02:01:51:818]: Destroying RemoteAPI object.\r\nMSI (s) (44:F8) [02:01:51:820]: Custom Action Manager thread ending.\r\nMSI (c) (4C:D4) [02:01:51:822]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (4C:D4) [02:01:51:824]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  2:01:51 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  2:01:51 ===",
+  "=== Verbose logging stopped: 12/1/2026  2:01:51 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T22:04:52",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T02:04:50Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T02:04:39Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nextcloud_windows-861-215700.json"
+}
