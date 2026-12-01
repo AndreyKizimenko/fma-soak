@@ -1,0 +1,126 @@
+{
+ "slug": "gog-galaxy/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:49:21",
+ "catalog_version": "2.1.13.85",
+ "catalog_id": "19275bfce3d9",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory shows ['2.1.13'] after installing 2.1.13.85; the patch query passes, so only the version Fleet displays is behind"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:49:17Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T04:28:37Z"
+ },
+ "title_id": 60794,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is GOG Galaxy\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.1.13"
+ ],
+ "package_version": "2.1.13.85",
+ "context_after_install": {
+  "path": "/Applications/GOG Galaxy.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/GOG Galaxy.app/Contents/MacOS/GOG Galaxy",
+  "bundle_id": "com.gog.galaxy",
+  "versions": [
+   "2.1.13"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "cher\nRemoving launchctl service com.gog.galaxy.ClientService\nRemoving launchctl service com.gog.galaxy.commservice\n/Library/LaunchDaemons/com.gog.galaxy.ClientService.plist doesn't exist.\n/Library/PrivilegedHelperTools/com.gog.galaxy.ClientService doesn't exist.\nremoving /Users/Shared/GOG.com.\n/Users/<user>/Library/Application Support/GOG.com doesn't exist.\n/Users/<user>/Library/Preferences/com.gog.galaxy.cef.renderer.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.gog.galaxy.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.gog.galaxy.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is GOG Galaxy\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "21730"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 168,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.gog.galaxy' was running; will relaunch after installation.\nQuitting application 'com.gog.galaxy'...\nApplication 'com.gog.galaxy' did not quit.\nLast quit error: 52:56: execution error: GOG Galaxy got an error: AppleEvent timed out. (-1712)\nStopping application 'com.gog.galaxy'...\nApplication 'com.gog.galaxy' stopped.\ninstaller: Package name is GOG Galaxy\ninstaller: Installing at base path /\ninstaller: The install was successful.\nRelaunching application 'com.gog.galaxy'...\nApplication 'com.gog.galaxy' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.gog.galaxy' was running; will relaunch after installation.",
+  "Quitting application 'com.gog.galaxy'...",
+  "Application 'com.gog.galaxy' did not quit.",
+  "Last quit error: 52:56: execution error: GOG Galaxy got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'com.gog.galaxy'...",
+  "Application 'com.gog.galaxy' stopped.",
+  "Relaunching application 'com.gog.galaxy'...",
+  "Application 'com.gog.galaxy' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "22128",
+   "path": "/Applications/GOG Galaxy.app/Contents/MacOS/GOG Galaxy",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: GOG Galaxy got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: GOG Galaxy got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "oLauncher\nRemoving launchctl service com.gog.galaxy.ClientService\nRemoving launchctl service com.gog.galaxy.commservice\n/Library/LaunchDaemons/com.gog.galaxy.ClientService.plist doesn't exist.\n/Library/PrivilegedHelperTools/com.gog.galaxy.ClientService doesn't exist.\nremoving /Users/Shared/GOG.com.\nremoving /Users/<user>/Library/Application Support/GOG.com.\n/Users/<user>/Library/Preferences/com.gog.galaxy.cef.renderer.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.gog.galaxy.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.gog.galaxy.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-12-01T01:01:05",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T05:00:55Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T05:00:44Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-01/evidence/gog-galaxy_darwin-860-004921-library.png",
+  "inventory": "results/soak/2026-12-01/evidence/gog-galaxy_darwin-860-004921-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/gog-galaxy_darwin-860-004921.json"
+}
