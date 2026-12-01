@@ -2,9 +2,10 @@
  "first_seen": {
   "leftover herdr/darwin@860": "2026-11-24T15:32:22",
   "leftover docker/windows@861": "2026-11-30T19:53:15",
-  "leftover adobe-acrobat-reader/windows@863": "2026-11-30T19:53:15",
-  "leftover another-redis-desktop-manager/windows@859": "2026-11-30T19:53:15",
-  "leftover securesafe/darwin@860": "2026-11-30T19:53:15"
+  "leftover securesafe/darwin@860": "2026-11-30T19:53:15",
+  "leftover jasp/darwin@860": "2026-12-01T00:46:00",
+  "leftover qgis@ltr/windows@861": "2026-12-01T00:46:00",
+  "leftover nordvpn/windows@862": "2026-12-01T00:46:00"
  },
  "last_digest": "2026-11-30"
 }

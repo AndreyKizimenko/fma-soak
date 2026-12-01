@@ -519,3 +519,4 @@
 {"at": "2026-11-30T20:10:08", "build": "5.0.0-rc.2611301918 (25457173c7)", "main_version": "1.23.1", "fleet_version": null, "host_versions": ["1.23.1"], "policy": null, "upcoming": []}
 {"at": "2026-11-30T22:14:57", "build": "5.0.0-rc.2611301918 (25457173c7)", "main_version": "1.23.1", "fleet_version": null, "host_versions": ["1.23.1"], "policy": null, "upcoming": []}
 {"at": "2026-12-01T00:19:32", "build": "5.0.0-rc.2611301918 (25457173c7)", "main_version": "1.23.1", "fleet_version": null, "host_versions": ["1.23.1"], "policy": null, "upcoming": []}
+{"at": "2026-12-01T00:47:00", "build": "5.0.0-rc.2611301918 (25457173c7)", "main_version": "1.23.1", "fleet_version": null, "host_versions": ["1.23.1"], "policy": null, "upcoming": []}
