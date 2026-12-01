@@ -1,0 +1,112 @@
+{
+ "slug": "omnissa-horizon-client/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T01:54:18",
+ "catalog_version": "8.20.1",
+ "catalog_id": "e2594c1345ec",
+ "findings": [
+  {
+   "shape": "S3",
+   "msg": "before it was installed, Fleet lists it as installed ['8.20.1.43782309723']: another app's inventory matches this title (#51299 shape)"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as None"
+  },
+  {
+   "shape": "harness",
+   "msg": "presence unknown after first_present_after_uninstall, second_present_after_install, second_present_after_uninstall (host didn't answer the live query)"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T05:54:17Z",
+  "restarted": "2026-12-01T02:09:45.293322Z",
+  "software_updated": "2026-12-01T05:53:41Z"
+ },
+ "title_id": 50043,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [
+  "8.20.1.43782309723"
+ ],
+ "console_admin": true,
+ "leftovers": {
+  "ok": false,
+  "seconds": 441,
+  "error": "snapshot 2: host didn't answer the live query"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.20.1.43782309723",
+  "8.20.1"
+ ],
+ "package_version": "8.20.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Omnissa\\Omnissa Horizon Client\\"
+  ],
+  "names": [
+   "Omnissa Horizon Client"
+  ],
+  "versions": [
+   "8.20.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "Found 2 matching uninstall entries\nRunning: MsiExec.exe /X{85E947A4-F693-4F76-80A1-2CA134271C6B} /quiet /norestart\nmsiexec exit code: 3010\n",
+ "first_uninstall_exit_code": 0,
+ "restarts_in_cycle": [
+  {
+   "after": "first_uninstall",
+   "result": "restarted, but the host didn't come back online",
+   "at": "2026-12-01T06:55:31+00:00"
+  }
+ ],
+ "first_present_after_uninstall": null,
+ "second_install_request": 0,
+ "second_install_error": "no answer to POST (not retried, it may have reached the server): TimeoutError: The read operation timed out",
+ "second_present_after_install": null,
+ "second_uninstall_request": 0,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": null,
+ "second_present_after_uninstall": null,
+ "presence_query_errors": [
+  "524 error code: 524\n",
+  "502 error code: 502\n",
+  "524 error code: 524\n",
+  "524 error code: 524\n",
+  "524 error code: 524\n",
+  "408 read tcp 10.28.161.208:8080->10.26.21.3:34918: i/o timeout",
+  "408 read tcp 10.28.161.208:8080->10.25.175.5:47144: i/o timeout",
+  "524 error code: 524\n",
+  "408 read tcp 10.28.161.208:8080->10.26.43.135:50804: i/o timeout",
+  "524 error code: 524\n",
+  "524 error code: 524\n",
+  "524 error code: 524\n"
+ ],
+ "outcome": "findings",
+ "needs_restart": "first_uninstall: exit code: 3010",
+ "finished": "2026-12-01T05:51:06",
+ "host_at_end": {
+  "status": null,
+  "seen": null,
+  "restarted": null,
+  "software_updated": null
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-01/evidence/omnissa-horizon-client_windows-859-015418-library.png",
+  "inventory": "results/soak/2026-12-01/evidence/omnissa-horizon-client_windows-859-015418-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/omnissa-horizon-client_windows-859-015418.json"
+}
