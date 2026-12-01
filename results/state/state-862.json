@@ -1,8 +1,6 @@
 {
  "harness_titles": {
-  "pycharm-ce/windows": 60544
+  "proxyman/windows": 60570
  },
- "harness_installed": {
-  "pycharm-ce/windows@862": true
- }
+ "harness_installed": {}
 }
