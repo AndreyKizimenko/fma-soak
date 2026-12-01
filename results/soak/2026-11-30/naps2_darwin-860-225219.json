@@ -1,0 +1,117 @@
+{
+ "slug": "naps2/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T22:52:19",
+ "catalog_version": "8.6.1",
+ "catalog_id": "a915f6f088d7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T02:52:16Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T02:51:23Z"
+ },
+ "title_id": 60543,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is NAPS2\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.6.1"
+ ],
+ "package_version": "8.6.1",
+ "context_after_install": {
+  "path": "/Applications/NAPS2.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/NAPS2.app/Contents/MacOS/NAPS2",
+  "bundle_id": "com.naps2.desktop",
+  "versions": [
+   "8.6.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "desktop\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.naps2.desktop\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/NAPS2.app\" 2>/dev/null || :\nForgot package 'com.naps2.desktop' on '/'.\n/Users/<user>/.config/NAPS2 doesn't exist.\n/Users/<user>/Library/Preferences/com.naps2.desktop.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.naps2.desktop.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is NAPS2\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "75716",
+   "75719"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.naps2.desktop' was running; will relaunch after installation.\nQuitting application 'com.naps2.desktop'...\nApplication 'com.naps2.desktop' quit successfully.\ninstaller: Package name is NAPS2\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.naps2.desktop'...\nApplication 'com.naps2.desktop' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.naps2.desktop' was running; will relaunch after installation.",
+  "Quitting application 'com.naps2.desktop'...",
+  "Application 'com.naps2.desktop' quit successfully.",
+  "Relaunching application 'com.naps2.desktop'...",
+  "Application 'com.naps2.desktop' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "75770",
+   "path": "/Applications/NAPS2.app/Contents/MacOS/NAPS2",
+   "on_disk": "1"
+  },
+  {
+   "pid": "75771",
+   "path": "/Applications/NAPS2.app/Contents/MacOS/NAPS2",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "aps2.desktop\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo pkgutil --only-dirs --files \"com.naps2.desktop\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/sudo -u root -E -- /usr/bin/xargs -0 -- /bin/rm -rf\nsudo rmdir -p \"/Applications/NAPS2.app\" 2>/dev/null || :\nForgot package 'com.naps2.desktop' on '/'.\nremoving /Users/<user>/.config/NAPS2.\n/Users/<user>/Library/Preferences/com.naps2.desktop.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.naps2.desktop.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T22:58:37",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T02:58:27Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-01T02:58:26Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/naps2_darwin-860-225219.json"
+}
