@@ -1,4 +1,8 @@
 {
- "harness_titles": {},
- "harness_installed": {}
+ "harness_titles": {
+  "cyberduck/windows": 18260
+ },
+ "harness_installed": {
+  "cyberduck/windows@862": true
+ }
 }
