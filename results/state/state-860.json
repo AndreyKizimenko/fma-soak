@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "microsoft-edge/darwin": 13127
+  "shifty/darwin": 60842
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "microsoft-edge/darwin@860": true
+  "shifty/darwin@860": true
  },
  "harness_pins": {}
 }

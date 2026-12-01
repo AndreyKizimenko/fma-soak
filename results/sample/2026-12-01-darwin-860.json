@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-01",
+ "platform": "darwin",
+ "host": 860,
+ "day_seed": "2026-12-01-darwin",
+ "picks": [
+  {
+   "slug": "microsoft-edge/darwin",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-12-01T01:36:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/microsoft-edge_darwin-860-013619.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "spamsieve/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T01:47:10",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/spamsieve_darwin-860-014710.json",
+   "cleanup": "removed"
+  }
+ ]
+}
