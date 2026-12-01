@@ -1437,6 +1437,22 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/klokki_darwin-860-233035.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "recut/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:40:54",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/recut_darwin-860-234055.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "nitro-pdf-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-11-30T23:48:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/nitro-pdf-pro_darwin-860-234819.json",
+   "cleanup": "removed"
   }
  ]
 }
