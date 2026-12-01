@@ -1353,6 +1353,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/imageglass_windows-862-214613.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "power-automate/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-11-30T21:53:31",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/power-automate_windows-862-221101.json",
+   "cleanup": "removed"
   }
  ]
 }
