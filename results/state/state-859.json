@@ -2,6 +2,8 @@
  "harness_titles": {
   "antigravity-ide/windows": 60565
  },
- "harness_installed": {},
+ "harness_installed": {
+  "antigravity-ide/windows@859": true
+ },
  "harness_pins": {}
 }
