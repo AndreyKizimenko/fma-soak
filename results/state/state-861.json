@@ -3,7 +3,8 @@
   "miro/windows": 60027
  },
  "harness_installed": {
-  "docker/windows@861": true
+  "docker/windows@861": true,
+  "azul-zulu-25-jdk/windows@861": true
  },
  "harness_pins": {}
 }
