@@ -1,11 +1,11 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "azure-functions-core-tools/windows": 60508
+  "bdash/windows": 60517
  },
  "harness_installed": {
   "docker/windows@861": true,
-  "azure-functions-core-tools/windows@861": true
+  "bdash/windows@861": true
  },
  "harness_pins": {}
 }
