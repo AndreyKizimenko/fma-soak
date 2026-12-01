@@ -1,0 +1,115 @@
+{
+ "slug": "proxyman/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:10:27",
+ "catalog_version": "26.3.0",
+ "catalog_id": "7ced0d25a107",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:10:26Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T03:10:11Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60570,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Proxyman for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26.3.0"
+ ],
+ "package_version": "26.3.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Proxyman 26.3.0"
+  ],
+  "versions": [
+   "26.3.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 76,
+ "first_uninstall_output_tail": "Removing 'Proxyman 26.3.0' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-317055473-2139834807-2198717243-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\1c658a2b-63bd-5737-96bf-d2b01fd7d360)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\Proxyman\\Uninstall Proxyman.exe /currentuser /S\n  Uninstall exit code: 0\n  Running as <host>\\<user>: C:\\WINDOWS\\System32\\cmd.exe /d /c del /f /q \"C:\\Users\\<user>\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Proxyman.lnk\" \"C:\\Users\\<user>\\Desktop\\Proxyman.lnk\"\nProxyman removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Proxyman for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "4324",
+   "8752",
+   "11032",
+   "11768",
+   "12084",
+   "12764"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 183,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling Proxyman for <host>\\<user>\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "3020",
+   "8364",
+   "9504",
+   "12248",
+   "13092",
+   "14776"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "Removing 'Proxyman 26.3.0' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-317055473-2139834807-2198717243-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\1c658a2b-63bd-5737-96bf-d2b01fd7d360)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\Proxyman\\Uninstall Proxyman.exe /currentuser /S\n  Uninstall exit code: 0\nProxyman removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T23:23:14",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T03:23:12Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-01T03:22:50Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/proxyman_windows-862-231027.json"
+}
