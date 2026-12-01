@@ -1,0 +1,103 @@
+{
+ "slug": "reaper/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:18:00",
+ "catalog_version": "7.86",
+ "catalog_id": "d0ee46060575",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:17:59Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T03:17:45Z"
+ },
+ "title_id": 60583,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\nStarting REAPER install with: /S\nInstall exit code: 1223\nExit code 1223 is a documented REAPER success code; treating as success.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.86"
+ ],
+ "package_version": "7.86",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\REAPER (x64)"
+  ],
+  "names": [
+   "REAPER (x64)"
+  ],
+  "versions": [
+   "7.86"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\REAPER (x64)\\Uninstall.exe\nUninstall args: /S\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\nStarting REAPER install with: /S\nInstall exit code: 1223\nExit code 1223 is a documented REAPER success code; treating as success.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "8008"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStarting REAPER install with: /S\nInstall exit code: 1223\nExit code 1223 is a documented REAPER success code; treating as success.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "8008",
+   "path": "C:\\Program Files\\REAPER (x64)\\reaper.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\REAPER (x64)\\Uninstall.exe\nUninstall args: /S\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T23:25:24",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T03:25:24Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T03:25:00Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/reaper_windows-861-231800.json"
+}

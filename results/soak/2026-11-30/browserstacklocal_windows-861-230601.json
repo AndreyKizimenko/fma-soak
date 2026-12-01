@@ -1,0 +1,94 @@
+{
+ "slug": "browserstacklocal/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T23:06:01",
+ "catalog_version": "3.7.8",
+ "catalog_id": "f42a10dd1953",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T03:05:59Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T03:05:35Z"
+ },
+ "title_id": 60566,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (1C:FC) [03:06:42:625]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (1C:FC) [03:06:42:627]: Destroying RemoteAPI object.\r\nMSI (s) (1C:44) [03:06:42:627]: Custom Action Manager thread ending.\r\nMSI (c) (98:7C) [03:06:42:631]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (98:7C) [03:06:42:631]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  3:06:42 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  3:06:42 ===",
+  "=== Verbose logging stopped: 12/1/2026  3:06:42 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.7.8"
+ ],
+ "package_version": "3.7.8",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "BrowserStackLocal"
+  ],
+  "versions": [
+   "3.7.8"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (1C:E8) [03:09:16:940]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (1C:E8) [03:09:16:942]: Destroying RemoteAPI object.\r\nMSI (s) (1C:1C) [03:09:16:942]: Custom Action Manager thread ending.\r\nMSI (c) (F4:D0) [03:09:16:944]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (F4:D0) [03:09:16:946]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/1/2026  3:09:16 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/1/2026  3:09:16 ===",
+  "=== Verbose logging stopped: 12/1/2026  3:09:16 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-11-30T23:11:31",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T03:11:29Z",
+  "restarted": "2026-11-30T01:29:03.083298Z",
+  "software_updated": "2026-12-01T03:11:07Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/browserstacklocal_windows-861-230601.json"
+}
