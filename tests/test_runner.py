@@ -195,3 +195,37 @@ class Build(unittest.TestCase):
         with mock.patch.object(runner, "api", return_value=(410, {"message": "Gone"})):
             with self.assertRaises(RuntimeError):
                 runner.build()
+
+
+class FmaTrash(unittest.TestCase):
+    """FMA macOS uninstalls move app data to the console user's Trash; 865 filled up with it (2026-11-29)."""
+
+    def test_pattern_matches_only_the_uninstall_scripts_names(self):
+        import re
+        rx = re.compile(runner.FMA_TRASH_RE + "$")
+        for name in ("com.postmanlabs.mac.ShipIt_2026-11-28-1795832359_99163", "Postman_2026-11-28-1795832359_99163_2",
+                     "net.whatsapp.WhatsApp_2026-11-24-1795526617_28361_1"):
+            self.assertTrue(rx.match("/Users/admin/.Trash/" + name), name)
+        for name in ("My Photos", "report_final.pdf", "notes_2026-11-22.txt", "backup_2026-11-22"):
+            self.assertFalse(rx.match("/Users/admin/.Trash/" + name), name)
+
+    def test_script_keeps_recent_items_and_nul_separators(self):
+        s = runner.trash_sweep_script(60)
+        self.assertIn("-cmin +60", s)
+        self.assertIn("tr -cd '\\0'", s)
+        self.assertNotIn("\x00", s)
+
+    def test_refetch_only_when_something_went(self):
+        with mock.patch.object(runner, "run_script", return_value={"output": "swept 12 4021\n"}), \
+             mock.patch.object(runner, "api", return_value=(200, {})) as api:
+            self.assertEqual(runner.empty_fma_trash(865), (12, 4021))
+        api.assert_called_once_with("POST", "/hosts/865/refetch")
+        with mock.patch.object(runner, "run_script", return_value={"output": "swept 0 0\n"}), \
+             mock.patch.object(runner, "api") as api:
+            self.assertEqual(runner.empty_fma_trash(865), (0, 0))
+        api.assert_not_called()
+
+    def test_off_switch(self):
+        with mock.patch.dict(runner.CFG, {"trash": {"sweep": False}}), mock.patch.object(runner, "run_script") as rs:
+            self.assertIsNone(runner.empty_fma_trash(865))
+        rs.assert_not_called()

@@ -247,6 +247,50 @@ def run_script(host, body, timeout=900, raw=False):
     return {"execution_id": eid, "error": "no result in time"}
 
 
+# What the FMA macOS uninstall scripts' trash() names an item it moves to the console user's Trash (Homebrew's `zap
+# trash:`): <name>_<YYYY-MM-DD>-<epoch>_<random>[_<n>]. Nobody empties a soak host's Trash, so every cycle's app data
+# stayed: 865 had 4,140 such items (37 GB, Postman's 672 MB ShipIt cache once per cycle) and fell below disk.min_gb on
+# 2026-11-29, which skipped every cycle there, the Fleet 5 canaries included.
+FMA_TRASH_RE = r".*/[^/]+_[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]+_[0-9]+(_[0-9]+)?"
+
+
+def trash_sweep_script(min_age_minutes):
+    """macOS: remove only items in /Users/*/.Trash named like the FMA uninstall's trash() output, moved there at least
+    min_age_minutes ago (ctime: mv keeps an item's mtime, the rename sets its ctime). Prints "swept <n> <MB>"."""
+    return f"""#!/bin/sh
+n=0; mb=0
+for t in /Users/*/.Trash; do
+  [ -d "$t" ] || continue
+  find -E "$t" -mindepth 1 -maxdepth 1 -regex '{FMA_TRASH_RE}' -cmin +{int(min_age_minutes)} -print0 2>/dev/null > "/tmp/fma-trash.$$"
+  [ -s "/tmp/fma-trash.$$" ] || {{ rm -f "/tmp/fma-trash.$$"; continue; }}
+  s=$(xargs -0 du -sm < "/tmp/fma-trash.$$" 2>/dev/null | awk '{{s+=$1}} END {{print s+0}}')
+  c=$(tr -cd '\\0' < "/tmp/fma-trash.$$" | wc -c | tr -d ' ')
+  xargs -0 rm -rf < "/tmp/fma-trash.$$" 2>/dev/null
+  rm -f "/tmp/fma-trash.$$"
+  n=$((n + c)); mb=$((mb + s))
+done
+echo "swept $n $mb"
+"""
+
+
+def empty_fma_trash(host):
+    """Sweep the FMA uninstall leftovers out of a macOS soak host's Trash (trash_sweep_script); refetch the host when
+    anything went, so the disk gate (low_disk) reads the new free space. Returns (items, MB) or None."""
+    conf = CFG.get("trash", {})
+    if not conf.get("sweep", True):
+        return None
+    res = run_script(host, trash_sweep_script(conf.get("min_age_minutes", 60)), timeout=600)
+    m = re.search(r"swept (\d+) (\d+)", res.get("output") or "")
+    if not m:
+        print(f"trash sweep on {host}: no result ({res.get('error') or res.get('output', '')[:200]})")
+        return None
+    n, mb = int(m.group(1)), int(m.group(2))
+    print(f"trash sweep on {host}: {n} FMA uninstall item(s), {mb} MB")
+    if n:
+        api("POST", f"/hosts/{host}/refetch")
+    return n, mb
+
+
 def patch_closed_path(plat):
     return os.path.join(WS, "results", "state", f"patch-closed-{plat}.json")
 
@@ -1636,6 +1680,7 @@ def main():
     ap.add_argument("--update", action="store_true", help="run the update path (3.7) instead of the lifecycle cycle")
     ap.add_argument("--update-all", choices=["darwin", "windows"], help="update path for the FMA titles in the soak fleet with 2+ cached versions that are due (update_due); --host for another soak host's share")
     ap.add_argument("--cleanup", choices=["darwin", "windows"], help="uninstall apps an interrupted cycle left on the host")
+    ap.add_argument("--empty-trash", choices=["darwin"], help="remove the FMA uninstall scripts' items from the host's Trash (empty_fma_trash)")
     ap.add_argument("--online", choices=["darwin", "windows"], help="exit 0 once the platform's host is online, 3 if it stays offline")
     ap.add_argument("--until", type=datetime.datetime.fromisoformat,
                     help="--canaries / --update-all: start no app after this minus loop.cycle_budget_minutes")
@@ -1652,6 +1697,9 @@ def main():
         sys.exit(0 if wait_online(a.host or CFG["hosts"][a.online][0]) else 3)
     if a.cleanup:
         cleanup_leftovers(a.host or CFG["hosts"][a.cleanup][0])
+        return
+    if a.empty_trash:
+        empty_fma_trash(a.host or CFG["hosts"][a.empty_trash][0])
         return
     if a.update_all:
         st, d = api("GET", f"/software/fleet_maintained_apps?fleet_id={FID}&per_page=2000")

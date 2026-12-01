@@ -56,6 +56,7 @@ if [[ -n $host ]]; then
     exit $worst
   fi
   step runner.py --cleanup $plat --host $host
+  [[ $plat == darwin ]] && step runner.py --empty-trash darwin --host $host   # FMA uninstalls fill the Trash (865, 2026-11-29)
   step leftovers.py --recheck --host $host   # uninstall leftovers from an earlier pass that are due a second look
   if due update-$host $(cfg update_every_hours 12) && fits $(cfg update_budget_minutes 90) "update path"; then step runner.py --update-all $plat --host $host --until "$until"; mkdir -p $stamps && date +%s > $stamps/last-update-$host-$plat; fi
   fits $(cfg recheck_budget_minutes 60) "closed-bug recheck" && step recheck.py run --platform $plat --host $host
@@ -65,6 +66,7 @@ if [[ -n $host ]]; then
 fi
 if ! step runner.py --online $plat; then step digest.py; exit $worst; fi
 step runner.py --cleanup $plat   # apps an interrupted cycle left behind
+[[ $plat == darwin ]] && step runner.py --empty-trash darwin   # FMA uninstalls fill the Trash (865, 2026-11-29)
 step leftovers.py --recheck --platform $plat   # uninstall leftovers from an earlier pass that are due a second look
 # RC gate: a new build on the instance makes the canaries and the update path due now, so rc_report.py has them on
 # both builds within a pass or two
