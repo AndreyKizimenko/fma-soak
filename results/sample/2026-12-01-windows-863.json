@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-01",
+ "platform": "windows",
+ "host": 863,
+ "day_seed": "2026-12-01-windows",
+ "picks": [
+  {
+   "slug": "slack-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T00:46:22",
+   "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/slack-arm64_windows-863-004622.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "claude-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T00:46:25",
+   "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/claude-arm64_windows-863-004625.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "docker-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T00:46:28",
+   "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/docker-arm64_windows-863-004629.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "zoom-arm64/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-01T00:46:35",
+   "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/zoom-arm64_windows-863-004635.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "firefox@nightly-arm64/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-01T00:46:39",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/firefox@nightly-arm64_windows-863-004653.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "visual-studio-code-arm64/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-01T00:47:12",
+   "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/visual-studio-code-arm64_windows-863-004712.json",
+   "cleanup": "kept: not added by the harness"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "firefox@nightly-arm64/windows",
+ "host": 863,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:46:53",
+ "catalog_version": "163.2611.2909.0",
+ "catalog_id": "89ab0acf6635",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 409: variant shares its sibling's title (#57051): firefox@nightly/windows is already in the fleet: Conflict: Couldn't add software. Only one of Mozilla Firefox Nightly or Mozilla Firefox Nightly (ARM64) can be added to the same fleet."
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:46:47Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-12-01T03:48:45Z"
+ },
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-12-01T00:47:02",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:46:57Z",
+  "restarted": "2026-11-29T17:37:43.802646Z",
+  "software_updated": "2026-12-01T03:48:45Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-01/evidence/firefox@nightly-arm64_windows-863-004653-library.png",
+  "inventory": "results/soak/2026-12-01/evidence/firefox@nightly-arm64_windows-863-004653-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/firefox@nightly-arm64_windows-863-004653.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/firefox@nightly-arm64_windows-863-004639.json"
+}
