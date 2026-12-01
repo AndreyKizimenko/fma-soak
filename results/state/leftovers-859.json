@@ -1,0 +1,13 @@
+{
+ "infix-pdf-editor/windows": {
+  "slug": "infix-pdf-editor/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-11-30/infix-pdf-editor_windows-859-205454.json",
+  "items": [
+   "run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp",
+   "service:Printer Control"
+  ],
+  "left_at": 1796087210.1986961,
+  "due": 1796089010.1986961
+ }
+}
