@@ -1285,6 +1285,14 @@
    "why": "quarter 1 (week of 2026-11-30)",
    "started": "2026-11-30T19:36:27",
    "outcome": "error: HTTPError: HTTP Error 410: Gone"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "priority twice_daily: last cycled 36 h ago",
+   "started": "2026-11-30T20:26:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/slack_darwin-860-202647.json",
+   "cleanup": "kept: not added by the harness"
   }
  ]
 }
