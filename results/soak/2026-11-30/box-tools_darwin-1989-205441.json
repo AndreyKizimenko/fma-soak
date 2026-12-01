@@ -1,0 +1,122 @@
+{
+ "slug": "box-tools/darwin",
+ "host": 1989,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T20:54:41",
+ "catalog_version": "4.32",
+ "catalog_id": "ca89d8cdb2a1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T00:54:41Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T00:53:49Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60438,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\nBox Tools installed for user <user>\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.32.0"
+ ],
+ "package_version": "4.32",
+ "context_after_install": {
+  "path": "/Users/<user>/Library/Application Support/Box/Box Edit/Box Edit.app",
+  "bundle": "501:20 0755",
+  "executable": "501:20 0755",
+  "exe": "/Users/<user>/Library/Application Support/Box/Box Edit/Box Edit.app/Contents/MacOS/Box Edit",
+  "bundle_id": "com.Box.Box-Edit",
+  "versions": [
+   "4.32.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/Box/Box Edit\nBox Tools uninstalled\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\nBox Tools installed for user <user>\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "95022"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "; will relaunch after installation.\nQuitting application 'com.Box.Box-Edit'...\nApplication 'com.Box.Box-Edit' quit successfully.\nApplication 'com.box.Box-Local-Com-Server' was running; will relaunch after installation.\nQuitting application 'com.box.Box-Local-Com-Server'...\nApplication 'com.box.Box-Local-Com-Server' quit successfully.\nRelaunching application 'com.Box.Box-Edit'...\nApplication 'com.Box.Box-Edit' relaunched successfully.\nRelaunching application 'com.box.Box-Local-Com-Server'...\nApplication 'com.box.Box-Local-Com-Server' relaunched successfully.\nBox Tools installed for user <user>\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.Box.Box-Edit' was running; will relaunch after installation.",
+  "Quitting application 'com.Box.Box-Edit'...",
+  "Application 'com.Box.Box-Edit' quit successfully.",
+  "Application 'com.box.Box-Local-Com-Server' was running; will relaunch after installation.",
+  "Quitting application 'com.box.Box-Local-Com-Server'...",
+  "Application 'com.box.Box-Local-Com-Server' quit successfully.",
+  "Relaunching application 'com.Box.Box-Edit'...",
+  "Application 'com.Box.Box-Edit' relaunched successfully.",
+  "Relaunching application 'com.box.Box-Local-Com-Server'...",
+  "Application 'com.box.Box-Local-Com-Server' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "96209",
+   "path": "/Users/<user>/Library/Application Support/Box/Box Edit/Box Edit.app/Contents/MacOS/Box Edit",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Quitting application 'com.box.Box-Local-Com-Server'...\nApplication 'com.box.Box-Local-Com-Server' quit successfully.\nremoving /Users/<user>/Library/Application Support/Box/Box Edit\nBox Tools uninstalled\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T21:04:31",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T01:04:22Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T01:03:49Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/box-tools_darwin-1989-205441.json"
+}

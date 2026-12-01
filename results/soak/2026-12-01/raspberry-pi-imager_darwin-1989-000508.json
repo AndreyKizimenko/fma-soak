@@ -1,0 +1,119 @@
+{
+ "slug": "raspberry-pi-imager/darwin",
+ "host": 1989,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-12-01T00:05:08",
+ "catalog_version": "v2.0.12",
+ "catalog_id": "7802ca0fb289",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T04:05:05Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T04:04:33Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60778,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_ahExBV</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.0.12"
+ ],
+ "package_version": "v2.0.12",
+ "context_after_install": {
+  "path": "/Applications/Raspberry Pi Imager.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Raspberry Pi Imager.app/Contents/MacOS/rpi-imager",
+  "bundle_id": "com.raspberrypi.rpi-imager",
+  "versions": [
+   "v2.0.12"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Caches/Raspberry Pi doesn't exist.\n/Users/<user>/Library/Preferences/com.raspberrypi.Raspberry Pi Imager.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.raspberrypi.imagingutility.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_MzlqvB</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "70127"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.raspberrypi.rpi-imager' was running; will relaunch after installation.\nQuitting application 'com.raspberrypi.rpi-imager'...\nApplication 'com.raspberrypi.rpi-imager' quit successfully.\nRelaunching application 'com.raspberrypi.rpi-imager'...\nApplication 'com.raspberrypi.rpi-imager' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.raspberrypi.rpi-imager' was running; will relaunch after installation.",
+  "Quitting application 'com.raspberrypi.rpi-imager'...",
+  "Application 'com.raspberrypi.rpi-imager' quit successfully.",
+  "Relaunching application 'com.raspberrypi.rpi-imager'...",
+  "Application 'com.raspberrypi.rpi-imager' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "71164",
+   "path": "/Applications/Raspberry Pi Imager.app/Contents/MacOS/rpi-imager",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Caches/Raspberry Pi.\nremoving /Users/<user>/Library/Preferences/com.raspberrypi.Raspberry Pi Imager.plist.\n/Users/<user>/Library/Saved Application State/com.raspberrypi.imagingutility.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-01T00:16:30",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T04:16:20Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T04:15:48Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-01/raspberry-pi-imager_darwin-1989-000508.json"
+}

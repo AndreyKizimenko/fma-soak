@@ -1,0 +1,119 @@
+{
+ "slug": "boop/darwin",
+ "host": 1989,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T22:35:24",
+ "catalog_version": "1.4.0",
+ "catalog_id": "3d62044d0af6",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T02:35:23Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T02:34:40Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60526,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.4.0"
+ ],
+ "package_version": "1.4.0",
+ "context_after_install": {
+  "path": "/Applications/Boop.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Boop.app/Contents/MacOS/Boop",
+  "bundle_id": "com.okatbest.boop",
+  "versions": [
+   "1.4.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Scripts/com.okatbest.boop doesn't exist.\n/Users/<user>/Library/Containers/com.okatbest.boop doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "93714"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.okatbest.boop' was running; will relaunch after installation.\nQuitting application 'com.okatbest.boop'...\nApplication 'com.okatbest.boop' quit successfully.\nRelaunching application 'com.okatbest.boop'...\nApplication 'com.okatbest.boop' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.okatbest.boop' was running; will relaunch after installation.",
+  "Quitting application 'com.okatbest.boop'...",
+  "Application 'com.okatbest.boop' quit successfully.",
+  "Relaunching application 'com.okatbest.boop'...",
+  "Application 'com.okatbest.boop' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "94627",
+   "path": "/Applications/Boop.app/Contents/MacOS/Boop",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Scripts/com.okatbest.boop.\nremoving /Users/<user>/Library/Containers/com.okatbest.boop.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T22:45:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T02:45:56Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T02:45:24Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/boop_darwin-1989-223524.json"
+}

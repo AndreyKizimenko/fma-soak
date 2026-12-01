@@ -1,0 +1,125 @@
+{
+ "slug": "blip/darwin",
+ "host": 1989,
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "started": "2026-11-30T22:22:54",
+ "catalog_version": "1.2.8",
+ "catalog_id": "69f75747f985",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-01T02:22:53Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T02:22:10Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60515,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.2.8"
+ ],
+ "package_version": "1.2.8",
+ "context_after_install": {
+  "path": "/Applications/Blip.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Blip.app/Contents/MacOS/Blip",
+  "bundle_id": "net.blip.macos",
+  "versions": [
+   "1.2.8"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "ple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.blip.macos.sfl* doesn't exist.\n/Users/<user>/Library/Caches/net.blip.macos doesn't exist.\n/Users/<user>/Library/Containers/net.blip.macos.preview-provider doesn't exist.\n/Users/<user>/Library/Containers/net.blip.macos.share doesn't exist.\n/Users/<user>/Library/Group Containers/AY8UB8KTUX.blip doesn't exist.\n/Users/<user>/Library/HTTPStorages/net.blip.macos doesn't exist.\n/Users/<user>/Library/HTTPStorages/net.blip.macos.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/net.blip.macos.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "68529"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 153,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'net.blip.macos' was running; will relaunch after installation.\nQuitting application 'net.blip.macos'...\nApplication 'net.blip.macos' did not quit.\nLast quit error: 52:56: execution error: Blip got an error: AppleEvent timed out. (-1712)\nStopping application 'net.blip.macos'...\nApplication 'net.blip.macos' stopped.\nRelaunching application 'net.blip.macos'...\nApplication 'net.blip.macos' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'net.blip.macos' was running; will relaunch after installation.",
+  "Quitting application 'net.blip.macos'...",
+  "Application 'net.blip.macos' did not quit.",
+  "Last quit error: 52:56: execution error: Blip got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'net.blip.macos'...",
+  "Application 'net.blip.macos' stopped.",
+  "Relaunching application 'net.blip.macos'...",
+  "Application 'net.blip.macos' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "72760",
+   "path": "/Applications/Blip.app/Contents/MacOS/Blip",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Blip got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Blip got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "ser>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.blip.macos.sfl3.\nremoving /Users/<user>/Library/Caches/net.blip.macos.\n/Users/<user>/Library/Containers/net.blip.macos.preview-provider doesn't exist.\nremoving /Users/<user>/Library/Containers/net.blip.macos.share.\nremoving /Users/<user>/Library/Group Containers/AY8UB8KTUX.blip.\nremoving /Users/<user>/Library/HTTPStorages/net.blip.macos.\n/Users/<user>/Library/HTTPStorages/net.blip.macos.binarycookies doesn't exist.\nremoving /Users/<user>/Library/Preferences/net.blip.macos.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-11-30T22:35:21",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-01T02:35:22Z",
+  "restarted": "2026-12-01T00:07:49.01923Z",
+  "software_updated": "2026-12-01T02:34:40Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-11-30/blip_darwin-1989-222254.json"
+}
