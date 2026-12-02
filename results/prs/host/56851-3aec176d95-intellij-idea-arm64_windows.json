@@ -1,0 +1,9 @@
+{
+ "pr": 56851,
+ "head": "3aec176d95eca6cf7196c1de88db178252e60f06",
+ "slug": "intellij-idea-arm64/windows",
+ "outcome": "not run: installer is 1132 MB; qa.fleetdm.com takes uploads up to ~95 MB",
+ "where": "host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package",
+ "attempt": 1,
+ "at": "2026-12-02T19:39:52"
+}
