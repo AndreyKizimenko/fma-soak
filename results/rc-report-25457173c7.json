@@ -73,7 +73,9 @@
    "findings": [
     "add: sqlectron/windows not in the FMA catalog on this instance"
    ],
-   "triaged": [],
+   "triaged": [
+    "harness: qa.fleetdm.com hung on authenticated requests (524s, UI login timeout, host_at_start None) and ensure_title() ignored the catalog GET's status; fixed in fma-soak 0a98110a. The 02:12 run on the same 5.0 build found and added it"
+   ],
    "why": "passed on the baseline",
    "reproduced": false,
    "cause": null,
@@ -116,7 +118,9 @@
    "findings": [
     "leftover: the uninstall left 1 item the install created, still there 54 min later: dir:C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE"
    ],
-   "triaged": [],
+   "triaged": [
+    "filed #60348: vendor uninstaller exits 0 and deregisters, then the script's rd /s /q fallback can't remove the per-user install dir, so the uninstall reports failed (859, both uninstalls, still there at 54 min, 5.0 RC)"
+   ],
    "why": "passed on the baseline",
    "reproduced": false,
    "cause": null,

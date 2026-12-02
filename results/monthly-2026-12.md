@@ -4,7 +4,7 @@
 
 **1. Runs** — 52 cycles: pass 29, findings 12, flaky 2, environment 7, harness 1, skipped 1
 
-**2. Coverage** — darwin 982/0 (None%), quarter 1/1 this week 0/0, twice_daily 4/10 on time, daily 13/15 on time, twice_weekly 19/25 on time; windows 516/0 (None%), quarter 1/1 this week 0/0, twice_daily 9/10 on time, daily 15/15 on time, twice_weekly 24/25 on time
+**2. Coverage** — darwin 982/0 (None%), quarter 1/1 this week 0/0, twice_daily 0/10 on time, daily 3/15 on time, twice_weekly 16/25 on time; windows 516/0 (None%), quarter 1/1 this week 0/0, twice_daily 0/10 on time, daily 5/15 on time, twice_weekly 22/25 on time
 
 **3. Escapes caught or confirmed**
 
@@ -45,6 +45,7 @@
 | #57119 | closed | Fleet-maintained apps: Sequel Ace (macOS) detection uses the wrong bundle ID, so installs land on a separate title |
 | #57120 | closed | Fleet-maintained apps: JASP (macOS) detection uses an outdated bundle ID (org.jasp-stats.JASP → org.jaspstats.jasp) |
 | #57132 | open | Software installers: after a failed upload, uploading the same package again serves a truncated installer (local filesystem store) |
+| #57133 | open | Fleet-maintained apps: a failed add returns 500 but leaves the app added, so adding it again returns 409 |
 | #57136 | closed | Fleet-maintained apps: Galaxy Modeler (Windows) is never detected, so its patch policy always passes |
 | #57137 | closed | Fleet-maintained apps: PostgreSQL 18 (Windows) is never detected (installer registers "PostgreSQL 18 " with a trailing space) |
 | #57138 | closed | Fleet-maintained apps: PostgreSQL 18 (Windows) can't be reinstalled after an uninstall, and the uninstall is reported as failed |
@@ -210,6 +211,8 @@
 | #60114 | closed | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
 | #60279 | open | Fleet-maintained apps: Infix PDF Editor (Windows) install fails with exit code 5 while the app is open |
 | #60280 | open | Fleet-maintained apps: Infix PDF Editor (Windows) uninstall leaves its printer service and startup entry running |
+| #60347 | open | Fleet-maintained apps: Garmin Express (macOS) uninstall leaves Garmin Express.app in /Applications |
+| #60348 | open | Fleet-maintained apps: Antigravity IDE (Windows) uninstall leaves its install directory behind and is reported as failed |
 
 **4. Build changes**
 

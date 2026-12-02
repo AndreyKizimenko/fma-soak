@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T08:34:55",
+ "built": "2026-12-02T01:03:23",
  "coverage": {
   "darwin": {
    "covered": 982,
@@ -18,38 +18,55 @@
      "name": "twice_daily",
      "every_hours": 12,
      "apps": 10,
-     "on_time": 4,
+     "on_time": 0,
      "overdue": {
-      "claude/darwin": 68,
-      "docker-desktop/darwin": 68,
-      "firefox/darwin": 68,
-      "google-chrome/darwin": 67,
-      "microsoft-teams/darwin": 28,
-      "zoom/darwin": 67
+      "1password/darwin": 30,
+      "claude/darwin": 85,
+      "docker-desktop/darwin": 85,
+      "firefox/darwin": 85,
+      "google-chrome/darwin": 83,
+      "microsoft-teams/darwin": 45,
+      "microsoft-word/darwin": 33,
+      "slack/darwin": 28,
+      "visual-studio-code/darwin": 28,
+      "zoom/darwin": 84
      }
     },
     {
      "name": "daily",
      "every_hours": 24,
      "apps": 15,
-     "on_time": 13,
+     "on_time": 3,
      "overdue": {
-      "figma/darwin": 68,
-      "fleet-desktop/darwin": 69
+      "adobe-acrobat-reader/darwin": 31,
+      "chatgpt/darwin": 45,
+      "cursor/darwin": 45,
+      "figma/darwin": 84,
+      "fleet-desktop/darwin": 85,
+      "github/darwin": 34,
+      "google-drive/darwin": 36,
+      "microsoft-excel/darwin": 32,
+      "microsoft-powerpoint/darwin": 34,
+      "okta-verify/darwin": 32,
+      "spotify/darwin": 45,
+      "tailscale-app/darwin": 32
      }
     },
     {
      "name": "twice_weekly",
      "every_hours": 84,
      "apps": 25,
-     "on_time": 19,
+     "on_time": 16,
      "overdue": {
-      "bitwarden/darwin": 90,
-      "brave-browser/darwin": 125,
-      "intune-company-portal/darwin": 94,
-      "libreoffice/darwin": 116,
-      "windows-app/darwin": 102,
-      "wireshark-app/darwin": 102
+      "bitwarden/darwin": 107,
+      "brave-browser/darwin": 142,
+      "displaylink/darwin": 94,
+      "intune-company-portal/darwin": 110,
+      "libreoffice/darwin": 132,
+      "rectangle/darwin": 106,
+      "vlc/darwin": 94,
+      "windows-app/darwin": 118,
+      "wireshark-app/darwin": 118
      }
     }
    ]
@@ -71,25 +88,47 @@
      "name": "twice_daily",
      "every_hours": 12,
      "apps": 10,
-     "on_time": 9,
+     "on_time": 0,
      "overdue": {
-      "google-drive/windows": 254
+      "1password/windows": 32,
+      "7-zip/windows": 29,
+      "adobe-acrobat-reader/windows": 32,
+      "claude/windows": 32,
+      "firefox/windows": 32,
+      "google-chrome/windows": 32,
+      "google-drive/windows": 271,
+      "slack/windows": 32,
+      "visual-studio-code/windows": 28,
+      "zoom/windows": 31
      }
     },
     {
      "name": "daily",
      "every_hours": 24,
      "apps": 15,
-     "on_time": 15,
-     "overdue": {}
+     "on_time": 5,
+     "overdue": {
+      "cloudflare-warp/windows": 40,
+      "cursor/windows": 31,
+      "docker/windows": 40,
+      "figma/windows": 31,
+      "github-desktop/windows": 44,
+      "microsoft-office/windows": 40,
+      "notepad++/windows": 40,
+      "notion/windows": 39,
+      "spotify/windows": 36,
+      "vlc/windows": 43
+     }
     },
     {
      "name": "twice_weekly",
      "every_hours": 84,
      "apps": 25,
-     "on_time": 24,
+     "on_time": 22,
      "overdue": {
-      "winscp/windows": 91
+      "adobe-creative-cloud/windows": 92,
+      "discord/windows": 102,
+      "winscp/windows": 108
      }
     }
    ]
