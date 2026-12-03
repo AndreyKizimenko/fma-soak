@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-03",
+ "platform": "windows",
+ "host": 862,
+ "day_seed": "2026-12-03-windows",
+ "picks": [
+  {
+   "slug": "1password/windows",
+   "why": "priority twice_daily: last cycled 59 h ago",
+   "started": "2026-12-03T03:38:09",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/1password_windows-862-033809.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "slack/windows",
+   "why": "priority twice_daily: last cycled 59 h ago",
+   "started": "2026-12-03T03:43:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slack_windows-862-034342.json",
+   "cleanup": "kept: not added by the harness"
+  }
+ ]
+}

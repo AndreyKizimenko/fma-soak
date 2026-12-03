@@ -1,6 +1,8 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "notepad++/windows": 60942
+ },
  "harness_installed": {
-  "1password/windows@862": true
+  "notepad++/windows@862": true
  }
 }
