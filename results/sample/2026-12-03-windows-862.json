@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-office_windows-862-035808.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "spotify/windows",
+   "why": "priority daily: last cycled 63 h ago",
+   "started": "2026-12-03T04:24:56",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spotify_windows-862-042456.json",
+   "cleanup": "removed"
   }
  ]
 }

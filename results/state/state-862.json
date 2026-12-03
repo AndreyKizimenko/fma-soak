@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "spotify/windows": 60969
+  "brave-browser/windows": 18243
  },
  "harness_installed": {
-  "spotify/windows@862": true
+  "brave-browser/windows@862": true
  }
 }
