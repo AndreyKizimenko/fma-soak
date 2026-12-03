@@ -1,7 +1,10 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "omnissa-horizon-client/windows": 50043
  },
- "harness_installed": {},
+ "harness_installed": {
+  "omnissa-horizon-client/windows@861": true
+ },
  "harness_pins": {}
 }

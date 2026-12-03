@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-03",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:00:33",
+ "verdict": "ok",
+ "checks": [
+  {
+   "name": "absent",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "leftover",
+   "want": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "outdated",
+   "want": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "name": "current",
+   "want": true,
+   "got": true,
+   "ok": true
+  },
+  {
+   "name": "removed",
+   "want": false,
+   "got": false,
+   "ok": true
+  }
+ ]
+}

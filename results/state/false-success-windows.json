@@ -65,7 +65,7 @@
   "verdict": "fails"
  },
  "agent-ransack/windows": {
-  "date": "2026-11-30",
+  "date": "2026-12-03",
   "script": "84fc806b0ca1",
   "verdict": "fails"
  },
@@ -349,9 +349,24 @@
   "script": "234a36796da0",
   "verdict": "fails"
  },
+ "bitwig-studio/windows": {
+  "date": "2026-12-03",
+  "script": "22e48c466229",
+  "verdict": "fails"
+ },
  "bleachbit/windows": {
   "date": "2026-11-29",
   "script": "1037beeb8599",
+  "verdict": "fails"
+ },
+ "blender-arm64/windows": {
+  "date": "2026-12-03",
+  "script": "22e48c466229",
+  "verdict": "skipped"
+ },
+ "blender/windows": {
+  "date": "2026-12-03",
+  "script": "22e48c466229",
   "verdict": "fails"
  },
  "brave-browser/windows": {
@@ -419,6 +434,26 @@
   "script": "668d9da26f81",
   "verdict": "fails"
  },
+ "clion/windows": {
+  "date": "2026-12-03",
+  "script": "e073d2084e1a",
+  "verdict": "fails"
+ },
+ "clipboardfusion/windows": {
+  "date": "2026-12-03",
+  "script": "c5eecbb46cd6",
+  "verdict": "fails"
+ },
+ "codemeter-runtime-kit/windows": {
+  "date": "2026-12-03",
+  "script": "38648522b1ad",
+  "verdict": "fails"
+ },
+ "comet/windows": {
+  "date": "2026-12-03",
+  "script": "9f163ee31e57",
+  "verdict": "fails"
+ },
  "connect-fonts/windows": {
   "date": "2026-11-30",
   "script": "73eb07eb113e",
@@ -430,7 +465,7 @@
   "verdict": "fails"
  },
  "dynalist/windows": {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "script": "84dac224b1a5",
   "verdict": "fails"
  },
@@ -440,13 +475,13 @@
   "verdict": "skipped"
  },
  "firefox@nightly/windows": {
-  "date": "2026-11-27",
-  "script": "61d68ebe4bfb",
+  "date": "2026-12-03",
+  "script": "55154fb6e0ea",
   "verdict": "fails"
  },
  "imageglass/windows": {
-  "date": "2026-11-28",
-  "script": "d858f50e4d9d",
+  "date": "2026-12-03",
+  "script": "f1916907e6ab",
   "verdict": "fails"
  },
  "lenovo-suhelper/windows": {
@@ -455,8 +490,8 @@
   "verdict": "fails"
  },
  "microsoft-teams-arm64/windows": {
-  "date": "2026-11-28",
-  "script": "fff26ab70955",
+  "date": "2026-12-03",
+  "script": "75ba80cc79d4",
   "verdict": "skipped"
  },
  "microsoft-teams/windows": {
@@ -470,7 +505,7 @@
   "verdict": "fails"
  },
  "postman/windows": {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "script": "7115b8fff961",
   "verdict": "fails"
  },
@@ -490,12 +525,12 @@
   "verdict": "fails"
  },
  "vnc-server/windows": {
-  "date": "2026-11-29",
+  "date": "2026-12-03",
   "script": "8e43d9e265c2",
   "verdict": "fails"
  },
  "vnc-viewer/windows": {
-  "date": "2026-11-29",
+  "date": "2026-12-03",
   "script": "74f06b30075d",
   "verdict": "fails"
  },

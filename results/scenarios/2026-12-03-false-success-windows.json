@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-03",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "clion/windows",
+   "kind": "exe",
+   "script": "e073d2084e1a",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "bitwig-studio/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 12/3/2026  9:52:40 ==="
+  },
+  {
+   "slug": "firefox@nightly/windows",
+   "kind": "msix",
+   "script": "55154fb6e0ea",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "vnc-server/windows",
+   "kind": "zip",
+   "script": "8e43d9e265c2",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Block length does not match with its complement.\""
+  },
+  {
+   "slug": "dynalist/windows",
+   "kind": "other",
+   "script": "84dac224b1a5",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "clipboardfusion/windows",
+   "kind": "exe",
+   "script": "c5eecbb46cd6",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The specified executable is not a valid application for this OS platform.."
+  },
+  {
+   "slug": "blender-arm64/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "skipped",
+   "detail": "already on the host"
+  },
+  {
+   "slug": "imageglass/windows",
+   "kind": "msix",
+   "script": "f1916907e6ab",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"OpenRead\" with \"1\" argument(s): \"End of Central Directory record could not be found.\""
+  },
+  {
+   "slug": "vnc-viewer/windows",
+   "kind": "zip",
+   "script": "74f06b30075d",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Found invalid data while decoding.\""
+  },
+  {
+   "slug": "postman/windows",
+   "kind": "other",
+   "script": "7115b8fff961",
+   "verdict": "fails",
+   "detail": "exit 1: Install exit code: 2147942593"
+  },
+  {
+   "slug": "codemeter-runtime-kit/windows",
+   "kind": "exe",
+   "script": "38648522b1ad",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: %1 is not a valid Win32 application."
+  },
+  {
+   "slug": "blender/windows",
+   "kind": "msi",
+   "script": "22e48c466229",
+   "verdict": "fails",
+   "detail": "exit 1620: === Verbose logging stopped: 12/3/2026  9:58:13 ==="
+  },
+  {
+   "slug": "microsoft-teams-arm64/windows",
+   "kind": "msix",
+   "script": "75ba80cc79d4",
+   "verdict": "skipped",
+   "detail": "already on the host"
+  },
+  {
+   "slug": "agent-ransack/windows",
+   "kind": "zip",
+   "script": "84fc806b0ca1",
+   "verdict": "fails",
+   "detail": "exit 1: Error: Exception calling \"ExtractToFile\" with \"3\" argument(s): \"Block length does not match with its complement.\""
+  },
+  {
+   "slug": "comet/windows",
+   "kind": "exe",
+   "script": "9f163ee31e57",
+   "verdict": "fails",
+   "detail": "exit 1: Error: This command cannot be run due to the error: The operation attempted is not supported."
+  }
+ ]
+}
