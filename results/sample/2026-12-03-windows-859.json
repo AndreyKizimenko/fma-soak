@@ -59,6 +59,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/notion_windows-859-045116.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cursor/windows",
+   "why": "priority daily: last cycled 59 h ago",
+   "started": "2026-12-03T05:01:44",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cursor_windows-859-050205.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tailscale/windows",
+   "why": "priority daily: last cycled 57 h ago",
+   "started": "2026-12-03T05:13:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/tailscale_windows-859-051340.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/windows",
+   "why": "priority daily: last cycled 56 h ago",
+   "started": "2026-12-03T05:20:04",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/okta-verify_windows-859-052004.json",
+   "cleanup": "removed"
   }
  ]
 }

@@ -1,0 +1,12 @@
+{
+ "tailscale/windows": {
+  "slug": "tailscale/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-03/tailscale_windows-859-051340.json",
+  "items": [
+   "service:wintun"
+  ],
+  "left_at": 1796289602.1804545,
+  "due": 1796291402.1804545
+ }
+}

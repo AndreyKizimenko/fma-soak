@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "cursor/windows": 60993
+  "adobe-creative-cloud/windows": 61046
  },
- "harness_installed": {},
+ "harness_installed": {
+  "adobe-creative-cloud/windows@859": true
+ },
  "harness_pins": {}
 }
