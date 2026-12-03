@@ -1,13 +1,12 @@
 {
  "harness_titles": {
   "herdr/darwin": 50014,
-  "securesafe/darwin": 60305,
-  "secretive/darwin": 60852
+  "securesafe/darwin": 60305
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "secretive/darwin@860": true
+  "1password/darwin@860": true
  },
  "harness_pins": {}
 }
