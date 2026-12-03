@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "level-screen-recorder/windows": 61116
+  "microsoft-365-copilot/windows": 17111
  },
- "harness_installed": {
-  "level-screen-recorder/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }

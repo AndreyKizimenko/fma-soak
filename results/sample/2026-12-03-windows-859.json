@@ -147,6 +147,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/superhuman_windows-859-063124.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "level-screen-recorder/windows",
+   "why": "catch-up: not covered on any host yet",
+   "started": "2026-12-03T06:41:36",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/level-screen-recorder_windows-859-065044.json",
+   "cleanup": "removed"
   }
  ]
 }

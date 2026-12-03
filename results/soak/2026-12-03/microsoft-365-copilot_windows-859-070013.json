@@ -1,0 +1,82 @@
+{
+ "slug": "microsoft-365-copilot/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:00:13",
+ "catalog_version": "19.2609.33020.0",
+ "catalog_id": "4eec5ef37499",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "first install ended as failed_install"
+  },
+  {
+   "shape": "S2",
+   "msg": "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:00:03Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T10:59:37Z"
+ },
+ "title_id": 17111,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 13
+ },
+ "first_install_request": 202,
+ "first_install_status": "failed_install",
+ "first_install_seconds": 504,
+ "first_install_output_tail": "Installing software...\nFailed\nInstall exit code: 0\nProvisioned Microsoft.MicrosoftOfficeHub 2026.1125.1243.0.\nRegistering Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe 2026.1125.1243.0 for '<host>\\<user>' via scheduled task...\nError: Microsoft 365 Copilot 2026.1125.1243.0 wasn't registered for '<host>\\<user>' within 90s.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Removing provisioned package: Microsoft.MicrosoftOfficeHub_2026.1125.1243.0_neutral_~_8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nMicrosoft.MicrosoftOfficeHub_8wekyb3d8bbwe is no longer present.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\nProvisioned Microsoft.MicrosoftOfficeHub 19.2611.32040.0.\nRegistered for '<host>\\<user>'.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [
+  "10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+ ],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing provisioned package: Microsoft.MicrosoftOfficeHub_19.2611.32040.0_neutral_~_8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nMicrosoft.MicrosoftOfficeHub_8wekyb3d8bbwe is no longer present.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-12-03T07:13:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T11:13:23Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T11:13:17Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/microsoft-365-copilot_windows-859-070013-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/microsoft-365-copilot_windows-859-070013-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-365-copilot_windows-859-070013.json"
+}
