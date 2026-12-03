@@ -1,10 +1,9 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "eclipse-temurin-jre-11/windows": 61697
+  "miro/windows": 60027
  },
  "harness_installed": {
-  "eclipse-temurin-jre-11/windows@861": true
+  "creative-force-kelvin/windows@861": true
  },
  "harness_pins": {}
 }
