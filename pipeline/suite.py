@@ -166,7 +166,9 @@ def publish_and_sync(slug, name, version, installer, **kw):  # kw: origin.publis
     run_cron("maintained_apps")
 
 
-def check_add_error(status, body):
+def check_add_error(status, body, must_say=None):
+    """must_say: a regex the message has to match, so a generic message (one that hides the leak but doesn't say what
+    failed, e.g. "The request timed out." for a host that doesn't resolve) doesn't pass."""
     msg = " ".join([str(body.get("message", ""))] + [str(e.get("reason", "")) for e in body.get("errors", []) or []])
     problems = []
     if status < 400:
@@ -175,6 +177,8 @@ def check_add_error(status, body):
         problems.append(f"status {status}, expected a 4xx")
     if LEAKY.search(msg):
         problems.append("raw network/Go error in the message")
+    if must_say and not re.search(must_say, msg, re.I):
+        problems.append(f"message doesn't say what failed (expected /{must_say}/)")
     return msg, problems
 
 
@@ -235,7 +239,8 @@ def test_download_failure_error(fid):
     slug = "qa-deadhost/darwin"
     publish_and_sync(slug, "QA Dead Host", "6.0.0", "qaapp-2.zip", url="http://qa-dead-host.invalid/qaapp.zip")
     s, d = add(slug, fid)
-    msg, problems = check_add_error(s, d)
+    # #56891 expects a plain "couldn't download the installer" message, not just a hidden network error
+    msg, problems = check_add_error(s, d, must_say=r"download")
     return not problems, {"status": s, "message": msg[:200], "problems": problems}
 
 
