@@ -91,6 +91,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/obsidian_darwin-865-151509.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "raindropio/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T15:22:34",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/raindropio_darwin-865-152235.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "hidock/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T15:29:57",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/hidock_darwin-865-152957.json",
+   "cleanup": "removed"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "raindropio/darwin": 61670
+  "home-assistant/darwin": 61695
  },
  "harness_installed": {
-  "raindropio/darwin@865": true
+  "home-assistant/darwin@865": true
  },
  "harness_pins": {}
 }

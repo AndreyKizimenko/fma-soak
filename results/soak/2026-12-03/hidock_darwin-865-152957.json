@@ -1,0 +1,111 @@
+{
+ "slug": "hidock/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:29:57",
+ "catalog_version": "1.4",
+ "catalog_id": "418d7c91ea59",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:29:52Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T19:29:44Z"
+ },
+ "title_id": 61688,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.4"
+ ],
+ "package_version": "1.4",
+ "context_after_install": {
+  "path": "/Applications/HiDock.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/HiDock.app/Contents/MacOS/HiDock",
+  "bundle_id": "design.rafa.HiDock",
+  "versions": [
+   "1.4"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "/Users/<user>/Library/HTTPStorages/design.rafa.HiDock doesn't exist.\n/Users/<user>/Library/Preferences/design.rafa.HiDock.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/design.rafa.HiDock.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 15,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "32086"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 16,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'design.rafa.HiDock' was running; will relaunch after installation.\nQuitting application 'design.rafa.HiDock'...\nApplication 'design.rafa.HiDock' quit successfully.\nRelaunching application 'design.rafa.HiDock'...\nApplication 'design.rafa.HiDock' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'design.rafa.HiDock' was running; will relaunch after installation.",
+  "Quitting application 'design.rafa.HiDock'...",
+  "Application 'design.rafa.HiDock' quit successfully.",
+  "Relaunching application 'design.rafa.HiDock'...",
+  "Application 'design.rafa.HiDock' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "32127",
+   "path": "/Applications/HiDock.app/Contents/MacOS/HiDock",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "/Users/<user>/Library/HTTPStorages/design.rafa.HiDock doesn't exist.\n/Users/<user>/Library/Preferences/design.rafa.HiDock.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/design.rafa.HiDock.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T15:36:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:36:24Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T19:36:16Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/hidock_darwin-865-152957.json"
+}
