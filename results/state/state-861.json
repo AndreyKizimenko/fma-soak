@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "avs-media-player/windows": 61386
+  "gdevelop/windows": 61425
  },
  "harness_installed": {
-  "avs-media-player/windows@861": true
+  "gdevelop/windows@861": true
  },
  "harness_pins": {}
 }
