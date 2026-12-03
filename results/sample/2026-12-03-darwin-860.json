@@ -643,6 +643,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/kdenlive_darwin-860-153322.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "kicad/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T15:41:45",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/kicad_darwin-860-154145.json",
+   "cleanup": "removed"
   }
  ]
 }
