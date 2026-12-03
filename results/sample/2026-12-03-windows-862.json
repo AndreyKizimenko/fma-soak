@@ -59,6 +59,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-teams_windows-862-045829.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "winscp/windows",
+   "why": "priority twice_weekly: last cycled 136 h ago",
+   "started": "2026-12-03T05:08:34",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/winscp_windows-862-050834.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "linear/windows",
+   "why": "priority twice_weekly: last cycled 109 h ago",
+   "started": "2026-12-03T05:16:32",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/linear_windows-862-051632.json",
+   "cleanup": "removed"
   }
  ]
 }

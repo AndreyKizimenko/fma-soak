@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "winscp/windows": 60996
+  "poly-studio/windows": 61045
  },
  "harness_installed": {
-  "winscp/windows@862": true
+  "poly-studio/windows@862": true
  }
 }
