@@ -1,0 +1,39 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/jamovi/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/jamovi.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "7537a401c5",
+   "date": "2026-11-06",
+   "title": "Full pass of macOS Fleet-maintained apps (#57894)"
+  },
+  {
+   "sha": "88c8a34e01",
+   "date": "2026-06-10",
+   "title": "Add macOS Fleet-maintained apps (J) (#47322)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59362,
+   "state": "open",
+   "title": "Fleet-maintained apps: jamovi (macOS) can't be added \u2014 its catalog URL is gone (404)"
+  },
+  {
+   "number": 60013,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Visual Paradigm (macOS) can't be added because the catalog's pinned"
+  },
+  {
+   "number": 60052,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Windsurf (Windows) can't be added because the catalog's pinned inst"
+  }
+ ]
+}

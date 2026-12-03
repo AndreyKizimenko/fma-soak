@@ -1,0 +1,15 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/cato-client/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/cato-client.json"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "9308a911fc",
+   "date": "2026-11-24",
+   "title": "Add Cato Client and Cato Enterprise Browser (Windows) Fleet-maintained apps (#59603)"
+  }
+ ],
+ "issues": []
+}

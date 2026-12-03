@@ -1,0 +1,52 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-pro.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "f7f4e8fc13",
+   "date": "2026-12-02",
+   "title": "Update Fleet-maintained apps (#60464)"
+  },
+  {
+   "sha": "d4fb3568df",
+   "date": "2026-11-27",
+   "title": "Keep Adobe Acrobat Reader when uninstalling the Acrobat FMA (macOS) (#59953)"
+  },
+  {
+   "sha": "4d937b5fff",
+   "date": "2026-11-18",
+   "title": "Unfreeze Adobe Acrobat Pro (darwin) (#59168)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 48250,
+   "state": "closed",
+   "title": "GetFleetMaintainedApp always fetches manifest live, causing 500 on network timeout"
+  },
+  {
+   "number": 43441,
+   "state": "closed",
+   "title": "Some FMA manifests are missing `queries.patched` after ingestion"
+  },
+  {
+   "number": 50377,
+   "state": "closed",
+   "title": "Add Dante Controller as a Fleet-maintained app (macOS)"
+  },
+  {
+   "number": 43287,
+   "state": "closed",
+   "title": "Mismatched Adobe FMA icons"
+  },
+  {
+   "number": 21567,
+   "state": "closed",
+   "title": "Uninstall packages - UI: Host details > Software > Activity details modal"
+  }
+ ]
+}

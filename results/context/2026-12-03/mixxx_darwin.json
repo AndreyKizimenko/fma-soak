@@ -1,0 +1,18 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/mixxx/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/mixxx.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "41a17247f7",
+   "date": "2026-06-11",
+   "title": "Add macOS Fleet-maintained apps (M) (#47453)"
+  }
+ ],
+ "issues": []
+}

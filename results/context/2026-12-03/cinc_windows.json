@@ -1,0 +1,45 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/cinc/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/cinc.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/cinc_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "0d0df966b9",
+   "date": "2026-11-20",
+   "title": "Exit nonzero when UpgradeCode uninstall scripts can't list installed products (#59454)"
+  },
+  {
+   "sha": "31a36578cc",
+   "date": "2026-06-06",
+   "title": "Add Cinc Workstation as a Windows FMA (#47000)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 47483,
+   "state": "open",
+   "title": "Add Cinc Client as a Fleet-Maintained App (Windows)"
+  },
+  {
+   "number": 50077,
+   "state": "open",
+   "title": "Windows software with version in name still matches wrong title for apps needing a custom "
+  },
+  {
+   "number": 28108,
+   "state": "closed",
+   "title": "Add multiple custom packages for the same software title in the same fleet"
+  },
+  {
+   "number": 37326,
+   "state": "closed",
+   "title": "But wait, there's more: Windows FMA's"
+  }
+ ]
+}

@@ -1,5 +1,17 @@
 [
  {
+  "app": "adobe-acrobat-pro/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/adobe-acrobat-pro_windows-861-104845.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/windows.json), [adobe-acrobat-pro.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/adobe-acrobat-pro.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-10-20 Fix Adobe Acrobat Pro and Reader (Windows) FMA queries and uninstall scripts (#54321); 2026-10-16 Lift stale freezes: Adobe Acrobat Pro and NordPass (Windows) (#55763) \u00b7 issues mentioning it: #48250 (closed), #43441 (closed), #50377 (closed), #43287 (closed), #21567 (closed)"
+ },
+ {
   "app": "audacity/darwin@1998",
   "shape": "S1",
   "msgs": [
@@ -24,6 +36,78 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/chatgpt/darwin.json), [chatgpt.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/chatgpt.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-18 Fleet-maintained apps: quit and relaunch the current ChatGPT app on macOS install (#59118); 2026-07-13 Update Fleet-maintained apps (#49196); 2025-11-18 Adding ChatGPT as macOS Fleet-maintained app (#34997) \u00b7 issues mentioning it: #57025 (open), #56935 (open), #59820 (open), #56937 (open), #59818 (open)"
  },
  {
+  "app": "cinc/windows@862",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/cinc_windows-862-114121.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/cinc/windows.json), [cinc.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/cinc.json), [cinc_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/cinc_uninstall.ps1) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-20 Exit nonzero when UpgradeCode uninstall scripts can't list installed products (#59454); 2026-06-06 Add Cinc Workstation as a Windows FMA (#47000) \u00b7 issues mentioning it: #47483 (open), #50077 (open), #28108 (closed), #37326 (closed)"
+ },
+ {
+  "app": "codemeter-runtime-kit/windows@859",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/codemeter-runtime-kit_windows-859-104119.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/codemeter-runtime-kit/windows.json), [codemeter-runtime-kit.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/codemeter-runtime-kit.json), [codemeter-runtime-kit_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/codemeter-runtime-kit_install.ps1), [codemeter-runtime-kit_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/codemeter-runtime-kit_uninstall.ps1) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-07-08 Add Windows FMAs (letter C): 13 apps (#48969) \u00b7 issues mentioning it: #60074 (open)"
+ },
+ {
+  "app": "gotomeeting/darwin@2000",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows ['10.19.0.19950'] after installing 19950; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/gotomeeting_darwin-2000-091000.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/gotomeeting/darwin.json), [gotomeeting.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/gotomeeting.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-05-27 Add GoToMeeting maintained-app support (#46264) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "microsoft-dotnet-sdk-10/windows@859",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/microsoft-dotnet-sdk-10_windows-859-120657.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-dotnet-sdk-10/windows.json), [microsoft-dotnet-sdk-10.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/microsoft-dotnet-sdk-10.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-10-27 Add Microsoft .NET SDK 8, 9, and 10 as Windows FMAs (#56633) \u00b7 issues mentioning it: #56210 (closed)"
+ },
+ {
+  "app": "python-3.14/windows@862",
+  "shape": "S1",
+  "msgs": [
+   "inventory never reported the app after install + refetch"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/python-3.14_windows-862-095550.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/python-3.14/windows.json), [python-3.14.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/python-3.14.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-08 Add Python 3.13 & 3.14 as Windows FMAs and normalize versions (#46873) \u00b7 issues mentioning it: #48055 (closed)"
+ },
+ {
+  "app": "sublime-text/windows@861",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows [''] after installing 4.2.1.5; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/sublime-text_windows-861-081140.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/sublime-text/windows.json), [sublime-text.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/sublime-text.json) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-11-10 Move Windows FMA open-query overrides into the winget input manifests (#57936); 2026-11-02 Check Sublime Text (Windows) version from sublime_text.exe (#57186); 2025-12-01 Add Sublime Text as a Windows FMA (#36448) \u00b7 issues mentioning it: #57187 (open), #57118 (closed), #57810 (closed), #57225 (closed), #44038 (closed)"
+ },
+ {
   "app": "wechat/darwin@1995",
   "shape": "S1",
   "msgs": [
@@ -31,8 +115,32 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 865 [record](soak/2026-12-03/wechat_darwin-865-102108.json)",
   "record": "results/soak/2026-12-03/wechat_darwin-1995-053834.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/wechat/darwin.json), [wechat.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/wechat.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-09 Add macOS Fleet-maintained apps (W) (#47182) \u00b7 issues mentioning it: #56270 (open), #57338 (closed), #57919 (closed), #26515 (closed)"
+ },
+ {
+  "app": "wechat/darwin@860",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows ['4.2.1'] after installing 4.2.1.12; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/wechat_darwin-860-083049.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/wechat/darwin.json), [wechat.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/wechat.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-09 Add macOS Fleet-maintained apps (W) (#47182) \u00b7 issues mentioning it: #56270 (open), #57338 (closed), #57919 (closed), #26515 (closed)"
+ },
+ {
+  "app": "wechat/darwin@865",
+  "shape": "S1",
+  "msgs": [
+   "inventory shows ['4.2.1'] after installing 4.2.1.12; the patch query passes, so only the version Fleet displays is behind"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/wechat_darwin-865-102108.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/wechat/darwin.json), [wechat.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/wechat.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [software_installers.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go), [software.go](https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go) \u00b7 last changes: 2026-06-09 Add macOS Fleet-maintained apps (W) (#47182) \u00b7 issues mentioning it: #56270 (open), #57338 (closed), #57919 (closed), #26515 (closed)"
  },
  {
@@ -55,9 +163,57 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "reproduced on 861 [record](soak/2026-12-03/level-screen-recorder_windows-861-085135.json)",
   "record": "results/soak/2026-12-03/level-screen-recorder_windows-859-065044.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/level-screen-recorder/windows.json), [level-screen-recorder.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/level-screen-recorder.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Level Screen Recorder (Windows) as a Fleet-maintained app (#60473) \u00b7 issues mentioning it: #60437 (closed)"
+ },
+ {
+  "app": "level-screen-recorder/windows@861",
+  "shape": "S2",
+  "msgs": [
+   "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/level-screen-recorder_windows-861-085135.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/level-screen-recorder/windows.json), [level-screen-recorder.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/level-screen-recorder.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Level Screen Recorder (Windows) as a Fleet-maintained app (#60473) \u00b7 issues mentioning it: #60437 (closed)"
+ },
+ {
+  "app": "level-screen-recorder/windows@862",
+  "shape": "S2",
+  "msgs": [
+   "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/level-screen-recorder_windows-862-082953.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/level-screen-recorder/windows.json), [level-screen-recorder.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/level-screen-recorder.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Level Screen Recorder (Windows) as a Fleet-maintained app (#60473) \u00b7 issues mentioning it: #60437 (closed)"
+ },
+ {
+  "app": "poly-studio/windows@859",
+  "shape": "S2",
+  "msgs": [
+   "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/poly-studio_windows-859-090005.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/poly-studio/windows.json), [poly-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/poly-studio.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Poly Studio (Windows) as a Fleet-maintained app (#60472) \u00b7 issues mentioning it: #60436 (closed)"
+ },
+ {
+  "app": "poly-studio/windows@861",
+  "shape": "S2",
+  "msgs": [
+   "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/poly-studio_windows-861-093948.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/poly-studio/windows.json), [poly-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/poly-studio.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Poly Studio (Windows) as a Fleet-maintained app (#60472) \u00b7 issues mentioning it: #60436 (closed)"
  },
  {
   "app": "poly-studio/windows@862",
@@ -67,9 +223,21 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "reproduced on 861 [record](soak/2026-12-03/poly-studio_windows-861-093948.json)",
   "record": "results/soak/2026-12-03/poly-studio_windows-862-053615.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/poly-studio/windows.json), [poly-studio.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/poly-studio.json) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-12-02 Add Poly Studio (Windows) as a Fleet-maintained app (#60472) \u00b7 issues mentioning it: #60436 (closed)"
+ },
+ {
+  "app": "zen-browser/windows@859",
+  "shape": "S2",
+  "msgs": [
+   "the Application event log has errors naming the app after Fleet installed and opened it: 1332 Zen Default Browser Agent:"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/zen-browser_windows-859-092741.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/zen-browser/windows.json), [zen-browser.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/zen-browser.json), [zen-browser_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/zen-browser_install.ps1), [zen-browser_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/zen-browser_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-06-07 Add Zen Browser as a Windows FMA (#47022) \u00b7 issues mentioning it: #58893 (open), #55069 (closed)"
  },
  {
   "app": "spyder/windows@862",
@@ -82,7 +250,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 861 (pass) [record](soak/2026-12-03/spyder_windows-861-090123.json)",
   "record": "results/soak/2026-12-03/spyder_windows-862-063632.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/spyder/windows.json), [spyder.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/spyder.json), [spyder_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_install.ps1), [spyder_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-07-28 Add 6 Windows Fleet-maintained apps (#50016); 2026-07-28 Freeze the macOS Yubikey Manager FMA (#50054) \u00b7 issues mentioning it: #50020 (closed)"
  },
@@ -99,6 +267,30 @@
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/docker/windows.json), [docker.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/docker.json), [docker_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_install.ps1), [docker_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/docker_uninstall.ps1) \u00b7 last changes: 2026-11-24 Install DevToys, Webex and Docker Desktop where users can run them (#59708); 2026-05-14 Update Fleet-maintained apps (#45503); 2026-04-08 Update Cursor and Docker metadata (#43256) \u00b7 issues mentioning it: #53287 (open), #59066 (open), #60282 (open), #27767 (open), #42691 (open)"
  },
  {
+  "app": "julia-app/windows@862",
+  "shape": "S6",
+  "msgs": [
+   "reinstall over the open app: the install over the open app ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/julia-app_windows-862-080845.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/julia-app/windows.json), [julia-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/julia-app.json), [julia-app_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/julia-app_install.ps1), [julia-app_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/julia-app_uninstall.ps1) \u00b7 last changes: 2026-06-15 Add more Windows FMAs (#47560) \u00b7 issues mentioning it: #48248 (open), #51577 (closed), #50212 (closed), #51875 (closed)"
+ },
+ {
+  "app": "ableton-live-suite/darwin@1999",
+  "shape": "add",
+  "msgs": [
+   "add failed 502: error code: 502\n"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/ableton-live-suite_darwin-1999-084205.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/ableton-live-suite/darwin.json), [ableton-live-suite.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/ableton-live-suite.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-12-01 Normalize +build and parenthesized-build versions in patch policies (#56315); 2026-06-08 Add Ableton Live Suite as a macOS FMA (#47058) \u00b7 issues mentioning it: none"
+ },
+ {
   "app": "downie/darwin@1994",
   "shape": "add",
   "msgs": [
@@ -106,9 +298,58 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 865 [record](soak/2026-12-03/downie_darwin-865-104120.json)",
   "record": "results/soak/2026-12-03/downie_darwin-1994-053135.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/downie/darwin.json), [downie.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/downie.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-10-31 Updating all macOS Fleet-maintained app scripts (#57031); 2026-06-11 Add macOS Fleet-maintained apps (D) (#47401) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "downie/darwin@860",
+  "shape": "add",
+  "msgs": [
+   "add failed 500: unexpected EOF"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/downie_darwin-860-085020.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/downie/darwin.json), [downie.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/downie.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-10-31 Updating all macOS Fleet-maintained app scripts (#57031); 2026-06-11 Add macOS Fleet-maintained apps (D) (#47401) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "downie/darwin@865",
+  "shape": "add",
+  "msgs": [
+   "add failed 500: unexpected EOF"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/downie_darwin-865-104120.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/downie/darwin.json), [downie.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/downie.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-10-31 Updating all macOS Fleet-maintained app scripts (#57031); 2026-06-11 Add macOS Fleet-maintained apps (D) (#47401) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "jamovi/darwin@2000",
+  "shape": "add",
+  "msgs": [
+   "add failed 500: mismatch in maintained app SHA256 hash"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/jamovi_darwin-2000-084726.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/jamovi/darwin.json), [jamovi.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/jamovi.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [maintained_apps.go](https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go) \u00b7 last changes: 2026-11-06 Full pass of macOS Fleet-maintained apps (#57894); 2026-06-10 Add macOS Fleet-maintained apps (J) (#47322) \u00b7 issues mentioning it: #59362 (open), #60013 (closed), #60052 (closed)"
+ },
+ {
+  "app": "adobe-creative-cloud/windows@862",
+  "shape": "install",
+  "msgs": [
+   "first install ended as failed_install",
+   "second install ended as failed_install"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/adobe-creative-cloud_windows-862-085006.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-creative-cloud/windows.json), [adobe-creative-cloud.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/adobe-creative-cloud.json) \u00b7 last changes: 2026-05-26 Add Adobe Creative Cloud as a Windows FMA (#44101) \u00b7 issues mentioning it: #59231 (open), #60114 (closed), #58758 (closed), #28356 (closed), #55338 (closed)"
  },
  {
   "app": "homebrew-app/darwin@1998",
@@ -119,9 +360,59 @@
   ],
   "retried": "reproduced on retry",
   "runs": 2,
-  "other_host": null,
+  "other_host": "reproduced on 865 [record](soak/2026-12-03/homebrew-app_darwin-865-094230.json)",
   "record": "results/soak/2026-12-03/homebrew-app_darwin-1998-063747.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/homebrew-app/darwin.json), [homebrew-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/homebrew-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-10-19 Add Homebrew (BrewUI) as a macOS Fleet-maintained app (#55903) \u00b7 issues mentioning it: #59090 (open), #60113 (open), #41982 (open), #56035 (open), #42985 (open)"
+ },
+ {
+  "app": "homebrew-app/darwin@860",
+  "shape": "install",
+  "msgs": [
+   "first install ended as failed_install",
+   "second install ended as failed_install"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/homebrew-app_darwin-860-081429.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/homebrew-app/darwin.json), [homebrew-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/homebrew-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-10-19 Add Homebrew (BrewUI) as a macOS Fleet-maintained app (#55903) \u00b7 issues mentioning it: #59090 (open), #60113 (open), #41982 (open), #56035 (open), #42985 (open)"
+ },
+ {
+  "app": "homebrew-app/darwin@865",
+  "shape": "install",
+  "msgs": [
+   "first install ended as failed_install",
+   "second install ended as failed_install"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/homebrew-app_darwin-865-094230.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/homebrew-app/darwin.json), [homebrew-app.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/homebrew-app.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-10-19 Add Homebrew (BrewUI) as a macOS Fleet-maintained app (#55903) \u00b7 issues mentioning it: #59090 (open), #60113 (open), #41982 (open), #56035 (open), #42985 (open)"
+ },
+ {
+  "app": "mixxx/darwin@2003",
+  "shape": "install",
+  "msgs": [
+   "first install ended as None"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/mixxx_darwin-2003-085708.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/mixxx/darwin.json), [mixxx.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/mixxx.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-06-11 Add macOS Fleet-maintained apps (M) (#47453) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "piphero/darwin@2003",
+  "shape": "install",
+  "msgs": [
+   "second install ended as None"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/piphero_darwin-2003-081706.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/piphero/darwin.json), [piphero.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/piphero.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-06-11 Add macOS Fleet-maintained apps (P) (#47375) \u00b7 issues mentioning it: none"
  },
  {
   "app": "spyder/windows@862",
@@ -132,7 +423,7 @@
   ],
   "retried": "reproduced on retry",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 861 (pass) [record](soak/2026-12-03/spyder_windows-861-090123.json)",
   "record": "results/soak/2026-12-03/spyder_windows-862-063632.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/spyder/windows.json), [spyder.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/spyder.json), [spyder_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_install.ps1), [spyder_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_uninstall.ps1) \u00b7 code at this build: [installer.go](https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go) \u00b7 last changes: 2026-07-28 Add 6 Windows Fleet-maintained apps (#50016); 2026-07-28 Freeze the macOS Yubikey Manager FMA (#50054) \u00b7 issues mentioning it: #50020 (closed)"
  },
@@ -147,6 +438,18 @@
   "other_host": null,
   "record": "results/soak/2026-12-03/3dxware-10_windows-859-033630.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/3dxware-10/windows.json), [3dxware-10.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/3dxware-10.json), [3dxware-10_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/3dxware-10_install.ps1), [3dxware-10_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/3dxware-10_uninstall.ps1) \u00b7 last changes: 2026-11-23 Add 3Dconnexion 3DxWare 10 as a Windows FMA (#59581) \u00b7 issues mentioning it: none"
+ },
+ {
+  "app": "adobe-acrobat-pro/darwin@1999",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/adobe-acrobat-pro_darwin-1999-113601.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-acrobat-pro/darwin.json), [adobe-acrobat-pro.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/adobe-acrobat-pro.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-12-02 Update Fleet-maintained apps (#60464); 2026-11-27 Keep Adobe Acrobat Reader when uninstalling the Acrobat FMA (macOS) (#59953); 2026-11-18 Unfreeze Adobe Acrobat Pro (darwin) (#59168) \u00b7 issues mentioning it: #48250 (closed), #43441 (closed), #50377 (closed), #43287 (closed), #21567 (closed)"
  },
  {
   "app": "adobe-acrobat-reader/darwin@1996",
@@ -168,9 +471,21 @@
   ],
   "retried": "not retried",
   "runs": 1,
-  "other_host": null,
+  "other_host": "reproduced on 862 [record](soak/2026-12-03/adobe-creative-cloud_windows-862-085006.json)",
   "record": "results/soak/2026-12-03/adobe-creative-cloud_windows-859-052646.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-creative-cloud/windows.json), [adobe-creative-cloud.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/adobe-creative-cloud.json) \u00b7 last changes: 2026-05-26 Add Adobe Creative Cloud as a Windows FMA (#44101) \u00b7 issues mentioning it: #59231 (open), #60114 (closed), #58758 (closed), #28356 (closed), #55338 (closed)"
+ },
+ {
+  "app": "cato-client/windows@862",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created, still there 35 min later: service:CatoClientDriver"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/cato-client_windows-862-102128.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/cato-client/windows.json), [cato-client.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/cato-client.json) \u00b7 last changes: 2026-11-24 Add Cato Client and Cato Enterprise Browser (Windows) Fleet-maintained apps (#59603) \u00b7 issues mentioning it: none"
  },
  {
   "app": "cloudflare-warp/windows@859",
@@ -197,6 +512,18 @@
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/google-chrome/darwin.json), [google-chrome.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/google-chrome.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-07-24 Populate version for macOS Chrome FMA on import, use Chrome Enterprise PKG instead of DMG,; 2025-05-02 software categories: backend (#28479); 2025-03-12 FMAv2 ingestion functionality (#27018) \u00b7 issues mentioning it: #58305 (open), #56948 (open), #14827 (open), #53291 (open), #28853 (open)"
  },
  {
+  "app": "granola/windows@861",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 5 items the install created, still there 63 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{29e12aa2-7be2-468a-b892-fdf284eeabfe}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{3031ef47-9548-4ce2-8a5a-6b04299f349d}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{cd8c237d-fd35-48eb-9974-2df741dc7050} and 2 more"
+  ],
+  "retried": "not retried",
+  "runs": 1,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/granola_windows-861-100536.json",
+  "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/granola/windows.json), [granola.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/granola.json), [granola_install.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/granola_install.ps1), [granola_uninstall.ps1](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/granola_uninstall.ps1) \u00b7 last changes: 2026-11-09 Remove stranded SysWOW64 copies in per-user Windows FMA uninstall scripts (#58086); 2026-11-07 Align per-user Windows FMA uninstall scripts with Zed's template (#58010); 2026-11-04 Harden per-user Windows FMA install and uninstall scripts (A\u2013K) (#57371) \u00b7 issues mentioning it: #57307 (open), #50077 (open), #50212 (closed), #48248 (open), #57412 (open)"
+ },
+ {
   "app": "microsoft-excel/darwin@1996",
   "shape": "leftover",
   "msgs": [
@@ -207,6 +534,18 @@
   "other_host": null,
   "record": "results/soak/2026-12-03/microsoft-excel_darwin-1996-041213.json",
   "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-excel/darwin.json), [microsoft-excel.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-excel.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-05-02 software categories: backend (#28479); 2025-03-12 FMAv2 ingestion functionality (#27018) \u00b7 issues mentioning it: #60113 (open), #57412 (open), #45493 (open), #50056 (closed), #49811 (closed)"
+ },
+ {
+  "app": "microsoft-word/darwin@2002",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/microsoft-word_darwin-2002-084710.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-word/darwin.json), [microsoft-word.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-word.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2025-07-24 Pinning to old MS office uninstall script (#31233); 2025-05-02 software categories: backend (#28479); 2025-03-12 FMAv2 ingestion functionality (#27018) \u00b7 issues mentioning it: #60113 (open), #60687 (open), #60688 (open), #55950 (open), #52449 (closed)"
  },
  {
   "app": "tailscale-app/darwin@1996",
@@ -228,8 +567,20 @@
   ],
   "retried": "not retried",
   "runs": 1,
-  "other_host": null,
+  "other_host": "not on 862 (pass) [record](soak/2026-12-03/tailscale_windows-862-085946.json)",
   "record": "results/soak/2026-12-03/tailscale_windows-859-051340.json",
   "context": "files: [windows.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale/windows.json), [tailscale.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/tailscale.json) \u00b7 last changes: 2025-12-01 Add Tailscale as a Windows FMA (#36445) \u00b7 issues mentioning it: #52374 (open), #59694 (open), #43630 (open), #29780 (open), #14677 (open)"
+ },
+ {
+  "app": "topaz-video-ai/darwin@2003",
+  "shape": "leftover",
+  "msgs": [
+   "the uninstall left 1 item the install created: /Applications/Adobe After Effects 2025"
+  ],
+  "retried": "reproduced on retry",
+  "runs": 2,
+  "other_host": null,
+  "record": "results/soak/2026-12-03/topaz-video-ai_darwin-2003-103422.json",
+  "context": "files: [darwin.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/topaz-video-ai/darwin.json), [topaz-video-ai.json](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/topaz-video-ai.json), [scripts.go](https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go) \u00b7 last changes: 2026-06-12 Add macOS Fleet-maintained apps (T) (#47333) \u00b7 issues mentioning it: none"
  }
 ]

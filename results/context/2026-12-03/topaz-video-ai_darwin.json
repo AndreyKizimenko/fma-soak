@@ -1,0 +1,16 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/topaz-video-ai/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/topaz-video-ai.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "e9ba8ede41",
+   "date": "2026-06-12",
+   "title": "Add macOS Fleet-maintained apps (T) (#47333)"
+  }
+ ],
+ "issues": []
+}

@@ -3,7 +3,7 @@
  "current_rev": "219e695427",
  "baseline": "5.0.0-rc.2611301918 (25457173c7)",
  "baseline_rev": "25457173c7",
- "current_runs": 212,
+ "current_runs": 395,
  "regressions": [],
  "catalog": [],
  "same_build": [],
@@ -11,6 +11,26 @@
  "elsewhere": [],
  "host_only": [],
  "fixed": [
+  {
+   "app": "antigravity-ide/windows@859",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-30/antigravity-ide_windows-859-232542.json",
+   "current_record": "soak/2026-12-03/antigravity-ide_windows-859-075814.json",
+   "findings": [],
+   "triaged": []
+  },
+  {
+   "app": "garmin-express/darwin@860",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-12-01/garmin-express_darwin-860-012821.json",
+   "current_record": "soak/2026-12-03/garmin-express_darwin-860-080012.json",
+   "findings": [],
+   "triaged": []
+  },
   {
    "app": "omnissa-horizon-client/windows@861",
    "kind": "lifecycle",
@@ -32,6 +52,6 @@
    "triaged": []
   }
  ],
- "compared": 3,
+ "compared": 8,
  "canaries_not_yet_on_current": []
 }

@@ -1,0 +1,53 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/granola/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/granola.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/granola_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/granola_uninstall.ps1"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "d97f75a6f5",
+   "date": "2026-11-09",
+   "title": "Remove stranded SysWOW64 copies in per-user Windows FMA uninstall scripts (#58086)"
+  },
+  {
+   "sha": "566dce26d9",
+   "date": "2026-11-07",
+   "title": "Align per-user Windows FMA uninstall scripts with Zed's template (#58010)"
+  },
+  {
+   "sha": "c2272cbf82",
+   "date": "2026-11-04",
+   "title": "Harden per-user Windows FMA install and uninstall scripts (A\u2013K) (#57371)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 57307,
+   "state": "open",
+   "title": "Detect Granola, Grok Bot desktop apps in `ai_tools`"
+  },
+  {
+   "number": 50077,
+   "state": "open",
+   "title": "Windows software with version in name still matches wrong title for apps needing a custom "
+  },
+  {
+   "number": 50212,
+   "state": "closed",
+   "title": "Windows: per-user Fleet-maintained apps install into the SYSTEM profile, and uninstall the"
+  },
+  {
+   "number": 48248,
+   "state": "open",
+   "title": "Windows FMA patch policies don't distinguish per-user vs per-machine install scope, leavin"
+  },
+  {
+   "number": 57412,
+   "state": "open",
+   "title": "AI-native configuration profile builder: support 3rd party apps"
+  }
+ ]
+}

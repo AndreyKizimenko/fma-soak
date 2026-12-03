@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T07:54:41",
+ "built": "2026-12-03T12:37:45",
  "items": [
   {
    "issue": 55961,
@@ -467,9 +467,9 @@
     }
    ],
    "not_before": "2026-12-02T03:08:20",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "inconclusive",
+   "record": "soak/2026-12-03/010-editor_windows-861-075835.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 57149,
@@ -523,9 +523,9 @@
     }
    ],
    "not_before": "2026-12-02T03:08:20",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "still broken",
+   "record": "soak/2026-12-03/julia-app_windows-862-080845.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 57149,
@@ -579,9 +579,9 @@
     }
    ],
    "not_before": "2026-12-02T03:08:20",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "different",
+   "record": "soak/2026-12-03/sublime-text_windows-861-081140.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 57151,
@@ -960,7 +960,7 @@
    "title": "Fleet-maintained apps: WeChat (macOS) patch policy fails right after installing the current version (4.2.0.16 vs 4.2.0)",
    "slug": "wechat/darwin",
    "platform": "darwin",
-   "host": 1995,
+   "host": 865,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-11T03:13:35",
@@ -3619,7 +3619,7 @@
    "title": "Fleet-maintained apps: Adobe Creative Cloud (Windows) uninstall soon after install reports success but leaves the app installed",
    "slug": "adobe-creative-cloud/windows",
    "platform": "windows",
-   "host": 859,
+   "host": 862,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-16T02:07:58",
@@ -4318,7 +4318,7 @@
    ],
    "not_before": "2026-11-30T01:38:18",
    "status": "pending",
-   "record": "soak/2026-12-03/adobe-creative-cloud_darwin-865-062141.json",
+   "record": "soak/2026-12-03/adobe-creative-cloud_darwin-865-083042.json",
    "since": "2026-11-30T03:28:23"
   },
   {
@@ -4343,9 +4343,9 @@
     }
    ],
    "not_before": "2026-12-02T03:16:29",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "fixed",
+   "record": "soak/2026-12-03/infix-pdf-editor_windows-861-081727.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 60280,
@@ -4369,9 +4369,9 @@
     }
    ],
    "not_before": "2026-12-02T03:16:29",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "fixed",
+   "record": "soak/2026-12-03/infix-pdf-editor_windows-861-082852.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 60347,
@@ -4390,9 +4390,9 @@
     }
    ],
    "not_before": "2026-12-02T03:15:38",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "fixed",
+   "record": "soak/2026-12-03/garmin-express_darwin-860-080012.json",
+   "since": "2026-12-03T12:37:45"
   },
   {
    "issue": 60348,
@@ -4411,9 +4411,9 @@
     }
    ],
    "not_before": "2026-12-02T03:14:26",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-03T07:54:41"
+   "status": "fixed",
+   "record": "soak/2026-12-03/antigravity-ide_windows-859-075814.json",
+   "since": "2026-12-03T12:37:45"
   }
  ]
 }

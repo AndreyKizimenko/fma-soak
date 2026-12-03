@@ -1,0 +1,23 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/ableton-live-suite/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/ableton-live-suite.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "d380c8119e",
+   "date": "2026-12-01",
+   "title": "Normalize +build and parenthesized-build versions in patch policies (#56315)"
+  },
+  {
+   "sha": "b23f808ab5",
+   "date": "2026-06-08",
+   "title": "Add Ableton Live Suite as a macOS FMA (#47058)"
+  }
+ ],
+ "issues": []
+}

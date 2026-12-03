@@ -1,0 +1,26 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/codemeter-runtime-kit/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/codemeter-runtime-kit.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/codemeter-runtime-kit_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/codemeter-runtime-kit_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "f24af180c0",
+   "date": "2026-07-08",
+   "title": "Add Windows FMAs (letter C): 13 apps (#48969)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 60074,
+   "state": "open",
+   "title": "Fleet-maintained apps: an installer SHA-256 mismatch returns 500 with an unhelpful message"
+  }
+ ]
+}

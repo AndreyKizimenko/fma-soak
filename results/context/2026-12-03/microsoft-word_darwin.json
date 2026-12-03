@@ -1,0 +1,52 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/microsoft-word/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/microsoft-word.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "954e10e96e",
+   "date": "2025-07-24",
+   "title": "Pinning to old MS office uninstall script (#31233)"
+  },
+  {
+   "sha": "db5444d6cd",
+   "date": "2025-05-02",
+   "title": "software categories: backend (#28479)"
+  },
+  {
+   "sha": "4e325bb131",
+   "date": "2025-03-12",
+   "title": "FMAv2 ingestion functionality (#27018)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 60113,
+   "state": "open",
+   "title": "Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing Launch"
+  },
+  {
+   "number": 60687,
+   "state": "open",
+   "title": "Fleet-maintained apps: Harmony SASE (macOS) uninstall can't remove its immutable LaunchDae"
+  },
+  {
+   "number": 60688,
+   "state": "open",
+   "title": "Fleet-maintained apps: Omnissa Horizon Client (Windows) uninstall leaves Horizon Client li"
+  },
+  {
+   "number": 55950,
+   "state": "open",
+   "title": "Playwright: expand software package coverage"
+  },
+  {
+   "number": 52449,
+   "state": "closed",
+   "title": "Can't add the Microsoft Office suite installer when the Microsoft Word Fleet-maintained ap"
+  }
+ ]
+}

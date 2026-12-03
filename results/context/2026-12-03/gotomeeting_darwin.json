@@ -1,0 +1,19 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/gotomeeting/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/gotomeeting.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "23f595870b",
+   "date": "2026-05-27",
+   "title": "Add GoToMeeting maintained-app support (#46264)"
+  }
+ ],
+ "issues": []
+}

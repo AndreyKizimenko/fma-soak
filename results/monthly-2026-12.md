@@ -2,9 +2,9 @@
 
 **Environment:** qa.fleetdm.com, fleet 65 · builds: 5.0.0-rc.2611301918 (25457173c7), 5.0.0-rc.2612022138 (219e695427)
 
-**1. Runs** — 264 cycles: pass 198, findings 40, flaky 7, environment 15, harness 1, skipped 3
+**1. Runs** — 447 cycles: pass 336, findings 75, flaky 9, environment 22, harness 1, skipped 4
 
-**2. Coverage** — darwin 983/969 (101.4%), quarter 1/1 this week 522/919, twice_daily 8/10 on time, daily 12/15 on time, twice_weekly 25/25 on time; windows 521/520 (100.2%), quarter 1/1 this week 212/470, twice_daily 8/10 on time, daily 14/15 on time, twice_weekly 24/25 on time
+**2. Coverage** — darwin 983/969 (101.4%), quarter 1/1 this week 623/919, twice_daily 10/10 on time, daily 14/15 on time, twice_weekly 25/25 on time; windows 521/520 (100.2%), quarter 1/1 this week 229/470, twice_daily 8/10 on time, daily 15/15 on time, twice_weekly 25/25 on time
 
 **3. Escapes caught or confirmed**
 
@@ -217,12 +217,15 @@
 **4. Build changes**
 
 ### 5.0.0-rc.2611301918 (25457173c7) → 5.0.0-rc.2612022138 (219e695427)
-34 app runs seen on both builds; 24 changed.
+43 app runs seen on both builds; 30 changed.
 
 | App | Old build | New build | |
 |---|---|---|---|
+| antigravity-ide/windows@859 (lifecycle) | findings | pass | ✅ fixed |
 | claude/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | claude/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| darkmodebuddy/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| dbeaverultimate/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | docker-desktop/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | figma/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | figma/windows@861 (lifecycle) | environment | findings | changed |
@@ -231,12 +234,15 @@
 | firefox@developer-edition/windows@861 (lifecycle) | environment | pass | ✅ fixed |
 | firefox@nightly/windows@861 (lifecycle) | environment | pass | ✅ fixed |
 | fleet-desktop/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| garmin-express/darwin@860 (lifecycle) | findings | pass | ✅ fixed |
 | google-chrome/darwin@865 (lifecycle) | skipped | findings | changed |
 | google-chrome/windows@861 (lifecycle) | environment | pass | ✅ fixed |
 | microsoft-defender/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | omnissa-horizon-client/windows@861 (lifecycle) | findings | pass | ✅ fixed |
 | omnissa-horizon-client/windows@862 (lifecycle) | findings | pass | ✅ fixed |
 | onedrive/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| plugdata/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| postgres-app/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | postman/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
 | postman/windows@861 (lifecycle) | environment | pass | ✅ fixed |
 | santa/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |

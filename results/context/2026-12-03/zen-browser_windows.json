@@ -1,0 +1,30 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/zen-browser/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/zen-browser.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/zen-browser_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/zen-browser_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "b2a9e77c46",
+   "date": "2026-06-07",
+   "title": "Add Zen Browser as a Windows FMA (#47022)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58893,
+   "state": "open",
+   "title": "Manual label edit: \"Select hosts\" search results cover the existing member table"
+  },
+  {
+   "number": 55069,
+   "state": "closed",
+   "title": "Support disk encryption key escrow on Omarchy"
+  }
+ ]
+}

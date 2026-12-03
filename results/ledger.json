@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T07:54:31",
+ "built": "2026-12-03T12:37:38",
  "coverage": {
   "darwin": {
    "covered": 983,
@@ -11,28 +11,23 @@
     "of": 1,
     "week_start": "2026-11-30",
     "apps": 919,
-    "done": 522
+    "done": 623
    },
    "priority": [
     {
      "name": "twice_daily",
      "every_hours": 12,
      "apps": 10,
-     "on_time": 8,
-     "overdue": {
-      "slack/darwin": 59,
-      "visual-studio-code/darwin": 59
-     }
+     "on_time": 10,
+     "overdue": {}
     },
     {
      "name": "daily",
      "every_hours": 24,
      "apps": 15,
-     "on_time": 12,
+     "on_time": 14,
      "overdue": {
-      "github/darwin": 66,
-      "microsoft-powerpoint/darwin": 65,
-      "okta-verify/darwin": 63
+      "microsoft-powerpoint/darwin": 70
      }
     },
     {
@@ -56,7 +51,7 @@
     "of": 1,
     "week_start": "2026-11-30",
     "apps": 470,
-    "done": 212
+    "done": 229
    },
    "priority": [
     {
@@ -65,27 +60,23 @@
      "apps": 10,
      "on_time": 8,
      "overdue": {
-      "google-drive/windows": 301,
-      "visual-studio-code/windows": 59
+      "google-drive/windows": 306,
+      "visual-studio-code/windows": 64
      }
     },
     {
      "name": "daily",
      "every_hours": 24,
      "apps": 15,
-     "on_time": 14,
-     "overdue": {
-      "git/windows": 58
-     }
+     "on_time": 15,
+     "overdue": {}
     },
     {
      "name": "twice_weekly",
      "every_hours": 84,
      "apps": 25,
-     "on_time": 24,
-     "overdue": {
-      "discord/windows": 133
-     }
+     "on_time": 25,
+     "overdue": {}
     }
    ]
   }
@@ -10677,16 +10668,16 @@
    }
   },
   "a-better-finder-rename/darwin@90004": {
-   "lifecycle_runs": 13,
+   "lifecycle_runs": 14,
    "update_runs": 0,
    "first_cycled": "2026-11-05T21:39:51",
-   "last_cycled": "2026-11-24T03:20:42",
+   "last_cycled": "2026-12-03T08:00:25",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T03:20:42",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:00:25",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "12.36",
-    "record": "results/soak/2026-11-24/a-better-finder-rename_darwin-1340-032042.json",
+    "record": "results/soak/2026-12-03/a-better-finder-rename_darwin-2001-080025.json",
     "findings": []
    }
   },
@@ -10996,30 +10987,30 @@
    }
   },
   "amadeus-pro/darwin@90005": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-05T14:25:23",
-   "last_cycled": "2026-11-25T08:44:04",
+   "last_cycled": "2026-12-03T10:09:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T08:44:04",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:09:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.0.4",
-    "record": "results/soak/2026-11-25/amadeus-pro_darwin-1410-084404.json",
+    "record": "results/soak/2026-12-03/amadeus-pro_darwin-2003-100946.json",
     "findings": []
    }
   },
   "amadine/darwin@90002": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-05T17:13:07",
-   "last_cycled": "2026-11-26T00:00:04",
+   "last_cycled": "2026-12-03T09:45:06",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T00:00:04",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:45:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.8.5",
-    "record": "results/soak/2026-11-26/amadine_darwin-1483-000004.json",
+    "record": "results/soak/2026-12-03/amadine_darwin-2002-094506.json",
     "findings": []
    }
   },
@@ -11322,19 +11313,17 @@
    }
   },
   "avast-secure-browser/darwin@90004": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "first_cycled": "2026-11-05T17:19:53",
-   "last_cycled": "2026-11-26T13:59:19",
+   "last_cycled": "2026-12-03T11:49:43",
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T13:59:19",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:49:43",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "150.0.7646.188",
-    "record": "results/soak/2026-11-26/avast-secure-browser_darwin-1551-135919.json",
-    "findings": [
-     "add failed 500: unexpected EOF"
-    ]
+    "record": "results/soak/2026-12-03/avast-secure-browser_darwin-2001-114943.json",
+    "findings": []
    }
   },
   "aviatrix-vpn-client/darwin@631": {
@@ -11466,16 +11455,16 @@
    }
   },
   "bitrix24/darwin@90004": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "first_cycled": "2026-11-05T12:33:18",
-   "last_cycled": "2026-11-25T04:19:27",
+   "last_cycled": "2026-12-03T10:21:15",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T04:19:27",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:21:15",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "24.0.37",
-    "record": "results/soak/2026-11-25/bitrix24_darwin-1393-041927.json",
+    "record": "results/soak/2026-12-03/bitrix24_darwin-2001-102115.json",
     "findings": []
    }
   },
@@ -11632,16 +11621,16 @@
    }
   },
   "breaktimer/darwin@90005": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-05T23:55:04",
-   "last_cycled": "2026-11-23T22:21:06",
+   "last_cycled": "2026-12-03T09:48:09",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T22:21:06",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:48:09",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.0.3",
-    "record": "results/soak/2026-11-23/breaktimer_darwin-1338-222106.json",
+    "record": "results/soak/2026-12-03/breaktimer_darwin-2003-094809.json",
     "findings": []
    }
   },
@@ -12163,16 +12152,16 @@
    }
   },
   "cog-app/darwin@90002": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "first_cycled": "2026-11-05T17:45:02",
-   "last_cycled": "2026-11-26T06:25:35",
+   "last_cycled": "2026-12-03T09:35:20",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T06:25:35",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "3967",
-    "record": "results/soak/2026-11-26/cog-app_darwin-1532-062535.json",
+    "date": "2026-12-03T09:35:20",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4019",
+    "record": "results/soak/2026-12-03/cog-app_darwin-2002-093520.json",
     "findings": []
    }
   },
@@ -12296,16 +12285,16 @@
    }
   },
   "crashplan/darwin@90001": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-05T23:26:29",
-   "last_cycled": "2026-11-23T00:05:32",
+   "last_cycled": "2026-12-03T08:00:30",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T00:05:32",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:00:30",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "12.1.1",
-    "record": "results/soak/2026-11-23/crashplan_darwin-1312-000532.json",
+    "record": "results/soak/2026-12-03/crashplan_darwin-2000-080030.json",
     "findings": []
    }
   },
@@ -14504,16 +14493,16 @@
    }
   },
   "lm-studio/darwin@90001": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-05T23:39:40",
-   "last_cycled": "2026-11-26T07:17:43",
+   "last_cycled": "2026-12-03T08:14:21",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T07:17:43",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:14:21",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.4.29+2",
-    "record": "results/soak/2026-11-26/lm-studio_darwin-1537-071743.json",
+    "record": "results/soak/2026-12-03/lm-studio_darwin-2000-081421.json",
     "findings": []
    }
   },
@@ -15177,17 +15166,19 @@
    }
   },
   "microsoft-word/darwin@90002": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-05T23:32:26",
-   "last_cycled": "2026-11-24T07:16:21",
+   "last_cycled": "2026-12-03T08:47:10",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-24T07:16:21",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "16.115.1",
-    "record": "results/soak/2026-11-24/microsoft-word_darwin-1346-071621.json",
-    "findings": []
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T08:47:10",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "16.115",
+    "record": "results/soak/2026-12-03/microsoft-word_darwin-2002-084710.json",
+    "findings": [
+     "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
+    ]
    }
   },
   "middle/darwin@650": {
@@ -15590,16 +15581,16 @@
    }
   },
   "novabench/darwin@90005": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-05T20:36:02",
-   "last_cycled": "2026-11-25T08:54:27",
+   "last_cycled": "2026-12-03T11:15:09",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T08:54:27",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:15:09",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.2.2",
-    "record": "results/soak/2026-11-25/novabench_darwin-1410-085427.json",
+    "record": "results/soak/2026-12-03/novabench_darwin-2003-111509.json",
     "findings": []
    }
   },
@@ -17210,16 +17201,16 @@
    }
   },
   "slack/darwin@90003": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-05T18:26:27",
-   "last_cycled": "2026-11-25T03:12:07",
+   "last_cycled": "2026-12-03T09:22:14",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T03:12:07",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:22:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-25/slack_darwin-1388-031207.json",
+    "record": "results/soak/2026-12-03/slack_darwin-1999-092214.json",
     "findings": []
    }
   },
@@ -17587,16 +17578,16 @@
    }
   },
   "steermouse/darwin@90002": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-05T15:49:10",
-   "last_cycled": "2026-11-23T20:18:17",
+   "last_cycled": "2026-12-03T09:03:02",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T20:18:17",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "5.8.2",
-    "record": "results/soak/2026-11-23/steermouse_darwin-1334-201817.json",
+    "date": "2026-12-03T09:03:02",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "5.8.3",
+    "record": "results/soak/2026-12-03/steermouse_darwin-2002-090302.json",
     "findings": []
    }
   },
@@ -17755,16 +17746,16 @@
    }
   },
   "swiftdialog/darwin@90002": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-05T10:56:02",
-   "last_cycled": "2026-11-16T03:09:39",
+   "last_cycled": "2026-12-03T09:13:28",
    "last_lifecycle": {
-    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
-    "date": "2026-11-30T16:09:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T09:13:28",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.1.1",
-    "record": "results/soak/2026-11-30/swiftdialog_darwin-1980-160954.json",
+    "record": "results/soak/2026-12-03/swiftdialog_darwin-2002-091328.json",
     "findings": []
    }
   },
@@ -17783,16 +17774,16 @@
    }
   },
   "tabby/darwin@90003": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-05T20:29:39",
-   "last_cycled": "2026-11-23T18:19:40",
+   "last_cycled": "2026-12-03T10:56:26",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T18:19:40",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:56:26",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.0.238",
-    "record": "results/soak/2026-11-23/tabby_darwin-1333-181940.json",
+    "record": "results/soak/2026-12-03/tabby_darwin-1999-105626.json",
     "findings": []
    }
   },
@@ -19034,16 +19025,16 @@
    }
   },
   "1password/darwin@90005": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T00:41:49",
-   "last_cycled": "2026-11-26T06:36:22",
+   "last_cycled": "2026-12-03T09:17:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T06:36:22",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "8.12.46",
-    "record": "results/soak/2026-11-26/1password_darwin-1534-063622.json",
+    "date": "2026-12-03T09:17:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "8.12.48",
+    "record": "results/soak/2026-12-03/1password_darwin-2003-091746.json",
     "findings": []
    }
   },
@@ -19196,20 +19187,20 @@
    }
   },
   "ableton-live-suite/darwin@90003": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-24T16:59:38",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:42:05",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "12.4.16",
-    "record": "results/soak/2026-11-24/ableton-live-suite_darwin-1352-165938.json",
+    "record": "results/soak/2026-12-03/ableton-live-suite_darwin-1999-084205.json",
     "findings": [
      "add failed 502: error code: 502\n"
     ]
    },
    "first_cycled": "2026-11-08T02:12:27",
-   "last_cycled": "2026-11-24T16:59:38"
+   "last_cycled": "2026-12-03T08:42:05"
   },
   "activitywatch/darwin@90002": {
    "lifecycle_runs": 9,
@@ -19226,17 +19217,19 @@
    }
   },
   "adobe-acrobat-pro/darwin@90003": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-06T01:45:10",
-   "last_cycled": "2026-11-25T08:21:46",
+   "last_cycled": "2026-12-03T11:36:01",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-25T08:21:46",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T11:36:01",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "26.003.22110",
-    "record": "results/soak/2026-11-25/adobe-acrobat-pro_darwin-1406-082146.json",
-    "findings": []
+    "record": "results/soak/2026-12-03/adobe-acrobat-pro_darwin-1999-113601.json",
+    "findings": [
+     "the uninstall left 2 items the install created: /Library/PrivilegedHelperTools/com.adobe.ARMDC.Communicator, /Library/PrivilegedHelperTools/com.adobe.ARMDC.SMJobBlessHelper"
+    ]
    }
   },
   "adobe-acrobat-pro/windows@635": {
@@ -19310,16 +19303,16 @@
    }
   },
   "affinity-designer@1/darwin@90001": {
-   "lifecycle_runs": 21,
+   "lifecycle_runs": 22,
    "update_runs": 0,
    "first_cycled": "2026-11-06T19:42:40",
-   "last_cycled": "2026-11-26T18:16:28",
+   "last_cycled": "2026-12-03T10:05:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T18:16:28",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:05:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.10.8",
-    "record": "results/soak/2026-11-26/affinity-designer@1_darwin-1552-181628.json",
+    "record": "results/soak/2026-12-03/affinity-designer@1_darwin-2000-100546.json",
     "findings": []
    }
   },
@@ -19436,16 +19429,16 @@
    }
   },
   "alcove/darwin@90005": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T16:39:03",
-   "last_cycled": "2026-11-25T04:18:56",
+   "last_cycled": "2026-12-03T09:34:50",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T04:18:56",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:34:50",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.7.7",
-    "record": "results/soak/2026-11-25/alcove_darwin-1391-041856.json",
+    "record": "results/soak/2026-12-03/alcove_darwin-2003-093450.json",
     "findings": []
    }
   },
@@ -19480,16 +19473,16 @@
    }
   },
   "alt-tab/darwin@90001": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-06T04:09:47",
-   "last_cycled": "2026-11-23T16:37:22",
+   "last_cycled": "2026-12-03T09:33:53",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T16:37:22",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:33:53",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "11.10.2",
-    "record": "results/soak/2026-11-23/alt-tab_darwin-1327-163722.json",
+    "record": "results/soak/2026-12-03/alt-tab_darwin-2000-093353.json",
     "findings": []
    }
   },
@@ -19883,16 +19876,16 @@
    }
   },
   "axure-rp/darwin@90004": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-06T04:30:45",
-   "last_cycled": "2026-11-26T21:09:03",
+   "last_cycled": "2026-12-03T11:29:16",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:09:03",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:29:16",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "11.0.0.4150",
-    "record": "results/soak/2026-11-26/axure-rp_darwin-1553-210903.json",
+    "record": "results/soak/2026-12-03/axure-rp_darwin-2001-112916.json",
     "findings": []
    }
   },
@@ -20912,16 +20905,16 @@
    }
   },
   "comet/darwin@90003": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T11:31:26",
-   "last_cycled": "2026-11-23T09:55:06",
+   "last_cycled": "2026-12-03T11:51:36",
    "last_lifecycle": {
-    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
-    "date": "2026-11-30T16:14:35",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:51:36",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "157.0.8103.366",
-    "record": "results/soak/2026-11-30/comet_darwin-1981-161435.json",
+    "record": "results/soak/2026-12-03/comet_darwin-1999-115136.json",
     "findings": []
    }
   },
@@ -21010,16 +21003,16 @@
    }
   },
   "cyberduck/darwin@90002": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T03:09:34",
-   "last_cycled": "2026-11-23T19:43:42",
+   "last_cycled": "2026-12-03T10:07:55",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T19:43:42",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:07:55",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.6.0",
-    "record": "results/soak/2026-11-23/cyberduck_darwin-1334-194342.json",
+    "record": "results/soak/2026-12-03/cyberduck_darwin-2002-100755.json",
     "findings": []
    }
   },
@@ -21338,16 +21331,16 @@
    "last_cycled": "2026-11-09T09:16:13"
   },
   "desktime/darwin@90002": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T07:36:09",
-   "last_cycled": "2026-11-25T23:09:30",
+   "last_cycled": "2026-12-03T10:43:03",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T23:09:30",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:43:03",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.4.0",
-    "record": "results/soak/2026-11-25/desktime_darwin-1478-230930.json",
+    "record": "results/soak/2026-12-03/desktime_darwin-2002-104303.json",
     "findings": []
    }
   },
@@ -22082,16 +22075,16 @@
    "last_cycled": "2026-11-30T15:57:20"
   },
   "fing/darwin@90003": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-06T06:45:11",
-   "last_cycled": "2026-11-26T14:09:27",
+   "last_cycled": "2026-12-03T09:46:05",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T14:09:27",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:46:05",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.0.3",
-    "record": "results/soak/2026-11-26/fing_darwin-1550-140927.json",
+    "record": "results/soak/2026-12-03/fing_darwin-1999-094605.json",
     "findings": []
    }
   },
@@ -22418,16 +22411,16 @@
    "last_cycled": "2026-11-12T15:48:09"
   },
   "geekbench/darwin@90004": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T13:04:03",
-   "last_cycled": "2026-11-23T15:29:23",
+   "last_cycled": "2026-12-03T10:09:29",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T15:29:23",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:09:29",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.0.0",
-    "record": "results/soak/2026-11-23/geekbench_darwin-1329-152923.json",
+    "record": "results/soak/2026-12-03/geekbench_darwin-2001-100929.json",
     "findings": []
    }
   },
@@ -22462,16 +22455,16 @@
    }
   },
   "gephi/darwin@90001": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-06T07:27:42",
-   "last_cycled": "2026-11-23T15:15:38",
+   "last_cycled": "2026-12-03T10:17:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T15:15:38",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:17:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.11.4",
-    "record": "results/soak/2026-11-23/gephi_darwin-1327-151538.json",
+    "record": "results/soak/2026-12-03/gephi_darwin-2000-101746.json",
     "findings": []
    }
   },
@@ -22844,16 +22837,16 @@
    "last_cycled": "2026-11-09T04:47:13"
   },
   "hazeover/darwin@90005": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T22:01:41",
-   "last_cycled": "2026-11-25T09:52:38",
+   "last_cycled": "2026-12-03T11:44:51",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T09:52:38",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:44:51",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.10",
-    "record": "results/soak/2026-11-25/hazeover_darwin-1412-095238.json",
+    "record": "results/soak/2026-12-03/hazeover_darwin-2003-114451.json",
     "findings": []
    }
   },
@@ -23212,18 +23205,18 @@
    }
   },
   "jiggler/darwin@90001": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 0,
    "last_lifecycle": {
-    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
-    "date": "2026-11-30T16:16:48",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T09:56:34",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.10",
-    "record": "results/soak/2026-11-30/jiggler_darwin-1978-161648.json",
+    "record": "results/soak/2026-12-03/jiggler_darwin-2000-095634.json",
     "findings": []
    },
    "first_cycled": "2026-11-08T19:24:31",
-   "last_cycled": "2026-11-23T15:56:57"
+   "last_cycled": "2026-12-03T09:56:34"
   },
   "jordanbaird-ice/darwin@90002": {
    "lifecycle_runs": 7,
@@ -23917,16 +23910,16 @@
    "last_cycled": "2026-11-08T14:18:08"
   },
   "memory/darwin@90004": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T09:05:12",
-   "last_cycled": "2026-11-25T00:06:39",
+   "last_cycled": "2026-12-03T08:24:36",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T00:06:39",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:24:36",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2023.11",
-    "record": "results/soak/2026-11-25/memory_darwin-1372-000639.json",
+    "record": "results/soak/2026-12-03/memory_darwin-2001-082436.json",
     "findings": []
    }
   },
@@ -24250,16 +24243,16 @@
    "last_cycled": "2026-12-01T01:00:12"
   },
   "mixxx/darwin@90005": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T06:45:07",
-   "last_cycled": "2026-11-23T15:36:00",
+   "last_cycled": "2026-12-03T09:06:46",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-23T15:36:00",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "flaky: findings on the first run, clean on the retry",
+    "date": "2026-12-03T09:06:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.5.6",
-    "record": "results/soak/2026-11-23/mixxx_darwin-1328-153600.json",
+    "record": "results/soak/2026-12-03/mixxx_darwin-2003-090646.json",
     "findings": []
    }
   },
@@ -24407,16 +24400,16 @@
    }
   },
   "mural/darwin@90001": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T11:41:26",
-   "last_cycled": "2026-11-23T09:51:22",
+   "last_cycled": "2026-12-03T10:46:02",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:51:22",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:46:02",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.0.4",
-    "record": "results/soak/2026-11-23/mural_darwin-1322-095122.json",
+    "record": "results/soak/2026-12-03/mural_darwin-2000-104602.json",
     "findings": []
    }
   },
@@ -25278,16 +25271,16 @@
    }
   },
   "platypus/darwin@90005": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T21:53:04",
-   "last_cycled": "2026-11-26T09:05:04",
+   "last_cycled": "2026-12-03T08:41:53",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:05:04",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:41:53",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "5.5.0",
-    "record": "results/soak/2026-11-26/platypus_darwin-1544-090504.json",
+    "record": "results/soak/2026-12-03/platypus_darwin-2003-084153.json",
     "findings": []
    }
   },
@@ -25362,16 +25355,16 @@
    }
   },
   "popsql/darwin@90004": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T08:41:29",
-   "last_cycled": "2026-11-23T22:58:47",
+   "last_cycled": "2026-12-03T09:27:23",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T22:58:47",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:27:23",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.0.135",
-    "record": "results/soak/2026-11-23/popsql_darwin-1335-225847.json",
+    "record": "results/soak/2026-12-03/popsql_darwin-2001-092723.json",
     "findings": []
    }
   },
@@ -25893,18 +25886,18 @@
    "last_cycled": "2026-11-15T14:35:16"
   },
   "redis-pro/darwin@90004": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:24:45",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:01:12",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.1.0",
-    "record": "results/soak/2026-11-23/redis-pro_darwin-1323-092445.json",
+    "record": "results/soak/2026-12-03/redis-pro_darwin-2001-090112.json",
     "findings": []
    },
    "first_cycled": "2026-11-10T18:02:12",
-   "last_cycled": "2026-11-23T09:24:45"
+   "last_cycled": "2026-12-03T09:01:12"
   },
   "reflector/darwin@666": {
    "lifecycle_runs": 1,
@@ -26183,16 +26176,16 @@
    }
   },
   "scribus/darwin@90004": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-06T05:22:57",
-   "last_cycled": "2026-11-23T23:07:10",
+   "last_cycled": "2026-12-03T10:45:15",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T23:07:10",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:45:15",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.6.7",
-    "record": "results/soak/2026-11-23/scribus_darwin-1335-230710.json",
+    "record": "results/soak/2026-12-03/scribus_darwin-2001-104515.json",
     "findings": []
    }
   },
@@ -26344,16 +26337,16 @@
    }
   },
   "shift/darwin@90002": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-06T02:40:44",
-   "last_cycled": "2026-11-23T05:01:15",
+   "last_cycled": "2026-12-03T08:05:30",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T05:01:15",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:05:30",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.6.9.1283",
-    "record": "results/soak/2026-11-23/shift_darwin-1318-050115.json",
+    "record": "results/soak/2026-12-03/shift_darwin-2002-080530.json",
     "findings": []
    }
   },
@@ -26372,16 +26365,16 @@
    "last_cycled": "2026-11-12T19:13:31"
   },
   "shortcat/darwin@90004": {
-   "lifecycle_runs": 10,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-06T16:39:38",
-   "last_cycled": "2026-11-26T20:40:36",
+   "last_cycled": "2026-12-03T08:50:13",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T20:40:36",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:50:13",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.12.2",
-    "record": "results/soak/2026-11-26/shortcat_darwin-1553-204036.json",
+    "record": "results/soak/2026-12-03/shortcat_darwin-2001-085013.json",
     "findings": []
    }
   },
@@ -26829,16 +26822,16 @@
    }
   },
   "sqlpro-for-postgres/darwin@90005": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "first_cycled": "2026-11-06T13:52:32",
-   "last_cycled": "2026-11-26T15:47:52",
+   "last_cycled": "2026-12-03T11:04:17",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:47:52",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "2026.301",
-    "record": "results/soak/2026-11-26/sqlpro-for-postgres_darwin-1548-154752.json",
+    "date": "2026-12-03T11:04:17",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2026.331",
+    "record": "results/soak/2026-12-03/sqlpro-for-postgres_darwin-2003-110417.json",
     "findings": []
    }
   },
@@ -27535,17 +27528,19 @@
    }
   },
   "topaz-video-ai/darwin@90005": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 11,
    "update_runs": 0,
    "first_cycled": "2026-11-06T20:23:13",
-   "last_cycled": "2026-11-23T21:14:35",
+   "last_cycled": "2026-12-03T10:34:22",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-23T21:14:35",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T10:34:22",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.1.5",
-    "record": "results/soak/2026-11-23/topaz-video-ai_darwin-1332-211435.json",
-    "findings": []
+    "record": "results/soak/2026-12-03/topaz-video-ai_darwin-2003-103422.json",
+    "findings": [
+     "the uninstall left 1 item the install created: /Applications/Adobe After Effects 2025"
+    ]
    }
   },
   "topnotch/darwin@90004": {
@@ -27953,16 +27948,16 @@
    "last_cycled": "2026-11-24T00:20:25"
   },
   "viscosity/darwin@90003": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-06T17:30:49",
-   "last_cycled": "2026-11-23T13:56:54",
+   "last_cycled": "2026-12-03T10:00:51",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T13:56:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:00:51",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.13.2",
-    "record": "results/soak/2026-11-23/viscosity_darwin-1326-135654.json",
+    "record": "results/soak/2026-12-03/viscosity_darwin-1999-100051.json",
     "findings": []
    }
   },
@@ -28056,16 +28051,16 @@
    }
   },
   "vuescan/darwin@90004": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-06T03:33:55",
-   "last_cycled": "2026-11-26T01:45:13",
+   "last_cycled": "2026-12-03T10:59:50",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T01:45:13",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:59:50",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.8.60",
-    "record": "results/soak/2026-11-26/vuescan_darwin-1500-014513.json",
+    "record": "results/soak/2026-12-03/vuescan_darwin-2001-105950.json",
     "findings": []
    }
   },
@@ -29246,16 +29241,16 @@
    }
   },
   "descript/darwin@90002": {
-   "lifecycle_runs": 9,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-07T00:20:51",
-   "last_cycled": "2026-11-26T09:18:58",
+   "last_cycled": "2026-12-03T10:22:57",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:18:58",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:22:57",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "114.0.4-release.20250509.32955",
-    "record": "results/soak/2026-11-26/descript_darwin-1543-091858.json",
+    "record": "results/soak/2026-12-03/descript_darwin-2002-102257.json",
     "findings": []
    }
   },
@@ -32149,16 +32144,16 @@
    }
   },
   "photosrevive/darwin@90005": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 5,
    "update_runs": 0,
    "first_cycled": "2026-11-08T18:13:39",
-   "last_cycled": "2026-11-23T15:26:32",
+   "last_cycled": "2026-12-03T08:04:35",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T15:26:32",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:04:35",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.2.0",
-    "record": "results/soak/2026-11-23/photosrevive_darwin-1328-152632.json",
+    "record": "results/soak/2026-12-03/photosrevive_darwin-2003-080435.json",
     "findings": []
    }
   },
@@ -32320,16 +32315,16 @@
    }
   },
   "rider/darwin@90002": {
-   "lifecycle_runs": 5,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-08T19:23:19",
-   "last_cycled": "2026-11-17T06:21:22",
+   "last_cycled": "2026-12-03T10:53:24",
    "last_lifecycle": {
-    "outcome": "environment: installer store: the instance serves 700645376 bytes of the vendor's 2290602640 and the SHA-256 doesn't match the title's",
-    "date": "2026-11-30T16:07:48",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T10:53:24",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2026.3.0.2",
-    "record": "results/soak/2026-11-30/rider_darwin-1980-160748.json",
+    "record": "results/soak/2026-12-03/rider_darwin-2002-105324.json",
     "findings": []
    }
   },
@@ -32424,16 +32419,16 @@
    }
   },
   "session/darwin@90004": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-08T19:04:31",
-   "last_cycled": "2026-11-16T08:27:25",
+   "last_cycled": "2026-12-03T08:11:52",
    "last_lifecycle": {
-    "outcome": "flaky: findings on the first run, clean on the retry",
-    "date": "2026-11-16T08:27:25",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "1.18.4",
-    "record": "results/soak/2026-11-16/session_darwin-906-082725.json",
+    "outcome": "pass",
+    "date": "2026-12-03T08:11:52",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "1.18.5",
+    "record": "results/soak/2026-12-03/session_darwin-2001-081152.json",
     "findings": []
    }
   },
@@ -32690,16 +32685,16 @@
    "last_cycled": "2026-11-08T22:54:56"
   },
   "trezor-suite/darwin@90005": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-08T18:01:48",
-   "last_cycled": "2026-11-15T18:03:31",
+   "last_cycled": "2026-12-03T09:58:04",
    "last_lifecycle": {
-    "outcome": "flaky: findings on the first run, clean on the retry",
-    "date": "2026-11-15T18:03:31",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "26.10.3",
-    "record": "results/soak/2026-11-15/trezor-suite_darwin-892-180331.json",
+    "outcome": "pass",
+    "date": "2026-12-03T09:58:04",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "26.11.2",
+    "record": "results/soak/2026-12-03/trezor-suite_darwin-2003-095804.json",
     "findings": []
    }
   },
@@ -38080,7 +38075,7 @@
    }
   },
   "010-editor/windows@861": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 13,
    "last_update": {
     "outcome": "pass",
@@ -38091,13 +38086,13 @@
     "findings": []
    },
    "first_cycled": "2026-11-19T21:35:48",
-   "last_cycled": "2026-11-19T21:35:48",
+   "last_cycled": "2026-12-03T07:58:35",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-19T21:35:48",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "17.0.1",
-    "record": "results/soak/2026-11-19/010-editor_windows-861-213548.json",
+    "date": "2026-12-03T07:58:35",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "17.0.2",
+    "record": "results/soak/2026-12-03/010-editor_windows-861-075835.json",
     "findings": []
    }
   },
@@ -38465,16 +38460,16 @@
    }
   },
   "aws-session-manager-plugin/windows@859": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-15T18:51:18",
-   "last_cycled": "2026-11-23T19:19:26",
+   "last_cycled": "2026-12-03T09:46:17",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T19:19:26",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:46:17",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.2.896.0",
-    "record": "results/soak/2026-11-23/aws-session-manager-plugin_windows-859-191926.json",
+    "record": "results/soak/2026-12-03/aws-session-manager-plugin_windows-859-094617.json",
     "findings": []
    }
   },
@@ -40405,16 +40400,16 @@
    "last_cycled": "2026-11-23T07:26:04"
   },
   "omnifocus/darwin@865": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-15T20:44:14",
-   "last_cycled": "2026-11-15T20:44:14",
+   "last_cycled": "2026-12-03T11:07:27",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-15T20:44:14",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "4.10.1",
-    "record": "results/soak/2026-11-15/omnifocus_darwin-865-204414.json",
+    "date": "2026-12-03T11:07:27",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.10.2",
+    "record": "results/soak/2026-12-03/omnifocus_darwin-865-110727.json",
     "findings": []
    }
   },
@@ -40583,16 +40578,16 @@
    "last_cycled": "2026-11-19T07:09:27"
   },
   "python-3.14/windows@862": {
-   "lifecycle_runs": 8,
+   "lifecycle_runs": 10,
    "update_runs": 0,
    "first_cycled": "2026-11-15T17:31:09",
-   "last_cycled": "2026-11-29T22:27:08",
+   "last_cycled": "2026-12-03T09:55:50",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-29T22:27:08",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:55:50",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.14.10",
-    "record": "results/soak/2026-11-29/python-3.14_windows-862-222708.json",
+    "record": "results/soak/2026-12-03/python-3.14_windows-862-095550.json",
     "findings": [
      "inventory never reported the app after install + refetch"
     ]
@@ -40958,7 +40953,7 @@
    }
   },
   "slack/darwin@860": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 12,
    "update_runs": 1,
    "last_update": {
     "outcome": "pass",
@@ -40969,13 +40964,13 @@
     "findings": []
    },
    "first_cycled": "2026-11-18T14:09:44",
-   "last_cycled": "2026-11-30T20:26:47",
+   "last_cycled": "2026-12-03T09:00:47",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-30T20:26:47",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "date": "2026-12-03T09:00:47",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-11-30/slack_darwin-860-202647.json",
+    "record": "results/soak/2026-12-03/slack_darwin-860-090047.json",
     "findings": []
    }
   },
@@ -41786,19 +41781,17 @@
    }
   },
   "adlock/darwin@90001": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-16T02:14:53",
-   "last_cycled": "2026-11-26T19:08:29",
+   "last_cycled": "2026-12-03T10:58:08",
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T19:08:29",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T10:58:08",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.2.0.9",
-    "record": "results/soak/2026-11-26/adlock_darwin-1552-190829.json",
-    "findings": [
-     "add failed 524: error code: 524\n"
-    ]
+    "record": "results/soak/2026-12-03/adlock_darwin-2000-105808.json",
+    "findings": []
    }
   },
   "adobe-acrobat-reader/darwin@860": {
@@ -41910,19 +41903,17 @@
    }
   },
   "antigravity-ide/windows@859": {
-   "lifecycle_runs": 5,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:54:23",
-   "last_cycled": "2026-11-30T23:25:42",
+   "last_cycled": "2026-12-03T07:58:14",
    "last_lifecycle": {
-    "outcome": "findings",
-    "date": "2026-11-30T23:25:42",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
-    "catalog_version": "2.8.0",
-    "record": "results/soak/2026-11-30/antigravity-ide_windows-859-232542.json",
-    "findings": [
-     "the uninstall left 1 item the install created, still there 54 min later: dir:C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE"
-    ]
+    "outcome": "pass",
+    "date": "2026-12-03T07:58:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2.9.0",
+    "record": "results/soak/2026-12-03/antigravity-ide_windows-859-075814.json",
+    "findings": []
    }
   },
   "antigravity/darwin@860": {
@@ -42441,16 +42432,16 @@
    }
   },
   "cheetah3d/darwin@865": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T20:42:42",
-   "last_cycled": "2026-11-23T23:54:36",
+   "last_cycled": "2026-12-03T11:14:19",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T23:54:36",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:14:19",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.1.3",
-    "record": "results/soak/2026-11-23/cheetah3d_darwin-865-235436.json",
+    "record": "results/soak/2026-12-03/cheetah3d_darwin-865-111419.json",
     "findings": []
    }
   },
@@ -42469,16 +42460,16 @@
    }
   },
   "cisco-webex-recorder-and-player/windows@859": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:36:22",
-   "last_cycled": "2026-11-24T00:42:58",
+   "last_cycled": "2026-12-03T11:04:42",
    "last_lifecycle": {
-    "outcome": "flaky: findings on the first run, clean on the retry",
-    "date": "2026-11-24T00:42:58",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:04:42",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "45.6.4.8",
-    "record": "results/soak/2026-11-24/cisco-webex-recorder-and-player_windows-859-004258.json",
+    "record": "results/soak/2026-12-03/cisco-webex-recorder-and-player_windows-859-110442.json",
     "findings": []
    }
   },
@@ -42511,16 +42502,16 @@
    }
   },
   "claude-arm64/windows@863": {
-   "lifecycle_runs": 143,
+   "lifecycle_runs": 144,
    "update_runs": 0,
    "first_cycled": "2026-11-16T23:40:47",
    "last_cycled": "2026-11-16T23:40:59",
    "last_lifecycle": {
     "outcome": "environment: by design: claude/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Claude or Claude (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:40",
+    "date": "2026-12-03T07:58:08",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.28899.6",
-    "record": "results/soak/2026-12-03/claude-arm64_windows-863-032740.json",
+    "record": "results/soak/2026-12-03/claude-arm64_windows-863-075808.json",
     "findings": []
    }
   },
@@ -43448,32 +43439,32 @@
    }
   },
   "downie/darwin@860": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-16T09:28:56",
-   "last_cycled": "2026-11-26T16:56:13",
+   "last_cycled": "2026-12-03T08:50:20",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T16:56:13",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.13.3",
-    "record": "results/soak/2026-11-26/downie_darwin-860-165613.json",
+    "date": "2026-12-03T08:50:20",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.13.6",
+    "record": "results/soak/2026-12-03/downie_darwin-860-085020.json",
     "findings": [
      "add failed 500: unexpected EOF"
     ]
    }
   },
   "downie/darwin@865": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:08:02",
-   "last_cycled": "2026-11-26T19:51:33",
+   "last_cycled": "2026-12-03T10:41:20",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T19:51:33",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.13.3",
-    "record": "results/soak/2026-11-26/downie_darwin-865-195133.json",
+    "date": "2026-12-03T10:41:20",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.13.6",
+    "record": "results/soak/2026-12-03/downie_darwin-865-104120.json",
     "findings": [
      "add failed 500: unexpected EOF"
     ]
@@ -43704,16 +43695,16 @@
    }
   },
   "elgato-control-center/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:16",
-   "last_cycled": "2026-11-27T01:59:58",
+   "last_cycled": "2026-12-03T11:58:14",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T01:59:58",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:58:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.9.2",
-    "record": "results/soak/2026-11-27/elgato-control-center_darwin-860-015958.json",
+    "record": "results/soak/2026-12-03/elgato-control-center_darwin-860-115814.json",
     "findings": []
    }
   },
@@ -43786,16 +43777,16 @@
    }
   },
   "fastmail/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:45:28",
-   "last_cycled": "2026-11-27T01:21:16",
+   "last_cycled": "2026-12-03T12:04:59",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T01:21:16",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T12:04:59",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.9.0",
-    "record": "results/soak/2026-11-27/fastmail_darwin-860-012116.json",
+    "record": "results/soak/2026-12-03/fastmail_darwin-860-120459.json",
     "findings": []
    }
   },
@@ -43854,16 +43845,16 @@
    }
   },
   "firefly-iota-desktop/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T19:59:19",
-   "last_cycled": "2026-11-26T14:14:07",
+   "last_cycled": "2026-12-03T11:44:34",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T14:14:07",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:44:34",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.1.2",
-    "record": "results/soak/2026-11-26/firefly-iota-desktop_darwin-860-141407.json",
+    "record": "results/soak/2026-12-03/firefly-iota-desktop_darwin-860-114434.json",
     "findings": []
    }
   },
@@ -43942,18 +43933,18 @@
    }
   },
   "flux-app/darwin@860": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T02:41:36",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "42.2",
-    "record": "results/soak/2026-11-27/flux-app_darwin-860-024136.json",
+    "date": "2026-12-03T09:21:56",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "42.5",
+    "record": "results/soak/2026-12-03/flux-app_darwin-860-092156.json",
     "findings": []
    },
    "first_cycled": "2026-11-17T00:35:11",
-   "last_cycled": "2026-11-27T02:41:36"
+   "last_cycled": "2026-12-03T09:21:56"
   },
   "framer/darwin@860": {
    "lifecycle_runs": 2,
@@ -44180,16 +44171,16 @@
    }
   },
   "github/darwin@865": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T01:23:17",
-   "last_cycled": "2026-11-21T05:27:39",
+   "last_cycled": "2026-12-03T10:51:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-21T05:27:39",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "3.7.0",
-    "record": "results/soak/2026-11-21/github_darwin-865-052739.json",
+    "date": "2026-12-03T10:51:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "3.7.1",
+    "record": "results/soak/2026-12-03/github_darwin-865-105146.json",
     "findings": []
    }
   },
@@ -44224,16 +44215,16 @@
    }
   },
   "google-chrome-arm64/windows@864": {
-   "lifecycle_runs": 95,
+   "lifecycle_runs": 96,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:20:57",
    "last_cycled": "2026-11-16T00:21:10",
    "last_lifecycle": {
     "outcome": "environment: by design: google-chrome/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Google Chrome or Google Chrome (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:52",
+    "date": "2026-12-03T07:58:19",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "158.0.8127.108",
-    "record": "results/soak/2026-12-03/google-chrome-arm64_windows-864-032752.json",
+    "record": "results/soak/2026-12-03/google-chrome-arm64_windows-864-075819.json",
     "findings": []
    }
   },
@@ -44485,16 +44476,16 @@
    }
   },
   "homebrew-app/darwin@860": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-16T19:24:03",
-   "last_cycled": "2026-11-26T22:34:16",
+   "last_cycled": "2026-12-03T08:14:29",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T22:34:16",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:14:29",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.6.0",
-    "record": "results/soak/2026-11-26/homebrew-app_darwin-860-223416.json",
+    "record": "results/soak/2026-12-03/homebrew-app_darwin-860-081429.json",
     "findings": [
      "first install ended as failed_install",
      "second install ended as failed_install"
@@ -44600,16 +44591,16 @@
    "last_cycled": "2026-11-16T08:33:51"
   },
   "iconjar/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:43:49",
-   "last_cycled": "2026-11-27T00:48:50",
+   "last_cycled": "2026-12-03T09:49:39",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T00:48:50",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:49:39",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.11.4",
-    "record": "results/soak/2026-11-27/iconjar_darwin-860-004850.json",
+    "record": "results/soak/2026-12-03/iconjar_darwin-860-094939.json",
     "findings": []
    }
   },
@@ -45180,16 +45171,16 @@
    }
   },
   "microsoft-dotnet-sdk-10/windows@859": {
-   "lifecycle_runs": 5,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-16T08:16:20",
-   "last_cycled": "2026-11-26T08:53:49",
+   "last_cycled": "2026-12-03T12:06:57",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T08:53:49",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T12:06:57",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "10.0.404",
-    "record": "results/soak/2026-11-26/microsoft-dotnet-sdk-10_windows-859-085349.json",
+    "record": "results/soak/2026-12-03/microsoft-dotnet-sdk-10_windows-859-120657.json",
     "findings": [
      "inventory never reported the app after install + refetch"
     ]
@@ -45268,14 +45259,14 @@
    }
   },
   "microsoft-powerpoint/darwin@90003": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "last_lifecycle": {
-    "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T07:25:24.563977Z)",
-    "date": "2026-12-03T03:29:08",
+    "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T11:56:56.902541Z)",
+    "date": "2026-12-03T07:59:23",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "16.115",
-    "record": "results/soak/2026-12-03/microsoft-powerpoint_darwin-1997-032908.json",
+    "record": "results/soak/2026-12-03/microsoft-powerpoint_darwin-1999-075923.json",
     "findings": [
      "the uninstall left 1 item the install created: /Library/PrivilegedHelperTools/com.microsoft.office.licensingV3.helper"
     ]
@@ -45600,16 +45591,16 @@
    }
   },
   "netron/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T00:03:47",
-   "last_cycled": "2026-11-26T15:51:08",
+   "last_cycled": "2026-12-03T10:32:51",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:51:08",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "9.3.7",
-    "record": "results/soak/2026-11-26/netron_darwin-860-155108.json",
+    "date": "2026-12-03T10:32:51",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "9.3.8",
+    "record": "results/soak/2026-12-03/netron_darwin-860-103251.json",
     "findings": []
    }
   },
@@ -46993,18 +46984,18 @@
    "last_cycled": "2026-11-16T22:09:25"
   },
   "sequel-ace/darwin@90004": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T14:57:04",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:35:45",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.1.0",
-    "record": "results/soak/2026-11-26/sequel-ace_darwin-1551-145704.json",
+    "record": "results/soak/2026-12-03/sequel-ace_darwin-2001-083545.json",
     "findings": []
    },
    "first_cycled": "2026-11-17T00:06:19",
-   "last_cycled": "2026-11-26T14:57:04"
+   "last_cycled": "2026-12-03T08:35:45"
   },
   "sf-symbols/darwin@865": {
    "lifecycle_runs": 1,
@@ -47063,16 +47054,16 @@
    }
   },
   "slack-arm64/windows@863": {
-   "lifecycle_runs": 95,
+   "lifecycle_runs": 96,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:17:18",
    "last_cycled": "2026-11-16T18:17:33",
    "last_lifecycle": {
     "outcome": "environment: by design: slack/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Slack or Slack (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:38",
+    "date": "2026-12-03T07:58:05",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.53.292",
-    "record": "results/soak/2026-12-03/slack-arm64_windows-863-032738.json",
+    "record": "results/soak/2026-12-03/slack-arm64_windows-863-075805.json",
     "findings": []
    }
   },
@@ -47107,16 +47098,16 @@
    }
   },
   "smartsheet/darwin@90004": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-16T02:24:53",
-   "last_cycled": "2026-11-26T08:38:36",
+   "last_cycled": "2026-12-03T11:14:10",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T08:38:36",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:14:10",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.0.54",
-    "record": "results/soak/2026-11-26/smartsheet_darwin-1546-083836.json",
+    "record": "results/soak/2026-12-03/smartsheet_darwin-2001-111410.json",
     "findings": []
    }
   },
@@ -47359,7 +47350,7 @@
    }
   },
   "sublime-text/windows@861": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 4,
    "update_runs": 28,
    "last_update": {
     "outcome": "findings (reproduced on retry)",
@@ -47373,13 +47364,13 @@
     ]
    },
    "first_cycled": "2026-11-19T06:30:58",
-   "last_cycled": "2026-11-19T06:34:13",
+   "last_cycled": "2026-12-03T08:11:40",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-19T06:34:13",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:11:40",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.2.1.5",
-    "record": "results/soak/2026-11-19/sublime-text_windows-861-063413.json",
+    "record": "results/soak/2026-12-03/sublime-text_windows-861-081140.json",
     "findings": [
      "inventory shows [''] after installing 4.2.1.5; the patch query passes, so only the version Fleet displays is behind"
     ]
@@ -47468,16 +47459,16 @@
    }
   },
   "tableplus/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T09:01:28",
-   "last_cycled": "2026-11-23T09:26:41",
+   "last_cycled": "2026-12-03T11:30:35",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:26:41",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:30:35",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "27.4.0",
-    "record": "results/soak/2026-11-23/tableplus_darwin-860-092641.json",
+    "record": "results/soak/2026-12-03/tableplus_darwin-860-113035.json",
     "findings": []
    }
   },
@@ -47601,19 +47592,17 @@
    }
   },
   "thunderbird/darwin@90005": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T02:26:24",
-   "last_cycled": "2026-11-16T02:50:48",
+   "last_cycled": "2026-12-03T10:46:59",
    "last_lifecycle": {
-    "outcome": "findings (different on retry)",
-    "date": "2026-11-16T02:50:48",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "160.0",
-    "record": "results/soak/2026-11-16/thunderbird_darwin-905-025048.json",
-    "findings": [
-     "presence unknown after second_present_after_uninstall (host didn't answer the live query)"
-    ]
+    "outcome": "pass",
+    "date": "2026-12-03T10:46:59",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "161.0",
+    "record": "results/soak/2026-12-03/thunderbird_darwin-2003-104659.json",
+    "findings": []
    }
   },
   "thunderbird/windows@864": {
@@ -47645,16 +47634,16 @@
    }
   },
   "tiles/darwin@90004": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-16T20:56:28",
-   "last_cycled": "2026-11-26T18:54:54",
+   "last_cycled": "2026-12-03T09:58:51",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T18:54:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:58:51",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.3.2",
-    "record": "results/soak/2026-11-26/tiles_darwin-1553-185454.json",
+    "record": "results/soak/2026-12-03/tiles_darwin-2001-095851.json",
     "findings": []
    }
   },
@@ -48044,16 +48033,16 @@
    }
   },
   "visual-studio-code/darwin@860": {
-   "lifecycle_runs": 15,
+   "lifecycle_runs": 16,
    "update_runs": 0,
    "first_cycled": "2026-11-16T18:26:03",
-   "last_cycled": "2026-11-30T20:44:33",
+   "last_cycled": "2026-12-03T09:07:40",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-30T20:44:33",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "date": "2026-12-03T09:07:40",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-11-30/visual-studio-code_darwin-860-204433.json",
+    "record": "results/soak/2026-12-03/visual-studio-code_darwin-860-090740.json",
     "findings": []
    }
   },
@@ -48181,16 +48170,16 @@
    }
   },
   "wacom-tablet/darwin@860": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-16T09:11:35",
-   "last_cycled": "2026-11-23T18:55:19",
+   "last_cycled": "2026-12-03T11:16:20",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T18:55:19",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:16:20",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.4.15-2",
-    "record": "results/soak/2026-11-23/wacom-tablet_darwin-860-185519.json",
+    "record": "results/soak/2026-12-03/wacom-tablet_darwin-860-111620.json",
     "findings": []
    }
   },
@@ -48652,16 +48641,16 @@
    "last_cycled": "2026-11-16T21:47:16"
   },
   "zoom-arm64/windows@863": {
-   "lifecycle_runs": 143,
+   "lifecycle_runs": 144,
    "update_runs": 0,
    "first_cycled": "2026-11-16T21:10:27",
    "last_cycled": "2026-11-16T21:10:42",
    "last_lifecycle": {
     "outcome": "environment: by design: zoom/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Zoom or Zoom (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:50",
+    "date": "2026-12-03T07:58:28",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.2.51704",
-    "record": "results/soak/2026-12-03/zoom-arm64_windows-863-032750.json",
+    "record": "results/soak/2026-12-03/zoom-arm64_windows-863-075828.json",
     "findings": []
    }
   },
@@ -49037,21 +49026,21 @@
    }
   },
   "adobe-creative-cloud/windows@862": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 9,
    "update_runs": 0,
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-24T13:32:47",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "findings (different on retry)",
+    "date": "2026-12-03T08:50:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.11.0.478.6",
-    "record": "results/soak/2026-11-24/adobe-creative-cloud_windows-862-133247.json",
+    "record": "results/soak/2026-12-03/adobe-creative-cloud_windows-862-085006.json",
     "findings": [
      "first install ended as failed_install",
      "second install ended as failed_install"
     ]
    },
    "first_cycled": "2026-11-17T09:17:37",
-   "last_cycled": "2026-11-24T13:32:47"
+   "last_cycled": "2026-12-03T08:50:06"
   },
   "advanced-installer/windows@859": {
    "lifecycle_runs": 2,
@@ -49640,16 +49629,16 @@
    }
   },
   "avs-media-player/windows@861": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T07:38:19",
-   "last_cycled": "2026-11-24T07:52:10",
+   "last_cycled": "2026-12-03T11:38:07",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T07:52:10",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:38:07",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "26.0.3.6",
-    "record": "results/soak/2026-11-24/avs-media-player_windows-861-075210.json",
+    "record": "results/soak/2026-12-03/avs-media-player_windows-861-113807.json",
     "findings": []
    }
   },
@@ -49871,18 +49860,18 @@
    }
   },
   "bluewallet/darwin@90004": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T16:07:21",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:47:30",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.0.2",
-    "record": "results/soak/2026-11-26/bluewallet_darwin-1551-160721.json",
+    "record": "results/soak/2026-12-03/bluewallet_darwin-2001-094730.json",
     "findings": []
    },
    "first_cycled": "2026-11-17T03:44:44",
-   "last_cycled": "2026-11-26T16:07:21"
+   "last_cycled": "2026-12-03T09:47:30"
   },
   "boltai/darwin@90003": {
    "lifecycle_runs": 2,
@@ -49955,16 +49944,16 @@
    }
   },
   "browserstacklocal/windows@859": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T16:47:12",
-   "last_cycled": "2026-11-24T17:42:42",
+   "last_cycled": "2026-12-03T11:31:39",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T17:42:42",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:31:39",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.7.8",
-    "record": "results/soak/2026-11-24/browserstacklocal_windows-859-174242.json",
+    "record": "results/soak/2026-12-03/browserstacklocal_windows-859-113139.json",
     "findings": []
    }
   },
@@ -50127,18 +50116,18 @@
    }
   },
   "chatgpt/windows@862": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T06:28:28",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "26.1117.4957.0",
-    "record": "results/soak/2026-11-24/chatgpt_windows-862-062828.json",
+    "date": "2026-12-03T10:29:16",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "26.1120.6357.0",
+    "record": "results/soak/2026-12-03/chatgpt_windows-862-102916.json",
     "findings": []
    },
    "first_cycled": "2026-11-17T05:53:16",
-   "last_cycled": "2026-11-24T06:28:28"
+   "last_cycled": "2026-12-03T10:29:16"
   },
   "choosy/darwin@90004": {
    "lifecycle_runs": 3,
@@ -50547,16 +50536,16 @@
    }
   },
   "docker-arm64/windows@863": {
-   "lifecycle_runs": 143,
+   "lifecycle_runs": 144,
    "update_runs": 0,
    "first_cycled": "2026-11-17T03:48:16",
    "last_cycled": "2026-11-17T03:48:37",
    "last_lifecycle": {
     "outcome": "environment: by design: docker/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Docker Desktop or Docker Desktop (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:43",
+    "date": "2026-12-03T07:58:19",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.101.0",
-    "record": "results/soak/2026-12-03/docker-arm64_windows-863-032743.json",
+    "record": "results/soak/2026-12-03/docker-arm64_windows-863-075819.json",
     "findings": []
    }
   },
@@ -50791,30 +50780,30 @@
    }
   },
   "expressvpn/darwin@90001": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T02:33:23",
-   "last_cycled": "2026-11-26T09:58:36",
+   "last_cycled": "2026-12-03T10:36:29",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:58:36",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:36:29",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "14.3.1",
-    "record": "results/soak/2026-11-26/expressvpn_darwin-1542-095836.json",
+    "record": "results/soak/2026-12-03/expressvpn_darwin-2000-103629.json",
     "findings": []
    }
   },
   "fantastical/darwin@90003": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-17T01:36:33",
-   "last_cycled": "2026-11-26T09:27:27",
+   "last_cycled": "2026-12-03T09:32:16",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:27:27",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.2.4",
-    "record": "results/soak/2026-11-26/fantastical_darwin-1545-092727.json",
+    "date": "2026-12-03T09:32:16",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.2.5",
+    "record": "results/soak/2026-12-03/fantastical_darwin-1999-093216.json",
     "findings": []
    }
   },
@@ -51099,16 +51088,16 @@
    }
   },
   "franz/darwin@90002": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T02:24:13",
-   "last_cycled": "2026-11-26T08:21:10",
+   "last_cycled": "2026-12-03T09:21:14",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T08:21:10",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "6.11.3",
-    "record": "results/soak/2026-11-26/franz_darwin-1543-082110.json",
+    "date": "2026-12-03T09:21:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "6.12.0",
+    "record": "results/soak/2026-12-03/franz_darwin-2002-092114.json",
     "findings": []
    }
   },
@@ -51495,16 +51484,16 @@
    }
   },
   "grids/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:40:46",
-   "last_cycled": "2026-11-27T00:30:59",
+   "last_cycled": "2026-12-03T09:42:37",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T00:30:59",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:42:37",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.5.8",
-    "record": "results/soak/2026-11-27/grids_darwin-860-003059.json",
+    "record": "results/soak/2026-12-03/grids_darwin-860-094237.json",
     "findings": []
    }
   },
@@ -51778,16 +51767,16 @@
    }
   },
   "jamovi/darwin@90001": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-17T01:20:01",
-   "last_cycled": "2026-11-26T08:51:07",
+   "last_cycled": "2026-12-03T08:47:26",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T08:51:07",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:47:26",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "28.17.0.0",
-    "record": "results/soak/2026-11-26/jamovi_darwin-1542-085107.json",
+    "record": "results/soak/2026-12-03/jamovi_darwin-2000-084726.json",
     "findings": [
      "add failed 500: mismatch in maintained app SHA256 hash"
     ]
@@ -51866,16 +51855,16 @@
    }
   },
   "keyboardcleantool/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T01:29:34",
-   "last_cycled": "2026-11-27T02:55:00",
+   "last_cycled": "2026-12-03T11:24:05",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T02:55:00",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:24:05",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.0",
-    "record": "results/soak/2026-11-27/keyboardcleantool_darwin-860-025500.json",
+    "record": "results/soak/2026-12-03/keyboardcleantool_darwin-860-112405.json",
     "findings": []
    }
   },
@@ -52698,16 +52687,16 @@
    "last_cycled": "2026-11-30T21:45:10"
   },
   "opal-composer/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T06:35:14",
-   "last_cycled": "2026-11-26T16:03:29",
+   "last_cycled": "2026-12-03T10:26:08",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T16:03:29",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:26:08",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.0",
-    "record": "results/soak/2026-11-26/opal-composer_darwin-860-160329.json",
+    "record": "results/soak/2026-12-03/opal-composer_darwin-860-102608.json",
     "findings": []
    }
   },
@@ -52754,16 +52743,16 @@
    }
   },
   "outset/darwin@90005": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T05:23:13",
-   "last_cycled": "2026-11-26T09:15:17",
+   "last_cycled": "2026-12-03T11:25:17",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:15:17",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:25:17",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.2.0",
-    "record": "results/soak/2026-11-26/outset_darwin-1544-091517.json",
+    "record": "results/soak/2026-12-03/outset_darwin-2003-112517.json",
     "findings": []
    }
   },
@@ -53126,16 +53115,16 @@
    }
   },
   "proxifier/windows@859": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-17T12:10:27",
-   "last_cycled": "2026-11-17T12:10:27",
+   "last_cycled": "2026-12-03T09:37:32",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-17T12:10:27",
-    "build": "4.94.0-rc.2610272345 (937e87458c)",
-    "catalog_version": "4.14",
-    "record": "results/soak/2026-11-17/proxifier_windows-859-121027.json",
+    "date": "2026-12-03T09:37:32",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.15",
+    "record": "results/soak/2026-12-03/proxifier_windows-859-093732.json",
     "findings": []
    }
   },
@@ -53915,16 +53904,16 @@
    }
   },
   "tailscale/windows@862": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-17T20:07:35",
-   "last_cycled": "2026-11-30T20:09:46",
+   "last_cycled": "2026-12-03T08:59:46",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-30T20:09:46",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "date": "2026-12-03T08:59:46",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.104.7",
-    "record": "results/soak/2026-11-30/tailscale_windows-862-200946.json",
+    "record": "results/soak/2026-12-03/tailscale_windows-862-085946.json",
     "findings": []
    }
   },
@@ -54085,16 +54074,16 @@
    }
   },
   "unity-hub/darwin@90003": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-17T17:08:22",
-   "last_cycled": "2026-11-17T17:08:22",
+   "last_cycled": "2026-12-03T10:34:06",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-17T17:08:22",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.0.1",
-    "record": "results/soak/2026-11-17/unity-hub_darwin-926-170822.json",
+    "date": "2026-12-03T10:34:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.0.2",
+    "record": "results/soak/2026-12-03/unity-hub_darwin-1999-103406.json",
     "findings": []
    }
   },
@@ -54113,16 +54102,16 @@
    "last_cycled": "2026-11-26T21:29:36"
   },
   "upscayl/darwin@90003": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T15:47:28",
-   "last_cycled": "2026-11-26T17:41:20",
+   "last_cycled": "2026-12-03T10:45:25",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T17:41:20",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:45:25",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.15.0",
-    "record": "results/soak/2026-11-26/upscayl_darwin-1556-174120.json",
+    "record": "results/soak/2026-12-03/upscayl_darwin-1999-104525.json",
     "findings": []
    }
   },
@@ -54207,16 +54196,16 @@
    }
   },
   "visual-studio-code-arm64/windows@864": {
-   "lifecycle_runs": 143,
+   "lifecycle_runs": 144,
    "update_runs": 0,
    "first_cycled": "2026-11-17T00:08:12",
    "last_cycled": "2026-11-17T00:08:32",
    "last_lifecycle": {
     "outcome": "environment: by design: visual-studio-code/windows is already in the fleet and shares this title (add failed 409: Conflict: Couldn't add software. Only one of Microsoft Visual Studio Code or Microsoft Visual Studio Code (ARM64) can be added to the same fleet.)",
-    "date": "2026-12-03T03:27:47",
+    "date": "2026-12-03T07:58:09",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.148.0",
-    "record": "results/soak/2026-12-03/visual-studio-code-arm64_windows-864-032747.json",
+    "record": "results/soak/2026-12-03/visual-studio-code-arm64_windows-864-075809.json",
     "findings": []
    }
   },
@@ -54235,16 +54224,16 @@
    }
   },
   "vivaldi/darwin@90003": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T04:40:02",
-   "last_cycled": "2026-11-26T17:51:51",
+   "last_cycled": "2026-12-03T10:21:06",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T17:51:51",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:21:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.3.4191.47",
-    "record": "results/soak/2026-11-26/vivaldi_darwin-1556-175151.json",
+    "record": "results/soak/2026-12-03/vivaldi_darwin-1999-102106.json",
     "findings": []
    }
   },
@@ -54593,16 +54582,16 @@
    }
   },
   "xmplify/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-17T02:36:04",
-   "last_cycled": "2026-11-26T15:26:38",
+   "last_cycled": "2026-12-03T10:19:13",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:26:38",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:19:13",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.11.11",
-    "record": "results/soak/2026-11-26/xmplify_darwin-860-152638.json",
+    "record": "results/soak/2026-12-03/xmplify_darwin-860-101913.json",
     "findings": []
    }
   },
@@ -55199,16 +55188,16 @@
    }
   },
   "azure-cli/windows@862": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-18T02:58:18",
-   "last_cycled": "2026-11-18T02:58:18",
+   "last_cycled": "2026-12-03T09:14:33",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-18T02:58:18",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "2.93.0",
-    "record": "results/soak/2026-11-18/azure-cli_windows-862-025818.json",
+    "date": "2026-12-03T09:14:33",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2.94.0",
+    "record": "results/soak/2026-12-03/azure-cli_windows-862-091433.json",
     "findings": []
    }
   },
@@ -55269,16 +55258,16 @@
    }
   },
   "biscuit/windows@859": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-18T04:43:19",
-   "last_cycled": "2026-11-25T04:50:25",
+   "last_cycled": "2026-12-03T11:21:09",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-25T04:50:25",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:21:09",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.2.12",
-    "record": "results/soak/2026-11-25/biscuit_windows-859-045025.json",
+    "record": "results/soak/2026-12-03/biscuit_windows-859-112109.json",
     "findings": []
    }
   },
@@ -57124,16 +57113,16 @@
    }
   },
   "okta-verify/darwin@865": {
-   "lifecycle_runs": 5,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-18T20:53:33",
-   "last_cycled": "2026-11-28T18:25:42",
+   "last_cycled": "2026-12-03T10:59:06",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-28T18:25:42",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:59:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.75.2",
-    "record": "results/soak/2026-11-28/okta-verify_darwin-865-182542.json",
+    "record": "results/soak/2026-12-03/okta-verify_darwin-865-105906.json",
     "findings": []
    }
   },
@@ -58113,34 +58102,34 @@
    }
   },
   "wechat/darwin@860": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-18T09:43:53",
-   "last_cycled": "2026-11-25T09:35:50",
+   "last_cycled": "2026-12-03T08:30:49",
    "last_lifecycle": {
-    "outcome": "findings (different on retry)",
-    "date": "2026-11-25T09:35:50",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.2.1.9",
-    "record": "results/soak/2026-11-25/wechat_darwin-860-093550.json",
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T08:30:49",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.2.1.12",
+    "record": "results/soak/2026-12-03/wechat_darwin-860-083049.json",
     "findings": [
-     "first install ended as not_run (no new install result; status was installed)"
+     "inventory shows ['4.2.1'] after installing 4.2.1.12; the patch query passes, so only the version Fleet displays is behind"
     ]
    }
   },
   "wechat/darwin@865": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-18T09:45:21",
-   "last_cycled": "2026-11-25T09:41:18",
+   "last_cycled": "2026-12-03T10:21:08",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-25T09:41:18",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "4.2.1.9",
-    "record": "results/soak/2026-11-25/wechat_darwin-865-094118.json",
+    "date": "2026-12-03T10:21:08",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.2.1.12",
+    "record": "results/soak/2026-12-03/wechat_darwin-865-102108.json",
     "findings": [
-     "inventory shows ['4.2.1'] after installing 4.2.1.9; the patch query passes, so only the version Fleet displays is behind"
+     "inventory shows ['4.2.1'] after installing 4.2.1.12; the patch query passes, so only the version Fleet displays is behind"
     ]
    }
   },
@@ -58353,16 +58342,16 @@
    }
   },
   "adobe-acrobat-pro/windows@861": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-19T09:44:56",
-   "last_cycled": "2026-11-19T10:16:13",
+   "last_cycled": "2026-12-03T10:48:45",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-19T10:16:13",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:48:45",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "26.003.22110",
-    "record": "results/soak/2026-11-19/adobe-acrobat-pro_windows-861-101613.json",
+    "record": "results/soak/2026-12-03/adobe-acrobat-pro_windows-861-104845.json",
     "findings": [
      "inventory never reported the app after install + refetch"
     ]
@@ -60702,16 +60691,16 @@
    }
   },
   "discord/windows@861": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-20T21:06:04",
-   "last_cycled": "2026-11-20T21:06:04",
+   "last_cycled": "2026-12-03T09:56:36",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-20T21:06:04",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "1.0.9269",
-    "record": "results/soak/2026-11-20/discord_windows-861-210604.json",
+    "date": "2026-12-03T09:56:36",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "1.0.9271",
+    "record": "results/soak/2026-12-03/discord_windows-861-095636.json",
     "findings": []
    }
   },
@@ -60772,16 +60761,16 @@
    }
   },
   "druva-insync@govcloud/darwin@90003": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-20T12:19:33",
-   "last_cycled": "2026-11-23T13:18:53",
+   "last_cycled": "2026-12-03T09:06:31",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T13:18:53",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:06:31",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.1.9",
-    "record": "results/soak/2026-11-23/druva-insync@govcloud_darwin-1326-131853.json",
+    "record": "results/soak/2026-12-03/druva-insync@govcloud_darwin-1999-090631.json",
     "findings": []
    }
   },
@@ -61192,16 +61181,16 @@
    }
   },
   "homebrew-app/darwin@865": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-20T13:45:17",
-   "last_cycled": "2026-11-26T23:10:27",
+   "last_cycled": "2026-12-03T09:42:30",
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-26T23:10:27",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "findings (different on retry)",
+    "date": "2026-12-03T09:42:30",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.6.0",
-    "record": "results/soak/2026-11-26/homebrew-app_darwin-865-231027.json",
+    "record": "results/soak/2026-12-03/homebrew-app_darwin-865-094230.json",
     "findings": [
      "first install ended as failed_install",
      "second install ended as failed_install"
@@ -61645,16 +61634,16 @@
    }
   },
   "miro/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-20T04:00:29",
-   "last_cycled": "2026-11-26T15:32:54",
+   "last_cycled": "2026-12-03T11:37:02",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:32:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "0.11.196",
-    "record": "results/soak/2026-11-26/miro_darwin-860-153254.json",
+    "date": "2026-12-03T11:37:02",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "0.11.207",
+    "record": "results/soak/2026-12-03/miro_darwin-860-113702.json",
     "findings": []
    }
   },
@@ -61687,16 +61676,16 @@
    }
   },
   "mongodb-compass/windows@859": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-20T15:42:50",
-   "last_cycled": "2026-11-23T18:31:44",
+   "last_cycled": "2026-12-03T10:01:54",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T18:31:44",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "1.53.3.0",
-    "record": "results/soak/2026-11-23/mongodb-compass_windows-859-183144.json",
+    "date": "2026-12-03T10:01:54",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "1.53.4.0",
+    "record": "results/soak/2026-12-03/mongodb-compass_windows-859-100154.json",
     "findings": []
    }
   },
@@ -62705,16 +62694,16 @@
    }
   },
   "timing/darwin@865": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-20T04:44:16",
-   "last_cycled": "2026-11-20T04:44:16",
+   "last_cycled": "2026-12-03T11:50:58",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-20T04:44:16",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "2026.6.1",
-    "record": "results/soak/2026-11-20/timing_darwin-865-044416.json",
+    "date": "2026-12-03T11:50:58",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2026.7",
+    "record": "results/soak/2026-12-03/timing_darwin-865-115058.json",
     "findings": []
    }
   },
@@ -63937,16 +63926,16 @@
    }
   },
   "git/windows@861": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-21T21:00:17",
-   "last_cycled": "2026-11-24T23:16:20",
+   "last_cycled": "2026-12-03T09:50:59",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T23:16:20",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:50:59",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.56.1",
-    "record": "results/soak/2026-11-24/git_windows-861-231620.json",
+    "record": "results/soak/2026-12-03/git_windows-861-095059.json",
     "findings": []
    }
   },
@@ -64722,16 +64711,16 @@
    }
   },
   "plugdata/darwin@865": {
-   "lifecycle_runs": 7,
+   "lifecycle_runs": 8,
    "update_runs": 0,
    "first_cycled": "2026-11-21T20:30:28",
-   "last_cycled": "2026-11-23T18:38:21",
+   "last_cycled": "2026-12-03T11:41:13",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (2.69 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-30T20:12:27",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:41:13",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "0.9.3",
-    "record": "results/soak/2026-11-30/plugdata_darwin-865-201227.json",
+    "record": "results/soak/2026-12-03/plugdata_darwin-865-114113.json",
     "findings": []
    }
   },
@@ -66038,16 +66027,16 @@
    }
   },
   "flycut/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-22T08:10:18",
-   "last_cycled": "2026-11-23T18:36:40",
+   "last_cycled": "2026-12-03T09:28:25",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T18:36:40",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:28:25",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.9.6",
-    "record": "results/soak/2026-11-23/flycut_darwin-860-183640.json",
+    "record": "results/soak/2026-12-03/flycut_darwin-860-092825.json",
     "findings": []
    }
   },
@@ -66164,17 +66153,19 @@
    }
   },
   "granola/windows@861": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-22T21:14:20",
-   "last_cycled": "2026-11-26T08:16:45",
+   "last_cycled": "2026-12-03T10:05:36",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-26T08:16:45",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "7.821.0",
-    "record": "results/soak/2026-11-26/granola_windows-861-081645.json",
-    "findings": []
+    "outcome": "findings",
+    "date": "2026-12-03T10:05:36",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "7.891.1",
+    "record": "results/soak/2026-12-03/granola_windows-861-100536.json",
+    "findings": [
+     "the uninstall left 5 items the install created, still there 63 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{29e12aa2-7be2-468a-b892-fdf284eeabfe}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{3031ef47-9548-4ce2-8a5a-6b04299f349d}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{cd8c237d-fd35-48eb-9974-2df741dc7050} and 2 more"
+    ]
    }
   },
   "kdenlive/darwin@865": {
@@ -66824,30 +66815,30 @@
    }
   },
   "airbuddy/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T14:53:22",
-   "last_cycled": "2026-11-23T14:53:22",
+   "last_cycled": "2026-12-03T10:04:49",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T14:53:22",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:04:49",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.1",
-    "record": "results/soak/2026-11-23/airbuddy_darwin-860-145322.json",
+    "record": "results/soak/2026-12-03/airbuddy_darwin-860-100449.json",
     "findings": []
    }
   },
   "airtable/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T14:59:33",
-   "last_cycled": "2026-11-23T14:59:33",
+   "last_cycled": "2026-12-03T10:11:57",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T14:59:33",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:11:57",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.7.4",
-    "record": "results/soak/2026-11-23/airtable_darwin-860-145933.json",
+    "record": "results/soak/2026-12-03/airtable_darwin-860-101157.json",
     "findings": []
    }
   },
@@ -67118,30 +67109,30 @@
    }
   },
   "balenaetcher/darwin@90003": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T09:23:35",
-   "last_cycled": "2026-11-23T09:23:35",
+   "last_cycled": "2026-12-03T11:07:23",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:23:35",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:07:23",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.1.9",
-    "record": "results/soak/2026-11-23/balenaetcher_darwin-1325-092335.json",
+    "record": "results/soak/2026-12-03/balenaetcher_darwin-1999-110723.json",
     "findings": []
    }
   },
   "balsamiq-wireframes/darwin@90004": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T00:39:17",
-   "last_cycled": "2026-11-23T00:39:17",
+   "last_cycled": "2026-12-03T11:39:25",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T00:39:17",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:39:25",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.8.6",
-    "record": "results/soak/2026-11-23/balsamiq-wireframes_darwin-1311-003917.json",
+    "record": "results/soak/2026-12-03/balsamiq-wireframes_darwin-2001-113925.json",
     "findings": []
    }
   },
@@ -67272,16 +67263,16 @@
    "last_cycled": "2026-11-30T10:59:32"
   },
   "calibre/windows@861": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T06:40:49",
-   "last_cycled": "2026-11-23T06:40:49",
+   "last_cycled": "2026-12-03T11:29:57",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T06:40:49",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:29:57",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "9.19.0",
-    "record": "results/soak/2026-11-23/calibre_windows-861-064049.json",
+    "record": "results/soak/2026-12-03/calibre_windows-861-112957.json",
     "findings": []
    }
   },
@@ -67342,30 +67333,30 @@
    }
   },
   "chef-workstation/windows@862": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T00:45:20",
-   "last_cycled": "2026-11-23T00:45:20",
+   "last_cycled": "2026-12-03T10:42:22",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T00:45:20",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:42:22",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "25.14.2.1",
-    "record": "results/soak/2026-11-23/chef-workstation_windows-862-004520.json",
+    "record": "results/soak/2026-12-03/chef-workstation_windows-862-104222.json",
     "findings": []
    }
   },
   "cherry-keys/windows@861": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T07:43:51",
-   "last_cycled": "2026-11-23T07:43:51",
+   "last_cycled": "2026-12-03T11:50:42",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T07:43:51",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:50:42",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.0.7",
-    "record": "results/soak/2026-11-23/cherry-keys_windows-861-074351.json",
+    "record": "results/soak/2026-12-03/cherry-keys_windows-861-115042.json",
     "findings": []
    }
   },
@@ -67444,20 +67435,20 @@
    }
   },
   "cinc/windows@862": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 5,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-23T05:39:15",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:41:21",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "23.5.1040",
-    "record": "results/soak/2026-11-23/cinc_windows-862-053915.json",
+    "record": "results/soak/2026-12-03/cinc_windows-862-114121.json",
     "findings": [
      "inventory never reported the app after install + refetch"
     ]
    },
    "first_cycled": "2026-11-23T05:05:05",
-   "last_cycled": "2026-11-23T05:39:15"
+   "last_cycled": "2026-12-03T11:41:21"
   },
   "cisco-jabber/darwin@860": {
    "lifecycle_runs": 2,
@@ -67756,16 +67747,16 @@
    }
   },
   "darkmodebuddy/darwin@865": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-23T11:42:49",
-   "last_cycled": "2026-11-23T11:42:49",
+   "last_cycled": "2026-12-03T11:21:18",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (2.69 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-30T20:11:06",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:21:18",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.2",
-    "record": "results/soak/2026-11-30/darkmodebuddy_darwin-865-201106.json",
+    "record": "results/soak/2026-12-03/darkmodebuddy_darwin-865-112118.json",
     "findings": []
    }
   },
@@ -67854,16 +67845,16 @@
    }
   },
   "devknife/darwin@90005": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T23:16:10",
-   "last_cycled": "2026-11-23T23:16:10",
+   "last_cycled": "2026-12-03T11:34:07",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T23:16:10",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "1.19.0",
-    "record": "results/soak/2026-11-23/devknife_darwin-1338-231610.json",
+    "date": "2026-12-03T11:34:07",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "1.20.0",
+    "record": "results/soak/2026-12-03/devknife_darwin-2003-113407.json",
     "findings": []
    }
   },
@@ -68139,18 +68130,18 @@
    }
   },
   "elgato-stream-deck/darwin@90001": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T04:43:39",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:44:03",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.6.1",
-    "record": "results/soak/2026-11-23/elgato-stream-deck_darwin-1316-044339.json",
+    "record": "results/soak/2026-12-03/elgato-stream-deck_darwin-2000-094403.json",
     "findings": []
    },
    "first_cycled": "2026-11-23T04:43:39",
-   "last_cycled": "2026-11-23T04:43:39"
+   "last_cycled": "2026-12-03T09:44:03"
   },
   "elgato-stream-deck/windows@862": {
    "lifecycle_runs": 1,
@@ -68309,18 +68300,18 @@
    }
   },
   "fontlab/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T05:05:00",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:35:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.4.2",
-    "record": "results/soak/2026-11-23/fontlab_darwin-860-050500.json",
+    "record": "results/soak/2026-12-03/fontlab_darwin-860-093514.json",
     "findings": []
    },
    "first_cycled": "2026-11-23T05:05:00",
-   "last_cycled": "2026-11-23T05:05:00"
+   "last_cycled": "2026-12-03T09:35:14"
   },
   "forecast/darwin@90005": {
    "lifecycle_runs": 1,
@@ -68421,16 +68412,16 @@
    }
   },
   "gdevelop/windows@861": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T07:01:38",
-   "last_cycled": "2026-11-23T07:01:38",
+   "last_cycled": "2026-12-03T11:58:49",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T07:01:38",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:58:49",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "5.6.287",
-    "record": "results/soak/2026-11-23/gdevelop_windows-861-070138.json",
+    "record": "results/soak/2026-12-03/gdevelop_windows-861-115849.json",
     "findings": []
    }
   },
@@ -68463,16 +68454,16 @@
    }
   },
   "gimp/darwin@90002": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-23T00:17:17",
-   "last_cycled": "2026-11-23T00:17:24",
+   "last_cycled": "2026-12-03T09:55:24",
    "last_lifecycle": {
-    "outcome": "flaky: findings on the first run, clean on the retry",
-    "date": "2026-11-23T00:17:24",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T09:55:24",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.2.8",
-    "record": "results/soak/2026-11-23/gimp_darwin-1315-001724.json",
+    "record": "results/soak/2026-12-03/gimp_darwin-2002-095524.json",
     "findings": []
    }
   },
@@ -68547,16 +68538,16 @@
    }
   },
   "gotomeeting/darwin@90001": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-23T14:44:22",
-   "last_cycled": "2026-11-23T14:54:51",
+   "last_cycled": "2026-12-03T09:10:00",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-23T14:54:51",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:10:00",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "19950",
-    "record": "results/soak/2026-11-23/gotomeeting_darwin-1327-145451.json",
+    "record": "results/soak/2026-12-03/gotomeeting_darwin-2000-091000.json",
     "findings": [
      "inventory shows ['10.19.0.19950'] after installing 19950; the patch query passes, so only the version Fleet displays is behind"
     ]
@@ -68691,16 +68682,16 @@
    "last_cycled": "2026-11-30T08:33:02"
   },
   "hyperkey/darwin@90005": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T14:14:45",
-   "last_cycled": "2026-11-23T14:14:45",
+   "last_cycled": "2026-12-03T11:55:35",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T14:14:45",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:55:35",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.56",
-    "record": "results/soak/2026-11-23/hyperkey_darwin-1328-141445.json",
+    "record": "results/soak/2026-12-03/hyperkey_darwin-2003-115535.json",
     "findings": []
    }
   },
@@ -69003,18 +68994,18 @@
    }
   },
   "keeweb/darwin@860": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "last_lifecycle": {
-    "outcome": "environment: installer store: the instance serves this title's installer as 0 bytes",
-    "date": "2026-11-30T11:15:34",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T09:15:05",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.18.7",
-    "record": "results/soak/2026-11-30/keeweb_darwin-860-111534.json",
+    "record": "results/soak/2026-12-03/keeweb_darwin-860-091505.json",
     "findings": []
    },
    "first_cycled": "2026-11-23T09:08:37",
-   "last_cycled": "2026-11-23T09:08:37"
+   "last_cycled": "2026-12-03T09:15:05"
   },
   "keka/darwin@865": {
    "lifecycle_runs": 6,
@@ -69535,16 +69526,16 @@
    }
   },
   "monotype/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T13:50:21",
-   "last_cycled": "2026-11-23T13:50:21",
+   "last_cycled": "2026-12-03T10:40:14",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T13:50:21",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:40:14",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.8.2",
-    "record": "results/soak/2026-11-23/monotype_darwin-860-135021.json",
+    "record": "results/soak/2026-12-03/monotype_darwin-860-104014.json",
     "findings": []
    }
   },
@@ -69563,16 +69554,16 @@
    }
   },
   "mountain-duck/darwin@90001": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T00:48:08",
-   "last_cycled": "2026-11-23T00:48:08",
+   "last_cycled": "2026-12-03T10:27:08",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T00:48:08",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:27:08",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "5.4.0",
-    "record": "results/soak/2026-11-23/mountain-duck_darwin-1312-004808.json",
+    "record": "results/soak/2026-12-03/mountain-duck_darwin-2000-102708.json",
     "findings": []
    }
   },
@@ -69689,16 +69680,16 @@
    }
   },
   "obsidian/windows@859": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-23T00:03:05",
-   "last_cycled": "2026-11-29T23:06:15",
+   "last_cycled": "2026-12-03T10:07:21",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-29T23:06:15",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:07:21",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.15.1",
-    "record": "results/soak/2026-11-29/obsidian_windows-859-230615.json",
+    "record": "results/soak/2026-12-03/obsidian_windows-859-100721.json",
     "findings": []
    }
   },
@@ -69745,18 +69736,18 @@
    }
   },
   "openmtp/darwin@860": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T13:18:35",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:47:29",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.3.0",
-    "record": "results/soak/2026-11-23/openmtp_darwin-860-131835.json",
+    "record": "results/soak/2026-12-03/openmtp_darwin-860-104729.json",
     "findings": []
    },
    "first_cycled": "2026-11-23T13:18:35",
-   "last_cycled": "2026-11-23T13:18:35"
+   "last_cycled": "2026-12-03T10:47:29"
   },
   "p4v/windows@859": {
    "lifecycle_runs": 1,
@@ -69829,16 +69820,16 @@
    }
   },
   "piphero/darwin@90005": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "first_cycled": "2026-11-23T14:55:47",
-   "last_cycled": "2026-11-23T14:55:47",
+   "last_cycled": "2026-12-03T08:29:20",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-23T14:55:47",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "flaky: findings on the first run, clean on the retry",
+    "date": "2026-12-03T08:29:20",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.2.0",
-    "record": "results/soak/2026-11-23/piphero_darwin-1328-145547.json",
+    "record": "results/soak/2026-12-03/piphero_darwin-2003-082920.json",
     "findings": []
    }
   },
@@ -69857,16 +69848,16 @@
    }
   },
   "postgres-app/darwin@865": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-23T12:19:49",
-   "last_cycled": "2026-11-23T12:19:49",
+   "last_cycled": "2026-12-03T11:58:58",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (2.69 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-30T20:11:08",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:58:58",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.0",
-    "record": "results/soak/2026-11-30/postgres-app_darwin-865-201108.json",
+    "record": "results/soak/2026-12-03/postgres-app_darwin-865-115858.json",
     "findings": []
    }
   },
@@ -70144,18 +70135,18 @@
    }
   },
   "rive/darwin@90004": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 3,
    "update_runs": 0,
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:14:34",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "0.9.708",
-    "record": "results/soak/2026-11-23/rive_darwin-1323-091434.json",
+    "date": "2026-12-03T09:14:37",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "0.9.952",
+    "record": "results/soak/2026-12-03/rive_darwin-2001-091437.json",
     "findings": []
    },
    "first_cycled": "2026-11-23T09:14:34",
-   "last_cycled": "2026-11-23T09:14:34"
+   "last_cycled": "2026-12-03T09:14:37"
   },
   "rize/darwin@865": {
    "lifecycle_runs": 8,
@@ -70655,16 +70646,16 @@
    }
   },
   "typinator/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T16:37:41",
-   "last_cycled": "2026-11-23T16:37:41",
+   "last_cycled": "2026-12-03T11:51:22",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T16:37:41",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:51:22",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "10.3",
-    "record": "results/soak/2026-11-23/typinator_darwin-860-163741.json",
+    "record": "results/soak/2026-12-03/typinator_darwin-860-115122.json",
     "findings": []
    }
   },
@@ -70803,16 +70794,16 @@
    }
   },
   "virtualbuddy/darwin@90003": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T15:06:57",
-   "last_cycled": "2026-11-23T15:06:57",
+   "last_cycled": "2026-12-03T10:10:23",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T15:06:57",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:10:23",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.2.1",
-    "record": "results/soak/2026-11-23/virtualbuddy_darwin-1326-150657.json",
+    "record": "results/soak/2026-12-03/virtualbuddy_darwin-1999-101023.json",
     "findings": []
    }
   },
@@ -70915,30 +70906,30 @@
    }
   },
   "weektodo/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T09:45:44",
-   "last_cycled": "2026-11-23T09:45:44",
+   "last_cycled": "2026-12-03T11:08:42",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T09:45:44",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:08:42",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.2.0",
-    "record": "results/soak/2026-11-23/weektodo_darwin-860-094544.json",
+    "record": "results/soak/2026-12-03/weektodo_darwin-860-110842.json",
     "findings": []
    }
   },
   "whatroute/darwin@90002": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-23T21:19:49",
-   "last_cycled": "2026-11-23T21:19:49",
+   "last_cycled": "2026-12-03T11:28:06",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-23T21:19:49",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:28:06",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.8.2",
-    "record": "results/soak/2026-11-23/whatroute_darwin-1334-211949.json",
+    "record": "results/soak/2026-12-03/whatroute_darwin-2002-112806.json",
     "findings": []
    }
   },
@@ -71069,16 +71060,16 @@
    }
   },
   "zen-browser/windows@859": {
-   "lifecycle_runs": 2,
+   "lifecycle_runs": 4,
    "update_runs": 0,
    "first_cycled": "2026-11-23T22:35:36",
-   "last_cycled": "2026-11-23T22:44:44",
+   "last_cycled": "2026-12-03T09:27:41",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-23T22:44:44",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "1.24b",
-    "record": "results/soak/2026-11-23/zen-browser_windows-859-224444.json",
+    "date": "2026-12-03T09:27:41",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "1.25b",
+    "record": "results/soak/2026-12-03/zen-browser_windows-859-092741.json",
     "findings": [
      "the Application event log has errors naming the app after Fleet installed and opened it: 1332 Zen Default Browser Agent:"
     ]
@@ -71133,16 +71124,16 @@
    }
   },
   "autohotkey/windows@859": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-24T02:55:08",
-   "last_cycled": "2026-11-24T02:55:08",
+   "last_cycled": "2026-12-03T09:10:55",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T02:55:08",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
-    "catalog_version": "2.0.32",
-    "record": "results/soak/2026-11-24/autohotkey_windows-859-025508.json",
+    "date": "2026-12-03T09:10:55",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2.0.33",
+    "record": "results/soak/2026-12-03/autohotkey_windows-859-091055.json",
     "findings": []
    }
   },
@@ -71189,16 +71180,16 @@
    }
   },
   "bandicam/windows@859": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-24T03:30:41",
-   "last_cycled": "2026-11-24T03:30:41",
+   "last_cycled": "2026-12-03T09:51:56",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T03:30:41",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:51:56",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "27.0.7.2687",
-    "record": "results/soak/2026-11-24/bandicam_windows-859-033041.json",
+    "record": "results/soak/2026-12-03/bandicam_windows-859-095156.json",
     "findings": []
    }
   },
@@ -71245,31 +71236,33 @@
    }
   },
   "camtasia/windows@862": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-24T08:54:14",
-   "last_cycled": "2026-11-24T08:54:14",
+   "last_cycled": "2026-12-03T09:06:43",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T08:54:14",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:06:43",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "26.2.5.21144",
-    "record": "results/soak/2026-11-24/camtasia_windows-862-085414.json",
+    "record": "results/soak/2026-12-03/camtasia_windows-862-090643.json",
     "findings": []
    }
   },
   "cato-client/windows@862": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-24T03:02:12",
-   "last_cycled": "2026-11-24T03:02:12",
+   "last_cycled": "2026-12-03T10:21:28",
    "last_lifecycle": {
-    "outcome": "pass",
-    "date": "2026-11-24T03:02:12",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "findings",
+    "date": "2026-12-03T10:21:28",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.18.0.9152",
-    "record": "results/soak/2026-11-24/cato-client_windows-862-030212.json",
-    "findings": []
+    "record": "results/soak/2026-12-03/cato-client_windows-862-102128.json",
+    "findings": [
+     "the uninstall left 1 item the install created, still there 35 min later: service:CatoClientDriver"
+    ]
    }
   },
   "cato-enterprise-browser/windows@859": {
@@ -71995,16 +71988,16 @@
    }
   },
   "wondershare-filmora/darwin@90002": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-24T00:26:54",
-   "last_cycled": "2026-11-24T00:26:54",
+   "last_cycled": "2026-12-03T11:13:21",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-24T00:26:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:13:21",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "13.0.25",
-    "record": "results/soak/2026-11-24/wondershare-filmora_darwin-1339-002654.json",
+    "record": "results/soak/2026-12-03/wondershare-filmora_darwin-2002-111321.json",
     "findings": []
    }
   },
@@ -72305,30 +72298,30 @@
    }
   },
   "affinity-publisher/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T21:05:49",
-   "last_cycled": "2026-11-26T21:05:49",
+   "last_cycled": "2026-12-03T09:55:58",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T21:05:49",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:55:58",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.6.5",
-    "record": "results/soak/2026-11-26/affinity-publisher_darwin-860-210549.json",
+    "record": "results/soak/2026-12-03/affinity-publisher_darwin-860-095558.json",
     "findings": []
    }
   },
   "airtame/darwin@90001": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T18:29:54",
-   "last_cycled": "2026-11-26T18:29:54",
+   "last_cycled": "2026-12-03T09:24:54",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T18:29:54",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:24:54",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "4.16.1",
-    "record": "results/soak/2026-11-26/airtame_darwin-1552-182954.json",
+    "record": "results/soak/2026-12-03/airtame_darwin-2000-092454.json",
     "findings": []
    }
   },
@@ -72666,16 +72659,16 @@
    }
   },
   "dbeaverultimate/darwin@865": {
-   "lifecycle_runs": 6,
+   "lifecycle_runs": 7,
    "update_runs": 0,
    "first_cycled": "2026-11-26T14:11:50",
-   "last_cycled": "2026-11-26T14:11:50",
+   "last_cycled": "2026-12-03T11:28:45",
    "last_lifecycle": {
-    "outcome": "skipped: host low on disk (2.69 GB free of 99.48, below disk.min_gb 5)",
-    "date": "2026-11-30T20:14:14",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "outcome": "pass",
+    "date": "2026-12-03T11:28:45",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "26.2.0",
-    "record": "results/soak/2026-11-30/dbeaverultimate_darwin-865-201414.json",
+    "record": "results/soak/2026-12-03/dbeaverultimate_darwin-865-112845.json",
     "findings": []
    }
   },
@@ -72722,16 +72715,16 @@
    }
   },
   "deskpad/darwin@90002": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T09:26:57",
-   "last_cycled": "2026-11-26T09:26:57",
+   "last_cycled": "2026-12-03T10:32:51",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T09:26:57",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:32:51",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.3.2",
-    "record": "results/soak/2026-11-26/deskpad_darwin-1543-092657.json",
+    "record": "results/soak/2026-12-03/deskpad_darwin-2002-103251.json",
     "findings": []
    }
   },
@@ -72836,16 +72829,16 @@
    }
   },
   "elgato-wave-link/darwin@90002": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T13:50:19",
-   "last_cycled": "2026-11-26T13:50:19",
+   "last_cycled": "2026-12-03T11:50:37",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T13:50:19",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T11:50:37",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "3.5.0",
-    "record": "results/soak/2026-11-26/elgato-wave-link_darwin-1547-135019.json",
+    "record": "results/soak/2026-12-03/elgato-wave-link_darwin-2002-115037.json",
     "findings": []
    }
   },
@@ -73025,16 +73018,16 @@
    }
   },
   "julia-app/windows@862": {
-   "lifecycle_runs": 4,
+   "lifecycle_runs": 6,
    "update_runs": 0,
    "first_cycled": "2026-11-26T19:38:19",
-   "last_cycled": "2026-11-30T11:44:24",
+   "last_cycled": "2026-12-03T08:08:45",
    "last_lifecycle": {
     "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-30T11:44:24",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T08:08:45",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.13.4",
-    "record": "results/soak/2026-11-30/julia-app_windows-862-114424.json",
+    "record": "results/soak/2026-12-03/julia-app_windows-862-080845.json",
     "findings": [
      "reinstall over the open app: the install over the open app ended as failed_install"
     ]
@@ -73399,16 +73392,16 @@
    }
   },
   "popchar/darwin@90004": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T15:33:25",
-   "last_cycled": "2026-11-26T15:33:25",
+   "last_cycled": "2026-12-03T09:37:16",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:33:25",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T09:37:16",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "11.0",
-    "record": "results/soak/2026-11-26/popchar_darwin-1551-153325.json",
+    "record": "results/soak/2026-12-03/popchar_darwin-2001-093716.json",
     "findings": []
    }
   },
@@ -73770,16 +73763,16 @@
    }
   },
   "timing/darwin@90004": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-26T15:09:19",
-   "last_cycled": "2026-11-26T15:09:19",
+   "last_cycled": "2026-12-03T10:33:40",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-26T15:09:19",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:33:40",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2026.6.1",
-    "record": "results/soak/2026-11-26/timing_darwin-1551-150919.json",
+    "record": "results/soak/2026-12-03/timing_darwin-2001-103340.json",
     "findings": []
    }
   },
@@ -74064,16 +74057,16 @@
    }
   },
   "postico/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-11-27T04:04:31",
-   "last_cycled": "2026-11-27T04:04:31",
+   "last_cycled": "2026-12-03T10:54:32",
    "last_lifecycle": {
     "outcome": "pass",
-    "date": "2026-11-27T04:04:31",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "date": "2026-12-03T10:54:32",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "2.3.5",
-    "record": "results/soak/2026-11-27/postico_darwin-860-040431.json",
+    "record": "results/soak/2026-12-03/postico_darwin-860-105432.json",
     "findings": []
    }
   },
@@ -74262,16 +74255,16 @@
    }
   },
   "adobe-creative-cloud/darwin@865": {
-   "lifecycle_runs": 11,
+   "lifecycle_runs": 13,
    "update_runs": 0,
    "first_cycled": "2026-11-28T15:55:49",
-   "last_cycled": "2026-12-03T05:50:16",
+   "last_cycled": "2026-12-03T07:58:58",
    "last_lifecycle": {
     "outcome": "skipped: the host's queue was still busy after 30 min; nothing queued",
-    "date": "2026-12-03T06:21:41",
+    "date": "2026-12-03T08:30:42",
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "6.11.0.478.6",
-    "record": "results/soak/2026-12-03/adobe-creative-cloud_darwin-865-062141.json",
+    "record": "results/soak/2026-12-03/adobe-creative-cloud_darwin-865-083042.json",
     "findings": []
    }
   },
@@ -74727,22 +74720,18 @@
    }
   },
   "infix-pdf-editor/windows@861": {
-   "lifecycle_runs": 3,
+   "lifecycle_runs": 5,
    "update_runs": 0,
    "last_lifecycle": {
-    "outcome": "findings (reproduced on retry)",
-    "date": "2026-11-30T08:03:16",
-    "build": "4.95.0-rc.2611162253 (5790b6cafd)",
+    "outcome": "pass",
+    "date": "2026-12-03T08:28:52",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "7.7.0.0",
-    "record": "results/soak/2026-11-30/infix-pdf-editor_windows-861-080316.json",
-    "findings": [
-     "reinstall over the open app: the install over the open app ended as failed_install",
-     "the uninstall left 2 items the install created, still there 91 min later: run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp, service:Printer Control",
-     "the uninstall left 2 items the install created, still there 250 min later: run:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\PrintDisp, service:Printer Control"
-    ]
+    "record": "results/soak/2026-12-03/infix-pdf-editor_windows-861-082852.json",
+    "findings": []
    },
    "first_cycled": "2026-11-30T07:51:44",
-   "last_cycled": "2026-11-30T08:03:16"
+   "last_cycled": "2026-12-03T08:28:52"
   },
   "intellij-idea/windows@861": {
    "lifecycle_runs": 1,
@@ -75064,19 +75053,17 @@
    }
   },
   "garmin-express/darwin@860": {
-   "lifecycle_runs": 1,
+   "lifecycle_runs": 2,
    "update_runs": 0,
    "first_cycled": "2026-12-01T01:28:21",
-   "last_cycled": "2026-12-01T01:28:21",
+   "last_cycled": "2026-12-03T08:00:12",
    "last_lifecycle": {
-    "outcome": "findings",
-    "date": "2026-12-01T01:28:21",
-    "build": "5.0.0-rc.2611301918 (25457173c7)",
+    "outcome": "pass",
+    "date": "2026-12-03T08:00:12",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "8.0.0.0",
-    "record": "results/soak/2026-12-01/garmin-express_darwin-860-012821.json",
-    "findings": [
-     "the uninstall left 1 item the install created, still there 37 min later: /Applications/Garmin Express.app"
-    ]
+    "record": "results/soak/2026-12-03/garmin-express_darwin-860-080012.json",
+    "findings": []
    }
   },
   "omnissa-horizon-client/windows@861": {
@@ -75173,6 +75160,22 @@
     "findings": []
    }
   },
+  "codemeter-runtime-kit/windows@859": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T10:17:07",
+   "last_cycled": "2026-12-03T10:41:19",
+   "last_lifecycle": {
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T10:41:19",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "9.10.8197.502",
+    "record": "results/soak/2026-12-03/codemeter-runtime-kit_windows-859-104119.json",
+    "findings": [
+     "inventory never reported the app after install + refetch"
+    ]
+   }
+  },
   "ghostty/darwin@90003": {
    "lifecycle_runs": 1,
    "update_runs": 0,
@@ -75245,6 +75248,38 @@
     ]
    }
   },
+  "level-screen-recorder/windows@861": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T08:40:59",
+   "last_cycled": "2026-12-03T08:51:35",
+   "last_lifecycle": {
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T08:51:35",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.6.1",
+    "record": "results/soak/2026-12-03/level-screen-recorder_windows-861-085135.json",
+    "findings": [
+     "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+    ]
+   }
+  },
+  "level-screen-recorder/windows@862": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T08:20:22",
+   "last_cycled": "2026-12-03T08:29:53",
+   "last_lifecycle": {
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T08:29:53",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.6.1",
+    "record": "results/soak/2026-12-03/level-screen-recorder_windows-862-082953.json",
+    "findings": [
+     "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Level Screen Recorder Watchdog' could not be restarted."
+    ]
+   }
+  },
   "linear/darwin@90001": {
    "lifecycle_runs": 1,
    "update_runs": 0,
@@ -75256,6 +75291,20 @@
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "1.32.8",
     "record": "results/soak/2026-12-03/linear_darwin-1998-060832.json",
+    "findings": []
+   }
+  },
+  "logi-options+/windows@861": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T11:19:47",
+   "last_cycled": "2026-12-03T11:19:47",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-12-03T11:19:47",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "2.8.981479",
+    "record": "results/soak/2026-12-03/logi-options+_windows-861-111947.json",
     "findings": []
    }
   },
@@ -75301,6 +75350,38 @@
     "findings": []
    }
   },
+  "poly-studio/windows@859": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T08:48:13",
+   "last_cycled": "2026-12-03T09:00:05",
+   "last_lifecycle": {
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T09:00:05",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "5.2.0.741",
+    "record": "results/soak/2026-12-03/poly-studio_windows-859-090005.json",
+    "findings": [
+     "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+    ]
+   }
+  },
+  "poly-studio/windows@861": {
+   "lifecycle_runs": 2,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T09:28:38",
+   "last_cycled": "2026-12-03T09:39:48",
+   "last_lifecycle": {
+    "outcome": "findings (reproduced on retry)",
+    "date": "2026-12-03T09:39:48",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "5.2.0.741",
+    "record": "results/soak/2026-12-03/poly-studio_windows-861-093948.json",
+    "findings": [
+     "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+    ]
+   }
+  },
   "poly-studio/windows@862": {
    "lifecycle_runs": 2,
    "update_runs": 0,
@@ -75315,6 +75396,48 @@
     "findings": [
      "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
     ]
+   }
+  },
+  "processing/darwin@860": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T11:01:27",
+   "last_cycled": "2026-12-03T11:01:27",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-12-03T11:01:27",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "4.5.8",
+    "record": "results/soak/2026-12-03/processing_darwin-860-110127.json",
+    "findings": []
+   }
+  },
+  "spyder/windows@859": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T08:22:09",
+   "last_cycled": "2026-12-03T08:22:09",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-12-03T08:22:09",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "6.1.8",
+    "record": "results/soak/2026-12-03/spyder_windows-859-082209.json",
+    "findings": []
+   }
+  },
+  "spyder/windows@861": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T09:01:23",
+   "last_cycled": "2026-12-03T09:01:23",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-12-03T09:01:23",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "6.1.8",
+    "record": "results/soak/2026-12-03/spyder_windows-861-090123.json",
+    "findings": []
    }
   },
   "superhuman/windows@859": {
@@ -75342,6 +75465,20 @@
     "build": "5.0.0-rc.2612022138 (219e695427)",
     "catalog_version": "161.0",
     "record": "results/soak/2026-12-03/thunderbird_windows-859-054407.json",
+    "findings": []
+   }
+  },
+  "wavebox/darwin@90002": {
+   "lifecycle_runs": 1,
+   "update_runs": 0,
+   "first_cycled": "2026-12-03T11:39:01",
+   "last_cycled": "2026-12-03T11:39:01",
+   "last_lifecycle": {
+    "outcome": "pass",
+    "date": "2026-12-03T11:39:01",
+    "build": "5.0.0-rc.2612022138 (219e695427)",
+    "catalog_version": "158.3.39.2",
+    "record": "results/soak/2026-12-03/wavebox_darwin-2002-113901.json",
     "findings": []
    }
   }
