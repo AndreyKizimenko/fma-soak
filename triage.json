@@ -4692,6 +4692,48 @@
       "before": "2026-12-01T00:00:00",
       "verdict": "unsettled: osquery version_compare on 860 is correct (0/-1, live 2026-12-02); whether the core receipt is missing after install waits for the next cycle that installs Munki on 860",
       "added": "2026-12-03"
+    },
+    {
+      "app": "3dxware-10/windows@859",
+      "shape": "leftover",
+      "msg_contains": "service:KMJHidMini",
+      "verdict": "not a bug: KMJHidMini and KMJShim are driver services marked for deletion on reboot (DeleteFlag=1, DriverDelete=1, Start=4; 859 and 862 live 2026-12-02/03); 861 rebooted and both were gone. hidgamepad is Windows' inbox gamepad driver (its inf is on 635, which never had 3DxWare), registered by PnP for 3DxWare's virtual device",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "3dxware-10/windows@861",
+      "shape": "leftover",
+      "msg_contains": "service:KMJHidMini",
+      "verdict": "not a bug: KMJHidMini and KMJShim are driver services marked for deletion on reboot (DeleteFlag=1, DriverDelete=1, Start=4; 859 and 862 live 2026-12-02/03); 861 rebooted and both were gone. hidgamepad is Windows' inbox gamepad driver (its inf is on 635, which never had 3DxWare), registered by PnP for 3DxWare's virtual device",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "cloudflare-warp/windows@859",
+      "shape": "leftover",
+      "msg_contains": "service:cloudflarefilesystem",
+      "verdict": "not a bug: the cloudflarefilesystem file-system driver is marked for deletion on reboot (DeleteFlag=1, DriverDelete=1, Start=4, stopped; live 2026-12-03); 859 hadn't rebooted and no Cloudflare entry is left in programs",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "tailscale/windows@859",
+      "shape": "leftover",
+      "msg_contains": "service:wintun",
+      "verdict": "not a bug: the wintun driver is marked for deletion on reboot (DeleteFlag=1, DriverDelete=1, Start=4, stopped; live 2026-12-03); 859 hadn't rebooted and no Tailscale/WireGuard entry is left in programs",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "tableau-prep/windows@862",
+      "shape": "leftover",
+      "msg_contains": "dir:C:\\Program Files\\Tableau",
+      "verdict": "not a bug: C:\\Program Files\\Tableau holds only empty Connectors\\ and Drivers\\ folders created at install (live 2026-12-02); no Tableau entry in programs",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "tableau-prep/windows@859",
+      "shape": "leftover",
+      "msg_contains": "dir:C:\\Program Files\\Tableau",
+      "verdict": "not a bug: C:\\Program Files\\Tableau holds only empty Connectors\\ and Drivers\\ folders created at install (live 2026-12-02); no Tableau entry in programs",
+      "added": "2026-12-03"
     }
   ]
 }
