@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "gotomeeting/darwin": 61631
+  "mixxx/darwin": 61658
  },
  "harness_installed": {
-  "gotomeeting/darwin@865": true
+  "mixxx/darwin@865": true
  },
  "harness_pins": {}
 }
