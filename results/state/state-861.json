@@ -1,10 +1,7 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "google-drive/windows": 61172
+  "miro/windows": 60027
  },
- "harness_installed": {
-  "google-drive/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }

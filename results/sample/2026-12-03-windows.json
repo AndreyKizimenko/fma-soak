@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-03",
+ "platform": "windows",
+ "host": 861,
+ "day_seed": "2026-12-03-windows",
+ "picks": [
+  {
+   "slug": "google-drive/windows",
+   "why": "priority twice_daily: last cycled 300 h ago",
+   "started": "2026-12-03T06:56:25",
+   "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T11:04:56.084023Z)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/google-drive_windows-861-065625.json",
+   "cleanup": "removed"
+  }
+ ]
+}
