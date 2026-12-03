@@ -1,13 +1,14 @@
 {
- "cato-client/windows": {
-  "slug": "cato-client/windows",
+ "dropbox/windows": {
+  "slug": "dropbox/windows",
   "plat": "windows",
-  "record": "results/soak/2026-12-03/cato-client_windows-859-131814.json",
+  "record": "results/soak/2026-12-03/dropbox_windows-859-154124.json",
   "items": [
-   "service:CatoClientDriver",
-   "service:CatoNetworksVPN"
+   "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{380BFD91-E332-5468-ADD4-3FFA56E40EEE}",
+   "service:DropboxUpdaterInternalService123.0.6299.152",
+   "service:DropboxUpdaterService123.0.6299.152"
   ],
-  "left_at": 1796318731.7540472,
-  "due": 1796320531.7540472
+  "left_at": 1796327456.531921,
+  "due": 1796329256.531921
  }
 }

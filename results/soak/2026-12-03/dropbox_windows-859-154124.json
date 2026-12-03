@@ -1,0 +1,102 @@
+{
+ "slug": "dropbox/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:41:24",
+ "catalog_version": "281.4.5455",
+ "catalog_id": "17a793edc671",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:41:20Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:40:57Z"
+ },
+ "title_id": 61699,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 82,
+  "created": 7,
+  "left": 3,
+  "items": {
+   "service": [
+    "service:DropboxUpdaterInternalService123.0.6299.152",
+    "service:DropboxUpdaterService123.0.6299.152"
+   ],
+   "uninstall_key": [
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{380BFD91-E332-5468-ADD4-3FFA56E40EEE}"
+   ]
+  },
+  "recheck": "3 finding-kind item(s) left; rechecked from 16:20 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 91,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (14:14) [19:44:07:518]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (14:14) [19:44:07:520]: Destroying RemoteAPI object.\r\nMSI (s) (14:58) [19:44:07:520]: Custom Action Manager thread ending.\r\nMSI (c) (98:B4) [19:44:07:522]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (98:B4) [19:44:07:524]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  19:44:07 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  19:44:07 ===",
+  "=== Verbose logging stopped: 12/3/2026  19:44:07 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "281.4.5455"
+ ],
+ "package_version": "281.4.5455",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Dropbox"
+  ],
+  "versions": [
+   "281.4.5455"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 61,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (14:14) [19:48:19:212]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (14:14) [19:48:19:214]: Destroying RemoteAPI object.\r\nMSI (s) (14:9C) [19:48:19:214]: Custom Action Manager thread ending.\r\nMSI (c) (B8:10) [19:48:19:217]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B8:10) [19:48:19:219]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  19:48:19 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  19:48:19 ===",
+  "=== Verbose logging stopped: 12/3/2026  19:48:19 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T15:50:56",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:50:51Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:50:21Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/dropbox_windows-859-154124.json"
+}
