@@ -1,0 +1,117 @@
+{
+ "slug": "plistedit-pro/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:24:59",
+ "catalog_version": "1.10",
+ "catalog_id": "e96b811ba1c7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:24:59Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T08:24:35Z"
+ },
+ "title_id": 60970,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.10"
+ ],
+ "package_version": "1.10",
+ "context_after_install": {
+  "path": "/Applications/PlistEdit Pro.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/PlistEdit Pro.app/Contents/MacOS/PlistEdit Pro",
+  "bundle_id": "com.fatcatsoftware.pledpro",
+  "versions": [
+   "1.10"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "43033"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.fatcatsoftware.pledpro' was running; will relaunch after installation.\nQuitting application 'com.fatcatsoftware.pledpro'...\nApplication 'com.fatcatsoftware.pledpro' did not quit.\nLast quit error: 52:56: execution error: PlistEdit Pro got an error: User canceled. (-128)\nStopping application 'com.fatcatsoftware.pledpro'...\nApplication 'com.fatcatsoftware.pledpro' stopped.\nRelaunching application 'com.fatcatsoftware.pledpro'...\nApplication 'com.fatcatsoftware.pledpro' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.fatcatsoftware.pledpro' was running; will relaunch after installation.",
+  "Quitting application 'com.fatcatsoftware.pledpro'...",
+  "Application 'com.fatcatsoftware.pledpro' did not quit.",
+  "Last quit error: 52:56: execution error: PlistEdit Pro got an error: User canceled. (-128)",
+  "Stopping application 'com.fatcatsoftware.pledpro'...",
+  "Application 'com.fatcatsoftware.pledpro' stopped.",
+  "Relaunching application 'com.fatcatsoftware.pledpro'...",
+  "Application 'com.fatcatsoftware.pledpro' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "43416",
+   "path": "/Applications/PlistEdit Pro.app/Contents/MacOS/PlistEdit Pro",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: PlistEdit Pro got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: PlistEdit Pro got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.fatcatsoftware.pledpro.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/com.fatcatsoftware.pledpro doesn't exist.\nremoving /Users/<user>/Library/Application Support/PlistEdit Pro.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/com.fatcatsoftware.pledpro.help* doesn't exist.\nremoving /Users/<user>/Library/Caches/com.fatcatsoftware.pledpro.\nremoving /Users/<user>/Library/Preferences/com.fatcatsoftware.pledpro.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:32:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:32:03Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T08:31:47Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/plistedit-pro_darwin-860-042459.json"
+}
