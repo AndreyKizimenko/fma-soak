@@ -2,8 +2,6 @@
  "harness_titles": {
   "microsoft-teams/darwin": 13120
  },
- "harness_installed": {
-  "microsoft-teams/darwin@865": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
