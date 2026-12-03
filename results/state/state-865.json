@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "adobe-creative-cloud/darwin": 61214
+  "homebrew-app/darwin": 61224
  },
- "harness_installed": {},
+ "harness_installed": {
+  "homebrew-app/darwin@865": true
+ },
  "harness_pins": {}
 }
