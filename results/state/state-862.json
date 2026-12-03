@@ -2,10 +2,10 @@
  "harness_titles": {
   "spyder/windows": 61087,
   "cinc/windows": 61344,
-  "microsoft-365-copilot/windows": 17111
+  "insomnia/windows": 61643
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "microsoft-365-copilot/windows@862": true
+  "insomnia/windows@862": true
  }
 }

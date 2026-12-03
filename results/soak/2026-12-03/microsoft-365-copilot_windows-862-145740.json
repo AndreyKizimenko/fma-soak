@@ -1,0 +1,76 @@
+{
+ "slug": "microsoft-365-copilot/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T14:57:40",
+ "catalog_version": "19.2609.33020.0",
+ "catalog_id": "4eec5ef37499",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "first install ended as failed_install"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T18:57:36Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T18:57:08Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 17111,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 13
+ },
+ "first_install_request": 202,
+ "first_install_status": "failed_install",
+ "first_install_seconds": 136,
+ "first_install_output_tail": "ssHandler`2 downloadOnProgress, AsyncOperationProgressHandler`2 provisionOnProgress, AsyncOperationWithProgressCompletedHandler`2 customOnCompleted, Action`3 handleIfFail)\\r\\n   at xpdAgent.Program.<>c__DisplayClass91_0.<DoInstall>b__0(Context context)\\r\\n   at xpdAgent.Log.MethodRetry(Context context, Retry retry, Action`1 f)\",\"Threw\":\"Deployment operation failed. (Error)\",\"ErrorCode\":-2147012867,\"Success\":false,\"Method\":\"DoInstall\"}\n{\"Timestamp\":\"12/03/2026 19:00:24\",\"Level\":\"Information\",\"Success\":false,\"Threw\":\"Deployment operation failed. (Error)\",\"ErrorCode\":-2147012867,\"Method\":\"Main\"}\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe is no longer present.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 152,
+ "second_install_output_tail": "ssHandler`2 downloadOnProgress, AsyncOperationProgressHandler`2 provisionOnProgress, AsyncOperationWithProgressCompletedHandler`2 customOnCompleted, Action`3 handleIfFail)\\r\\n   at xpdAgent.Program.<>c__DisplayClass91_0.<DoInstall>b__0(Context context)\\r\\n   at xpdAgent.Log.MethodRetry(Context context, Retry retry, Action`1 f)\",\"Threw\":\"Deployment operation failed. (Error)\",\"ErrorCode\":-2147012867,\"Success\":false,\"Method\":\"DoInstall\"}\n{\"Timestamp\":\"12/03/2026 19:03:56\",\"Level\":\"Information\",\"Success\":false,\"Threw\":\"Deployment operation failed. (Error)\",\"ErrorCode\":-2147012867,\"Method\":\"Main\"}\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe is no longer present.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-12-03T15:05:06",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:04:56Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T18:57:08Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/microsoft-365-copilot_windows-862-145740-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/microsoft-365-copilot_windows-862-145740-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-365-copilot_windows-862-145740.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-365-copilot_windows-862-145027.json"
+}
