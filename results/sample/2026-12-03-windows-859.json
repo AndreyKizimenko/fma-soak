@@ -107,6 +107,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/thunderbird_windows-859-054407.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "drawio/windows",
+   "why": "priority twice_weekly: last cycled 110 h ago",
+   "started": "2026-12-03T05:53:56",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/drawio_windows-859-055419.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "yubico-authenticator/windows",
+   "why": "priority twice_weekly: last cycled 100 h ago",
+   "started": "2026-12-03T06:03:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/yubico-authenticator_windows-859-060327.json",
+   "cleanup": "removed"
   }
  ]
 }
