@@ -1,9 +1,11 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "cinc/windows": 61344
+  "cinc/windows": 61344,
+  "tableau-desktop/windows": 61720
  },
  "harness_installed": {
-  "spyder/windows@862": true
+  "spyder/windows@862": true,
+  "tableau-desktop/windows@862": true
  }
 }
