@@ -115,8 +115,50 @@ def add(slug, fid):
     return api("POST", "/software/fleet_maintained_apps", {"fleet_maintained_app_id": fma_id(slug, fid), FP: fid})
 
 
+F5 = False  # Fleet 5 API: one /policies endpoint (fleet_id picks the fleet), a title's installers in a "packages"
+#            list instead of "software_package", and patch policies name their app with software_title_id plus
+#            automation_type (patch_software_title_id is a removed key, 422). Set by detect_api().
+
+
+def detect_api(fid):
+    """Fleet 5 answers the old per-fleet policy paths with 410 Gone (pkg/removednames/entries_policies.go)."""
+    global F5
+    F5 = FP == "fleet_id" and api("GET", f"/fleets/{fid}/policies?per_page=1")[0] == 410
+
+
+def policies_path(fid, pid=None):
+    """The policies endpoint of a fleet, or of one of its policies, with any query string left to the caller."""
+    if F5:
+        return f"/policies/{pid}" if pid else "/policies"
+    base = f"{'/fleets' if FP == 'fleet_id' else '/teams'}/{fid}/policies"
+    return f"{base}/{pid}" if pid else base
+
+
+def list_policies(fid):
+    q = f"?fleet_id={fid}&per_page=100" if F5 else "?per_page=100"
+    return api("GET", policies_path(fid) + q)[1].get("policies") or []
+
+
+def get_policy(fid, pid):
+    return api("GET", policies_path(fid, pid))[1]["policy"]
+
+
+def create_patch_policy(fid, tid, name):
+    """A patch policy for title tid whose install automation installs the same title."""
+    if F5:
+        body = {"fleet_id": fid, "type": "patch", "software_title_id": tid, "automation_type": "software", "name": name}
+    else:
+        body = {"type": "patch", "patch_software_title_id": tid, "software_title_id": tid, "name": name}
+    return api("POST", policies_path(fid), body)
+
+
 def package(title_id, fid):
-    return api("GET", f"/software/titles/{title_id}?{FP}={fid}")[1]["software_title"]["software_package"]
+    t = api("GET", f"/software/titles/{title_id}?{FP}={fid}")[1]["software_title"]
+    if "packages" in t:  # Fleet 5: a list; the suite adds one FMA per title, so the first is the one
+        if not t["packages"]:
+            raise KeyError(f"title {title_id} has no packages")
+        return t["packages"][0]
+    return t["software_package"]
 
 
 def publish_and_sync(slug, name, version, installer, **kw):  # kw: origin.publish options (sha, url, patched, ...)
@@ -244,19 +286,17 @@ def test_patch_policy_follows_promotion(fid):
     slug = "qa-patch/darwin"
     publish_and_sync(slug, "QA Patch", "1.0.0", "qaapp-1.zip", patched=True)
     tid = add(slug, fid)[1].get("software_title_id")
-    path = "/fleets" if FP == "fleet_id" else "/teams"
-    s, d = api("POST", f"{path}/{fid}/policies", {"type": "patch", "patch_software_title_id": tid,
-                                                  "software_title_id": tid, "name": "qa-pipe patch policy"})
+    s, d = create_patch_policy(fid, tid, "qa-pipe patch policy")
     pid = (d.get("policy") or {}).get("id")
     if not pid:
         return False, {"error": f"create patch policy {s}: {d.get('message')}"}
-    q1 = api("GET", f"{path}/{fid}/policies/{pid}")[1]["policy"]["query"]
+    q1 = get_policy(fid, pid)["query"]
     host = FakeHost(fid)
     reported = host.report_policy(pid, passing=False)
     before = host.policy_response(pid)
     publish_and_sync(slug, "QA Patch", "2.0.0", "qaapp-2.zip", patched=True)
     run_cron("maintained_apps_auto_update")
-    pol = api("GET", f"{path}/{fid}/policies/{pid}")[1]["policy"]
+    pol = get_policy(fid, pid)
     after = host.policy_response(pid)
     det = {"active": package(tid, fid)["version"], "query_v1_has_1.0.0": "'1.0.0'" in q1,
            "query_now_has_2.0.0": "'2.0.0'" in pol["query"], "query_still_has_1.0.0": "'1.0.0'" in pol["query"],
@@ -303,13 +343,11 @@ def test_pin_moves_patch_policy(fid):
     tid = add(slug, fid)[1].get("software_title_id")
     publish_and_sync(slug, "QA Pin Policy", "2.0.0", "qaapp-2.zip", patched=True)
     run_cron("maintained_apps_auto_update")
-    path = "/fleets" if FP == "fleet_id" else "/teams"
-    s, d = api("POST", f"{path}/{fid}/policies", {"type": "patch", "patch_software_title_id": tid,
-                                                  "software_title_id": tid, "name": "qa-pipe pin policy"})
+    s, d = create_patch_policy(fid, tid, "qa-pipe pin policy")
     pid = (d.get("policy") or {}).get("id")
     if not pid:
         return False, {"error": f"create patch policy {s}: {d.get('message')}"}
-    query = lambda: api("GET", f"{path}/{fid}/policies/{pid}")[1]["policy"]["query"]
+    query = lambda: get_policy(fid, pid)["query"]
     q_latest = query()
     pin(tid, fid, "1.0.0")
     q_pinned = query()
@@ -506,8 +544,7 @@ def test_gitops_patch_and_install_policy_same_slug(fid):
     rc1, out1 = gitops("qa-g-pol", body)
     rc2, out2 = gitops("qa-g-pol", body)
     gf = fleet_by_name("qa-g-pol")
-    path = "/fleets" if FP == "fleet_id" else "/teams"
-    pols = {p["name"]: p for p in api("GET", f"{path}/{gf}/policies?per_page=100")[1].get("policies") or []} if gf else {}
+    pols = {p["name"]: p for p in list_policies(gf)} if gf else {}
     det = {"rc": [rc1, rc2], "policies": sorted(pols), "last": last_line(out2 if rc1 == 0 else out1)}
     return rc1 == rc2 == 0 and {"qa-g-pol patch", "qa-g-pol installed"} <= set(pols), det
 
@@ -625,8 +662,7 @@ def variant_swap(fid, fleet, gap):
     rc2, out2 = gitops(fleet, fma_yaml((var, {})) + pol(var))
     gf = fleet_by_name(fleet)
     tid = gf and title_in(gf, var)
-    path = "/fleets" if FP == "fleet_id" else "/teams"
-    pols = {p["name"]: p for p in api("GET", f"{path}/{gf}/policies?per_page=100")[1].get("policies") or []} if gf else {}
+    pols = {p["name"]: p for p in list_policies(gf)} if gf else {}
     auto = ((pols.get("qa-g-dv installed") or {}).get("install_software") or {}).get("software_title_id")
     name = tid and api("GET", f"/software/titles/{tid}?{FP}={gf}")[1].get("software_title", {}).get("name")
     unresolved = "could not resolve software title" in out2
@@ -672,6 +708,7 @@ def main():
     ver = json.load(urllib.request.urlopen(urllib.request.Request("http://localhost:8120/api/latest/fleet/version",
                                                                   headers={"Authorization": "Bearer " + token()})))
     fid = fleet_id()
+    detect_api(fid)
     results = []
     for t in TESTS:
         if k and k not in t.__name__:
