@@ -19,6 +19,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/github_darwin-865-105146.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "okta-verify/darwin",
+   "why": "priority daily: last cycled 66 h ago",
+   "started": "2026-12-03T10:59:05",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/okta-verify_darwin-865-105906.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "omnifocus/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T11:07:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/omnifocus_darwin-865-110727.json",
+   "cleanup": "removed"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+ "slug": "okta-verify/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:59:06",
+ "catalog_version": "9.75.2",
+ "catalog_id": "93159617179e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:59:04Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T14:58:41Z"
+ },
+ "title_id": 12440,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Okta Verify\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "9.75.2"
+ ],
+ "package_version": "9.75.2",
+ "context_after_install": {
+  "path": "/Applications/Okta Verify.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Okta Verify.app/Contents/MacOS/Okta Verify",
+  "bundle_id": "com.okta.mobile",
+  "versions": [
+   "9.75.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": " -- /bin/rm -rf\nrmdir -p \"/Applications/Okta Verify.app\" 2>/dev/null || :\nForgot package 'com.okta.mobile' on '/'.\nremoving /Users/<user>/Library/Application Scripts/com.okta.mobile.auth-service-extension.\n/Users/<user>/Library/Containers/com.okta.mobile doesn't exist.\nremoving /Users/<user>/Library/Containers/com.okta.mobile.auth-service-extension.\n/Users/<user>/Library/Preferences/B7F62B65BN.group.okta.verify.shared.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.okta.mobile.plist doesn't exist.\n/Users/<user>/Library/Preferences/group.com.okta.mobile.firebase.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Okta Verify\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "59372"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.okta.mobile' was running; will relaunch after installation.\nQuitting application 'com.okta.mobile'...\nApplication 'com.okta.mobile' quit successfully.\ninstaller: Package name is Okta Verify\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.okta.mobile'...\nApplication 'com.okta.mobile' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.okta.mobile' was running; will relaunch after installation.",
+  "Quitting application 'com.okta.mobile'...",
+  "Application 'com.okta.mobile' quit successfully.",
+  "Relaunching application 'com.okta.mobile'...",
+  "Application 'com.okta.mobile' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "59441",
+   "path": "/Applications/Okta Verify.app/Contents/MacOS/Okta Verify",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "n/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Okta Verify.app\" 2>/dev/null || :\nForgot package 'com.okta.mobile' on '/'.\nremoving /Users/<user>/Library/Application Scripts/com.okta.mobile.auth-service-extension.\n/Users/<user>/Library/Containers/com.okta.mobile doesn't exist.\nremoving /Users/<user>/Library/Containers/com.okta.mobile.auth-service-extension.\n/Users/<user>/Library/Preferences/B7F62B65BN.group.okta.verify.shared.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.okta.mobile.plist.\nremoving /Users/<user>/Library/Preferences/group.com.okta.mobile.firebase.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T11:07:23",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T15:07:20Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T15:07:02Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/okta-verify_darwin-865-105906.json"
+}
