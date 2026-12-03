@@ -43,6 +43,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spotify_windows-862-042456.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "brave-browser/windows",
+   "why": "priority daily: last cycled 52 h ago",
+   "started": "2026-12-03T04:35:29",
+   "outcome": "flaky: findings on the first run, clean on the retry",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/brave-browser_windows-862-044812.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-teams/windows",
+   "why": "priority daily: last cycled 52 h ago",
+   "started": "2026-12-03T04:58:29",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-teams_windows-862-045829.json",
+   "cleanup": "removed"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "brave-browser/windows": 18243
+  "winscp/windows": 60996
  },
  "harness_installed": {
-  "brave-browser/windows@862": true
+  "winscp/windows@862": true
  }
 }
