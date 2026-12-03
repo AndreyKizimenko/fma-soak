@@ -1,0 +1,124 @@
+{
+ "slug": "wrike/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:16:47",
+ "catalog_version": "4.6.3",
+ "catalog_id": "dc7e3ed42ff7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:16:43Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T11:16:32Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61200,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:90) [11:18:07:522]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:90) [11:18:07:528]: Destroying RemoteAPI object.\r\nMSI (s) (C4:40) [11:18:07:528]: Custom Action Manager thread ending.\r\nMSI (c) (68:E4) [11:18:07:530]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (68:E4) [11:18:07:532]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  11:18:07 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  11:18:07 ===",
+  "=== Verbose logging stopped: 12/3/2026  11:18:07 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.6.3.3073"
+ ],
+ "package_version": "4.6.3",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Wrike.com\\Wrike for Windows\\"
+  ],
+  "names": [
+   "Wrike for Windows (64 bit)"
+  ],
+  "versions": [
+   "4.6.3.3073"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:F4) [11:20:47:845]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:F4) [11:20:47:849]: Destroying RemoteAPI object.\r\nMSI (s) (C4:78) [11:20:47:849]: Custom Action Manager thread ending.\r\nMSI (c) (48:30) [11:20:47:851]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (48:30) [11:20:47:853]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  11:20:47 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  11:20:47 ===",
+  "=== Verbose logging stopped: 12/3/2026  11:20:47 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "5088",
+   "10096",
+   "15556",
+   "15732",
+   "16012"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:10) [11:22:56:200]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:10) [11:22:56:200]: Destroying RemoteAPI object.\r\nMSI (s) (C4:40) [11:22:56:200]: Custom Action Manager thread ending.\r\nMSI (c) (E0:48) [11:22:56:204]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (E0:48) [11:22:56:204]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  11:22:56 ===\r\n\r\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "=== Logging stopped: 12/3/2026  11:22:56 ===",
+  "=== Verbose logging stopped: 12/3/2026  11:22:56 ==="
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "7392",
+   "11784",
+   "11968",
+   "13484",
+   "13844"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T07:26:35",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T11:26:35Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T11:26:11Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wrike_windows-862-071647.json"
+}
