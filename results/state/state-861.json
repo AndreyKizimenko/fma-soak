@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "discord/windows": 20128
+  "granola/windows": 61298
  },
  "harness_installed": {
-  "discord/windows@861": true
+  "granola/windows@861": true
  },
  "harness_pins": {}
 }
