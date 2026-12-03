@@ -1,0 +1,106 @@
+{
+ "slug": "goldendict-ng/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:32:31",
+ "catalog_version": "26.11.1",
+ "catalog_id": "51a3d7c9b2cb",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:32:16Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:31:52Z"
+ },
+ "title_id": 61689,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 63,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "26.11.1"
+ ],
+ "package_version": "26.11.1",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "goldendict-ng"
+  ],
+  "versions": [
+   "26.11.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\GoldenDict-ng\\Uninstall.exe\nUninstall args: /S\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2184"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 16,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "2184",
+   "path": "C:\\Program Files\\GoldenDict-ng\\goldendict.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\GoldenDict-ng\\Uninstall.exe\nUninstall args: /S\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T15:41:21",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:41:20Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:40:57Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/goldendict-ng_windows-859-153231.json"
+}

@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "lenovo-suhelper/windows": 61676
+  "dropbox/windows": 61699
  },
- "harness_installed": {
-  "lenovo-suhelper/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
