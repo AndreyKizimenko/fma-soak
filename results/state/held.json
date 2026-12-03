@@ -2,12 +2,7 @@
  "first_seen": {
   "leftover herdr/darwin@860": "2026-11-24T15:32:22",
   "leftover securesafe/darwin@860": "2026-11-30T19:53:15",
-  "leftover qgis@ltr/windows@861": "2026-12-01T00:46:00",
-  "leftover secretive/darwin@860": "2026-12-03T03:27:47",
-  "leftover 3dxware-10/windows@861": "2026-12-03T03:27:47",
-  "leftover dropzone/darwin@1993": "2026-12-03T03:27:47",
-  "leftover sqlectron/windows@862": "2026-12-03T03:27:47",
-  "leftover omnissa-horizon-client/windows@859": "2026-12-03T03:27:47"
+  "leftover spyder/windows@862": "2026-12-03T07:58:02"
  },
  "last_digest": "2026-12-03"
 }
