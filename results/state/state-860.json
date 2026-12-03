@@ -2,11 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "boom-3d/darwin": 61088
+  "handbrake-app/darwin": 61118
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true
+  "securesafe/darwin@860": true,
+  "handbrake-app/darwin@860": true
  },
  "harness_pins": {}
 }
