@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "home-assistant/darwin": 61695
- },
- "harness_installed": {
-  "home-assistant/darwin@865": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }
