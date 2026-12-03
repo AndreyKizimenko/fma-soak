@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "handbrake-app/darwin": 61118
+  "houdahspot/darwin": 61173
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "handbrake-app/darwin@860": true
+  "houdahspot/darwin@860": true
  },
  "harness_pins": {}
 }
