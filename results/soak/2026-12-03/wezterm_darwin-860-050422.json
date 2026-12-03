@@ -1,0 +1,98 @@
+{
+ "slug": "wezterm/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:04:22",
+ "catalog_version": "20240203-110809",
+ "catalog_id": "44c13e2f29ca",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory shows ['0.1.0'] after installing 20240203-110809; the patch query passes, so only the version Fleet displays is behind"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:04:11Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T09:03:59Z"
+ },
+ "title_id": 60995,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "tmp/1579588258/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/bash  \n  inflating: /private/tmp/1579588258/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/zsh  \n  inflating: /private/tmp/1579588258/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/fish  \n  inflating: /private/tmp/1579588258/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/wezterm.sh  \n  inflating: /private/tmp/1579588258/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Info.plist  \n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "0.1.0"
+ ],
+ "package_version": "20240203-110809",
+ "context_after_install": {
+  "path": "/Applications/WezTerm.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/WezTerm.app/Contents/MacOS/wezterm-gui",
+  "bundle_id": "com.github.wez.wezterm",
+  "versions": [
+   "0.1.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/.local/share/wezterm doesn't exist.\n/Users/<user>/Library/Saved Application State/com.github.wez.wezterm.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "tmp/2317357584/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/bash  \n  inflating: /private/tmp/2317357584/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/zsh  \n  inflating: /private/tmp/2317357584/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/shell-completion/fish  \n  inflating: /private/tmp/2317357584/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Resources/wezterm.sh  \n  inflating: /private/tmp/2317357584/WezTerm-macos-20240203-110809-5046fc22/WezTerm.app/Contents/Info.plist  \n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 0, 'pids': [], 'note': None})",
+ "open_reinstall_before_close": "",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/.local/share/wezterm.\n/Users/<user>/Library/Saved Application State/com.github.wez.wezterm.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-12-03T05:10:26",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:10:19Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T09:10:05Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/wezterm_darwin-860-050422-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/wezterm_darwin-860-050422-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wezterm_darwin-860-050422.json"
+}
