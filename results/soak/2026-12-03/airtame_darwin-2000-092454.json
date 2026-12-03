@@ -1,0 +1,123 @@
+{
+ "slug": "airtame/darwin",
+ "host": 2000,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:24:54",
+ "catalog_version": "4.16.1",
+ "catalog_id": "170f6580af34",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:24:48Z",
+  "restarted": "2026-12-03T11:56:19.303509Z",
+  "software_updated": "2026-12-03T13:24:09Z"
+ },
+ "pool_slot": 90001,
+ "title_id": 17580,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_jEiWgk</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.16.1"
+ ],
+ "package_version": "4.16.1",
+ "context_after_install": {
+  "path": "/Applications/Airtame.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Airtame.app/Contents/MacOS/Airtame",
+  "bundle_id": "com.airtame.airtame-application",
+  "versions": [
+   "4.16.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64",
+  "cask_has_arm_build": false,
+  "note": "Intel-only on Apple Silicon, but upstream ships no Apple Silicon build (Rosetta)"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/airtame-application doesn't exist.\n/Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.airtame.airtame-application.sfl* doesn't exist.\n/Users/<user>/Library/Logs/Airtame doesn't exist.\n/Users/<user>/Library/Preferences/com.airtame.airtame-application.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.airtame.airtame-application.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_05tWlC</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "68757"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "t>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.airtame.airtame-application' was running; will relaunch after installation.\nQuitting application 'com.airtame.airtame-application'...\nApplication 'com.airtame.airtame-application' did not quit.\nLast quit error: 52:56: execution error: Airtame got an error: Application isn\u2019t running. (-600)\nStopping application 'com.airtame.airtame-application'...\nApplication 'com.airtame.airtame-application' stopped.\nRelaunching application 'com.airtame.airtame-application'...\nApplication 'com.airtame.airtame-application' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.airtame.airtame-application' was running; will relaunch after installation.",
+  "Quitting application 'com.airtame.airtame-application'...",
+  "Application 'com.airtame.airtame-application' did not quit.",
+  "Last quit error: 52:56: execution error: Airtame got an error: Application isn\u2019t running. (-600)",
+  "Stopping application 'com.airtame.airtame-application'...",
+  "Application 'com.airtame.airtame-application' stopped.",
+  "Relaunching application 'com.airtame.airtame-application'...",
+  "Application 'com.airtame.airtame-application' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "70501",
+   "path": "/Applications/Airtame.app/Contents/MacOS/Airtame",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Airtame got an error: Application isn\u2019t running. (-600)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Airtame got an error: Application isn\u2019t running. (-600))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/airtame-application.\nremoving /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.airtame.airtame-application.sfl3.\nremoving /Users/<user>/Library/Logs/Airtame.\nremoving /Users/<user>/Library/Preferences/com.airtame.airtame-application.plist.\n/Users/<user>/Library/Saved Application State/com.airtame.airtame-application.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:33:49",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:33:44Z",
+  "restarted": "2026-12-03T11:56:19.303509Z",
+  "software_updated": "2026-12-03T13:33:18Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/airtame_darwin-2000-092454.json"
+}
