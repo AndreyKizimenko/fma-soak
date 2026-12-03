@@ -1,0 +1,94 @@
+{
+ "slug": "microsoft-copilot/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T14:05:23",
+ "catalog_version": "158.0.4370.45",
+ "catalog_id": "cd1a0a1ed4fc",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T18:05:20Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T18:04:26Z"
+ },
+ "title_id": 61061,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 112,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (48:18) [18:07:38:450]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (48:18) [18:07:38:458]: Destroying RemoteAPI object.\r\nMSI (s) (48:24) [18:07:38:458]: Custom Action Manager thread ending.\r\nMSI (c) (BC:B0) [18:07:38:462]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (BC:B0) [18:07:38:462]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  18:07:38 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  18:07:38 ===",
+  "=== Verbose logging stopped: 12/3/2026  18:07:38 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "158.0.4370.45"
+ ],
+ "package_version": "158.0.4370.45",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Copilot"
+  ],
+  "versions": [
+   "158.0.4370.45"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 34,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 95,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (48:A8) [18:11:39:746]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (48:A8) [18:11:39:753]: Destroying RemoteAPI object.\r\nMSI (s) (48:14) [18:11:39:753]: Custom Action Manager thread ending.\r\nMSI (c) (38:00) [18:11:39:758]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (38:00) [18:11:39:758]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  18:11:39 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  18:11:39 ===",
+  "=== Verbose logging stopped: 12/3/2026  18:11:39 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 33,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "flaky: findings on the first run, clean on the retry",
+ "finished": "2026-12-03T14:14:11",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T18:14:00Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T18:13:35Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-copilot_windows-859-140523.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-copilot_windows-859-135015.json"
+}
