@@ -1,9 +1,8 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "poly-studio/windows": 61237
  },
- "harness_installed": {
-  "spyder/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
