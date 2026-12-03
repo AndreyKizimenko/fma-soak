@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "windows-app/windows": 61721
+  "cato-enterprise-browser/windows": 61730
  },
  "harness_installed": {
-  "windows-app/windows@859": true
+  "cato-enterprise-browser/windows@859": true
  },
  "harness_pins": {}
 }

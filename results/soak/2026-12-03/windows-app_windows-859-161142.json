@@ -1,0 +1,87 @@
+{
+ "slug": "windows-app/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T16:11:42",
+ "catalog_version": "2.0.1747.0",
+ "catalog_id": "89854e9bd1a1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T20:11:39Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T20:11:06Z"
+ },
+ "title_id": 61721,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 0,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 91,
+ "first_install_output_tail": "Installing software...\nSuccess\nProvisioning MSIX for all users...\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRegistering MSIX for logged-on user '<host>\\<user>' via scheduled task...\nPer-user registration completed for '<host>\\<user>'.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.0.1747.0"
+ ],
+ "package_version": "2.0.1747.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.Windows365_2.0.1747.0_x64__8wekyb3d8bbwe"
+  ],
+  "names": [
+   "Windows App"
+  ],
+  "versions": [
+   "2.0.1747.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "e        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRemoving provisioned package: Microsoft.SecHealthUI_1000.29680.1000.0_x64__8wekyb3d8bbwe\nRemove-AppxProvisionedPackage reported: Removal failed. Please contact your software vendor.\r\n\nRemoving provisioned package: Microsoft.VisualStudioCode_1.0.148.0_neutral__8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRemoving provisioned package: MicrosoftCorporationII.Windows365_2.0.1747.0_x64__8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nWindows App () is no longer present.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nProvisioning MSIX for all users...\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nRegistering MSIX for logged-on user '<host>\\<user>' via scheduled task...\nPer-user registration completed for '<host>\\<user>'.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 77,
+ "second_uninstall_output_tail": "Removing provisioned package: Microsoft.DesktopAppInstaller_2026.917.151.0_neutral_~_8wekyb3d8bbwe\nRemove-AppxProvisionedPackage reported: Removal failed. Please contact your software vendor.\r\n\nRemoving provisioned package: Microsoft.SecHealthUI_1000.29680.1000.0_x64__8wekyb3d8bbwe\nRemove-AppxProvisionedPackage reported: Removal failed. Please contact your software vendor.\r\n\nRemoving provisioned package: MicrosoftCorporationII.Windows365_2.0.1747.0_x64__8wekyb3d8bbwe\n\r\n\r\nPath          : \r\nOnline        : True\r\nRestartNeeded : False\r\n\r\n\r\n\r\n\nWindows App () is no longer present.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T16:19:22",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T20:19:21Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T20:18:48Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/windows-app_windows-859-161142.json"
+}

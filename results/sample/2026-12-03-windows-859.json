@@ -403,6 +403,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/canva_windows-859-160111.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "windows-app/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T16:11:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/windows-app_windows-859-161142.json",
+   "cleanup": "removed"
   }
  ]
 }
