@@ -1,0 +1,128 @@
+{
+ "slug": "textexpander/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:10:16",
+ "catalog_version": "254.8.6.999",
+ "catalog_id": "7116148b045e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:10:03Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T10:10:00Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61081,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:38) [10:11:41:284]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:38) [10:11:41:298]: Destroying RemoteAPI object.\r\nMSI (s) (C4:18) [10:11:41:298]: Custom Action Manager thread ending.\r\nMSI (c) (CC:A4) [10:11:41:300]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (CC:A4) [10:11:41:302]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  10:11:41 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  10:11:41 ===",
+  "=== Verbose logging stopped: 12/3/2026  10:11:41 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "254.8.6.999"
+ ],
+ "package_version": "254.8.6.999",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Smile\\TextExpander\\"
+  ],
+  "names": [
+   "TextExpander"
+  ],
+  "versions": [
+   "254.8.6.999"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:A4) [10:15:02:795]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:A4) [10:15:02:797]: Destroying RemoteAPI object.\r\nMSI (s) (C4:24) [10:15:02:797]: Custom Action Manager thread ending.\r\nMSI (c) (B0:F0) [10:15:02:799]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B0:F0) [10:15:02:801]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  10:15:02 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  10:15:02 ===",
+  "=== Verbose logging stopped: 12/3/2026  10:15:02 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3864",
+   "9576",
+   "11692",
+   "12624",
+   "13564",
+   "14028",
+   "14480"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:C0) [10:16:45:222]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:C0) [10:16:45:224]: Destroying RemoteAPI object.\r\nMSI (s) (C4:10) [10:16:45:224]: Custom Action Manager thread ending.\r\nMSI (c) (FC:54) [10:16:45:227]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (FC:54) [10:16:45:227]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  10:16:45 ===\r\n\r\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "=== Logging stopped: 12/3/2026  10:16:45 ===",
+  "=== Verbose logging stopped: 12/3/2026  10:16:45 ==="
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "4396",
+   "6176",
+   "7212",
+   "14076",
+   "14544",
+   "15736",
+   "16108"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T06:20:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:20:27Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T10:20:14Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/textexpander_windows-862-061016.json"
+}
