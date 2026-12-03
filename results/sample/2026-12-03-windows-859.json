@@ -251,6 +251,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/codemeter-runtime-kit_windows-859-104119.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cisco-webex-recorder-and-player/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T11:04:42",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cisco-webex-recorder-and-player_windows-859-110442.json",
+   "cleanup": "removed"
   }
  ]
 }
