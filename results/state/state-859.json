@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "poly-studio/windows": 61237
+  "autohotkey/windows": 61250
  },
  "harness_installed": {
-  "poly-studio/windows@859": true
+  "autohotkey/windows@859": true
  },
  "harness_pins": {}
 }
