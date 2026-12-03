@@ -83,6 +83,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/okta-verify_windows-859-052004.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-creative-cloud/windows",
+   "why": "priority twice_weekly: last cycled 120 h ago",
+   "started": "2026-12-03T05:26:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-creative-cloud_windows-859-052646.json",
+   "cleanup": "removed"
   }
  ]
 }
