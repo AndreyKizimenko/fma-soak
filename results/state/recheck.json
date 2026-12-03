@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T01:03:28",
+ "built": "2026-12-03T07:54:41",
  "items": [
   {
    "issue": 55961,
@@ -167,9 +167,9 @@
     }
    ],
    "not_before": "2026-12-01T11:52:57",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-02T01:03:28"
+   "status": "fixed",
+   "record": "soak/2026-12-03/megasync_darwin-865-053110.json",
+   "since": "2026-12-03T07:54:41"
   },
   {
    "issue": 57113,
@@ -459,12 +459,17 @@
      "number": 58391,
      "url": "https://github.com/fleetdm/fleet/pull/58391",
      "merged": "2026-11-12T03:56:37Z"
+    },
+    {
+     "number": 60469,
+     "url": "https://github.com/fleetdm/fleet/pull/60469",
+     "merged": "2026-12-02T06:08:20Z"
     }
    ],
-   "not_before": "2026-11-12T00:56:37",
-   "status": "fixed",
-   "record": "soak/2026-11-12/010-editor_windows-629-051204.json",
-   "since": "2026-11-12T08:45:29"
+   "not_before": "2026-12-02T03:08:20",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
   },
   {
    "issue": 57149,
@@ -510,12 +515,17 @@
      "number": 58391,
      "url": "https://github.com/fleetdm/fleet/pull/58391",
      "merged": "2026-11-12T03:56:37Z"
+    },
+    {
+     "number": 60469,
+     "url": "https://github.com/fleetdm/fleet/pull/60469",
+     "merged": "2026-12-02T06:08:20Z"
     }
    ],
-   "not_before": "2026-11-12T00:56:37",
-   "status": "still broken",
-   "record": "soak/2026-11-12/julia-app_windows-635-041437.json",
-   "since": "2026-11-12T08:45:29"
+   "not_before": "2026-12-02T03:08:20",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
   },
   {
    "issue": 57149,
@@ -561,12 +571,17 @@
      "number": 58391,
      "url": "https://github.com/fleetdm/fleet/pull/58391",
      "merged": "2026-11-12T03:56:37Z"
+    },
+    {
+     "number": 60469,
+     "url": "https://github.com/fleetdm/fleet/pull/60469",
+     "merged": "2026-12-02T06:08:20Z"
     }
    ],
-   "not_before": "2026-11-12T00:56:37",
-   "status": "different",
-   "record": "soak/2026-11-12/sublime-text_windows-629-051941.json",
-   "since": "2026-11-12T08:45:29"
+   "not_before": "2026-12-02T03:08:20",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
   },
   {
    "issue": 57151,
@@ -728,9 +743,9 @@
     }
    ],
    "not_before": "2026-12-01T11:52:57",
-   "status": "pending",
-   "record": null,
-   "since": "2026-12-02T01:03:28"
+   "status": "fixed",
+   "record": "soak/2026-12-03/cmux_darwin-865-053825.json",
+   "since": "2026-12-03T07:54:41"
   },
   {
    "issue": 57157,
@@ -945,7 +960,7 @@
    "title": "Fleet-maintained apps: WeChat (macOS) patch policy fails right after installing the current version (4.2.0.16 vs 4.2.0)",
    "slug": "wechat/darwin",
    "platform": "darwin",
-   "host": 865,
+   "host": 1995,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-11T03:13:35",
@@ -2165,7 +2180,7 @@
    "title": "Fleet-maintained apps: Tailscale (macOS) can't be updated or uninstalled after Fleet installs it (\"did not quit\")",
    "slug": "tailscale-app/darwin",
    "platform": "darwin",
-   "host": 1984,
+   "host": 1996,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-09T01:39:30",
@@ -3604,7 +3619,7 @@
    "title": "Fleet-maintained apps: Adobe Creative Cloud (Windows) uninstall soon after install reports success but leaves the app installed",
    "slug": "adobe-creative-cloud/windows",
    "platform": "windows",
-   "host": 862,
+   "host": 859,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-16T02:07:58",
@@ -4080,7 +4095,7 @@
    "title": "Fleet-maintained apps: Docker Desktop (Windows) install always fails because the installer refuses a per-user install from SYSTEM",
    "slug": "docker/windows",
    "platform": "windows",
-   "host": 861,
+   "host": 859,
    "kind": "lifecycle",
    "board": "closed",
    "seen": "2026-11-24T11:31:17",
@@ -4303,8 +4318,102 @@
    ],
    "not_before": "2026-11-30T01:38:18",
    "status": "pending",
-   "record": "soak/2026-12-01/adobe-creative-cloud_darwin-865-021335.json",
+   "record": "soak/2026-12-03/adobe-creative-cloud_darwin-865-062141.json",
    "since": "2026-11-30T03:28:23"
+  },
+  {
+   "issue": 60279,
+   "title": "Fleet-maintained apps: Infix PDF Editor (Windows) install fails with exit code 5 while the app is open",
+   "slug": "infix-pdf-editor/windows",
+   "platform": "windows",
+   "host": null,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-12-03T07:54:41",
+   "fix_prs": [
+    {
+     "number": 60469,
+     "url": "https://github.com/fleetdm/fleet/pull/60469",
+     "merged": "2026-12-02T06:08:20Z"
+    },
+    {
+     "number": 60470,
+     "url": "https://github.com/fleetdm/fleet/pull/60470",
+     "merged": "2026-12-02T06:16:29Z"
+    }
+   ],
+   "not_before": "2026-12-02T03:16:29",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
+  },
+  {
+   "issue": 60280,
+   "title": "Fleet-maintained apps: Infix PDF Editor (Windows) uninstall leaves its printer service and startup entry running",
+   "slug": "infix-pdf-editor/windows",
+   "platform": "windows",
+   "host": null,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-12-03T07:54:41",
+   "fix_prs": [
+    {
+     "number": 60469,
+     "url": "https://github.com/fleetdm/fleet/pull/60469",
+     "merged": "2026-12-02T06:08:20Z"
+    },
+    {
+     "number": 60470,
+     "url": "https://github.com/fleetdm/fleet/pull/60470",
+     "merged": "2026-12-02T06:16:29Z"
+    }
+   ],
+   "not_before": "2026-12-02T03:16:29",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
+  },
+  {
+   "issue": 60347,
+   "title": "Fleet-maintained apps: Garmin Express (macOS) uninstall leaves Garmin Express.app in /Applications",
+   "slug": "garmin-express/darwin",
+   "platform": "darwin",
+   "host": 860,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-12-03T07:54:41",
+   "fix_prs": [
+    {
+     "number": 60468,
+     "url": "https://github.com/fleetdm/fleet/pull/60468",
+     "merged": "2026-12-02T06:15:38Z"
+    }
+   ],
+   "not_before": "2026-12-02T03:15:38",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
+  },
+  {
+   "issue": 60348,
+   "title": "Fleet-maintained apps: Antigravity IDE (Windows) uninstall leaves its install directory behind and is reported as failed",
+   "slug": "antigravity-ide/windows",
+   "platform": "windows",
+   "host": 859,
+   "kind": "lifecycle",
+   "board": "closed",
+   "seen": "2026-12-03T07:54:41",
+   "fix_prs": [
+    {
+     "number": 60477,
+     "url": "https://github.com/fleetdm/fleet/pull/60477",
+     "merged": "2026-12-02T06:14:26Z"
+    }
+   ],
+   "not_before": "2026-12-02T03:14:26",
+   "status": "pending",
+   "record": null,
+   "since": "2026-12-03T07:54:41"
   }
  ]
 }

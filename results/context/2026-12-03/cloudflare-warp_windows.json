@@ -1,0 +1,51 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/cloudflare-warp/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/cloudflare-warp.json"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "c6291b37f4",
+   "date": "2026-06-19",
+   "title": "Rename Cloudflare WARP to Cloudflare One (#47939)"
+  },
+  {
+   "sha": "350d208eab",
+   "date": "2026-06-12",
+   "title": "Unfreeze FMAs (#47525)"
+  },
+  {
+   "sha": "6b8010e27c",
+   "date": "2026-04-03",
+   "title": "Update Fleet-maintained apps (#42984)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 24216,
+   "state": "open",
+   "title": "Cloudflare WARP (Fleet-maintained app) silent installation during setup experience"
+  },
+  {
+   "number": 20232,
+   "state": "open",
+   "title": "Add the ability to edit metadata associated with software installers after uploading to Fl"
+  },
+  {
+   "number": 52450,
+   "state": "open",
+   "title": "Self-service: scope item visibility by (dynamic) label membership"
+  },
+  {
+   "number": 33880,
+   "state": "open",
+   "title": "Refetch policies on log in"
+  },
+  {
+   "number": 57412,
+   "state": "open",
+   "title": "AI-native configuration profile builder: support 3rd party apps"
+  }
+ ]
+}

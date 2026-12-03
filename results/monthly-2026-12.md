@@ -1,10 +1,10 @@
 ## FMA soak — December 2026 update
 
-**Environment:** qa.fleetdm.com, fleet 65 · builds: 5.0.0-rc.2611301918 (25457173c7)
+**Environment:** qa.fleetdm.com, fleet 65 · builds: 5.0.0-rc.2611301918 (25457173c7), 5.0.0-rc.2612022138 (219e695427)
 
-**1. Runs** — 52 cycles: pass 29, findings 12, flaky 2, environment 7, harness 1, skipped 1
+**1. Runs** — 264 cycles: pass 198, findings 40, flaky 7, environment 15, harness 1, skipped 3
 
-**2. Coverage** — darwin 982/0 (None%), quarter 1/1 this week 0/0, twice_daily 0/10 on time, daily 3/15 on time, twice_weekly 16/25 on time; windows 516/0 (None%), quarter 1/1 this week 0/0, twice_daily 0/10 on time, daily 5/15 on time, twice_weekly 22/25 on time
+**2. Coverage** — darwin 983/969 (101.4%), quarter 1/1 this week 522/919, twice_daily 8/10 on time, daily 12/15 on time, twice_weekly 25/25 on time; windows 521/520 (100.2%), quarter 1/1 this week 212/470, twice_daily 8/10 on time, daily 14/15 on time, twice_weekly 24/25 on time
 
 **3. Escapes caught or confirmed**
 
@@ -209,14 +209,42 @@
 | #60053 | closed | Fleet-maintained apps: XnConvert (Windows) patch policy never detects the app, so it always passes |
 | #60113 | open | Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing LaunchDaemon behind |
 | #60114 | closed | Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchDaemon and helper behind |
-| #60279 | open | Fleet-maintained apps: Infix PDF Editor (Windows) install fails with exit code 5 while the app is open |
-| #60280 | open | Fleet-maintained apps: Infix PDF Editor (Windows) uninstall leaves its printer service and startup entry running |
-| #60347 | open | Fleet-maintained apps: Garmin Express (macOS) uninstall leaves Garmin Express.app in /Applications |
-| #60348 | open | Fleet-maintained apps: Antigravity IDE (Windows) uninstall leaves its install directory behind and is reported as failed |
+| #60279 | closed | Fleet-maintained apps: Infix PDF Editor (Windows) install fails with exit code 5 while the app is open |
+| #60280 | closed | Fleet-maintained apps: Infix PDF Editor (Windows) uninstall leaves its printer service and startup entry running |
+| #60347 | closed | Fleet-maintained apps: Garmin Express (macOS) uninstall leaves Garmin Express.app in /Applications |
+| #60348 | closed | Fleet-maintained apps: Antigravity IDE (Windows) uninstall leaves its install directory behind and is reported as failed |
 
 **4. Build changes**
 
-No build change this month.
+### 5.0.0-rc.2611301918 (25457173c7) → 5.0.0-rc.2612022138 (219e695427)
+34 app runs seen on both builds; 24 changed.
+
+| App | Old build | New build | |
+|---|---|---|---|
+| claude/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| claude/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| docker-desktop/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| figma/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| figma/windows@861 (lifecycle) | environment | findings | changed |
+| firefox/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| firefox/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| firefox@developer-edition/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| firefox@nightly/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| fleet-desktop/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| google-chrome/darwin@865 (lifecycle) | skipped | findings | changed |
+| google-chrome/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| microsoft-defender/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| omnissa-horizon-client/windows@861 (lifecycle) | findings | pass | ✅ fixed |
+| omnissa-horizon-client/windows@862 (lifecycle) | findings | pass | ✅ fixed |
+| onedrive/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| postman/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| postman/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| santa/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| signal/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| signal/windows@861 (lifecycle) | environment | pass | ✅ fixed |
+| teleport-suite/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| zoom/darwin@865 (lifecycle) | skipped | pass | ✅ fixed |
+| zoom/windows@861 (lifecycle) | environment | pass | ✅ fixed |
 
 **5. Plan changes**
 
@@ -225,7 +253,7 @@ TODO: what changed in the plan this month.
 **6. Close-out criteria**
 
 1. Every failure shape (S1–S6) has an automated check whose teeth were shown on a pre-fix build or script — see the coverage plan's escape matrix
-2. The whole catalog cycled at least once per platform — darwin: in progress, windows: in progress
+2. The whole catalog cycled at least once per platform — darwin: done, windows: done
 3. One real upstream transition followed end to end (L3) — yes
 4. The harness runs on GitHub Actions for a full week — not yet
 5. Every finding in the month's digests is adjudicated (filed, linked, or triaged) — check the digests

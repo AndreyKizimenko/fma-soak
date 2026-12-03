@@ -1,0 +1,52 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/google-chrome/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/google-chrome.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "71d54e1847",
+   "date": "2025-07-24",
+   "title": "Populate version for macOS Chrome FMA on import, use Chrome Enterprise PKG instead of DMG,"
+  },
+  {
+   "sha": "db5444d6cd",
+   "date": "2025-05-02",
+   "title": "software categories: backend (#28479)"
+  },
+  {
+   "sha": "4e325bb131",
+   "date": "2025-03-12",
+   "title": "FMAv2 ingestion functionality (#27018)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 58305,
+   "state": "open",
+   "title": "Host details > User: show all Google Chrome profiles in a centered tooltip with an arrow"
+  },
+  {
+   "number": 56948,
+   "state": "open",
+   "title": "Windows uninstall reports success when the app wasn't installed by its MSI, and the app st"
+  },
+  {
+   "number": 14827,
+   "state": "open",
+   "title": "Get accurate vulns for Google Chrome browser plugins (extensions)"
+  },
+  {
+   "number": 53291,
+   "state": "open",
+   "title": "Differentiate install software policy names by targeted platform"
+  },
+  {
+   "number": 28853,
+   "state": "open",
+   "title": "Which Fleet-maintained apps remove local user data (i.e. Chrome bookmarks) when uninstalle"
+  }
+ ]
+}

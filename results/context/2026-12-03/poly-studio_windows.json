@@ -1,0 +1,23 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/poly-studio/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/poly-studio.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "85c1888e28",
+   "date": "2026-12-02",
+   "title": "Add Poly Studio (Windows) as a Fleet-maintained app (#60472)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 60436,
+   "state": "closed",
+   "title": "Add Poly Studio (Windows) as a Fleet-maintained app"
+  }
+ ]
+}

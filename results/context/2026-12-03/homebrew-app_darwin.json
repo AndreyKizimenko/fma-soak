@@ -1,0 +1,44 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/homebrew-app/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/homebrew-app.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "04f5b96f57",
+   "date": "2026-10-19",
+   "title": "Add Homebrew (BrewUI) as a macOS Fleet-maintained app (#55903)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59090,
+   "state": "open",
+   "title": "Fleet-maintained apps: re-add i1Profiler (macOS) once Fleet can download it again"
+  },
+  {
+   "number": 60113,
+   "state": "open",
+   "title": "Fleet-maintained apps: Microsoft Word (macOS) uninstall leaves the Office licensing Launch"
+  },
+  {
+   "number": 41982,
+   "state": "open",
+   "title": "Retrieve software record architecture in API"
+  },
+  {
+   "number": 56035,
+   "state": "open",
+   "title": "New FMA: GitHub CLI"
+  },
+  {
+   "number": 42985,
+   "state": "open",
+   "title": "Software inventory: Collect executables in $PATH"
+  }
+ ]
+}

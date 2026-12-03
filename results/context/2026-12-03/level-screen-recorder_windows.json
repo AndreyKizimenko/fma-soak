@@ -1,0 +1,23 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/level-screen-recorder/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/level-screen-recorder.json"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "1f1c8d84c7",
+   "date": "2026-12-02",
+   "title": "Add Level Screen Recorder (Windows) as a Fleet-maintained app (#60473)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 60437,
+   "state": "closed",
+   "title": "Add Level Screen Recorder (Windows) as a Fleet-maintained app"
+  }
+ ]
+}

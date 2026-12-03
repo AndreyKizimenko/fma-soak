@@ -1,0 +1,17 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/3dxware-10/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/3dxware-10.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/3dxware-10_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/3dxware-10_uninstall.ps1"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "8a848888da",
+   "date": "2026-11-23",
+   "title": "Add 3Dconnexion 3DxWare 10 as a Windows FMA (#59581)"
+  }
+ ],
+ "issues": []
+}

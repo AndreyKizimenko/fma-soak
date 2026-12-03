@@ -1,0 +1,30 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/spyder/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/spyder.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_install.ps1",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/scripts/spyder_uninstall.ps1"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/orbit/pkg/installer/installer.go"
+ ],
+ "commits": [
+  {
+   "sha": "3ce3e238ed",
+   "date": "2026-07-28",
+   "title": "Add 6 Windows Fleet-maintained apps (#50016)"
+  },
+  {
+   "sha": "95008e853d",
+   "date": "2026-07-28",
+   "title": "Freeze the macOS Yubikey Manager FMA (#50054)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 50020,
+   "state": "closed",
+   "title": "Windows FMAs: 11 apps blocked on install validation (split from #48501)"
+  }
+ ]
+}

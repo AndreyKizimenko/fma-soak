@@ -1,0 +1,41 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/adobe-creative-cloud/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/adobe-creative-cloud.json"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "5e5578cd5b",
+   "date": "2026-05-26",
+   "title": "Add Adobe Creative Cloud as a Windows FMA (#44101)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59231,
+   "state": "open",
+   "title": "Move all approved art assets to the company Drive"
+  },
+  {
+   "number": 60114,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Adobe Creative Cloud (macOS) uninstall leaves its installer LaunchD"
+  },
+  {
+   "number": 58758,
+   "state": "closed",
+   "title": "Fleet-maintained apps: Adobe Creative Cloud (Windows) uninstall soon after install reports"
+  },
+  {
+   "number": 28356,
+   "state": "closed",
+   "title": "More macOS Fleet-maintained apps"
+  },
+  {
+   "number": 55338,
+   "state": "closed",
+   "title": "Microsoft Edge FMA: install replaces Edge while it's still running and reports success"
+  }
+ ]
+}

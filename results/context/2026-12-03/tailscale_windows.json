@@ -1,0 +1,41 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/tailscale/windows.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/winget/tailscale.json"
+ ],
+ "code": [],
+ "commits": [
+  {
+   "sha": "13921dcc28",
+   "date": "2025-12-01",
+   "title": "Add Tailscale as a Windows FMA (#36445)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 52374,
+   "state": "open",
+   "title": "Support Tailscale vulnerabilities (non-CVE vulnerabilities)"
+  },
+  {
+   "number": 59694,
+   "state": "open",
+   "title": "Host vitals: Fall back to `board_serial` when `hardware_serial` is a placeholder"
+  },
+  {
+   "number": 43630,
+   "state": "open",
+   "title": "Add a Tailscale table to Fleet"
+  },
+  {
+   "number": 29780,
+   "state": "open",
+   "title": "Device Posture Integration with TailScale"
+  },
+  {
+   "number": 14677,
+   "state": "open",
+   "title": "Hide the Fleet desktop menu bar icon"
+  }
+ ]
+}

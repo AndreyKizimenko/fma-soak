@@ -1,0 +1,35 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/audacity/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/audacity.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software_installers.go",
+  "https://github.com/fleetdm/fleet/blob/219e695427/server/datastore/mysql/software.go"
+ ],
+ "commits": [
+  {
+   "sha": "1b5813797b",
+   "date": "2026-11-02",
+   "title": "Update Fleet-maintained apps (#57251)"
+  },
+  {
+   "sha": "04b84674ac",
+   "date": "2025-12-10",
+   "title": "Add multiple macOS FMAs (#37034)"
+  }
+ ],
+ "issues": [
+  {
+   "number": 59095,
+   "state": "open",
+   "title": "Software: adding a macOS installer reuses a same-name title with a different bundle ID, so"
+  },
+  {
+   "number": 48334,
+   "state": "closed",
+   "title": "Auto update, pin, and rollback FMA - version rows show the same filename for every cached "
+  }
+ ]
+}

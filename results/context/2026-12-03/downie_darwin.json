@@ -1,0 +1,23 @@
+{
+ "files": [
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/outputs/downie/darwin.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/inputs/homebrew/downie.json",
+  "https://github.com/fleetdm/fleet/blob/main/ee/maintained-apps/ingesters/homebrew/scripts.go"
+ ],
+ "code": [
+  "https://github.com/fleetdm/fleet/blob/219e695427/ee/server/service/maintained_apps.go"
+ ],
+ "commits": [
+  {
+   "sha": "a66a088308",
+   "date": "2026-10-31",
+   "title": "Updating all macOS Fleet-maintained app scripts (#57031)"
+  },
+  {
+   "sha": "21e1ffdf3b",
+   "date": "2026-06-11",
+   "title": "Add macOS Fleet-maintained apps (D) (#47401)"
+  }
+ ],
+ "issues": []
+}

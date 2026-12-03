@@ -1,0 +1,37 @@
+{
+ "current": "5.0.0-rc.2612022138 (219e695427)",
+ "current_rev": "219e695427",
+ "baseline": "5.0.0-rc.2611301918 (25457173c7)",
+ "baseline_rev": "25457173c7",
+ "current_runs": 212,
+ "regressions": [],
+ "catalog": [],
+ "same_build": [],
+ "new_check": [],
+ "elsewhere": [],
+ "host_only": [],
+ "fixed": [
+  {
+   "app": "omnissa-horizon-client/windows@861",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-12-01/omnissa-horizon-client_windows-861-013343.json",
+   "current_record": "soak/2026-12-03/omnissa-horizon-client_windows-861-060245.json",
+   "findings": [],
+   "triaged": []
+  },
+  {
+   "app": "omnissa-horizon-client/windows@862",
+   "kind": "lifecycle",
+   "baseline": "findings",
+   "current": "pass",
+   "baseline_record": "soak/2026-11-30/omnissa-horizon-client_windows-862-204849.json",
+   "current_record": "soak/2026-12-03/omnissa-horizon-client_windows-862-032904.json",
+   "findings": [],
+   "triaged": []
+  }
+ ],
+ "compared": 3,
+ "canaries_not_yet_on_current": []
+}
