@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "plugdata/darwin": 61415
+  "postgres-app/darwin": 61426
  },
  "harness_installed": {
-  "plugdata/darwin@865": true
+  "postgres-app/darwin@865": true
  },
  "harness_pins": {}
 }
