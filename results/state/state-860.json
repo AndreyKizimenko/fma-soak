@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "ndi-tools/darwin": 39359
+  "glean/darwin": 61067
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "ndi-tools/darwin@860": true
+  "glean/darwin@860": true
  },
  "harness_pins": {}
 }

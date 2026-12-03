@@ -1,0 +1,117 @@
+{
+ "slug": "ndi-tools/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:39:08",
+ "catalog_version": "6.4.0",
+ "catalog_id": "8918cd963ac5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:39:07Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T09:38:46Z"
+ },
+ "title_id": 39359,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 10,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is NDI Tools\ninstaller: Installing at base path /\ninstaller: The install was successful.\ninstaller: The install requires restarting now.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "6.4.0"
+ ],
+ "package_version": "6.4.0",
+ "context_after_install": {
+  "path": "/Applications/NDI Scan Converter.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/NDI Scan Converter.app/Contents/MacOS/NDI Scan Converter",
+  "bundle_id": "com.newtek.Application-Mac-NDI-ScanConverter",
+  "versions": [
+   "6.4.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is NDI Tools\ninstaller: Installing at base path /\ninstaller: The install was successful.\ninstaller: The install requires restarting now.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "89676"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 167,
+ "open_reinstall_output_tail": "n-Mac-NDI-ScanConverter' did not quit.\nLast quit error: 52:56: execution error: NDI Scan Converter got an error: AppleEvent timed out. (-1712)\nStopping application 'com.newtek.Application-Mac-NDI-ScanConverter'...\nApplication 'com.newtek.Application-Mac-NDI-ScanConverter' stopped.\ninstaller: Package name is NDI Tools\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\ninstaller: The install requires restarting now.\nRelaunching application 'com.newtek.Application-Mac-NDI-ScanConverter'...\nApplication 'com.newtek.Application-Mac-NDI-ScanConverter' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.newtek.Application-Mac-NDI-ScanConverter' was running; will relaunch after installation.",
+  "Quitting application 'com.newtek.Application-Mac-NDI-ScanConverter'...",
+  "Application 'com.newtek.Application-Mac-NDI-ScanConverter' did not quit.",
+  "Last quit error: 52:56: execution error: NDI Scan Converter got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'com.newtek.Application-Mac-NDI-ScanConverter'...",
+  "Application 'com.newtek.Application-Mac-NDI-ScanConverter' stopped.",
+  "Relaunching application 'com.newtek.Application-Mac-NDI-ScanConverter'...",
+  "Application 'com.newtek.Application-Mac-NDI-ScanConverter' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "90075",
+   "path": "/Applications/NDI Scan Converter.app/Contents/MacOS/NDI Scan Converter",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: NDI Scan Converter got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: NDI Scan Converter got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "ing /Library/Application Support/NewTek.\n/Library/LaunchDaemons/com.newtek.cmio.DPA.NDI.plist doesn't exist.\n/Users/<user>/Library/Caches/com.newtek.NDI-Tools doesn't exist.\n/Users/<user>/Library/Preferences/com.newtek.Application-Mac-NDI-ScanConverter.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.newtek.Application-Mac-NDI-StudioMonitor.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.newtek.NDI-Tools.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.newtek.Test-Patterns-Mac-.plist doesn't exist.\n/Users/<user>/Library/WebKit/com.newtek.NDI-Tools doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:48:33",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:48:27Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T09:48:12Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ndi-tools_darwin-860-053908.json"
+}

@@ -131,6 +131,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/box-tools_darwin-860-053248.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "ndi-tools/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T05:39:08",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ndi-tools_darwin-860-053908.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "charles/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T05:48:35",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/charles_darwin-860-054835.json",
+   "cleanup": "removed"
   }
  ]
 }
