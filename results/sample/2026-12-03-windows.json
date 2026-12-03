@@ -11,6 +11,14 @@
    "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T11:04:56.084023Z)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/google-drive_windows-861-065625.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "git/windows",
+   "why": "priority daily: last cycled 60 h ago",
+   "started": "2026-12-03T09:50:59",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/git_windows-861-095059.json",
+   "cleanup": "removed"
   }
  ]
 }
