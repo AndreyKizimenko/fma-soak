@@ -1,0 +1,12 @@
+{
+ "cloudflare-warp/windows": {
+  "slug": "cloudflare-warp/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-03/cloudflare-warp_windows-859-042244.json",
+  "items": [
+   "service:cloudflarefilesystem"
+  ],
+  "left_at": 1796286608.4866414,
+  "due": 1796288408.4866414
+ }
+}

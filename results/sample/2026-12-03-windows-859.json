@@ -35,6 +35,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vlc_windows-859-041531.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cloudflare-warp/windows",
+   "why": "priority daily: last cycled 67 h ago",
+   "started": "2026-12-03T04:22:23",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cloudflare-warp_windows-859-042244.json",
+   "cleanup": "removed"
   }
  ]
 }
