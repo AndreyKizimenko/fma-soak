@@ -1,0 +1,100 @@
+{
+ "slug": "cato-client/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:21:28",
+ "catalog_version": "6.18.0.9152",
+ "catalog_id": "97c92dee2ee7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:21:28Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T14:20:48Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61316,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 8,
+  "left": 1,
+  "items": {
+   "service": [
+    "service:CatoClientDriver"
+   ]
+  },
+  "recheck": "1 finding-kind item(s) left; rechecked from 10:59 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (A0:84) [14:23:00:053]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (A0:84) [14:23:00:056]: Destroying RemoteAPI object.\r\nMSI (s) (A0:B0) [14:23:00:056]: Custom Action Manager thread ending.\r\nMSI (c) (98:00) [14:23:00:058]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (98:00) [14:23:00:062]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  14:23:00 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  14:23:00 ===",
+  "=== Verbose logging stopped: 12/3/2026  14:23:00 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "6.18.0.9152"
+ ],
+ "package_version": "6.18.0.9152",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files (x86)\\Cato Networks\\Cato Client\\"
+  ],
+  "names": [
+   "Cato Client"
+  ],
+  "versions": [
+   "6.18.0.9152"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 47,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (A0:A8) [14:26:48:562]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (A0:A8) [14:26:48:564]: Destroying RemoteAPI object.\r\nMSI (s) (A0:A0) [14:26:48:564]: Custom Action Manager thread ending.\r\nMSI (c) (08:84) [14:26:48:568]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (08:84) [14:26:48:568]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  14:26:48 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  14:26:48 ===",
+  "=== Verbose logging stopped: 12/3/2026  14:26:48 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:29:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:29:12Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T14:28:48Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cato-client_windows-862-102128.json"
+}

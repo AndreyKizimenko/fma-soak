@@ -187,6 +187,22 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/python-3.14_windows-862-095550.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cato-client/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:21:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cato-client_windows-862-102128.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "chatgpt/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:29:16",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/chatgpt_windows-862-102916.json",
+   "cleanup": "removed"
   }
  ]
 }

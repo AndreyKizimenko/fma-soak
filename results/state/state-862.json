@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "cato-client/windows": 61316
+  "chef-workstation/windows": 61330
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "cato-client/windows@862": true
+  "chef-workstation/windows@862": true
  }
 }
