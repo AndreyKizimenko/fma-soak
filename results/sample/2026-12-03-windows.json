@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/discord_windows-861-095636.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "granola/windows",
+   "why": "priority twice_weekly: last cycled 85 h ago",
+   "started": "2026-12-03T10:05:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/granola_windows-861-100536.json",
+   "cleanup": "removed"
   }
  ]
 }

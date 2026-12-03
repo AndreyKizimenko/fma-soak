@@ -1,0 +1,131 @@
+{
+ "slug": "granola/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:05:36",
+ "catalog_version": "7.891.1",
+ "catalog_id": "68016a3d4337",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:05:36Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T14:05:10Z"
+ },
+ "title_id": 61298,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 7,
+  "left": 5,
+  "items": {
+   "task": [
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{29e12aa2-7be2-468a-b892-fdf284eeabfe}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{3031ef47-9548-4ce2-8a5a-6b04299f349d}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{cd8c237d-fd35-48eb-9974-2df741dc7050}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingRefreshForExpirationTask-{6b5b540d-8576-4e9c-a78d-7106a5d8a89f}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495529_EN-US-appOpen-{386ba901-7aa1-483e-9810-637331084bf6}"
+   ]
+  },
+  "recheck": "5 finding-kind item(s) left; rechecked from 10:46 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 123,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Granola for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "7.891.1"
+ ],
+ "package_version": "7.891.1",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Granola 7.891.1"
+  ],
+  "versions": [
+   "7.891.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Removing 'Granola 7.891.1' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\cdc80bd8-3b8c-5d86-a628-c46cf9da018d)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\@granoladesktop\\Uninstall Granola.exe /currentuser /S\n  Uninstall exit code: 0\nGranola removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Granola for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1856",
+   "6624",
+   "11112",
+   "13448",
+   "13568",
+   "13628",
+   "14036",
+   "14184",
+   "14732",
+   "14948"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling Granola for <host>\\<user>\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "1868",
+   "3040",
+   "4332",
+   "5000",
+   "6556",
+   "6888",
+   "7600",
+   "7824",
+   "7828",
+   "12544"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing 'Granola 7.891.1' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\cdc80bd8-3b8c-5d86-a628-c46cf9da018d)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\@granoladesktop\\Uninstall Granola.exe /currentuser /S\n  Uninstall exit code: 0\nGranola removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:16:19",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:16:08Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T14:15:55Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/granola_windows-861-100536.json"
+}

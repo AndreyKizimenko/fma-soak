@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "granola/windows": 61298
+  "adobe-acrobat-pro/windows": 27169
  },
  "harness_installed": {
-  "granola/windows@861": true
+  "adobe-acrobat-pro/windows@861": true
  },
  "harness_pins": {}
 }
