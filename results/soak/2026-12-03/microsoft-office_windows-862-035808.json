@@ -1,0 +1,106 @@
+{
+ "slug": "microsoft-office/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T03:58:08",
+ "catalog_version": "16.0.20527.20150",
+ "catalog_id": "911960084695",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T07:57:55Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T07:57:42Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 60947,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 16,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 394,
+ "first_install_output_tail": "Installing software...\nSuccess\nStarting Microsoft Office setup: C:\\WINDOWS\\SystemTemp\\2720626166\\setup.exe /configure C:\\WINDOWS\\TEMP\\fleet-office-config.xml\nsetup.exe exit code: 0\nDetected installed product: Microsoft 365 Apps for enterprise - en-us (16.0.20625.20174)\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "16.0.20625.20174"
+ ],
+ "package_version": "16.0.20527.20150",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Microsoft Office"
+  ],
+  "names": [
+   "Microsoft 365 Apps for enterprise - en-us"
+  ],
+  "versions": [
+   "16.0.20625.20174"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 136,
+ "first_uninstall_output_tail": "Found: Microsoft 365 Apps for enterprise - en-us (16.0.20625.20174)\nOriginal UninstallString: \"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" scenario=install scenariosubtype=ARP sourcetype=None productstoremove=O365ProPlusRetail.16_en-us_x-none culture=en-us version.16=16.0\nRunning: \"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" scenario=install scenariosubtype=ARP sourcetype=None productstoremove=O365ProPlusRetail.16_en-us_x-none culture=en-us version.16=16.0 DisplayLevel=False\nOfficeClickToRun.exe exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 348,
+ "second_install_output_tail": "Installing software...\nSuccess\nStarting Microsoft Office setup: C:\\WINDOWS\\SystemTemp\\2559667329\\setup.exe /configure C:\\WINDOWS\\TEMP\\fleet-office-config.xml\nsetup.exe exit code: 0\nDetected installed product: Microsoft 365 Apps for enterprise - en-us (16.0.20625.20174)\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "8920"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 273,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStarting Microsoft Office setup: C:\\WINDOWS\\SystemTemp\\3946686225\\setup.exe /configure C:\\WINDOWS\\TEMP\\fleet-office-config.xml\nsetup.exe exit code: 0\nDetected installed product: Microsoft 365 Apps for enterprise - en-us (16.0.20625.20174)\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "8920",
+   "path": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\OfficeClickToRun.exe",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "1",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 151,
+ "second_uninstall_output_tail": "Found: Microsoft 365 Apps for enterprise - en-us (16.0.20625.20174)\nOriginal UninstallString: \"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" scenario=install scenariosubtype=ARP sourcetype=None productstoremove=O365ProPlusRetail.16_en-us_x-none culture=en-us version.16=16.0\nRunning: \"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" scenario=install scenariosubtype=ARP sourcetype=None productstoremove=O365ProPlusRetail.16_en-us_x-none culture=en-us version.16=16.0 DisplayLevel=False\nOfficeClickToRun.exe exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:24:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:24:51Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T08:24:30Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-office_windows-862-035808.json"
+}

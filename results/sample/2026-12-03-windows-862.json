@@ -27,6 +27,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/notepad++_windows-862-034936.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-office/windows",
+   "why": "priority daily: last cycled 67 h ago",
+   "started": "2026-12-03T03:58:07",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-office_windows-862-035808.json",
+   "cleanup": "removed"
   }
  ]
 }
