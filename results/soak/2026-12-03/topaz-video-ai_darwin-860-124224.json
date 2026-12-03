@@ -5,7 +5,12 @@
  "started": "2026-12-03T12:42:24",
  "catalog_version": "7.1.5",
  "catalog_id": "bd92ae393e6b",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 36 min later: /Applications/Adobe After Effects 2025"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-03T16:42:24Z",
@@ -27,7 +32,15 @@
     "/Applications/Adobe After Effects 2025"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 13:20 before reporting"
+  "recheck": {
+   "at": "2026-12-03T13:26:32",
+   "minutes": 36,
+   "result": "still there: 1",
+   "still": [
+    "/Applications/Adobe After Effects 2025"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -102,7 +115,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-12-03T12:50:41",
  "host_at_end": {
   "status": "online",
