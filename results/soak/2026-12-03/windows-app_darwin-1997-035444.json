@@ -1,0 +1,116 @@
+{
+ "slug": "windows-app/darwin",
+ "host": 1997,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T03:54:44",
+ "catalog_version": "11.4.5",
+ "catalog_id": "1add5aae1ff2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T07:54:35Z",
+  "restarted": "2026-12-03T07:25:24.563977Z",
+  "software_updated": "2026-12-03T07:53:53Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 3435,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Windows App v11.4.5\ninstaller: choices changes file '/tmp/choice_xml_4R6' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "11.4.5"
+ ],
+ "package_version": "11.4.5",
+ "context_after_install": {
+  "path": "/Applications/Windows App.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Windows App.app/Contents/MacOS/Windows App",
+  "bundle_id": "com.microsoft.rdc.macos",
+  "versions": [
+   "11.4.5"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": " \"com.microsoft.rdc.macos\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\npkgutil --only-dirs --files \"com.microsoft.rdc.macos\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Windows App.app\" 2>/dev/null || :\nForgot package 'com.microsoft.rdc.macos' on '/'.\n/Users/<user>/Library/Application Scripts/com.microsoft.rdc.macos doesn't exist.\n/Users/<user>/Library/Containers/com.microsoft.rdc.macos doesn't exist.\n/Users/<user>/Library/Group Containers/UBF8T346G9.com.microsoft.rdc doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Windows App v11.4.5\ninstaller: choices changes file '/tmp/choice_xml_fiy' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "61645"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.microsoft.rdc.macos' was running; will relaunch after installation.\nQuitting application 'com.microsoft.rdc.macos'...\nApplication 'com.microsoft.rdc.macos' quit successfully.\ninstaller: Package name is Windows App v11.4.5\ninstaller: choices changes file '/tmp/choice_xml_fmO' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.microsoft.rdc.macos'...\nApplication 'com.microsoft.rdc.macos' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.microsoft.rdc.macos' was running; will relaunch after installation.",
+  "Quitting application 'com.microsoft.rdc.macos'...",
+  "Application 'com.microsoft.rdc.macos' quit successfully.",
+  "Relaunching application 'com.microsoft.rdc.macos'...",
+  "Application 'com.microsoft.rdc.macos' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "62814",
+   "path": "/Applications/Windows App.app/Contents/MacOS/Windows App",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "y-files --files \"com.microsoft.rdc.macos\" | sed \"s|^|/Applications/|\" | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\npkgutil --only-dirs --files \"com.microsoft.rdc.macos\" | sed \"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Windows App.app\" 2>/dev/null || :\nForgot package 'com.microsoft.rdc.macos' on '/'.\nremoving /Users/<user>/Library/Application Scripts/com.microsoft.rdc.macos.\nremoving /Users/<user>/Library/Containers/com.microsoft.rdc.macos.\nremoving /Users/<user>/Library/Group Containers/UBF8T346G9.com.microsoft.rdc.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:04:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:04:03Z",
+  "restarted": "2026-12-03T07:25:24.563977Z",
+  "software_updated": "2026-12-03T08:03:27Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/windows-app_darwin-1997-035444.json"
+}

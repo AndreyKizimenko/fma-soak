@@ -1,0 +1,123 @@
+{
+ "slug": "ghostty/darwin",
+ "host": 1997,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:15:36",
+ "catalog_version": "1.4.0",
+ "catalog_id": "12743f5108d4",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:15:31Z",
+  "restarted": "2026-12-03T07:25:24.563977Z",
+  "software_updated": "2026-12-03T08:14:44Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 60959,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.4.0"
+ ],
+ "package_version": "1.4.0",
+ "context_after_install": {
+  "path": "/Applications/Ghostty.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Ghostty.app/Contents/MacOS/ghostty",
+  "bundle_id": "com.mitchellh.ghostty",
+  "versions": [
+   "1.4.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/.cache/ghostty doesn't exist.\n/Users/<user>/.config/ghostty doesn't exist.\n/Users/<user>/Library/Application Support/com.mitchellh.ghostty doesn't exist.\n/Users/<user>/Library/Caches/com.mitchellh.ghostty doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.mitchellh.ghostty doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.mitchellh.ghostty.plist.\n/Users/<user>/Library/Saved Application State/com.mitchellh.ghostty.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.mitchellh.ghostty doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "4395"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 153,
+ "open_reinstall_output_tail": "int</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.mitchellh.ghostty' was running; will relaunch after installation.\nQuitting application 'com.mitchellh.ghostty'...\nApplication 'com.mitchellh.ghostty' did not quit.\nLast quit error: 52:56: execution error: Ghostty got an error: AppleEvent timed out. (-1712)\nStopping application 'com.mitchellh.ghostty'...\nApplication 'com.mitchellh.ghostty' stopped.\nRelaunching application 'com.mitchellh.ghostty'...\nApplication 'com.mitchellh.ghostty' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.mitchellh.ghostty' was running; will relaunch after installation.",
+  "Quitting application 'com.mitchellh.ghostty'...",
+  "Application 'com.mitchellh.ghostty' did not quit.",
+  "Last quit error: 52:56: execution error: Ghostty got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'com.mitchellh.ghostty'...",
+  "Application 'com.mitchellh.ghostty' stopped.",
+  "Relaunching application 'com.mitchellh.ghostty'...",
+  "Application 'com.mitchellh.ghostty' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "8338",
+   "path": "/Applications/Ghostty.app/Contents/MacOS/ghostty",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Ghostty got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Ghostty got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "removing /Users/<user>/.cache/ghostty.\n/Users/<user>/.config/ghostty doesn't exist.\nremoving /Users/<user>/Library/Application Support/com.mitchellh.ghostty.\n/Users/<user>/Library/Caches/com.mitchellh.ghostty doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.mitchellh.ghostty doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.mitchellh.ghostty.plist.\n/Users/<user>/Library/Saved Application State/com.mitchellh.ghostty.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.mitchellh.ghostty doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:31:00",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:30:51Z",
+  "restarted": "2026-12-03T07:25:24.563977Z",
+  "software_updated": "2026-12-03T08:30:28Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ghostty_darwin-1997-041536.json"
+}

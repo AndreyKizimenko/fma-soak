@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-03",
+ "platform": "darwin",
+ "host": 90003,
+ "day_seed": "2026-12-03-darwin",
+ "picks": [
+  {
+   "slug": "microsoft-powerpoint/darwin",
+   "why": "priority daily: last cycled 61 h ago",
+   "started": "2026-12-03T03:29:07",
+   "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T07:25:24.563977Z)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-powerpoint_darwin-1997-032908.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "notion/darwin",
+   "why": "priority daily: last cycled 55 h ago",
+   "started": "2026-12-03T03:44:45",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/notion_darwin-1997-034445.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "windows-app/darwin",
+   "why": "priority twice_weekly: last cycled 146 h ago",
+   "started": "2026-12-03T03:54:44",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/windows-app_darwin-1997-035444.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bitwarden/darwin",
+   "why": "priority twice_weekly: last cycled 134 h ago",
+   "started": "2026-12-03T04:04:18",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/bitwarden_darwin-1997-040419.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ghostty/darwin",
+   "why": "priority twice_weekly: last cycled 93 h ago",
+   "started": "2026-12-03T04:15:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ghostty_darwin-1997-041536.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fontbase/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:31:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fontbase_darwin-1997-043110.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "milanote/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:42:43",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/milanote_darwin-1997-044243.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "minisim/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:53:46",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/minisim_darwin-1997-045346.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "raycast/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:04:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/raycast_darwin-1997-050407.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "google-drive/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T05:13:49",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/google-drive_darwin-1997-051349.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "marked-app/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:25:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/marked-app_darwin-1997-052502.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "remote-desktop-manager/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T05:35:48",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/remote-desktop-manager_darwin-1997-053548.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "webcatalog/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:52:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/webcatalog_darwin-1997-055236.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "todoist-app/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T06:04:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/todoist-app_darwin-1997-060411.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rubymine/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:15:23",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/rubymine_darwin-1997-061524.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "macpass/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:29:34",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/macpass_darwin-1997-062934.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "lightburn/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T06:40:57",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/lightburn_darwin-1997-064058.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "marta/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:52:18",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/marta_darwin-1997-065218.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vnc-viewer/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:02:49",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vnc-viewer_darwin-1997-070249.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sc-menu/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:13:57",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sc-menu_darwin-1997-071357.json",
+   "cleanup": "removed"
+  }
+ ]
+}
