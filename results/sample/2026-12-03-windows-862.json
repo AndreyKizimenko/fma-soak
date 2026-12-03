@@ -219,6 +219,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cinc_windows-862-114121.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "superhuman/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T13:58:08",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/superhuman_windows-862-135808.json",
+   "cleanup": "removed"
   }
  ]
 }
