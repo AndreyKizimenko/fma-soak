@@ -1,10 +1,9 @@
 {
  "harness_titles": {
-  "adobe-creative-cloud/darwin": 60821,
-  "cmux/darwin": 61057
+  "adobe-creative-cloud/darwin": 60821
  },
  "harness_installed": {
-  "cmux/darwin@865": true
+  "adobe-creative-cloud/darwin@865": true
  },
  "harness_pins": {}
 }
