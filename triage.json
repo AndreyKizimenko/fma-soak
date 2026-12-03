@@ -4744,6 +4744,20 @@
       "before": "2026-12-04T00:00:00",
       "verdict": "environment: 862's pre-existing Spyder copy is broken (both installs over it exit 2, and its uninstaller returns 0 without removing it). On clean host 635 the same 6.1.8 installed (exit 0) and uninstalled fully (no programs row, C:\\ProgramData\\spyder-6 gone), 2026-12-03",
       "added": "2026-12-03"
+    },
+    {
+      "app": "omnissa-horizon-client/windows",
+      "shape": "leftover",
+      "msg_contains": "still has an entry named 'Omnissa Horizon Client'",
+      "verdict": "filed #60688: the Burn bundle key {dbea5e2e} keeps DisplayName 'Omnissa Horizon Client' with no Publisher/UninstallString/BundleVersion; the script's step 2 skips it and Fleet's inventory still lists the app",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "omnissa-horizon-client/windows",
+      "shape": "S3",
+      "msg_contains": "before it was installed, Fleet lists it as installed",
+      "verdict": "filed #60688: an earlier cycle's publisher-less bundle key {dbea5e2e} named 'Omnissa Horizon Client' (not another app's inventory)",
+      "added": "2026-12-03"
     }
   ]
 }

@@ -177,6 +177,46 @@ def present(host, exists_query, tries=4):
     return got
 
 
+def programs_named(host, name, tries=3):
+    """Windows: the `programs` rows named exactly `name`, any publisher. That's how Fleet's inventory matches a Windows
+    title, while catalog exists queries usually also pin the publisher, so an entry that lost its Publisher (a Burn
+    bundle's half-removed key: Omnissa Horizon Client, #60688) passes the exists check yet Fleet still lists the app.
+    None if the host didn't answer."""
+    sql = ("SELECT name, version, publisher, identifying_number FROM programs WHERE name = '%s';"
+           % name.replace("'", "''"))
+    for i in range(tries):
+        st, d = api("POST", f"/hosts/{host}/query", {"query": sql}, timeout=180)
+        if st == 200 and not d.get("error"):
+            return d.get("rows") or []
+        if i < tries - 1:
+            time.sleep(20)
+    return None
+
+
+def describe_named(rows):
+    r = rows[0]
+    more = f" (+{len(rows) - 1} more)" if len(rows) > 1 else ""
+    return (f"{r.get('version') or 'no version'}, publisher {r.get('publisher') or 'none'}, "
+            f"{r.get('identifying_number') or 'no product code'}{more}")
+
+
+def named_after_uninstall(host, name, rec, find, wait=60):
+    """After the last uninstall: an Add or Remove Programs entry with the app's own name that the exists query
+    doesn't match. The leftovers diff can't see it when the key was already there before the install (an earlier
+    cycle left it), and the exists query misses it when the publisher differs or is gone."""
+    if not name:
+        return
+    rows = programs_named(host, name)
+    if rows:
+        time.sleep(wait)  # a bundle can drop its own key a moment after the uninstall returns
+        rows = programs_named(host, name)
+    rec["programs_named_after_uninstall"] = rows
+    if rows:
+        find("leftover", f"after the uninstall, Add or Remove Programs still has an entry named {name!r} "
+                         f"({describe_named(rows)}) that the exists query doesn't match: Fleet's inventory still "
+                         f"lists the app")
+
+
 OSQUERYD_SHELL = {
     # orbit's bundled osqueryd in shell mode (-S): same tables and query as the live query, through the script
     # channel instead of distributed reads. 149 cycles 2026-11-15..20 ended "presence unknown" because a busy
@@ -878,8 +918,14 @@ def cycle(slug, host):
             time.sleep(300)
             rec["listed_before_install"] = listed()
             if rec["listed_before_install"] and present(host, presence_q) is False:
-                find("S3", f"before it was installed, Fleet lists it as installed {rec['listed_before_install']}: another "
-                           f"app's inventory matches this title (#51299 shape)")
+                named = programs_named(host, (host_sw(host, tid) or {}).get("name") or "") if plat == "windows" else None
+                if named:  # the app's own leftover entry, not another app's (Omnissa's publisher-less bundle key)
+                    find("S3", f"before it was installed, Fleet lists it as installed {rec['listed_before_install']}: "
+                               f"Add or Remove Programs has an entry with its name that the exists query doesn't "
+                               f"match ({describe_named(named)})")
+                else:
+                    find("S3", f"before it was installed, Fleet lists it as installed {rec['listed_before_install']}: another "
+                               f"app's inventory matches this title (#51299 shape)")
     if slug.startswith("fleet-desktop/"):
         rec["fleetd_desktop_before"] = fleetd_desktop_running(host, plat)
 
@@ -970,6 +1016,8 @@ def cycle(slug, host):
             find("S3" if ustatus not in ("failed_uninstall",) else "uninstall", f"{rnd} uninstall: app still on host (status {ustatus})")
         elif p is False:  # None: the host didn't answer, so keep it for cleanup_leftovers
             state["harness_installed"].pop(key, None); save_state(state, host)
+    if plat == "windows" and rec.get("second_present_after_uninstall") is False and not rec.get("coexist_per_user"):
+        named_after_uninstall(host, (host_sw(host, tid) or {}).get("name"), rec, find)
     leftovers.finish(host, plat, rec, find, app_gone=rec.get("second_present_after_uninstall") is False)
     if rec.get("fleetd_desktop_before") and fleetd_desktop_running(host, plat) is False:
         find("S2", "fleetd's own Fleet Desktop isn't running after uninstalling the Fleet Desktop FMA")
