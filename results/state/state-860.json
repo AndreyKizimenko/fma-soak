@@ -2,11 +2,11 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "clipgrab/darwin": 61575
+  "github/darwin": 19735
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "clipgrab/darwin@860": true
+  "github/darwin@860": true
  },
  "harness_pins": {}
 }

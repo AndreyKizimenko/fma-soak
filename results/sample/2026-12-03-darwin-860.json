@@ -515,6 +515,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/dfu-blaster-pro_darwin-860-133333.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "clipgrab/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T13:40:03",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/clipgrab_darwin-860-134003.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "chalk/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T13:48:24",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/chalk_darwin-860-134824.json",
+   "cleanup": "removed"
   }
  ]
 }
