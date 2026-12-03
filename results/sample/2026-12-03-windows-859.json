@@ -235,6 +235,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/mongodb-compass_windows-859-100154.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "obsidian/windows",
+   "why": "priority twice_weekly: last cycled 83 h ago",
+   "started": "2026-12-03T10:07:21",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/obsidian_windows-859-100721.json",
+   "cleanup": "removed"
   }
  ]
 }

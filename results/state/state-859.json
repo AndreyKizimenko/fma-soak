@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "obsidian/windows": 61300
+  "codemeter-runtime-kit/windows": 61309
  },
  "harness_installed": {
-  "obsidian/windows@859": true
+  "codemeter-runtime-kit/windows@859": true
  },
  "harness_pins": {}
 }
