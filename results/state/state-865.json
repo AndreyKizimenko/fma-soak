@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "cheetah3d/darwin": 61350
+  "dbeaverultimate/darwin": 61379
  },
- "harness_installed": {},
+ "harness_installed": {
+  "dbeaverultimate/darwin@865": true
+ },
  "harness_pins": {}
 }
