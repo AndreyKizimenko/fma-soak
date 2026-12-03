@@ -2,11 +2,10 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "sonobus/darwin": 61667
+  "kdenlive/darwin": 61690
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "sonobus/darwin@860": true
+  "herdr/darwin@860": true
  },
  "harness_pins": {}
 }
