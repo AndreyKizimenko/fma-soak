@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "gdevelop/windows": 61425
+  "cinc/windows": 61434
  },
  "harness_installed": {
-  "gdevelop/windows@861": true
+  "cinc/windows@861": true
  },
  "harness_pins": {}
 }
