@@ -1,0 +1,12 @@
+{
+ "topaz-video-ai/darwin": {
+  "slug": "topaz-video-ai/darwin",
+  "plat": "darwin",
+  "record": "results/soak/2026-12-03/topaz-video-ai_darwin-860-124224.json",
+  "items": [
+   "/Applications/Adobe After Effects 2025"
+  ],
+  "left_at": 1796316641.522148,
+  "due": 1796318441.522148
+ }
+}

@@ -2,12 +2,11 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "elgato-control-center/darwin": 61424
+  "gotomeeting/darwin": 61543
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true,
-  "elgato-control-center/darwin@860": true
+  "gotomeeting/darwin@860": true
  },
  "harness_pins": {}
 }
