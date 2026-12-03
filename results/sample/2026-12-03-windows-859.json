@@ -243,6 +243,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/obsidian_windows-859-100721.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "codemeter-runtime-kit/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T10:17:07",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/codemeter-runtime-kit_windows-859-104119.json",
+   "cleanup": "removed"
   }
  ]
 }
