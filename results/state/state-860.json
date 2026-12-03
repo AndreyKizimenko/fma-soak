@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "opal-composer/darwin": 61320
+  "monotype/darwin": 61327
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "opal-composer/darwin@860": true
+  "monotype/darwin@860": true
  },
  "harness_pins": {}
 }
