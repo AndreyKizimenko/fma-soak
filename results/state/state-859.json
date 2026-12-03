@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "datadog-agent/windows": 61212
- },
- "harness_installed": {
-  "datadog-agent/windows@859": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }

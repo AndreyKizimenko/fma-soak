@@ -179,6 +179,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/jetbrains-toolbox_windows-859-072859.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "datadog-agent/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T07:35:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/datadog-agent_windows-859-073539.json",
+   "cleanup": "removed"
   }
  ]
 }
