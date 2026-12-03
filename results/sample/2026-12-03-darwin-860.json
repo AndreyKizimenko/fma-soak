@@ -11,6 +11,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-word_darwin-860-033031.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "1password/darwin",
+   "why": "priority twice_daily: last cycled 57 h ago",
+   "started": "2026-12-03T03:40:08",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/1password_darwin-860-034009.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "microsoft-outlook/darwin",
+   "why": "priority daily: last cycled 55 h ago",
+   "started": "2026-12-03T03:47:12",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-outlook_darwin-860-034712.json",
+   "cleanup": "removed"
   }
  ]
 }
