@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "granola/windows": 61560
+ },
  "harness_installed": {
-  "cinc/windows@859": true
+  "granola/windows@859": true
  },
  "harness_pins": {}
 }

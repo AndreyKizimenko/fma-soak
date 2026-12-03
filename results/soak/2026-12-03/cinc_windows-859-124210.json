@@ -1,0 +1,102 @@
+{
+ "slug": "cinc/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T12:42:10",
+ "catalog_version": "23.5.1040",
+ "catalog_id": "ff142a85833a",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T16:42:00Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T16:36:14Z"
+ },
+ "title_id": 61434,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 425,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (5C:4C) [16:49:34:932]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (5C:4C) [16:49:34:940]: Destroying RemoteAPI object.\r\nMSI (s) (5C:1C) [16:49:34:940]: Custom Action Manager thread ending.\r\nMSI (c) (30:F8) [16:49:34:942]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (30:F8) [16:49:34:944]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  16:49:34 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  16:49:34 ===",
+  "=== Verbose logging stopped: 12/3/2026  16:49:34 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "23.5.1040",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Cinc Workstation v23.5.1040"
+  ],
+  "versions": [
+   "23.5.1040.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 79,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 411,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (34:B4) [17:14:12:298]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (34:B4) [17:14:12:302]: Destroying RemoteAPI object.\r\nMSI (s) (34:90) [17:14:12:302]: Custom Action Manager thread ending.\r\nMSI (c) (14:88) [17:14:12:306]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (14:88) [17:14:12:308]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  17:14:12 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  17:14:12 ===",
+  "=== Verbose logging stopped: 12/3/2026  17:14:12 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 79,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "findings (different on retry)",
+ "finished": "2026-12-03T13:17:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T17:17:52Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T17:17:19Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/cinc_windows-859-124210-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/cinc_windows-859-124210-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cinc_windows-859-124210.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cinc_windows-859-124130.json",
+ "crosshost_of": "soak/2026-12-03/cinc_windows-862-114121.json"
+}
