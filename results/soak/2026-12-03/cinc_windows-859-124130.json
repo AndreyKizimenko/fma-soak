@@ -1,0 +1,33 @@
+{
+ "slug": "cinc/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T12:41:30",
+ "catalog_version": "23.5.1040",
+ "catalog_id": "ff142a85833a",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 409: Resource Already Exists: SoftwareInstaller \"Cinc Workstation\" already exists with fleet \"Long-standing VMs\"."
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T16:41:28Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T16:36:14Z"
+ },
+ "outcome": "findings",
+ "finished": "2026-12-03T12:42:00",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T16:42:00Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T16:36:14Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/cinc_windows-859-124130-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/cinc_windows-859-124130-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cinc_windows-859-124130.json"
+}
