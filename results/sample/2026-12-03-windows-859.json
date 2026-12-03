@@ -91,6 +91,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-creative-cloud_windows-859-052646.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "teamviewer/windows",
+   "why": "priority twice_weekly: last cycled 115 h ago",
+   "started": "2026-12-03T05:33:58",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/teamviewer_windows-859-053358.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "thunderbird/windows",
+   "why": "priority twice_weekly: last cycled 112 h ago",
+   "started": "2026-12-03T05:44:07",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/thunderbird_windows-859-054407.json",
+   "cleanup": "removed"
   }
  ]
 }

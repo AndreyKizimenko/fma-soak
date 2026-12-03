@@ -1,0 +1,152 @@
+{
+ "slug": "thunderbird/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:44:07",
+ "catalog_version": "161.0",
+ "catalog_id": "009422ea0c77",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:44:03Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T09:43:41Z"
+ },
+ "title_id": 61059,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 5,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "161.0"
+ ],
+ "package_version": "161.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Mozilla Thunderbird"
+  ],
+  "names": [
+   "Mozilla Thunderbird (x64 en-US)"
+  ],
+  "versions": [
+   "161.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstall executable: C:\\Program Files\\Mozilla Thunderbird\\uninstall\\helper.exe\nUninstall arguments: /S\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "600",
+   "3860",
+   "8768",
+   "12024",
+   "12876",
+   "13068"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "3860",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "12876",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "13068",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "8768",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "600",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  },
+  {
+   "pid": "12024",
+   "path": "C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp",
+   "on_disk": "1",
+   "moved": true
+  }
+ ],
+ "open_reinstall_running_note": "the old copy kept running from its renamed files (C:\\Program Files\\Mozilla Thunderbird\\tobedeleted\\nsrE8D3.tmp, pid 3860); expected on Windows",
+ "open_reinstall_after_old_close": "0",
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "2960",
+   "3160",
+   "6264",
+   "7340",
+   "12168"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall executable: C:\\Program Files\\Mozilla Thunderbird\\uninstall\\helper.exe\nUninstall arguments: /S\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:53:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:53:55Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T09:53:31Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/thunderbird_windows-859-054407.json"
+}
