@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "dbeaverultimate/darwin": 61379
+  "plugdata/darwin": 61415
  },
  "harness_installed": {
-  "dbeaverultimate/darwin@865": true
+  "plugdata/darwin@865": true
  },
  "harness_pins": {}
 }
