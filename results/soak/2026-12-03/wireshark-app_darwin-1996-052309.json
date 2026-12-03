@@ -1,0 +1,127 @@
+{
+ "slug": "wireshark-app/darwin",
+ "host": 1996,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:23:09",
+ "catalog_version": "4.6.10",
+ "catalog_id": "0c80c20deffc",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:23:07Z",
+  "restarted": "2026-12-03T07:25:54.623821Z",
+  "software_updated": "2026-12-03T09:22:24Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 61040,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "t version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_dAuSBt</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is ChmodBPF\ninstaller: Installing at base path /\ninstaller: The install was successful.\ninstaller: Package name is Add Wireshark to the system PATH\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.6.10"
+ ],
+ "package_version": "4.6.10",
+ "context_after_install": {
+  "path": "/Applications/Wireshark.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Wireshark.app/Contents/MacOS/Wireshark",
+  "bundle_id": "org.wireshark.Wireshark",
+  "versions": [
+   "4.6.10"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "ers/<user>/.config/wireshark doesn't exist.\n/Users/<user>/Library/Caches/org.wireshark.Wireshark doesn't exist.\n/Users/<user>/Library/Cookies/org.wireshark.Wireshark.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/org.wireshark.Wireshark doesn't exist.\n/Users/<user>/Library/HTTPStorages/org.wireshark.Wireshark.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/org.wireshark.Wireshark.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/org.wireshark.Wireshark.savedState doesn't exist.\n/Users/<user>/Library/WebKit/org.wireshark.Wireshark doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "t version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_DdlPMS</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is ChmodBPF\ninstaller: Installing at base path /\ninstaller: The install was successful.\ninstaller: Package name is Add Wireshark to the system PATH\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "91956"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": ".wireshark.Wireshark' quit successfully.\ninstaller: Package name is Add Wireshark to the system PATH\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'org.wireshark.Wireshark'...\nApplication 'org.wireshark.Wireshark' relaunched successfully.\nApplication 'org.wireshark.Wireshark' was running; will relaunch after installation.\nQuitting application 'org.wireshark.Wireshark'...\nApplication 'org.wireshark.Wireshark' quit successfully.\nRelaunching application 'org.wireshark.Wireshark'...\nApplication 'org.wireshark.Wireshark' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'org.wireshark.Wireshark' was running; will relaunch after installation.",
+  "Quitting application 'org.wireshark.Wireshark'...",
+  "Application 'org.wireshark.Wireshark' quit successfully.",
+  "Relaunching application 'org.wireshark.Wireshark'...",
+  "Application 'org.wireshark.Wireshark' relaunched successfully.",
+  "Application 'org.wireshark.Wireshark' was running; will relaunch after installation.",
+  "Quitting application 'org.wireshark.Wireshark'...",
+  "Application 'org.wireshark.Wireshark' quit successfully.",
+  "Relaunching application 'org.wireshark.Wireshark'...",
+  "Application 'org.wireshark.Wireshark' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "93338",
+   "path": "/Applications/Wireshark.app/Contents/MacOS/Wireshark",
+   "on_disk": "1"
+  },
+  {
+   "pid": "93429",
+   "path": "/Applications/Wireshark.app/Contents/MacOS/dumpcap",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "on Support/Wireshark.\nremoving /Users/<user>/.config/wireshark.\nremoving /Users/<user>/Library/Caches/org.wireshark.Wireshark.\n/Users/<user>/Library/Cookies/org.wireshark.Wireshark.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/org.wireshark.Wireshark.\n/Users/<user>/Library/HTTPStorages/org.wireshark.Wireshark.binarycookies doesn't exist.\nremoving /Users/<user>/Library/Preferences/org.wireshark.Wireshark.plist.\n/Users/<user>/Library/Saved Application State/org.wireshark.Wireshark.savedState doesn't exist.\nremoving /Users/<user>/Library/WebKit/org.wireshark.Wireshark.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:35:08",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:34:59Z",
+  "restarted": "2026-12-03T07:25:54.623821Z",
+  "software_updated": "2026-12-03T09:34:36Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wireshark-app_darwin-1996-052309.json"
+}

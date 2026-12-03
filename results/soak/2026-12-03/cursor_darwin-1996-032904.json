@@ -1,0 +1,122 @@
+{
+ "slug": "cursor/darwin",
+ "host": 1996,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T03:29:04",
+ "catalog_version": "3.32.25",
+ "catalog_id": "5a01c1ecc7fb",
+ "findings": [],
+ "host_at_start": {
+  "status": "offline",
+  "seen": "2026-12-03T07:28:03Z",
+  "restarted": "0001-01-01T00:00:00Z",
+  "software_updated": "2026-12-03T07:27:42Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 60935,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.32.25"
+ ],
+ "package_version": "3.32.25",
+ "context_after_install": {
+  "path": "/Applications/Grok Build.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Grok Build.app/Contents/MacOS/Cursor",
+  "bundle_id": "com.todesktop.230313mzl4w4u92",
+  "versions": [
+   "3.32.25"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "rs/<user>/Library/Caches/com.todesktop.230313mzl4w4u92.ShipIt doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.todesktop.230313mzl4w4u92 doesn't exist.\n/Users/<user>/Library/Logs/Cursor doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.todesktop.230313mzl4w4u92.ShipIt.*.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.todesktop.230313mzl4w4u92.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.todesktop.230313mzl4w4u92.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/todesktop.com.ToDesktop-Installer.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "20343"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 77,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.todesktop.230313mzl4w4u92' was running; will relaunch after installation.\nQuitting application 'com.todesktop.230313mzl4w4u92'...\nApplication 'com.todesktop.230313mzl4w4u92' quit successfully.\nRelaunching application 'com.todesktop.230313mzl4w4u92'...\nApplication 'com.todesktop.230313mzl4w4u92' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.todesktop.230313mzl4w4u92' was running; will relaunch after installation.",
+  "Quitting application 'com.todesktop.230313mzl4w4u92'...",
+  "Application 'com.todesktop.230313mzl4w4u92' quit successfully.",
+  "Relaunching application 'com.todesktop.230313mzl4w4u92'...",
+  "Application 'com.todesktop.230313mzl4w4u92' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "21836",
+   "path": "/Applications/Grok Build.app/Contents/MacOS/Cursor",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "mzl4w4u92.\nremoving /Users/<user>/Library/Caches/com.todesktop.230313mzl4w4u92.ShipIt.\nremoving /Users/<user>/Library/HTTPStorages/com.todesktop.230313mzl4w4u92.\n/Users/<user>/Library/Logs/Cursor doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.todesktop.230313mzl4w4u92.ShipIt.*.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.todesktop.230313mzl4w4u92.plist.\n/Users/<user>/Library/Saved Application State/com.todesktop.230313mzl4w4u92.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/todesktop.com.ToDesktop-Installer.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T03:43:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T07:43:07Z",
+  "restarted": "2026-12-03T07:25:54.623821Z",
+  "software_updated": "2026-12-03T07:42:40Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-12-03T07:25:54.623821Z"
+ ],
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cursor_darwin-1996-032904.json"
+}

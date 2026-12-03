@@ -1,0 +1,117 @@
+{
+ "slug": "intellij-idea/darwin",
+ "host": 1996,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:42:04",
+ "catalog_version": "2026.3.0.1",
+ "catalog_id": "e5594403f2fe",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:42:03Z",
+  "restarted": "2026-12-03T07:25:54.623821Z",
+  "software_updated": "2026-12-03T10:41:29Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 61117,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 92,
+ "first_install_output_tail": "ey>\n\t\t\t<string>EFI</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.3.0.1"
+ ],
+ "package_version": "2026.3.0.1",
+ "context_after_install": {
+  "path": "/Applications/IntelliJ IDEA.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/IntelliJ IDEA.app/Contents/MacOS/idea",
+  "bundle_id": "com.jetbrains.intellij",
+  "versions": [
+   "2026.3.0.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "l service matches application.com.jetbrains.app.daemon.*\n/Users/<user>/Library/Application Support/JetBrains/IntelliJIdea2026.3 doesn't exist.\n/Users/<user>/Library/Caches/JetBrains/IntelliJIdea2026.3 doesn't exist.\n/Users/<user>/Library/Logs/JetBrains/IntelliJIdea2026.3 doesn't exist.\n/Users/<user>/Library/Preferences/com.jetbrains.intellij.plist doesn't exist.\n/Users/<user>/Library/Preferences/IntelliJIdea2026.3 doesn't exist.\n/Users/<user>/Library/Preferences/jetbrains.idea.*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.intellij.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 93,
+ "second_install_output_tail": "2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_FObGN0</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "72379"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 78,
+ "open_reinstall_output_tail": ">content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.jetbrains.intellij' was running; will relaunch after installation.\nQuitting application 'com.jetbrains.intellij'...\nApplication 'com.jetbrains.intellij' quit successfully.\nRelaunching application 'com.jetbrains.intellij'...\nApplication 'com.jetbrains.intellij' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.jetbrains.intellij' was running; will relaunch after installation.",
+  "Quitting application 'com.jetbrains.intellij'...",
+  "Application 'com.jetbrains.intellij' quit successfully.",
+  "Relaunching application 'com.jetbrains.intellij'...",
+  "Application 'com.jetbrains.intellij' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "74900",
+   "path": "/Applications/IntelliJ IDEA.app/Contents/MacOS/idea",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing launchctl service application.com.jetbrains.app.daemon.*\nremoving /Users/<user>/Library/Application Support/JetBrains/IntelliJIdea2026.3.\nremoving /Users/<user>/Library/Caches/JetBrains/IntelliJIdea2026.3.\nremoving /Users/<user>/Library/Logs/JetBrains/IntelliJIdea2026.3.\nremoving /Users/<user>/Library/Preferences/com.jetbrains.intellij.plist.\n/Users/<user>/Library/Preferences/IntelliJIdea2026.3 doesn't exist.\n/Users/<user>/Library/Preferences/jetbrains.idea.*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.jetbrains.intellij.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T07:01:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T11:01:23Z",
+  "restarted": "2026-12-03T07:25:54.623821Z",
+  "software_updated": "2026-12-03T11:00:44Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/intellij-idea_darwin-1996-064204.json"
+}
