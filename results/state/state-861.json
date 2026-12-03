@@ -2,8 +2,6 @@
  "harness_titles": {
   "miro/windows": 60027
  },
- "harness_installed": {
-  "firefox@developer-edition/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
