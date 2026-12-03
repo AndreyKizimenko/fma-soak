@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "homebrew-app/darwin": 61224
+  "wechat/darwin": 61231
  },
- "harness_installed": {},
+ "harness_installed": {
+  "wechat/darwin@865": true
+ },
  "harness_pins": {}
 }
