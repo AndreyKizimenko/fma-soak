@@ -10,5 +10,15 @@
   ],
   "left_at": 1796323783.8735466,
   "due": 1796325583.8735466
+ },
+ "wacom-tablet/windows": {
+  "slug": "wacom-tablet/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-03/wacom-tablet_windows-861-150507.json",
+  "items": [
+   "dir:C:\\Program Files\\Tablet"
+  ],
+  "left_at": 1796325215.6982253,
+  "due": 1796327015.6982253
  }
 }

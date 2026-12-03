@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "wacom-tablet/windows": 61642
+  "postgresql-15/windows": 61663
  },
  "harness_installed": {
-  "wacom-tablet/windows@861": true
+  "postgresql-15/windows@861": true
  },
  "harness_pins": {}
 }
