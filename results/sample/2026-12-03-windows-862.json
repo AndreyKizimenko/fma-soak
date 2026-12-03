@@ -235,6 +235,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/digiseal-reader_windows-862-140729.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "prisma-browser/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T14:16:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/prisma-browser_windows-862-141627.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "elevate-uc/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T14:29:02",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/elevate-uc_windows-862-142902.json",
+   "cleanup": "removed"
   }
  ]
 }

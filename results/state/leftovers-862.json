@@ -1,0 +1,14 @@
+{
+ "prisma-browser/windows": {
+  "slug": "prisma-browser/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-03/prisma-browser_windows-862-141627.json",
+  "items": [
+   "service:PrismaAccessBrowserUpdaterInternalService157.17.1.7",
+   "service:PrismaAccessBrowserUpdaterService157.17.1.7",
+   "task:\\Palo Alto NetworksSystem\\PrismaAccessBrowserUpdater\\PrismaAccessBrowserUpdaterTaskSystem157.17.1.7{00956F83-452E-4977-8A9C-7D14D5ED443F}"
+  ],
+  "left_at": 1796322539.7615159,
+  "due": 1796324339.7615159
+ }
+}

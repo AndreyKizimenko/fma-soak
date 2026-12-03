@@ -1,0 +1,103 @@
+{
+ "slug": "prisma-browser/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T14:16:27",
+ "catalog_version": "158.19.6.108",
+ "catalog_id": "caacfb391ee8",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T18:16:24Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T18:16:01Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61596,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 5,
+  "left": 3,
+  "items": {
+   "service": [
+    "service:PrismaAccessBrowserUpdaterInternalService157.17.1.7",
+    "service:PrismaAccessBrowserUpdaterService157.17.1.7"
+   ],
+   "task": [
+    "task:\\Palo Alto NetworksSystem\\PrismaAccessBrowserUpdater\\PrismaAccessBrowserUpdaterTaskSystem157.17.1.7{00956F83-452E-4977-8A9C-7D14D5ED443F}"
+   ]
+  },
+  "recheck": "3 finding-kind item(s) left; rechecked from 14:58 before reporting"
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 395,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (00:5C) [18:23:41:739]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (00:5C) [18:23:41:741]: Destroying RemoteAPI object.\r\nMSI (s) (00:F0) [18:23:41:741]: Custom Action Manager thread ending.\r\nMSI (c) (10:AC) [18:23:41:743]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (10:AC) [18:23:41:745]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  18:23:41 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  18:23:41 ===",
+  "=== Verbose logging stopped: 12/3/2026  18:23:41 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "158.19.6.108"
+ ],
+ "package_version": "158.19.6.108",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Prisma Access Browser"
+  ],
+  "versions": [
+   "158.19.6.108"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 61,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (00:5C) [18:26:33:656]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (00:5C) [18:26:33:658]: Destroying RemoteAPI object.\r\nMSI (s) (00:BC) [18:26:33:658]: Custom Action Manager thread ending.\r\nMSI (c) (0C:24) [18:26:33:660]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (0C:24) [18:26:33:662]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  18:26:33 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  18:26:33 ===",
+  "=== Verbose logging stopped: 12/3/2026  18:26:33 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T14:28:59",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T18:28:48Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T18:28:24Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/prisma-browser_windows-862-141627.json"
+}
