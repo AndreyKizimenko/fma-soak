@@ -99,6 +99,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cloudmounter_darwin-860-045731.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "wezterm/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T05:04:22",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wezterm_darwin-860-051036.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fathom/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:16:41",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fathom_darwin-860-051641.json",
+   "cleanup": "removed"
   }
  ]
 }

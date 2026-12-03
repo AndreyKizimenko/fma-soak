@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "wezterm/darwin": 60995
+  "duckduckgo/darwin": 61042
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "wezterm/darwin@860": true
+  "duckduckgo/darwin@860": true
  },
  "harness_pins": {}
 }
