@@ -195,6 +195,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/autohotkey_windows-859-091055.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "zen-browser/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T09:17:46",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/zen-browser_windows-859-092741.json",
+   "cleanup": "removed"
   }
  ]
 }

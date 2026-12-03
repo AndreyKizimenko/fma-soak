@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "zen-browser/windows": 61254
+  "proxifier/windows": 61277
  },
  "harness_installed": {
-  "zen-browser/windows@859": true
+  "proxifier/windows@859": true
  },
  "harness_pins": {}
 }
