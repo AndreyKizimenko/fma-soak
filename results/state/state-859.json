@@ -1,7 +1,9 @@
 {
- "harness_titles": {},
+ "harness_titles": {
+  "poly-studio/windows": 61237
+ },
  "harness_installed": {
-  "spyder/windows@859": true
+  "poly-studio/windows@859": true
  },
  "harness_pins": {}
 }
