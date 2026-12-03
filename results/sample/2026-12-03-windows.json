@@ -147,6 +147,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/franz_windows-861-160116.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "jetbrains-toolbox/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T16:12:09",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/jetbrains-toolbox_windows-861-161210.json",
+   "cleanup": "removed"
   }
  ]
 }

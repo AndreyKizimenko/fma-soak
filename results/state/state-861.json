@@ -1,8 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "jetbrains-toolbox/windows": 23825
+  "galaxy-modeler/windows": 34746
  },
- "harness_installed": {},
+ "harness_installed": {
+  "galaxy-modeler/windows@861": true
+ },
  "harness_pins": {}
 }
