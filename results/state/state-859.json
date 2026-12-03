@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "creative-force-kelvin/windows": 61707
+  "windows-app/windows": 61721
  },
- "harness_installed": {},
+ "harness_installed": {
+  "windows-app/windows@859": true
+ },
  "harness_pins": {}
 }
