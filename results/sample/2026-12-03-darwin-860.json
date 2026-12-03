@@ -467,6 +467,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/typinator_darwin-860-115122.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "elgato-control-center/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:58:14",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/elgato-control-center_darwin-860-115814.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fastmail/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T12:04:59",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fastmail_darwin-860-120459.json",
+   "cleanup": "removed"
   }
  ]
 }
