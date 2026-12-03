@@ -11,6 +11,14 @@
    "outcome": "skipped: the host's queue was still busy after 30 min; nothing queued",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-teams_darwin-865-072323.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "github/darwin",
+   "why": "priority daily: last cycled 68 h ago",
+   "started": "2026-12-03T10:51:46",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/github_darwin-865-105146.json",
+   "cleanup": "removed"
   }
  ]
 }

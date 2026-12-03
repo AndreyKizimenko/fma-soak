@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "wechat/darwin": 61231
+  "okta-verify/darwin": 12440
  },
- "harness_installed": {
-  "wechat/darwin@865": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
