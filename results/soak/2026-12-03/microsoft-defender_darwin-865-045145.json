@@ -1,0 +1,122 @@
+{
+ "slug": "microsoft-defender/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:51:45",
+ "catalog_version": "101.26092.0012",
+ "catalog_id": "e326630dc2f8",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:51:39Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T08:51:24Z"
+ },
+ "title_id": 40456,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 11,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Defender\ninstaller: choices changes file '/tmp/choice_xml_WFM' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "101.26092.0012"
+ ],
+ "package_version": "101.26092.0012",
+ "context_after_install": {
+  "path": "/Applications/Microsoft Defender.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Microsoft Defender.app/Contents/MacOS/wdavdaemon",
+  "bundle_id": "com.microsoft.wdav",
+  "versions": [
+   "101.26092.0012"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "s|^|/Library/Application Support/Microsoft/DLP/|\" | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\npkgutil --only-dirs --files \"com.microsoft.dlp.ux\" | sed \"s|^|/Library/Application Support/Microsoft/DLP/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\nForgot package 'com.microsoft.dlp.ux' on '/'.\n/Library/Application Support/Microsoft/Defender doesn't exist.\n/Users/<user>/Library/Application Support/Microsoft/Defender doesn't exist.\n/Users/<user>/Library/Caches/com.microsoft.wdav doesn't exist.\n/Users/<user>/Library/Preferences/com.microsoft.wdav.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Defender\ninstaller: choices changes file '/tmp/choice_xml_hYq' applied\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "8260",
+   "8303",
+   "8513",
+   "8647",
+   "9369"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 61,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Microsoft Defender\ninstaller: choices changes file '/tmp/choice_xml_ntt' applied\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "10860",
+   "path": "/Applications/Microsoft Defender.app/Contents/MacOS/wdavdaemon",
+   "on_disk": "1"
+  },
+  {
+   "pid": "10904",
+   "path": "/Applications/Microsoft Defender.app/Contents/MacOS/Microsoft Defender Helper.app/Contents/MacOS/Microsoft Defender Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "11148",
+   "path": "/Applications/Microsoft Defender.app/Contents/MacOS/wdavdaemon_enterprise.app/Contents/MacOS/wdavdaemon_enterprise",
+   "on_disk": "1"
+  },
+  {
+   "pid": "11181",
+   "path": "/Applications/Microsoft Defender.app/Contents/MacOS/wdavdaemon_unprivileged.app/Contents/MacOS/wdavdaemon_unprivileged",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:00:18",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:00:11Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T08:59:57Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-defender_darwin-865-045145.json"
+}
