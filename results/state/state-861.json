@@ -1,8 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "codemeter-runtime-kit/windows": 61438
+  "fork/windows": 61633
  },
- "harness_installed": {},
+ "harness_installed": {
+  "fork/windows@861": true
+ },
  "harness_pins": {}
 }

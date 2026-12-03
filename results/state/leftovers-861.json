@@ -1,0 +1,14 @@
+{
+ "cato-client/windows": {
+  "slug": "cato-client/windows",
+  "plat": "windows",
+  "record": "results/soak/2026-12-03/cato-client_windows-861-144210.json",
+  "items": [
+   "service:CatoClientDriver",
+   "service:CatoNetworksVPN",
+   "service:wintun"
+  ],
+  "left_at": 1796323783.8735466,
+  "due": 1796325583.8735466
+ }
+}
