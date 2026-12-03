@@ -211,6 +211,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/chef-workstation_windows-862-104222.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "cinc/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:03:45",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cinc_windows-862-114121.json",
+   "cleanup": "removed"
   }
  ]
 }
