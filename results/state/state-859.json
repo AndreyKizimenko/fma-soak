@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "notion/windows": 28928
+  "cursor/windows": 60993
  },
- "harness_installed": {
-  "notion/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
