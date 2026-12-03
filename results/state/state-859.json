@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "autohotkey/windows": 61250
+  "zen-browser/windows": 61254
  },
  "harness_installed": {
-  "autohotkey/windows@859": true
+  "zen-browser/windows@859": true
  },
  "harness_pins": {}
 }
