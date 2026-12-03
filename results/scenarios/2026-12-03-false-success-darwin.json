@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-03",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "hang_seconds": 240,
+ "apps": [
+  {
+   "slug": "comet/darwin",
+   "kind": "dmg",
+   "script": "0271d35b6c1b",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "glean/darwin",
+   "kind": "zip",
+   "script": "6b6e57dae29c",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "enpass/darwin",
+   "kind": "pkg",
+   "script": "4e424ac53dbb",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Enpass.pkg'."
+  },
+  {
+   "slug": "commander-one/darwin",
+   "kind": "dmg",
+   "script": "377024fb26f9",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hidock/darwin",
+   "kind": "zip",
+   "script": "c274975862eb",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "fleet-desktop/darwin",
+   "kind": "pkg",
+   "script": "279c6a987062",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/fleet_desktop-v1.6.0.pkg'."
+  },
+  {
+   "slug": "companion/darwin",
+   "kind": "dmg",
+   "script": "b65f3a9d1371",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "home-assistant/darwin",
+   "kind": "zip",
+   "script": "d0d5fe475a43",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "gog-galaxy/darwin",
+   "kind": "pkg",
+   "script": "d41b8b974620",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/galaxy_client_2.1.13.85.pkg'."
+  },
+  {
+   "slug": "connect-fonts/darwin",
+   "kind": "dmg",
+   "script": "f69671a47de2",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "homebrew-app/darwin",
+   "kind": "zip",
+   "script": "d0ff58595d7f",
+   "verdict": "fails",
+   "detail": "exit 1: error:  invalid compressed data to inflate /private/tmp/fleet-qa-fs/Homebrew.app/Contents/MacOS/blob"
+  },
+  {
+   "slug": "harmony-sase/darwin",
+   "kind": "pkg",
+   "script": "b392e47ff31a",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/harmony_sase_skip_autostart.pkg'."
+  },
+  {
+   "slug": "copilot-money/darwin",
+   "kind": "dmg",
+   "script": "30d079926da0",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "homerow/darwin",
+   "kind": "zip",
+   "script": "0f08f8dcc049",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "intune-company-portal/darwin",
+   "kind": "pkg",
+   "script": "c2c8659ab49b",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/CompanyPortal_5.2608.0-Upgrade.pkg'."
+  },
+  {
+   "slug": "coteditor/darwin",
+   "kind": "dmg",
+   "script": "44e21e9a8977",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hot/darwin",
+   "kind": "zip",
+   "script": "51630454b2df",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "krisp/darwin",
+   "kind": "pkg",
+   "script": "08e7c35b6dd7",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Krisp_3.20.5_arm64.pkg'."
+  },
+  {
+   "slug": "crashplan/darwin",
+   "kind": "dmg",
+   "script": "4f8b235a15b5",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hp-easy-admin/darwin",
+   "kind": "zip",
+   "script": "db96d2ca6ec1",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "low-profile/darwin",
+   "kind": "pkg",
+   "script": "7d643099adf7",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Low.Profile.5.0.0.pkg'."
+  },
+  {
+   "slug": "cryptomator/darwin",
+   "kind": "dmg",
+   "script": "dc1d9eae4f0e",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "hyper/darwin",
+   "kind": "zip",
+   "script": "fc1a65235862",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "malwarebytes/darwin",
+   "kind": "pkg",
+   "script": "58a3dadfc21b",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Malwarebytes-Mac-5.30.0.4351.pkg'."
+  },
+  {
+   "slug": "crystalfetch/darwin",
+   "kind": "dmg",
+   "script": "94568b54ef37",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "ibm-notifier/darwin",
+   "kind": "zip",
+   "script": "f253f1e68f53",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "microsoft-365-copilot/darwin",
+   "kind": "pkg",
+   "script": "55201d050181",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Copilot-158.0.4370.33.pkg'."
+  },
+  {
+   "slug": "cursorsense/darwin",
+   "kind": "dmg",
+   "script": "5fadb1921854",
+   "verdict": "fails",
+   "detail": "exit 1: hdiutil: attach failed - image not recognized"
+  },
+  {
+   "slug": "iconjar/darwin",
+   "kind": "zip",
+   "script": "5a26b6a50df6",
+   "verdict": "fails",
+   "detail": "exit 1: ditto: Couldn't read pkzip signature."
+  },
+  {
+   "slug": "microsoft-auto-update/darwin",
+   "kind": "pkg",
+   "script": "d85af2cbe1e2",
+   "verdict": "fails",
+   "detail": "exit 1: installer: Error - the package path specified was invalid: '/private/tmp/fleet-qa-fs/Microsoft_AutoUpdate_4.86.26110224_Updater.pkg'."
+  }
+ ],
+ "teeth": {
+  "verdict": "FALSE SUCCESS",
+  "detail": "install script exited 0 with a broken installer: Fleet would report Success (it copied a half-written app into /Applications; the probe removed it)",
+  "ok": true,
+  "ref": "baf34ea1900c0d1a494093da6082a1ba325880d9^1"
+ }
+}

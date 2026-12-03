@@ -1,9 +1,10 @@
 {
  "harness_titles": {
-  "adobe-creative-cloud/darwin": 60821
+  "adobe-creative-cloud/darwin": 60821,
+  "cmux/darwin": 61057
  },
  "harness_installed": {
-  "microsoft-defender/darwin@865": true
+  "cmux/darwin@865": true
  },
  "harness_pins": {}
 }

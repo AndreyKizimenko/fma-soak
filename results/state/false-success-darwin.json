@@ -869,9 +869,19 @@
   "script": "ccf12eeed070",
   "verdict": "fails"
  },
+ "comet/darwin": {
+  "date": "2026-12-03",
+  "script": "0271d35b6c1b",
+  "verdict": "fails"
+ },
  "command-tab-plus/darwin": {
   "date": "2026-11-26",
   "script": "e7456223d9b1",
+  "verdict": "fails"
+ },
+ "commander-one/darwin": {
+  "date": "2026-12-03",
+  "script": "377024fb26f9",
   "verdict": "fails"
  },
  "commander/darwin": {
@@ -879,9 +889,34 @@
   "script": "d19f961ba410",
   "verdict": "fails"
  },
+ "companion/darwin": {
+  "date": "2026-12-03",
+  "script": "b65f3a9d1371",
+  "verdict": "fails"
+ },
+ "connect-fonts/darwin": {
+  "date": "2026-12-03",
+  "script": "f69671a47de2",
+  "verdict": "fails"
+ },
+ "copilot-money/darwin": {
+  "date": "2026-12-03",
+  "script": "30d079926da0",
+  "verdict": "fails"
+ },
  "cork/darwin": {
   "date": "2026-11-26",
   "script": "c74fdbb3a122",
+  "verdict": "fails"
+ },
+ "coteditor/darwin": {
+  "date": "2026-12-03",
+  "script": "44e21e9a8977",
+  "verdict": "fails"
+ },
+ "crashplan/darwin": {
+  "date": "2026-12-03",
+  "script": "4f8b235a15b5",
   "verdict": "fails"
  },
  "crossover/darwin": {
@@ -889,9 +924,24 @@
   "script": "1daf69f6b8c8",
   "verdict": "fails"
  },
+ "cryptomator/darwin": {
+  "date": "2026-12-03",
+  "script": "dc1d9eae4f0e",
+  "verdict": "fails"
+ },
+ "crystalfetch/darwin": {
+  "date": "2026-12-03",
+  "script": "94568b54ef37",
+  "verdict": "fails"
+ },
  "cursor/darwin": {
   "date": "2026-11-26",
   "script": "1cfb6d1b6a90",
+  "verdict": "fails"
+ },
+ "cursorsense/darwin": {
+  "date": "2026-12-03",
+  "script": "5fadb1921854",
   "verdict": "fails"
  },
  "cyberduck/darwin": {
@@ -1020,8 +1070,8 @@
   "verdict": "fails"
  },
  "enpass/darwin": {
-  "date": "2026-11-22",
-  "script": "0a0e409ae42d",
+  "date": "2026-12-03",
+  "script": "4e424ac53dbb",
   "verdict": "fails"
  },
  "etrecheckpro/darwin": {
@@ -1085,8 +1135,8 @@
   "verdict": "fails"
  },
  "fleet-desktop/darwin": {
-  "date": "2026-11-23",
-  "script": "d67b1f4c139d",
+  "date": "2026-12-03",
+  "script": "279c6a987062",
   "verdict": "fails"
  },
  "fluid/darwin": {
@@ -1169,6 +1219,11 @@
   "script": "92f6f53bc410",
   "verdict": "fails"
  },
+ "glean/darwin": {
+  "date": "2026-12-03",
+  "script": "6b6e57dae29c",
+  "verdict": "fails"
+ },
  "glyphs/darwin": {
   "date": "2026-12-01",
   "script": "1920cdddf501",
@@ -1185,8 +1240,8 @@
   "verdict": "fails"
  },
  "gog-galaxy/darwin": {
-  "date": "2026-11-23",
-  "script": "5e291c22a186",
+  "date": "2026-12-03",
+  "script": "d41b8b974620",
   "verdict": "fails"
  },
  "google-chrome/darwin": {
@@ -1210,8 +1265,8 @@
   "verdict": "fails"
  },
  "harmony-sase/darwin": {
-  "date": "2026-11-23",
-  "script": "5ecc2cd84442",
+  "date": "2026-12-03",
+  "script": "b392e47ff31a",
   "verdict": "fails"
  },
  "hey-desktop/darwin": {
@@ -1224,14 +1279,59 @@
   "script": "e6719dfd685a",
   "verdict": "fails"
  },
+ "hidock/darwin": {
+  "date": "2026-12-03",
+  "script": "c274975862eb",
+  "verdict": "fails"
+ },
+ "home-assistant/darwin": {
+  "date": "2026-12-03",
+  "script": "d0d5fe475a43",
+  "verdict": "fails"
+ },
+ "homebrew-app/darwin": {
+  "date": "2026-12-03",
+  "script": "d0ff58595d7f",
+  "verdict": "fails"
+ },
+ "homerow/darwin": {
+  "date": "2026-12-03",
+  "script": "0f08f8dcc049",
+  "verdict": "fails"
+ },
+ "hot/darwin": {
+  "date": "2026-12-03",
+  "script": "51630454b2df",
+  "verdict": "fails"
+ },
+ "hp-easy-admin/darwin": {
+  "date": "2026-12-03",
+  "script": "db96d2ca6ec1",
+  "verdict": "fails"
+ },
+ "hyper/darwin": {
+  "date": "2026-12-03",
+  "script": "fc1a65235862",
+  "verdict": "fails"
+ },
+ "ibm-notifier/darwin": {
+  "date": "2026-12-03",
+  "script": "f253f1e68f53",
+  "verdict": "fails"
+ },
+ "iconjar/darwin": {
+  "date": "2026-12-03",
+  "script": "5a26b6a50df6",
+  "verdict": "fails"
+ },
  "intune-company-portal/darwin": {
-  "date": "2026-11-23",
-  "script": "923e35f0eec7",
+  "date": "2026-12-03",
+  "script": "c2c8659ab49b",
   "verdict": "fails"
  },
  "krisp/darwin": {
-  "date": "2026-11-23",
-  "script": "736f2fb45e99",
+  "date": "2026-12-03",
+  "script": "08e7c35b6dd7",
   "verdict": "fails"
  },
  "logitune/darwin": {
@@ -1240,23 +1340,23 @@
   "verdict": "fails"
  },
  "low-profile/darwin": {
-  "date": "2026-11-23",
-  "script": "a158063aa2db",
+  "date": "2026-12-03",
+  "script": "7d643099adf7",
   "verdict": "fails"
  },
  "malwarebytes/darwin": {
-  "date": "2026-11-23",
-  "script": "349561155783",
+  "date": "2026-12-03",
+  "script": "58a3dadfc21b",
   "verdict": "fails"
  },
  "microsoft-365-copilot/darwin": {
-  "date": "2026-11-24",
-  "script": "bca32ad8404f",
+  "date": "2026-12-03",
+  "script": "55201d050181",
   "verdict": "fails"
  },
  "microsoft-auto-update/darwin": {
-  "date": "2026-11-24",
-  "script": "f84c33bf75c0",
+  "date": "2026-12-03",
+  "script": "d85af2cbe1e2",
   "verdict": "fails"
  },
  "microsoft-defender/darwin": {
