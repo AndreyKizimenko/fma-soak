@@ -5,7 +5,12 @@
  "started": "2026-12-03T14:42:10",
  "catalog_version": "6.18.0.9152",
  "catalog_id": "97c92dee2ee7",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 3 items the install created, still there 49 min later: service:CatoClientDriver, service:CatoNetworksVPN, service:wintun"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-03T18:42:08Z",
@@ -32,7 +37,17 @@
     "service:wintun"
    ]
   },
-  "recheck": "3 finding-kind item(s) left; rechecked from 15:19 before reporting"
+  "recheck": {
+   "at": "2026-12-03T15:38:16",
+   "minutes": 49,
+   "result": "still there: 3",
+   "still": [
+    "service:CatoClientDriver",
+    "service:CatoNetworksVPN",
+    "service:wintun"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -93,7 +108,7 @@
  "second_present_after_uninstall": false,
  "programs_named_after_uninstall": [],
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-12-03T14:49:43",
  "host_at_end": {
   "status": "online",

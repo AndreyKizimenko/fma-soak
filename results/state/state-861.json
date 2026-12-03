@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "postgresql-15/windows": 61663
+  "eclipse-temurin-jre-11/windows": 61697
  },
  "harness_installed": {
-  "postgresql-15/windows@861": true
+  "eclipse-temurin-jre-11/windows@861": true
  },
  "harness_pins": {}
 }
