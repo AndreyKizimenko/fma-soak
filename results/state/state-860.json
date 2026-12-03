@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "homebrew-app/darwin": 61224
+  "wechat/darwin": 61231
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "homebrew-app/darwin@860": true
+  "wechat/darwin@860": true
  },
  "harness_pins": {}
 }
