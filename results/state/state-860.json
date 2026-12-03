@@ -2,11 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "flycut/darwin": 61257
+  "grids/darwin": 61279
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true
+  "securesafe/darwin@860": true,
+  "grids/darwin@860": true
  },
  "harness_pins": {}
 }
