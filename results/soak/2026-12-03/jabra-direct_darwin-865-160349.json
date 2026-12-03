@@ -1,0 +1,113 @@
+{
+ "slug": "jabra-direct/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T16:03:49",
+ "catalog_version": "8.5.32302",
+ "catalog_id": "f67cd2936138",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T20:03:47Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T20:03:29Z"
+ },
+ "title_id": 61716,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 10,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "54</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk53s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk53\" ejected.\ninstaller: Package name is Jabra Direct\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.5.32302"
+ ],
+ "package_version": "8.5.32302",
+ "context_after_install": {
+  "path": "/Applications/Jabra Direct.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Jabra Direct.app/Contents/MacOS/Jabra Direct",
+  "bundle_id": "com.jabra.directonline",
+  "versions": [
+   "8.5.32302"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "a.directonline.sfl* doesn't exist.\nremoving /Users/<user>/Library/Application Support/Jabra Direct.\nremoving /Users/<user>/Library/Application Support/Jabra.\nremoving /Users/<user>/Library/Application Support/JabraSDK.\nremoving /Users/<user>/Library/Logs/Jabra Direct.\n/Users/<user>/Library/Preferences/com.jabra.directonline.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.jabra.directonline.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.jabra.prefsettings.plist.\n/Users/<user>/Library/Saved Application State/com.jabra.directonline.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "54</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk53s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk53\" ejected.\ninstaller: Package name is Jabra Direct\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "54371"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "ially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk53\" ejected.\nApplication 'com.jabra.directonline' was running; will relaunch after installation.\nQuitting application 'com.jabra.directonline'...\nApplication 'com.jabra.directonline' quit successfully.\ninstaller: Package name is Jabra Direct\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.jabra.directonline'...\nApplication 'com.jabra.directonline' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.jabra.directonline' was running; will relaunch after installation.",
+  "Quitting application 'com.jabra.directonline'...",
+  "Application 'com.jabra.directonline' quit successfully.",
+  "Relaunching application 'com.jabra.directonline'...",
+  "Application 'com.jabra.directonline' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "55212",
+   "path": "/Applications/Jabra Direct.app/Contents/MacOS/Jabra Direct",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "a.directonline.sfl* doesn't exist.\nremoving /Users/<user>/Library/Application Support/Jabra Direct.\nremoving /Users/<user>/Library/Application Support/Jabra.\nremoving /Users/<user>/Library/Application Support/JabraSDK.\nremoving /Users/<user>/Library/Logs/Jabra Direct.\n/Users/<user>/Library/Preferences/com.jabra.directonline.helper.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.jabra.directonline.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.jabra.prefsettings.plist.\n/Users/<user>/Library/Saved Application State/com.jabra.directonline.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T16:13:10",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T20:13:07Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T20:12:49Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/jabra-direct_darwin-865-160349.json"
+}

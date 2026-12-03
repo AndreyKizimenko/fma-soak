@@ -1,9 +1,5 @@
 {
- "harness_titles": {
-  "jabra-direct/darwin": 61716
- },
- "harness_installed": {
-  "jabra-direct/darwin@865": true
- },
+ "harness_titles": {},
+ "harness_installed": {},
  "harness_pins": {}
 }

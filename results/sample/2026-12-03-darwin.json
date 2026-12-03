@@ -139,6 +139,30 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/worksheet-crafter_darwin-865-155636.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "jabra-direct/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:03:48",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/jabra-direct_darwin-865-160349.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "clipbook/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T16:13:11",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/clipbook_darwin-865-161311.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "julia-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:20:25",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/julia-app_darwin-865-162025.json",
+   "cleanup": "removed"
   }
  ]
 }
