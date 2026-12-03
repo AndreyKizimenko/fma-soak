@@ -1,10 +1,7 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "brave-browser/windows": 18243
+  "miro/windows": 60027
  },
- "harness_installed": {
-  "brave-browser/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
