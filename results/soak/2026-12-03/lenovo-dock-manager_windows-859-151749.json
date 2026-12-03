@@ -1,0 +1,89 @@
+{
+ "slug": "lenovo-dock-manager/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:17:49",
+ "catalog_version": "1.6.5.4",
+ "catalog_id": "23277a670ac7",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:17:36Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:17:13Z"
+ },
+ "title_id": 61666,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 6,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\nDock Manager installed successfully.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.6.5.4"
+ ],
+ "package_version": "1.6.5.4",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Lenovo\\Dock Manager\\"
+  ],
+  "names": [
+   "Lenovo Dock Manager version 1.6.5.4"
+  ],
+  "versions": [
+   "1.6.5.4"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "ProgramData\\Lenovo\\DockManager\\Config\n2026-12-03 19:20:59.584   Deleting directory: C:\\ProgramData\\Lenovo\\DockManager\n2026-12-03 19:20:59.584   Deleting Uninstall data files.\n2026-12-03 19:21:00.094   Deleting directory: C:\\Program Files\\Lenovo\\Dock Manager\n2026-12-03 19:21:00.094   Deleting directory: C:\\Program Files\\Lenovo\n2026-12-03 19:21:00.096   Uninstallation process succeeded.\n2026-12-03 19:21:00.096   Removed all? Yes\n2026-12-03 19:21:00.096   Need to restart Windows? No\n2026-12-03 19:21:00.488   Log closed.\n-------------------------------------\nDock Manager uninstalled successfully.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\nDock Manager installed successfully.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "ProgramData\\Lenovo\\DockManager\\Config\n2026-12-03 19:24:14.532   Deleting directory: C:\\ProgramData\\Lenovo\\DockManager\n2026-12-03 19:24:14.532   Deleting Uninstall data files.\n2026-12-03 19:24:15.051   Deleting directory: C:\\Program Files\\Lenovo\\Dock Manager\n2026-12-03 19:24:15.051   Deleting directory: C:\\Program Files\\Lenovo\n2026-12-03 19:24:15.053   Uninstallation process succeeded.\n2026-12-03 19:24:15.053   Removed all? Yes\n2026-12-03 19:24:15.053   Need to restart Windows? No\n2026-12-03 19:24:15.415   Log closed.\n-------------------------------------\nDock Manager uninstalled successfully.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T15:25:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:25:12Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T19:24:39Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/lenovo-dock-manager_windows-859-151749.json"
+}
