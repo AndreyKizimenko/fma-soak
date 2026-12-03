@@ -2,12 +2,11 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "clop/darwin": 61079
+  "boom-3d/darwin": 61088
  },
  "harness_installed": {
   "herdr/darwin@860": true,
-  "securesafe/darwin@860": true,
-  "clop/darwin@860": true
+  "securesafe/darwin@860": true
  },
  "harness_pins": {}
 }

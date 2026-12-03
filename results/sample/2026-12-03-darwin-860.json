@@ -163,6 +163,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/command-tab-plus_darwin-860-060218.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "clop/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T06:08:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/clop_darwin-860-060827.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "cisco-jabber/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:15:25",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cisco-jabber_darwin-860-061526.json",
+   "cleanup": "removed"
   }
  ]
 }
