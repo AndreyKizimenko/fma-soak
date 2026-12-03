@@ -1,10 +1,9 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "geogebra-classic/windows": 61119
+  "gpodder/windows": 61174
  },
  "harness_installed": {
-  "spyder/windows@862": true,
-  "geogebra-classic/windows@862": true
+  "spyder/windows@862": true
  }
 }

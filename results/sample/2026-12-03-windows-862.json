@@ -107,6 +107,22 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spyder_windows-862-063632.json",
    "cleanup": "kept: app may still be on the host"
+  },
+  {
+   "slug": "geogebra-classic/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T06:42:49",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/geogebra-classic_windows-862-064249.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "gpg4win/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:49:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/gpg4win_windows-862-064953.json",
+   "cleanup": "removed"
   }
  ]
 }
