@@ -307,6 +307,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/windirstat_windows-859-141435.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "twine-app/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T14:22:10",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/twine-app_windows-859-142210.json",
+   "cleanup": "removed"
   }
  ]
 }

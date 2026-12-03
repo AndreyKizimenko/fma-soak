@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "twine-app/windows": 23908
+  "bambu-studio/windows": 61610
  },
  "harness_installed": {
-  "twine-app/windows@859": true
+  "bambu-studio/windows@859": true
  },
  "harness_pins": {}
 }
