@@ -5,7 +5,12 @@
  "started": "2026-12-03T03:36:30",
  "catalog_version": "10.9.16.13",
  "catalog_id": "cce5022c9af9",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 3 items the install created, still there 34 min later: service:KMJHidMini, service:KMJShim, service:hidgamepad"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-03T07:36:19Z",
@@ -29,7 +34,17 @@
     "service:hidgamepad"
    ]
   },
-  "recheck": "3 finding-kind item(s) left; rechecked from 04:17 before reporting"
+  "recheck": {
+   "at": "2026-12-03T04:22:23",
+   "minutes": 34,
+   "result": "still there: 3",
+   "still": [
+    "service:KMJHidMini",
+    "service:KMJShim",
+    "service:hidgamepad"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -83,7 +98,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "flaky: findings on the first run, clean on the retry",
+ "outcome": "findings",
  "finished": "2026-12-03T03:47:53",
  "host_at_end": {
   "status": "online",

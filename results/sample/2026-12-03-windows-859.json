@@ -19,6 +19,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/7-zip_windows-859-040137.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "github-desktop/windows",
+   "why": "priority daily: last cycled 71 h ago",
+   "started": "2026-12-03T04:06:47",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/github-desktop_windows-859-040648.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vlc/windows",
+   "why": "priority daily: last cycled 70 h ago",
+   "started": "2026-12-03T04:15:31",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vlc_windows-859-041531.json",
+   "cleanup": "removed"
   }
  ]
 }

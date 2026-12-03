@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "github-desktop/windows": 20123
+  "cloudflare-warp/windows": 60961
  },
  "harness_installed": {
-  "github-desktop/windows@859": true
+  "cloudflare-warp/windows@859": true
  },
  "harness_pins": {}
 }

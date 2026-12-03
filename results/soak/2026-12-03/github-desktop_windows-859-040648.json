@@ -1,0 +1,87 @@
+{
+ "slug": "github-desktop/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:06:48",
+ "catalog_version": "3.7.1",
+ "catalog_id": "9f792e994214",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:06:43Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T08:06:21Z"
+ },
+ "title_id": 20123,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling GitHub Desktop for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.7.1"
+ ],
+ "package_version": "3.7.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Users\\<user>\\AppData\\Local\\GitHubDesktop"
+  ],
+  "names": [
+   "GitHub Desktop"
+  ],
+  "versions": [
+   "3.7.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "Removing GitHub Desktop (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\GitHubDesktop)\n  Uninstall command: C:\\Users\\<user>\\AppData\\Local\\GitHubDesktop\\Update.exe --uninstall -s\n  Running the uninstaller as <host>\\<user>\n  Uninstall exit code: 0\nGitHub Desktop removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 138,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling GitHub Desktop for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [],
+  "note": null
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 0, 'pids': [], 'note': None})",
+ "open_reinstall_before_close": "0",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Removing GitHub Desktop (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\GitHubDesktop)\n  Uninstall command: C:\\Users\\<user>\\AppData\\Local\\GitHubDesktop\\Update.exe --uninstall -s\n  Running the uninstaller as <host>\\<user>\n  Uninstall exit code: 0\nGitHub Desktop removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:15:29",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:15:23Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T08:15:15Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/github-desktop_windows-859-040648.json"
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "vlc/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:15:31",
+ "catalog_version": "3.0.24",
+ "catalog_id": "b679695ec5dd",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:15:31Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T08:15:15Z"
+ },
+ "title_id": 17659,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "231]: Post-install cleanup: removing installer file 'C:\\WINDOWS\\Installer\\a975c63.msp'\r\nMSI (s) (B0:B8) [08:16:55:231]: Post-install cleanup: removing installer file 'C:\\WINDOWS\\Installer\\a9771b0.msp'\r\nMSI (s) (B0:B8) [08:16:55:237]: Destroying RemoteAPI object.\r\nMSI (s) (B0:B8) [08:16:55:237]: Custom Action Manager thread ending.\r\nMSI (c) (A0:EC) [08:16:55:239]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (A0:EC) [08:16:55:241]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  8:16:55 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  8:16:55 ===",
+  "=== Verbose logging stopped: 12/3/2026  8:16:55 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.0.24.0"
+ ],
+ "package_version": "3.0.24",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\VideoLAN\\VLC\\"
+  ],
+  "names": [
+   "VLC media player"
+  ],
+  "versions": [
+   "3.0.24.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Found product code: {585C109D-9729-4B98-A2B8-EACD8885D115}\nAttempting to uninstall using msiexec...\nUninstall failed with exit code: \n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (B0:B8) [08:19:59:723]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (B0:B8) [08:19:59:725]: Destroying RemoteAPI object.\r\nMSI (s) (B0:B0) [08:19:59:725]: Custom Action Manager thread ending.\r\nMSI (c) (E0:DC) [08:19:59:727]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (E0:DC) [08:19:59:729]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  8:19:59 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  8:19:59 ===",
+  "=== Verbose logging stopped: 12/3/2026  8:19:59 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:22:21",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:22:19Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T08:21:57Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vlc_windows-859-041531.json"
+}
