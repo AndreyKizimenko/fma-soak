@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-03",
+ "platform": "darwin",
+ "host": 90004,
+ "day_seed": "2026-12-03-darwin",
+ "picks": [
+  {
+   "slug": "spotify/darwin",
+   "why": "priority daily: last cycled 72 h ago",
+   "started": "2026-12-03T03:30:01",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spotify_darwin-1995-033002.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vlc/darwin",
+   "why": "priority twice_weekly: last cycled 121 h ago",
+   "started": "2026-12-03T03:42:00",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vlc_darwin-1995-034200.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sublime-text/darwin",
+   "why": "priority twice_weekly: last cycled 109 h ago",
+   "started": "2026-12-03T03:53:11",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sublime-text_darwin-1995-035311.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "nvidia-sync/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:03:24",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/nvidia-sync_darwin-1995-040325.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "forklift/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:15:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/forklift_darwin-1995-041529.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "wordservice/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:26:04",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wordservice_darwin-1995-042604.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "picview/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T04:36:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/picview_darwin-1995-043610.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-dng-converter/darwin",
+   "why": "validator blind spot (validator skips its version check)",
+   "started": "2026-12-03T04:47:21",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-dng-converter_darwin-1995-044721.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "dbvisualizer/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:01:46",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/dbvisualizer_darwin-1995-050146.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sketch/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T05:12:51",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sketch_darwin-1995-051251.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "wechat/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:24:15",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wechat_darwin-1995-053834.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "superhuman-docs/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:50:56",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/superhuman-docs_darwin-1995-055056.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sony-ps-remote-play/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:03:08",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sony-ps-remote-play_darwin-1995-060308.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "phpstorm/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:14:01",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/phpstorm_darwin-1995-061401.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "adguard/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T06:27:07",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adguard_darwin-1995-062707.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "onionshare/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:38:27",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/onionshare_darwin-1995-063827.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "orbstack/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:49:02",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/orbstack_darwin-1995-064903.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ukelele/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:01:01",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ukelele_darwin-1995-070101.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vellum/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:11:31",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vellum_darwin-1995-071132.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "slab/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:21:24",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slab_darwin-1995-072124.json",
+   "cleanup": "removed"
+  }
+ ]
+}

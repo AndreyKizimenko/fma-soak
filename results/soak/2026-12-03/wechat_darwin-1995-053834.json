@@ -1,0 +1,139 @@
+{
+ "slug": "wechat/darwin",
+ "host": 1995,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:38:34",
+ "catalog_version": "4.2.1.12",
+ "catalog_id": "1e584aa53d8a",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory shows ['4.2.1'] after installing 4.2.1.12; the patch query passes, so only the version Fleet displays is behind"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:38:27Z",
+  "restarted": "2026-12-03T07:25:35.980029Z",
+  "software_updated": "2026-12-03T09:37:52Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61044,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": ">\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.2.1"
+ ],
+ "package_version": "4.2.1.12",
+ "context_after_install": {
+  "path": "/Applications/WeChat.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/WeChat.app/Contents/MacOS/WeChat",
+  "bundle_id": "com.tencent.xinWeChat",
+  "versions": [
+   "4.2.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Containers/com.tencent.xinWeChat.MiniProgram doesn't exist.\n/Users/<user>/Library/Containers/com.tencent.xinWeChat.WeChatMacShare doesn't exist.\n/Users/<user>/Library/Cookies/com.tencent.xinWeChat.binarycookies doesn't exist.\n/Users/<user>/Library/Group Containers/$(TeamIdentifierPrefix)com.tencent.xinWeChat doesn't exist.\nremoving /Users/<user>/Library/Group Containers/5A4RE8SF68.com.tencent.xinWeChat.\n/Users/<user>/Library/Preferences/com.tencent.xinWeChat.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tencent.xinWeChat.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 92,
+ "second_install_output_tail": ">\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "50728",
+   "50733"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 76,
+ "open_reinstall_output_tail": "\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.tencent.xinWeChat' was running; will relaunch after installation.\nQuitting application 'com.tencent.xinWeChat'...\nApplication 'com.tencent.xinWeChat' quit successfully.\nRelaunching application 'com.tencent.xinWeChat'...\nApplication 'com.tencent.xinWeChat' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.tencent.xinWeChat' was running; will relaunch after installation.",
+  "Quitting application 'com.tencent.xinWeChat'...",
+  "Application 'com.tencent.xinWeChat' quit successfully.",
+  "Relaunching application 'com.tencent.xinWeChat'...",
+  "Application 'com.tencent.xinWeChat' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "53086",
+   "path": "/Applications/WeChat.app/Contents/MacOS/WeChat",
+   "on_disk": "1"
+  },
+  {
+   "pid": "53095",
+   "path": "/Applications/WeChat.app/Contents/MacOS/WeChatAppEx.app/Contents/MacOS/WeChatAppEx",
+   "on_disk": "1"
+  },
+  {
+   "pid": "53098",
+   "path": "/Applications/WeChat.app/Contents/MacOS/WeChatAppEx.app/Contents/Frameworks/WeChatAppEx Framework.framework/Versions/C/Helpers/WeChatAppEx Helper.app/Contents/MacOS/WeChatAppEx Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "53099",
+   "path": "/Applications/WeChat.app/Contents/MacOS/WeChatAppEx.app/Contents/Frameworks/WeChatAppEx Framework.framework/Versions/C/Helpers/WeChatAppEx Helper (GPU).app/Contents/MacOS/WeChatAppEx Helper (GPU)",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "/Users/<user>/Library/Containers/com.tencent.xinWeChat.MiniProgram doesn't exist.\n/Users/<user>/Library/Containers/com.tencent.xinWeChat.WeChatMacShare doesn't exist.\n/Users/<user>/Library/Cookies/com.tencent.xinWeChat.binarycookies doesn't exist.\n/Users/<user>/Library/Group Containers/$(TeamIdentifierPrefix)com.tencent.xinWeChat doesn't exist.\nremoving /Users/<user>/Library/Group Containers/5A4RE8SF68.com.tencent.xinWeChat.\n/Users/<user>/Library/Preferences/com.tencent.xinWeChat.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tencent.xinWeChat.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-12-03T05:50:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:50:51Z",
+  "restarted": "2026-12-03T07:25:35.980029Z",
+  "software_updated": "2026-12-03T09:50:13Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wechat_darwin-1995-053834.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wechat_darwin-1995-052415.json"
+}

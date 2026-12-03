@@ -1,0 +1,119 @@
+{
+ "slug": "sketch/darwin",
+ "host": 1995,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:12:51",
+ "catalog_version": "2026.4.1",
+ "catalog_id": "2a902cedf296",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:12:51Z",
+  "restarted": "2026-12-03T07:25:35.980029Z",
+  "software_updated": "2026-12-03T09:12:18Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61013,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.4.1"
+ ],
+ "package_version": "2026.4.1",
+ "context_after_install": {
+  "path": "/Applications/Sketch.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Sketch.app/Contents/MacOS/Sketch",
+  "bundle_id": "com.bohemiancoding.sketch3",
+  "versions": [
+   "2026.4.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "ers/<user>/Library/Cookies/com.bohemiancoding.sketch3.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.bohemiancoding.sketch3 doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.bohemiancoding.sketch3.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/com.bohemiancoding.sketch3 doesn't exist.\n/Users/<user>/Library/Preferences/com.bohemiancoding.sketch3.LSSharedFileList.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.bohemiancoding.sketch3.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.bohemiancoding.sketch3.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3295"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.bohemiancoding.sketch3' was running; will relaunch after installation.\nQuitting application 'com.bohemiancoding.sketch3'...\nApplication 'com.bohemiancoding.sketch3' quit successfully.\nRelaunching application 'com.bohemiancoding.sketch3'...\nApplication 'com.bohemiancoding.sketch3' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.bohemiancoding.sketch3' was running; will relaunch after installation.",
+  "Quitting application 'com.bohemiancoding.sketch3'...",
+  "Application 'com.bohemiancoding.sketch3' quit successfully.",
+  "Relaunching application 'com.bohemiancoding.sketch3'...",
+  "Application 'com.bohemiancoding.sketch3' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "4180",
+   "path": "/Applications/Sketch.app/Contents/MacOS/Sketch",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 15,
+ "second_uninstall_output_tail": "exist.\n/Users/<user>/Library/Cookies/com.bohemiancoding.sketch3.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.bohemiancoding.sketch3.\n/Users/<user>/Library/HTTPStorages/com.bohemiancoding.sketch3.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/com.bohemiancoding.sketch3 doesn't exist.\n/Users/<user>/Library/Preferences/com.bohemiancoding.sketch3.LSSharedFileList.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.bohemiancoding.sketch3.plist.\n/Users/<user>/Library/Saved Application State/com.bohemiancoding.sketch3.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:24:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:24:11Z",
+  "restarted": "2026-12-03T07:25:35.980029Z",
+  "software_updated": "2026-12-03T09:23:42Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sketch_darwin-1995-051251.json"
+}
