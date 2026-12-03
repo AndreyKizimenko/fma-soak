@@ -1,9 +1,10 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "gpodder/windows": 61174
+  "raspberry-pi-imager/windows": 61182
  },
  "harness_installed": {
-  "spyder/windows@862": true
+  "spyder/windows@862": true,
+  "raspberry-pi-imager/windows@862": true
  }
 }
