@@ -1,0 +1,123 @@
+{
+ "slug": "cyberduck/darwin",
+ "host": 2002,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:07:55",
+ "catalog_version": "9.6.0",
+ "catalog_id": "bd02e96cddce",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:07:52Z",
+  "restarted": "2026-12-03T12:01:43.099917Z",
+  "software_updated": "2026-12-03T14:07:32Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 61301,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "9.6.0"
+ ],
+ "package_version": "9.6.0",
+ "context_after_install": {
+  "path": "/Applications/Cyberduck.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Cyberduck.app/Contents/MacOS/Cyberduck",
+  "bundle_id": "ch.sudo.cyberduck",
+  "versions": [
+   "9.6.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Scripts/G69SCX94XU.duck doesn't exist.\n/Users/<user>/Library/Application Support/Cyberduck doesn't exist.\n/Users/<user>/Library/Caches/ch.sudo.cyberduck doesn't exist.\n/Users/<user>/Library/Group Containers/G69SCX94XU.duck doesn't exist.\n/Users/<user>/Library/HTTPStorages/ch.sudo.cyberduck doesn't exist.\n/Users/<user>/Library/Logs/Cyberduck doesn't exist.\n/Users/<user>/Library/Preferences/ch.sudo.cyberduck.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/ch.sudo.cyberduck.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "51378"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 154,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'ch.sudo.cyberduck' was running; will relaunch after installation.\nQuitting application 'ch.sudo.cyberduck'...\nApplication 'ch.sudo.cyberduck' did not quit.\nLast quit error: 52:56: execution error: Cyberduck got an error: AppleEvent timed out. (-1712)\nStopping application 'ch.sudo.cyberduck'...\nApplication 'ch.sudo.cyberduck' stopped.\nRelaunching application 'ch.sudo.cyberduck'...\nApplication 'ch.sudo.cyberduck' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'ch.sudo.cyberduck' was running; will relaunch after installation.",
+  "Quitting application 'ch.sudo.cyberduck'...",
+  "Application 'ch.sudo.cyberduck' did not quit.",
+  "Last quit error: 52:56: execution error: Cyberduck got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'ch.sudo.cyberduck'...",
+  "Application 'ch.sudo.cyberduck' stopped.",
+  "Relaunching application 'ch.sudo.cyberduck'...",
+  "Application 'ch.sudo.cyberduck' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "55823",
+   "path": "/Applications/Cyberduck.app/Contents/MacOS/Cyberduck",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Cyberduck got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Cyberduck got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Scripts/G69SCX94XU.duck.\n/Users/<user>/Library/Application Support/Cyberduck doesn't exist.\nremoving /Users/<user>/Library/Caches/ch.sudo.cyberduck.\nremoving /Users/<user>/Library/Group Containers/G69SCX94XU.duck.\nremoving /Users/<user>/Library/HTTPStorages/ch.sudo.cyberduck.\nremoving /Users/<user>/Library/Logs/Cyberduck.\nremoving /Users/<user>/Library/Preferences/ch.sudo.cyberduck.plist.\n/Users/<user>/Library/Saved Application State/ch.sudo.cyberduck.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:22:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:22:56Z",
+  "restarted": "2026-12-03T12:01:43.099917Z",
+  "software_updated": "2026-12-03T14:22:24Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cyberduck_darwin-2002-100755.json"
+}

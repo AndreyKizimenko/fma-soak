@@ -1,0 +1,125 @@
+{
+ "slug": "elgato-wave-link/darwin",
+ "host": 2002,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T11:50:37",
+ "catalog_version": "3.5.0",
+ "catalog_id": "68c6f7409d30",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T15:50:32Z",
+  "restarted": "2026-12-03T12:01:43.099917Z",
+  "software_updated": "2026-12-03T15:50:03Z"
+ },
+ "pool_slot": 90002,
+ "title_id": 61418,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_blCANn</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.5.0"
+ ],
+ "package_version": "3.5.0",
+ "context_after_install": {
+  "path": "/Applications/Elgato Wave Link.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Elgato Wave Link.app/Contents/MacOS/WaveLinkMacOS",
+  "bundle_id": "com.elgato.WaveLink3",
+  "versions": [
+   "3.5.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "to.WaveLink3* doesn't exist.\n/Users/<user>/Library/Containers/com.elgato.WaveLink* doesn't exist.\n/Users/<user>/Library/Group Containers/group.com.elgato.WaveLink3 doesn't exist.\n/Users/<user>/Library/Group Containers/Y93VXCB8Q5.group.com.corsair.elgato doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.elgato.WaveLink3* doesn't exist.\n/Users/<user>/Library/Logs/ElgatoWaveLink doesn't exist.\n/Users/<user>/Library/Logs/WaveLink doesn't exist.\n/Users/<user>/Library/Preferences/com.elgato.WaveLink3.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.elgato.WaveLink.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_4oGF6z</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "55303"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 208,
+ "open_reinstall_output_tail": "ped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.elgato.WaveLink3' was running; will relaunch after installation.\nQuitting application 'com.elgato.WaveLink3'...\nApplication 'com.elgato.WaveLink3' did not quit.\nLast quit error: 52:56: execution error: Elgato Wave Link got an error: AppleEvent timed out. (-1712)\nStopping application 'com.elgato.WaveLink3'...\nApplication 'com.elgato.WaveLink3' stopped.\nRelaunching application 'com.elgato.WaveLink3'...\nApplication 'com.elgato.WaveLink3' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.elgato.WaveLink3' was running; will relaunch after installation.",
+  "Quitting application 'com.elgato.WaveLink3'...",
+  "Application 'com.elgato.WaveLink3' did not quit.",
+  "Last quit error: 52:56: execution error: Elgato Wave Link got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'com.elgato.WaveLink3'...",
+  "Application 'com.elgato.WaveLink3' stopped.",
+  "Relaunching application 'com.elgato.WaveLink3'...",
+  "Application 'com.elgato.WaveLink3' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "60476",
+   "path": "/Applications/Elgato Wave Link.app/Contents/MacOS/WaveLinkMacOS",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Elgato Wave Link got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Elgato Wave Link got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 33,
+ "second_uninstall_output_tail": "/<user>/Library/Caches/com.elgato.WaveLink3.\n/Users/<user>/Library/Containers/com.elgato.WaveLink* doesn't exist.\nremoving /Users/<user>/Library/Group Containers/group.com.elgato.WaveLink3.\n/Users/<user>/Library/Group Containers/Y93VXCB8Q5.group.com.corsair.elgato doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.elgato.WaveLink3.\n/Users/<user>/Library/Logs/ElgatoWaveLink doesn't exist.\n/Users/<user>/Library/Logs/WaveLink doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.elgato.WaveLink3.plist.\n/Users/<user>/Library/Preferences/com.elgato.WaveLink.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T12:08:13",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T16:08:08Z",
+  "restarted": "2026-12-03T12:01:43.099917Z",
+  "software_updated": "2026-12-03T16:07:30Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/elgato-wave-link_darwin-2002-115037.json"
+}
