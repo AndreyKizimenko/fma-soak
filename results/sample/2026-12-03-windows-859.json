@@ -259,6 +259,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cisco-webex-recorder-and-player_windows-859-110442.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "biscuit/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:21:08",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/biscuit_windows-859-112109.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "browserstacklocal/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T11:31:39",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/browserstacklocal_windows-859-113139.json",
+   "cleanup": "removed"
   }
  ]
 }
