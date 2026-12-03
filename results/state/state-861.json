@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "adobe-acrobat-pro/windows": 27169
+  "avs-media-player/windows": 61386
  },
  "harness_installed": {
-  "adobe-acrobat-pro/windows@861": true
+  "avs-media-player/windows@861": true
  },
  "harness_pins": {}
 }
