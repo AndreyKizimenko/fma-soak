@@ -13,6 +13,10 @@
   {
    "shape": "install",
    "msg": "second install ended as failed_install"
+  },
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 1 item the install created, still there 2975 min later: dir:C:\\Program Files\\QGIS 3.44.15"
   }
  ],
  "host_at_start": {
@@ -36,7 +40,15 @@
     "dir:C:\\Program Files\\QGIS 3.44.15"
    ]
   },
-  "recheck": "1 finding-kind item(s) left; rechecked from 02:24 before reporting"
+  "recheck": {
+   "at": "2026-12-03T03:28:40",
+   "minutes": 2975,
+   "result": "still there: 1",
+   "still": [
+    "dir:C:\\Program Files\\QGIS 3.44.15"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",

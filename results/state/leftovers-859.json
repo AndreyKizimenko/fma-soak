@@ -1,12 +1,14 @@
 {
- "qgis@ltr/windows": {
-  "slug": "qgis@ltr/windows",
+ "3dxware-10/windows": {
+  "slug": "3dxware-10/windows",
   "plat": "windows",
-  "record": "results/soak/2026-12-01/qgis@ltr_windows-859-012114.json",
+  "record": "results/soak/2026-12-03/3dxware-10_windows-859-032910.json",
   "items": [
-   "dir:C:\\Program Files\\QGIS 3.44.15"
+   "service:KMJHidMini",
+   "service:KMJShim",
+   "service:hidgamepad"
   ],
-  "left_at": 1796104447.2142751,
-  "due": 1796106247.2142751
+  "left_at": 1796283377.7711082,
+  "due": 1796285177.7711082
  }
 }
