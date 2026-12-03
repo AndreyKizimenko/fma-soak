@@ -75,6 +75,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/gitkraken_darwin-860-043209.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "pika/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T04:39:03",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/pika_darwin-860-043903.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "druva-insync/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T04:45:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/druva-insync_darwin-860-044536.json",
+   "cleanup": "removed"
   }
  ]
 }
