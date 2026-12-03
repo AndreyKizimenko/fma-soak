@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "fork/windows": 61633
+  "wacom-tablet/windows": 61642
  },
  "harness_installed": {
-  "fork/windows@861": true
+  "wacom-tablet/windows@861": true
  },
  "harness_pins": {}
 }
