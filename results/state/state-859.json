@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "adobe-acrobat-reader/windows": 16681
+  "github-desktop/windows": 20123
  },
  "harness_installed": {
-  "adobe-acrobat-reader/windows@859": true
+  "github-desktop/windows@859": true
  },
  "harness_pins": {}
 }

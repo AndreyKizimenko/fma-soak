@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-03",
+ "platform": "windows",
+ "host": 859,
+ "day_seed": "2026-12-03-windows",
+ "picks": [
+  {
+   "slug": "adobe-acrobat-reader/windows",
+   "why": "priority twice_daily: last cycled 59 h ago",
+   "started": "2026-12-03T03:47:58",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-acrobat-reader_windows-859-034758.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "7-zip/windows",
+   "why": "priority twice_daily: last cycled 56 h ago",
+   "started": "2026-12-03T04:01:37",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/7-zip_windows-859-040137.json",
+   "cleanup": "removed"
+  }
+ ]
+}
