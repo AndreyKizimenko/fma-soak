@@ -315,6 +315,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fontlab_darwin-860-093514.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "grids/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:42:37",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/grids_darwin-860-094237.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "iconjar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:49:38",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/iconjar_darwin-860-094939.json",
+   "cleanup": "removed"
   }
  ]
 }

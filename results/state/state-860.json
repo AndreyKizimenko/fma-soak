@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "grids/darwin": 61279
+  "affinity-publisher/darwin": 61291
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "grids/darwin@860": true
+  "affinity-publisher/darwin@860": true
  },
  "harness_pins": {}
 }
