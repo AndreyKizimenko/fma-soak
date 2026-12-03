@@ -623,7 +623,8 @@ def test_gitops_labels_reach_cached_versions(fid):
     fails with a foreign key error that doesn't name the software."""
     slug, fleet = "qa-g-lbl/darwin", "qa-g-lbl"
     la, lb = "qa-g-lbl-a", "qa-g-lbl-b"
-    if not (ensure_label(la) and ensure_label(lb)):
+    la_id, lb_id = ensure_label(la), ensure_label(lb)
+    if not (la_id and lb_id):
         return False, {"error": "precondition: couldn't create the two labels"}
     publish_and_sync(slug, "QA G Lbl", "1.0.0", unique_fixture("qa-g-lbl-1"))
     rc1, _ = gitops(fleet, fma_yaml((slug, {"labels_include_any": f"[{la}]"})))
@@ -640,7 +641,7 @@ def test_gitops_labels_reach_cached_versions(fid):
         return False, det
     rc3, out3 = gitops(fleet, fma_yaml((slug, {"labels_include_any": f"[{lb}]"})))
     active_labels = [l.get("name") for l in package(tid, gf).get("labels_include_any") or []]
-    s_del, d_del = api("DELETE", f"/labels/{la}")
+    s_del, d_del = api("DELETE", f"/labels/id/{la_id}")  # by ID: Fleet 5 removed DELETE /labels/{name} (410)
     msg = (d_del or {}).get("message", "") + " " + " ".join(e.get("reason", "") for e in (d_del or {}).get("errors") or [])
     det.update({"rc_relabel": rc3, "active_labels": active_labels, "delete_old_label_status": s_del,
                 "delete_message": msg.strip()[:200], "relabel_last": last_line(out3)})
