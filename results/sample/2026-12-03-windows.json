@@ -131,6 +131,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/firefox@esr_windows-861-154454.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "creative-force-kelvin/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T15:55:35",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/creative-force-kelvin_windows-861-155536.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "franz/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:01:15",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/franz_windows-861-160116.json",
+   "cleanup": "removed"
   }
  ]
 }

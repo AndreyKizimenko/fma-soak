@@ -1,0 +1,113 @@
+{
+ "slug": "franz/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T16:01:16",
+ "catalog_version": "5.11.0",
+ "catalog_id": "1c5a8a2da56b",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T20:01:15Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T20:00:39Z"
+ },
+ "title_id": 24841,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Franz for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "5.11.0"
+ ],
+ "package_version": "5.11.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Franz 5.11.0"
+  ],
+  "versions": [
+   "5.11.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 47,
+ "first_uninstall_output_tail": "Removing 'Franz 5.11.0' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\41ea870c-e358-5c9f-80c2-feeb2c3c8132)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\franz\\Uninstall Franz.exe /currentuser /S\n  Uninstall exit code: 0\n  Uninstaller left C:\\Users\\<user>\\AppData\\Local\\Programs\\franz behind; removing it.\n  Running as <host>\\<user>: C:\\WINDOWS\\System32\\cmd.exe /d /c rd /s /q \"C:\\Users\\<user>\\AppData\\Local\\Programs\\franz\"\nFranz removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 47,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Franz for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "2736",
+   "4980",
+   "5016",
+   "7888"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nInstalling Franz for <host>\\<user>\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "5060",
+   "8076",
+   "13068",
+   "15056"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 47,
+ "second_uninstall_output_tail": "Removing 'Franz 5.11.0' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-931869457-683489797-4032596054-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\41ea870c-e358-5c9f-80c2-feeb2c3c8132)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\franz\\Uninstall Franz.exe /currentuser /S\n  Uninstall exit code: 0\n  Uninstaller left C:\\Users\\<user>\\AppData\\Local\\Programs\\franz behind; removing it.\n  Running as <host>\\<user>: C:\\WINDOWS\\System32\\cmd.exe /d /c rd /s /q \"C:\\Users\\<user>\\AppData\\Local\\Programs\\franz\"\nFranz removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T16:12:05",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T20:11:55Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T20:11:31Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/franz_windows-861-160116.json"
+}

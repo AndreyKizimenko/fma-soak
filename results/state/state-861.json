@@ -1,9 +1,8 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "jetbrains-toolbox/windows": 23825
  },
- "harness_installed": {
-  "creative-force-kelvin/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
