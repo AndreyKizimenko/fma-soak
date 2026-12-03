@@ -4682,8 +4682,7 @@
     },
     {
       "app": "securesafe/darwin@860",
-      "before": "2026-12-01T00:00:00",
-      "verdict": "environment (provisional): 6 installs on 860 failed running the pkg's scripts (not a hang; the soak's 30-min window closed first); 860 has a stray pre-soak macFUSE and a receipt-less SecureSafe.app. A clean install on 858 decides; a failure on another host shows up as new",
+      "verdict": "filed #60701: SecureSafe 2.25.4 install fails after ~10 min with 'An error occurred while running scripts from the package' (860 6/6, 858 1/1); leaves SecureSafe.app and macFUSE 5.0.6 with no receipt. Started with the 2.25.4 bump (#60234); 2.25.0 installed fine",
       "added": "2026-12-03"
     },
     {
@@ -4733,6 +4732,17 @@
       "shape": "leftover",
       "msg_contains": "dir:C:\\Program Files\\Tableau",
       "verdict": "not a bug: C:\\Program Files\\Tableau holds only empty Connectors\\ and Drivers\\ folders created at install (live 2026-12-02); no Tableau entry in programs",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "securesafe/darwin",
+      "verdict": "filed #60701: SecureSafe 2.25.4 install fails after ~10 min with 'An error occurred while running scripts from the package' (860 6/6, 858 1/1); leaves SecureSafe.app and macFUSE 5.0.6 with no receipt. Started with the 2.25.4 bump (#60234); 2.25.0 installed fine",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "spyder/windows@862",
+      "before": "2026-12-04T00:00:00",
+      "verdict": "environment: 862's pre-existing Spyder copy is broken (both installs over it exit 2, and its uninstaller returns 0 without removing it). On clean host 635 the same 6.1.8 installed (exit 0) and uninstalled fully (no programs row, C:\\ProgramData\\spyder-6 gone), 2026-12-03",
       "added": "2026-12-03"
     }
   ]
