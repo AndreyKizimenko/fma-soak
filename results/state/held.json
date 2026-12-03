@@ -2,7 +2,12 @@
  "first_seen": {
   "leftover herdr/darwin@860": "2026-11-24T15:32:22",
   "leftover securesafe/darwin@860": "2026-11-30T19:53:15",
-  "leftover spyder/windows@862": "2026-12-03T07:58:02"
+  "leftover spyder/windows@862": "2026-12-03T07:58:02",
+  "leftover elgato-control-center/darwin@860": "2026-12-03T12:40:46",
+  "leftover gdevelop/windows@861": "2026-12-03T12:40:46",
+  "leftover cinc/windows@862": "2026-12-03T12:40:46",
+  "leftover postgres-app/darwin@865": "2026-12-03T12:40:46",
+  "leftover microsoft-dotnet-sdk-10/windows@859": "2026-12-03T12:40:46"
  },
  "last_digest": "2026-12-03"
 }
