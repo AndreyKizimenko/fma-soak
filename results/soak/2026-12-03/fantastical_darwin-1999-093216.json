@@ -1,0 +1,122 @@
+{
+ "slug": "fantastical/darwin",
+ "host": 1999,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:32:16",
+ "catalog_version": "4.2.5",
+ "catalog_id": "907bb3c17134",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:32:16Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T13:31:32Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 61259,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 32,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.2.5"
+ ],
+ "package_version": "4.2.5",
+ "context_after_install": {
+  "path": "/Applications/Fantastical.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Fantastical.app/Contents/MacOS/Fantastical",
+  "bundle_id": "com.flexibits.fantastical2.mac",
+  "versions": [
+   "4.2.5"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "rs/<user>/Library/Application Scripts/*.com.flexibits.fantastical* doesn't exist.\nremoving /Users/<user>/Library/Application Scripts/com.flexibits.fantastical2.mac.FantasticalWidgets.\n/Users/<user>/Library/Application Scripts/com.flexibits.fbcaldav.* doesn't exist.\nremoving /Users/<user>/Library/Containers/com.flexibits.fantastical2.mac.FantasticalWidgets.\n/Users/<user>/Library/Containers/com.flexibits.fbcaldav.* doesn't exist.\n/Users/<user>/Library/Group Containers/*.com.flexibits.fantastical*.mac doesn't exist.\n/Users/<user>/Library/Preferences/com.flexibits.fantastical.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 32,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "68778"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 155,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.flexibits.fantastical2.mac' was running; will relaunch after installation.\nQuitting application 'com.flexibits.fantastical2.mac'...\nApplication 'com.flexibits.fantastical2.mac' did not quit.\nLast quit error: 52:56: execution error: Fantastical got an error: AppleEvent timed out. (-1712)\nStopping application 'com.flexibits.fantastical2.mac'...\nApplication 'com.flexibits.fantastical2.mac' stopped.\nRelaunching application 'com.flexibits.fantastical2.mac'...\nApplication 'com.flexibits.fantastical2.mac' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.flexibits.fantastical2.mac' was running; will relaunch after installation.",
+  "Quitting application 'com.flexibits.fantastical2.mac'...",
+  "Application 'com.flexibits.fantastical2.mac' did not quit.",
+  "Last quit error: 52:56: execution error: Fantastical got an error: AppleEvent timed out. (-1712)",
+  "Stopping application 'com.flexibits.fantastical2.mac'...",
+  "Application 'com.flexibits.fantastical2.mac' stopped.",
+  "Relaunching application 'com.flexibits.fantastical2.mac'...",
+  "Application 'com.flexibits.fantastical2.mac' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "73229",
+   "path": "/Applications/Fantastical.app/Contents/MacOS/Fantastical",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Fantastical got an error: AppleEvent timed out. (-1712)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Fantastical got an error: AppleEvent timed out. (-1712))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "ac.FantasticalWidgets.\nremoving /Users/<user>/Library/Application Scripts/com.flexibits.fantastical2.mac.\n/Users/<user>/Library/Application Scripts/com.flexibits.fbcaldav.* doesn't exist.\nremoving /Users/<user>/Library/Containers/com.flexibits.fantastical2.mac.FantasticalWidgets.\nremoving /Users/<user>/Library/Containers/com.flexibits.fantastical2.mac.\n/Users/<user>/Library/Containers/com.flexibits.fbcaldav.* doesn't exist.\nremoving /Users/<user>/Library/Group Containers/85C27NK92C.com.flexibits.fantastical2.mac.\n/Users/<user>/Library/Preferences/com.flexibits.fantastical.plist doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:46:00",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:45:52Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T13:45:28Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fantastical_darwin-1999-093216.json"
+}

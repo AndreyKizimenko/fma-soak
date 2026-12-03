@@ -1,0 +1,139 @@
+{
+ "slug": "druva-insync@govcloud/darwin",
+ "host": 1999,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:06:31",
+ "catalog_version": "8.1.9",
+ "catalog_id": "aaec95f7bcf6",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:06:24Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T12:16:33Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 61248,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 7,
+  "left": 1,
+  "items": {
+   "data": [
+    "/Users/<user>/Library/Preferences/com.druva.inSync.plist"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 108,
+ "first_install_output_tail": "/key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Druva inSync\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.1.9"
+ ],
+ "package_version": "8.1.9",
+ "context_after_install": {
+  "path": "/Applications/Druva inSync.app",
+  "bundle": "0:0 0755",
+  "executable": "0:0 0755",
+  "exe": "/Applications/Druva inSync.app/Contents/MacOS/inSync",
+  "bundle_id": "com.druva.inSync",
+  "versions": [
+   "8.1.9"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Druva inSync.app\" 2>/dev/null || :\nForgot package 'com.druva.inSync.pkg' on '/'.\n/Users/<user>/Library/Application Support/Druva doesn't exist.\nremoving /Users/<user>/Library/Application Support/inSync.\n/Users/<user>/Library/Caches/com.druva.inSyncClient doesn't exist.\n/Users/<user>/Library/Logs/Druva doesn't exist.\n/Users/<user>/Library/Preferences/com.druva.inSyncClient.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.druva.inSyncClient.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 124,
+ "second_install_output_tail": "isk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\ninstaller: Package name is Druva inSync\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "18343",
+   "18345",
+   "20384",
+   "20435"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 139,
+ "open_reinstall_output_tail": "tially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.druva.inSyncClient' was running; will relaunch after installation.\nQuitting application 'com.druva.inSyncClient'...\nApplication 'com.druva.inSyncClient' quit successfully.\ninstaller: Package name is Druva inSync\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.druva.inSyncClient'...\nApplication 'com.druva.inSyncClient' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.druva.inSyncClient' was running; will relaunch after installation.",
+  "Quitting application 'com.druva.inSyncClient'...",
+  "Application 'com.druva.inSyncClient' quit successfully.",
+  "Relaunching application 'com.druva.inSyncClient'...",
+  "Application 'com.druva.inSyncClient' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "25656",
+   "path": "/Applications/Druva inSync.app/Contents/MacOS/inSyncDecommission",
+   "on_disk": "1"
+  },
+  {
+   "pid": "25658",
+   "path": "/Applications/Druva inSync.app/Contents/MacOS/inSyncUpgradeDaemon",
+   "on_disk": "1"
+  },
+  {
+   "pid": "27803",
+   "path": "/Applications/Druva inSync.app/Contents/MacOS/inSyncUpgrade",
+   "on_disk": "1"
+  },
+  {
+   "pid": "27855",
+   "path": "/Applications/Druva inSync.app/Contents/MacOS/inSync",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "\"s|^|/Applications/|\" | grep '\\.app$' | tr '\\\\n' '\\\\0' | /usr/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Druva inSync.app\" 2>/dev/null || :\nForgot package 'com.druva.inSync.pkg' on '/'.\n/Users/<user>/Library/Application Support/Druva doesn't exist.\nremoving /Users/<user>/Library/Application Support/inSync.\n/Users/<user>/Library/Caches/com.druva.inSyncClient doesn't exist.\n/Users/<user>/Library/Logs/Druva doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.druva.inSyncClient.plist.\n/Users/<user>/Library/Saved Application State/com.druva.inSyncClient.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:22:10",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:22:08Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T13:21:38Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/druva-insync@govcloud_darwin-1999-090631.json"
+}

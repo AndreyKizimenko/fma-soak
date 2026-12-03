@@ -1,0 +1,31 @@
+{
+ "slug": "ableton-live-suite/darwin",
+ "host": 1999,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T08:42:05",
+ "catalog_version": "12.4.16",
+ "catalog_id": "284cd3f7aa81",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 502: error code: 502\n"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T12:42:01Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T12:16:33Z"
+ },
+ "pool_slot": 90003,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-12-03T09:06:17",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:06:16Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T12:16:33Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ableton-live-suite_darwin-1999-084205.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ableton-live-suite_darwin-1999-081735.json"
+}

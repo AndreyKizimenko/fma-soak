@@ -1,0 +1,119 @@
+{
+ "slug": "comet/darwin",
+ "host": 1999,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T11:51:36",
+ "catalog_version": "157.0.8103.366",
+ "catalog_id": "f82b50a6cd95",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T15:51:36Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T15:50:50Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 61422,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "158.0.8127.280"
+ ],
+ "package_version": "157.0.8103.366",
+ "context_after_install": {
+  "path": "/Applications/Comet.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Comet.app/Contents/MacOS/Comet",
+  "bundle_id": "ai.perplexity.comet",
+  "versions": [
+   "158.0.8127.280"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "\n/Users/<user>/Library/Caches/ai.perplexity.CometUpdater doesn't exist.\n/Users/<user>/Library/Caches/Comet doesn't exist.\n/Users/<user>/Library/HTTPStorages/ai.perplexity.CometUpdater doesn't exist.\n/Users/<user>/Library/HTTPStorages/ai.perplexity.CometUpdater.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/CometUpdater-*.ips doesn't exist.\n/Users/<user>/Library/Preferences/ai.perplexity.comet.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/ai.perplexity.comet.savedState doesn't exist.\n/Users/<user>/Library/WebKit/ai.perplexity.comet doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 63,
+ "second_install_output_tail": "y>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_fDum89</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "59192"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 64,
+ "open_reinstall_output_tail": "dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'ai.perplexity.comet' was running; will relaunch after installation.\nQuitting application 'ai.perplexity.comet'...\nApplication 'ai.perplexity.comet' quit successfully.\nRelaunching application 'ai.perplexity.comet'...\nApplication 'ai.perplexity.comet' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'ai.perplexity.comet' was running; will relaunch after installation.",
+  "Quitting application 'ai.perplexity.comet'...",
+  "Application 'ai.perplexity.comet' quit successfully.",
+  "Relaunching application 'ai.perplexity.comet'...",
+  "Application 'ai.perplexity.comet' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "61285",
+   "path": "/Applications/Comet.app/Contents/MacOS/Comet",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 17,
+ "second_uninstall_output_tail": "n't exist.\n/Users/<user>/Library/Caches/ai.perplexity.CometUpdater doesn't exist.\nremoving /Users/<user>/Library/Caches/Comet.\n/Users/<user>/Library/HTTPStorages/ai.perplexity.CometUpdater doesn't exist.\n/Users/<user>/Library/HTTPStorages/ai.perplexity.CometUpdater.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/DiagnosticReports/CometUpdater-*.ips doesn't exist.\nremoving /Users/<user>/Library/Preferences/ai.perplexity.comet.plist.\n/Users/<user>/Library/Saved Application State/ai.perplexity.comet.savedState doesn't exist.\n/Users/<user>/Library/WebKit/ai.perplexity.comet doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T12:05:07",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T16:05:04Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T16:04:45Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/comet_darwin-1999-115136.json"
+}

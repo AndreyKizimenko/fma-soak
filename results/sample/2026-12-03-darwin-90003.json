@@ -163,6 +163,126 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sc-menu_darwin-1997-071357.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-powerpoint/darwin",
+   "why": "priority daily: last cycled 66 h ago",
+   "started": "2026-12-03T07:59:23",
+   "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-03T11:56:56.902541Z)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-powerpoint_darwin-1999-075923.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "ableton-live-suite/darwin",
+   "why": "validator blind spot (validator skips its version check)",
+   "started": "2026-12-03T08:17:35",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/ableton-live-suite_darwin-1999-084205.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "druva-insync@govcloud/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:06:30",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/druva-insync@govcloud_darwin-1999-090631.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "slack/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T09:22:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slack_darwin-1999-092214.json",
+   "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "fantastical/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:32:16",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fantastical_darwin-1999-093216.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "fing/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:46:05",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fing_darwin-1999-094605.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "viscosity/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:00:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/viscosity_darwin-1999-100051.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "virtualbuddy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:10:23",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/virtualbuddy_darwin-1999-101023.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vivaldi/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:21:05",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vivaldi_darwin-1999-102106.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "unity-hub/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:34:06",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/unity-hub_darwin-1999-103406.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "upscayl/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:45:24",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/upscayl_darwin-1999-104525.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tabby/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:56:25",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/tabby_darwin-1999-105626.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "balenaetcher/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:07:23",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/balenaetcher_darwin-1999-110723.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-pro/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T11:18:06",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-acrobat-pro_darwin-1999-113601.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "comet/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:51:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/comet_darwin-1999-115136.json",
+   "cleanup": "removed"
   }
  ]
 }

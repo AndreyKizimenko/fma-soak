@@ -1,0 +1,117 @@
+{
+ "slug": "slack/darwin",
+ "host": 1999,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:22:14",
+ "catalog_version": "4.53.292",
+ "catalog_id": "fb032658c548",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:22:08Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T13:21:38Z"
+ },
+ "pool_slot": 90003,
+ "title_id": 12956,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Slack-4.53.292-macOS\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.53.292"
+ ],
+ "package_version": "4.53.292",
+ "context_after_install": {
+  "path": "/Applications/Slack.app",
+  "bundle": "0:80 0775",
+  "executable": "0:80 0775",
+  "exe": "/Applications/Slack.app/Contents/MacOS/Slack",
+  "bundle_id": "com.tinyspeck.slackmacgap",
+  "versions": [
+   "4.53.292"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "er>/Library/Group Containers/*.com.tinyspeck.slackmacgap doesn't exist.\n/Users/<user>/Library/Group Containers/*.slack doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.tinyspeck.slackmacgap* doesn't exist.\n/Users/<user>/Library/Logs/Slack doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.tinyspeck.slackmacgap.ShipIt.*.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tinyspeck.slackmacgap* doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tinyspeck.slackmacgap.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.tinyspeck.slackmacgap doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Slack-4.53.292-macOS\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "48385"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.tinyspeck.slackmacgap' was running; will relaunch after installation.\nQuitting application 'com.tinyspeck.slackmacgap'...\nApplication 'com.tinyspeck.slackmacgap' quit successfully.\ninstaller: Package name is Slack-4.53.292-macOS\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.tinyspeck.slackmacgap'...\nApplication 'com.tinyspeck.slackmacgap' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.tinyspeck.slackmacgap' was running; will relaunch after installation.",
+  "Quitting application 'com.tinyspeck.slackmacgap'...",
+  "Application 'com.tinyspeck.slackmacgap' quit successfully.",
+  "Relaunching application 'com.tinyspeck.slackmacgap'...",
+  "Application 'com.tinyspeck.slackmacgap' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "49594",
+   "path": "/Applications/Slack.app/Contents/MacOS/Slack",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "er>/Library/Group Containers/*.com.tinyspeck.slackmacgap doesn't exist.\n/Users/<user>/Library/Group Containers/*.slack doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.tinyspeck.slackmacgap* doesn't exist.\n/Users/<user>/Library/Logs/Slack doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.tinyspeck.slackmacgap.ShipIt.*.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.tinyspeck.slackmacgap.plist.\n/Users/<user>/Library/Saved Application State/com.tinyspeck.slackmacgap.savedState doesn't exist.\n/Users/<user>/Library/WebKit/com.tinyspeck.slackmacgap doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:32:14",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:32:08Z",
+  "restarted": "2026-12-03T11:56:56.902541Z",
+  "software_updated": "2026-12-03T13:31:32Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slack_darwin-1999-092214.json"
+}
