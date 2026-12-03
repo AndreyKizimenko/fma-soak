@@ -1,0 +1,122 @@
+{
+ "slug": "scribus/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:45:15",
+ "catalog_version": "1.6.7",
+ "catalog_id": "96c942ff0fcc",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:45:04Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:44:30Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61336,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_QSSkva</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.6.7"
+ ],
+ "package_version": "1.6.7",
+ "context_after_install": {
+  "path": "/Applications/Scribus.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Scribus.app/Contents/MacOS/Scribus",
+  "bundle_id": "net.scribus",
+  "versions": [
+   "1.6.7"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/Scribus doesn't exist.\n/Users/<user>/Library/Preferences/Scribus doesn't exist.\n/Users/<user>/Library/Saved Application State/net.scribus.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 141,
+ "second_install_output_tail": "Installing software...\nSuccess\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_XR3azO</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "24403"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "\t<string>/private/tmp/dmg_mount_u3RTl7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'net.scribus' was running; will relaunch after installation.\nQuitting application 'net.scribus'...\nApplication 'net.scribus' did not quit.\nLast quit error: 52:56: execution error: Scribus got an error: User canceled. (-128)\nStopping application 'net.scribus'...\nApplication 'net.scribus' stopped.\nRelaunching application 'net.scribus'...\nApplication 'net.scribus' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'net.scribus' was running; will relaunch after installation.",
+  "Quitting application 'net.scribus'...",
+  "Application 'net.scribus' did not quit.",
+  "Last quit error: 52:56: execution error: Scribus got an error: User canceled. (-128)",
+  "Stopping application 'net.scribus'...",
+  "Application 'net.scribus' stopped.",
+  "Relaunching application 'net.scribus'...",
+  "Application 'net.scribus' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "26046",
+   "path": "/Applications/Scribus.app/Contents/MacOS/Scribus",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Scribus got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Scribus got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/Scribus.\nremoving /Users/<user>/Library/Preferences/Scribus.\n/Users/<user>/Library/Saved Application State/net.scribus.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:59:47",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:59:44Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:59:04Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/scribus_darwin-2001-104515.json"
+}

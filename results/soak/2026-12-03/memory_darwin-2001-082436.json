@@ -1,0 +1,119 @@
+{
+ "slug": "memory/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T08:24:36",
+ "catalog_version": "2023.11",
+ "catalog_id": "52b57e5cb08f",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T12:24:32Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T12:23:43Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61234,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2023.11"
+ ],
+ "package_version": "2023.11",
+ "context_after_install": {
+  "path": "/Applications/Memory.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Memory.app/Contents/MacOS/Memory",
+  "bundle_id": "com.timeapp.devlpmp.Timely-Mac-Tracker",
+  "versions": [
+   "2023.11"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/Memory doesn't exist.\n/Users/<user>/Library/Caches/com.timeapp.devlpmp.Timely-Mac-Tracker doesn't exist.\n/Users/<user>/Library/Logs/Memory doesn't exist.\n/Users/<user>/Library/Preferences/com.timeapp.devlpmp.Timely-Mac-Tracker.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "59546"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.timeapp.devlpmp.Timely-Mac-Tracker' was running; will relaunch after installation.\nQuitting application 'com.timeapp.devlpmp.Timely-Mac-Tracker'...\nApplication 'com.timeapp.devlpmp.Timely-Mac-Tracker' quit successfully.\nRelaunching application 'com.timeapp.devlpmp.Timely-Mac-Tracker'...\nApplication 'com.timeapp.devlpmp.Timely-Mac-Tracker' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.timeapp.devlpmp.Timely-Mac-Tracker' was running; will relaunch after installation.",
+  "Quitting application 'com.timeapp.devlpmp.Timely-Mac-Tracker'...",
+  "Application 'com.timeapp.devlpmp.Timely-Mac-Tracker' quit successfully.",
+  "Relaunching application 'com.timeapp.devlpmp.Timely-Mac-Tracker'...",
+  "Application 'com.timeapp.devlpmp.Timely-Mac-Tracker' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "60500",
+   "path": "/Applications/Memory.app/Contents/MacOS/Memory",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/Memory.\nremoving /Users/<user>/Library/Caches/com.timeapp.devlpmp.Timely-Mac-Tracker.\nremoving /Users/<user>/Library/Logs/Memory.\nremoving /Users/<user>/Library/Preferences/com.timeapp.devlpmp.Timely-Mac-Tracker.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T08:35:34",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:35:34Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T12:35:02Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/memory_darwin-2001-082436.json"
+}

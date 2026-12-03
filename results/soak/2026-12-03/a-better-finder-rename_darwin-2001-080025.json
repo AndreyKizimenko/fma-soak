@@ -1,0 +1,121 @@
+{
+ "slug": "a-better-finder-rename/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T08:00:25",
+ "catalog_version": "12.36",
+ "catalog_id": "ac41aa199586",
+ "findings": [],
+ "host_at_start": {
+  "status": "offline",
+  "seen": "2026-12-03T11:59:23Z",
+  "restarted": "0001-01-01T00:00:00Z",
+  "software_updated": "2026-12-03T11:58:07Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61218,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "y>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_AovRXq</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "12.36"
+ ],
+ "package_version": "12.36",
+ "context_after_install": {
+  "path": "/Applications/A Better Finder Rename 12.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/A Better Finder Rename 12.app/Contents/MacOS/A Better Finder Rename 12",
+  "bundle_id": "net.publicspace.abfr12",
+  "versions": [
+   "12.36"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Rename 12 doesn't exist.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/net.publicspace.abfr12.help* doesn't exist.\n/Users/<user>/Library/Caches/net.publicspace.abfr* doesn't exist.\n/Users/<user>/Library/Cookies/net.publicspace.abfr*.binarycookies doesn't exist.\n/Users/<user>/Library/HTTPStorages/net.publicspace.abfr* doesn't exist.\n/Users/<user>/Library/HTTPStorages/net.publicspace.abfr*.binarycookies doesn't exist.\n/Users/<user>/Library/Preferences/net.publicspace.abfr*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/net.publicspace.abfr*.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "16729"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "ontent-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'net.publicspace.abfr12' was running; will relaunch after installation.\nQuitting application 'net.publicspace.abfr12'...\nApplication 'net.publicspace.abfr12' quit successfully.\nRelaunching application 'net.publicspace.abfr12'...\nApplication 'net.publicspace.abfr12' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'net.publicspace.abfr12' was running; will relaunch after installation.",
+  "Quitting application 'net.publicspace.abfr12'...",
+  "Application 'net.publicspace.abfr12' quit successfully.",
+  "Relaunching application 'net.publicspace.abfr12'...",
+  "Application 'net.publicspace.abfr12' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "17576",
+   "path": "/Applications/A Better Finder Rename 12.app/Contents/MacOS/A Better Finder Rename 12",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "n Support/A Better Finder Rename 12.\n/Users/<user>/Library/Caches/com.apple.helpd/Generated/net.publicspace.abfr12.help* doesn't exist.\nremoving /Users/<user>/Library/Caches/net.publicspace.abfr12.\n/Users/<user>/Library/Cookies/net.publicspace.abfr*.binarycookies doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/net.publicspace.abfr12.\n/Users/<user>/Library/HTTPStorages/net.publicspace.abfr*.binarycookies doesn't exist.\nremoving /Users/<user>/Library/Preferences/net.publicspace.abfr12.plist.\n/Users/<user>/Library/Saved Application State/net.publicspace.abfr*.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T08:11:41",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:11:31Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T12:11:09Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-12-03T11:56:26.276219Z"
+ ],
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/a-better-finder-rename_darwin-2001-080025.json"
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "avast-secure-browser/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T11:49:43",
+ "catalog_version": "150.0.7646.188",
+ "catalog_id": "181d79cfa1f2",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T15:49:36Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T15:49:07Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 17587,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 5,
+  "left": 2,
+  "items": {
+   "data": [
+    "/Users/<user>/Library/Application Support/AvastSecureBrowser",
+    "/Users/<user>/Library/Caches/AvastSecureBrowser"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Avast Secure Browser\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "151.0.7679.170"
+ ],
+ "package_version": "150.0.7646.188",
+ "context_after_install": {
+  "path": "/Applications/Avast Secure Browser.app",
+  "bundle": "0:80 0775",
+  "executable": "0:80 0775",
+  "exe": "/Applications/Avast Secure Browser.app/Contents/MacOS/Avast Secure Browser",
+  "bundle_id": "com.avast.browser",
+  "versions": [
+   "151.0.7679.170"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 47,
+ "first_uninstall_output_tail": "| /usr/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Avast Secure Browser.app/Contents\" 2>/dev/null || :\nForgot package 'com.avast.browser' on '/'.\n/Users/<user>/Library/Application Support/AVAST Software/Browser doesn't exist.\n/Users/<user>/Library/Caches/AVAST Software/Browser doesn't exist.\n/Users/<user>/Library/Caches/com.avast.browser doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.avast.AvastSecureBrowser.plist.\nremoving /Users/<user>/Library/Preferences/com.avast.browser.plist.\n/Users/<user>/Library/Saved Application State/com.avast.browser.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Avast Secure Browser\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "39405"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "ch after installation.\nQuitting application 'com.avast.browser'...\nApplication 'com.avast.browser' did not quit.\nLast quit error: 52:56: execution error: Avast Secure Browser got an error: Application isn\u2019t running. (-600)\nStopping application 'com.avast.browser'...\nApplication 'com.avast.browser' didn't stop; forcing it to quit.\nApplication 'com.avast.browser' stopped.\ninstaller: Package name is Avast Secure Browser\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.avast.browser'...\nApplication 'com.avast.browser' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.avast.browser' was running; will relaunch after installation.",
+  "Quitting application 'com.avast.browser'...",
+  "Application 'com.avast.browser' did not quit.",
+  "Last quit error: 52:56: execution error: Avast Secure Browser got an error: Application isn\u2019t running. (-600)",
+  "Stopping application 'com.avast.browser'...",
+  "Application 'com.avast.browser' didn't stop; forcing it to quit.",
+  "Application 'com.avast.browser' stopped.",
+  "Relaunching application 'com.avast.browser'...",
+  "Application 'com.avast.browser' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "46039",
+   "path": "/Applications/Avast Secure Browser.app/Contents/MacOS/Avast Secure Browser",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Avast Secure Browser got an error: Application isn\u2019t running. (-600)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Avast Secure Browser got an error: Application isn\u2019t running. (-600))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "r/bin/xargs -0 -- /bin/rm -rf\nrmdir -p \"/Applications/Avast Secure Browser.app/Contents\" 2>/dev/null || :\nForgot package 'com.avast.browser' on '/'.\n/Users/<user>/Library/Application Support/AVAST Software/Browser doesn't exist.\n/Users/<user>/Library/Caches/AVAST Software/Browser doesn't exist.\n/Users/<user>/Library/Caches/com.avast.browser doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.avast.AvastSecureBrowser.plist.\n/Users/<user>/Library/Preferences/com.avast.browser.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.avast.browser.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T12:03:41",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T16:03:36Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T16:03:19Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/avast-secure-browser_darwin-2001-114943.json"
+}

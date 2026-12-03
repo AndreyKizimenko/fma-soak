@@ -1,0 +1,119 @@
+{
+ "slug": "timing/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:33:40",
+ "catalog_version": "2026.6.1",
+ "catalog_id": "30ef81a10368",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:33:28Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:33:05Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61324,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 47,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.7"
+ ],
+ "package_version": "2026.7",
+ "context_after_install": {
+  "path": "/Applications/Timing.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Timing.app/Contents/MacOS/Timing",
+  "bundle_id": "info.eurocomp.Timing2",
+  "versions": [
+   "2026.7"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "n't exist.\n/Users/<user>/Library/Caches/info.eurocomp.TimingHelper.InfoExtractorService doesn't exist.\n/Users/<user>/Library/HTTPStorages/info.eurocomp.Timing2 doesn't exist.\n/Users/<user>/Library/HTTPStorages/info.eurocomp.TimingHelper doesn't exist.\n/Users/<user>/Library/Preferences/info.eurocomp.Timing2.fallback.plist doesn't exist.\n/Users/<user>/Library/Preferences/info.eurocomp.Timing2.plist doesn't exist.\n/Users/<user>/Library/Preferences/info.eurocomp.TimingHelper.InfoExtractorService.plist doesn't exist.\n/Users/<user>/Library/Preferences/info.eurocomp.TimingHelper.plist doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "98797"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'info.eurocomp.Timing2' was running; will relaunch after installation.\nQuitting application 'info.eurocomp.Timing2'...\nApplication 'info.eurocomp.Timing2' quit successfully.\nRelaunching application 'info.eurocomp.Timing2'...\nApplication 'info.eurocomp.Timing2' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'info.eurocomp.Timing2' was running; will relaunch after installation.",
+  "Quitting application 'info.eurocomp.Timing2'...",
+  "Application 'info.eurocomp.Timing2' quit successfully.",
+  "Relaunching application 'info.eurocomp.Timing2'...",
+  "Application 'info.eurocomp.Timing2' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "99722",
+   "path": "/Applications/Timing.app/Contents/MacOS/Timing",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "brary/Caches/info.eurocomp.TimingHelper.\nremoving /Users/<user>/Library/Caches/info.eurocomp.TimingHelper.InfoExtractorService.\nremoving /Users/<user>/Library/HTTPStorages/info.eurocomp.Timing2.\nremoving /Users/<user>/Library/HTTPStorages/info.eurocomp.TimingHelper.\nremoving /Users/<user>/Library/Preferences/info.eurocomp.Timing2.fallback.plist.\nremoving /Users/<user>/Library/Preferences/info.eurocomp.Timing2.plist.\n/Users/<user>/Library/Preferences/info.eurocomp.TimingHelper.InfoExtractorService.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/info.eurocomp.TimingHelper.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:45:12",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:45:04Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:44:30Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/timing_darwin-2001-103340.json"
+}

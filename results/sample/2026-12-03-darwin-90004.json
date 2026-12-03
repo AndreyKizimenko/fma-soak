@@ -163,6 +163,166 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slab_darwin-1995-072124.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "a-better-finder-rename/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T08:00:24",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/a-better-finder-rename_darwin-2001-080025.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "session/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T08:11:52",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/session_darwin-2001-081152.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "memory/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T08:24:36",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/memory_darwin-2001-082436.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "sequel-ace/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T08:35:45",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/sequel-ace_darwin-2001-083545.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "shortcat/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T08:50:13",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/shortcat_darwin-2001-085013.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "redis-pro/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:01:12",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/redis-pro_darwin-2001-090112.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "rive/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:14:37",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/rive_darwin-2001-091437.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "popsql/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:27:22",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/popsql_darwin-2001-092723.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "popchar/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:37:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/popchar_darwin-2001-093716.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bluewallet/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:47:30",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/bluewallet_darwin-2001-094730.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tiles/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:58:51",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/tiles_darwin-2001-095851.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "geekbench/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:09:29",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/geekbench_darwin-2001-100929.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "bitrix24/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T10:21:14",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/bitrix24_darwin-2001-102115.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "timing/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:33:40",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/timing_darwin-2001-103340.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "scribus/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:45:15",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/scribus_darwin-2001-104515.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vuescan/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T10:59:50",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vuescan_darwin-2001-105950.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "smartsheet/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:14:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/smartsheet_darwin-2001-111410.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "axure-rp/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:29:16",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/axure-rp_darwin-2001-112916.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "balsamiq-wireframes/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:39:25",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/balsamiq-wireframes_darwin-2001-113925.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "avast-secure-browser/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:49:42",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/avast-secure-browser_darwin-2001-114943.json",
+   "cleanup": "removed"
   }
  ]
 }

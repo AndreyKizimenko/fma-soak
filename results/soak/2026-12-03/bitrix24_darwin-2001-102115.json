@@ -1,0 +1,117 @@
+{
+ "slug": "bitrix24/darwin",
+ "host": 2001,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:21:15",
+ "catalog_version": "24.0.37",
+ "catalog_id": "a0de02895120",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:21:04Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:20:50Z"
+ },
+ "pool_slot": 90004,
+ "title_id": 61315,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_map</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "24.0.37"
+ ],
+ "package_version": "24.0.37",
+ "context_after_install": {
+  "path": "/Applications/Bitrix24.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Bitrix24.app/Contents/MacOS/Bitrix24",
+  "bundle_id": "com.bitrixsoft.bitrix24desktop",
+  "versions": [
+   "24.0.37"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/.bxd doesn't exist.\n/Users/<user>/Library/Application Scripts/com.bitrixsoft.bitrix24desktop doesn't exist.\nremoving /Users/<user>/Library/Application Scripts/com.bitrixsoft.bitrix24desktop.finder-ext.\nremoving /Users/<user>/Library/Containers/com.bitrixsoft.bitrix24desktop.finder-ext.\n/Users/<user>/Library/Group Containers/com.bitrixsoft.bitrix24desktop doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.bitrixsoft.bitrix24desktop doesn't exist.\n/Users/<user>/Library/Preferences/com.bitrixsoft.bitrix24desktop* doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "y>\n\t\t\t<string>/dev/disk5s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_167Uzj</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_HFS</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "76362"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 62,
+ "open_reinstall_output_tail": "tion_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>Apple_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.bitrixsoft.bitrix24desktop' was running; will relaunch after installation.\nQuitting application 'com.bitrixsoft.bitrix24desktop'...\nApplication 'com.bitrixsoft.bitrix24desktop' quit successfully.\nRelaunching application 'com.bitrixsoft.bitrix24desktop'...\nApplication 'com.bitrixsoft.bitrix24desktop' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.bitrixsoft.bitrix24desktop' was running; will relaunch after installation.",
+  "Quitting application 'com.bitrixsoft.bitrix24desktop'...",
+  "Application 'com.bitrixsoft.bitrix24desktop' quit successfully.",
+  "Relaunching application 'com.bitrixsoft.bitrix24desktop'...",
+  "Application 'com.bitrixsoft.bitrix24desktop' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "78263",
+   "path": "/Applications/Bitrix24.app/Contents/MacOS/Bitrix24",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/.bxd.\n/Users/<user>/Library/Application Scripts/com.bitrixsoft.bitrix24desktop doesn't exist.\nremoving /Users/<user>/Library/Application Scripts/com.bitrixsoft.bitrix24desktop.finder-ext.\nremoving /Users/<user>/Library/Containers/com.bitrixsoft.bitrix24desktop.finder-ext.\n/Users/<user>/Library/Group Containers/com.bitrixsoft.bitrix24desktop doesn't exist.\nremoving /Users/<user>/Library/HTTPStorages/com.bitrixsoft.bitrix24desktop.\nremoving /Users/<user>/Library/Preferences/com.bitrixsoft.bitrix24desktop.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:33:37",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:33:28Z",
+  "restarted": "2026-12-03T11:56:26.276219Z",
+  "software_updated": "2026-12-03T14:33:05Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/bitrix24_darwin-2001-102115.json"
+}
