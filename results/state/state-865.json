@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "adobe-creative-cloud/darwin": 60821
+  "microsoft-teams/darwin": 13120
  },
  "harness_installed": {
-  "adobe-creative-cloud/darwin@865": true
+  "microsoft-teams/darwin@865": true
  },
  "harness_pins": {}
 }
