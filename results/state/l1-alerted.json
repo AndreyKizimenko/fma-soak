@@ -14,15 +14,8 @@
   "test_script_only_refresh: FAIL"
  ],
  "rc": [
-  "test_admin_script_edit_kept: FAIL",
-  "test_gitops_adds_fma: FAIL",
-  "test_gitops_patch_and_install_policy_same_slug: FAIL",
   "test_gitops_variant_swap_keeps_install_automation: FAIL",
-  "test_newest_version_active: FAIL",
-  "test_patch_policy_follows_promotion: FAIL",
-  "test_pin_holds_on_new_release: FAIL",
-  "test_pin_moves_patch_policy: FAIL",
-  "test_pin_uncached_version_rejected: FAIL",
-  "test_script_only_refresh: FAIL"
+  "test_pinned_script_refresh: PASS (was failing for #53009: retest it)",
+  "test_unsatisfiable_caret_rejected: PASS (was failing for #53008: retest it)"
  ]
 }
