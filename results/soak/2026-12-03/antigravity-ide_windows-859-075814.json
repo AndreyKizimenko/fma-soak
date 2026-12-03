@@ -1,0 +1,128 @@
+{
+ "slug": "antigravity-ide/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:58:14",
+ "catalog_version": "2.9.0",
+ "catalog_id": "13402fcd219e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:58:11Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T11:48:02Z"
+ },
+ "title_id": 61213,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 288,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstalling Antigravity IDE for <host>\\<user>\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.9.0"
+ ],
+ "package_version": "2.9.0",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE\\"
+  ],
+  "names": [
+   "Antigravity IDE (User)"
+  ],
+  "versions": [
+   "2.9.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 91,
+ "first_uninstall_output_tail": "rosoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{AA73B3E3-C6C8-45C8-B1DC-4AE56C751432}_is1)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity <host>\\<user> /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\n  Uninstall exit code: 0\n  Uninstaller left C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE behind; removing it.\n  Running as <host>\\<user>: C:\\WINDOWS\\System32\\cmd.exe /d /c rd /s /q \"C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity IDE\"\nAntigravity IDE removed.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 258,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstalling Antigravity IDE for <host>\\<user>\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "1684",
+   "6160",
+   "12472",
+   "12600"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 288,
+ "open_reinstall_output_tail": "ity IDE for <host>\\<user>\nStopping Antigravity IDE (PID 256) before installing.\nStopping Antigravity IDE (PID 1684) before installing.\nStopping Antigravity IDE (PID 4776) before installing.\nStopping Antigravity IDE (PID 5648) before installing.\nStopping Antigravity IDE (PID 6160) before installing.\nStopping Antigravity IDE (PID 9508) before installing.\nStopping Antigravity IDE (PID 10984) before installing.\nStopping Antigravity IDE (PID 12472) before installing.\nStopping Antigravity IDE (PID 12600) before installing.\nStopping Antigravity IDE (PID 12660) before installing.\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping Antigravity IDE (PID 256) before installing.",
+  "Stopping Antigravity IDE (PID 1684) before installing.",
+  "Stopping Antigravity IDE (PID 4776) before installing.",
+  "Stopping Antigravity IDE (PID 5648) before installing.",
+  "Stopping Antigravity IDE (PID 6160) before installing.",
+  "Stopping Antigravity IDE (PID 9508) before installing.",
+  "Stopping Antigravity IDE (PID 10984) before installing.",
+  "Stopping Antigravity IDE (PID 12472) before installing.",
+  "Stopping Antigravity IDE (PID 12600) before installing.",
+  "Stopping Antigravity IDE (PID 12660) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "5864",
+   "7560",
+   "7612",
+   "8868",
+   "9184",
+   "12012",
+   "12580",
+   "12668",
+   "12748",
+   "13256"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 76,
+ "second_uninstall_output_tail": "Removing 'Antigravity IDE (User)' (Microsoft.PowerShell.Core\\Registry::HKEY_USERS\\S-1-5-21-1583507874-718133821-835641035-1000\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{AA73B3E3-C6C8-45C8-B1DC-4AE56C751432}_is1)\n  Running as <host>\\<user>: C:\\Users\\<user>\\AppData\\Local\\Programs\\Antigravity <host>\\<user> /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\n  Uninstall exit code: 0\nAntigravity IDE removed.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T08:22:07",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:22:05Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T12:21:53Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/antigravity-ide_windows-859-075814.json",
+ "recheck_of": 60348
+}

@@ -1,9 +1,7 @@
 {
- "harness_titles": {
-  "antigravity-ide/windows": 61213
- },
+ "harness_titles": {},
  "harness_installed": {
-  "antigravity-ide/windows@859": true
+  "spyder/windows@859": true
  },
  "harness_pins": {}
 }
