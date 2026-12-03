@@ -1,9 +1,7 @@
 {
  "harness_titles": {
-  "wechat/windows": 61574
+  "microsoft-copilot/windows": 61061
  },
- "harness_installed": {
-  "wechat/windows@859": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
