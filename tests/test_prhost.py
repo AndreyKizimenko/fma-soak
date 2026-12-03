@@ -84,41 +84,59 @@ class Windows(Base):
 
 
 class AddPackage(Base):
-    """Fleet fetches the installer from the URL (POST /software/batch); the runner never uploads it."""
-    def add(self, replies, sha="ab" * 32, timeout=1800):
+    """Fleet fetches the installer from the URL (POST /software/batch); the PR's scripts follow base64-encoded."""
+    def add(self, replies, sha="ab" * 32, timeout=1800, patch_status=200, inst="inst", uninst="uninst"):
         replies = iter(replies)
+        self.patches = []
         def api(*a):
             self.calls.append(a)
             return next(replies)
-        with mock.patch.object(R, "api", api), mock.patch.object(H.time, "sleep"):
-            return H.add_package("https://x/foo.msi", sha, "inst", "uninst", timeout=timeout)
+        def patch_pkg(tid, fields, encode_scripts=False):
+            self.patches.append((tid, fields, encode_scripts))
+            return patch_status
+        with mock.patch.object(R, "api", api), mock.patch.object(R, "patch_pkg", patch_pkg), \
+                mock.patch.object(H.time, "sleep"):
+            return H.add_package("https://x/foo.msi", sha, inst, uninst, timeout=timeout)
 
     FLEET = (200, {"fleet": {"name": "fma-soak PR checks"}})
+    DONE = (200, {"status": "completed", "packages": [{"title_id": 77, "url": "https://x/foo.msi", "hash_sha256": "ab" * 32}]})
 
-    def test_posts_url_hash_and_scripts_then_polls_for_the_title(self):
-        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}), (200, {"status": "processing"}),
-                      (200, {"status": "completed", "packages": [{"title_id": 77, "url": "https://x/foo.msi"}]})])
+    def test_adds_by_url_with_placeholders_then_sets_the_scripts_encoded(self):
+        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}), (200, {"status": "processing"}), self.DONE])
         self.assertEqual(r, (77, None))
         method, path, body = self.calls[1]
         self.assertEqual((method, path), ("POST", "/software/batch?fleet_name=fma-soak+PR+checks"))
         self.assertEqual(body, {"software": [{"url": "https://x/foo.msi", "sha256": "ab" * 32,
-                                              "install_script": "inst", "uninstall_script": "uninst"}]})
+                                              "install_script": H.PLACEHOLDER, "uninstall_script": H.PLACEHOLDER}]})
+        self.assertNotIn("${", json.dumps(body))
         self.assertEqual(self.calls[2][:2], ("GET", "/software/batch/u1?fleet_name=fma-soak+PR+checks"))
+        self.assertEqual(self.patches, [(77, {"install_script": "inst", "uninstall_script": "uninst"}, True)])
+
+    def test_empty_scripts_are_left_to_fleet(self):
+        self.add([self.FLEET, (202, {"request_uuid": "u1"}), self.DONE], uninst="")
+        self.assertNotIn("uninstall_script", self.calls[1][2]["software"][0])
+        self.assertEqual(self.patches, [(77, {"install_script": "inst"}, True)])
 
     def test_no_check_hash_is_left_out(self):
-        self.add([self.FLEET, (202, {"request_uuid": "u1"}), (200, {"status": "completed", "packages": [{"title_id": 5}]})],
-                 sha="no_check")
+        self.add([self.FLEET, (202, {"request_uuid": "u1"}), self.DONE], sha="no_check")
         self.assertNotIn("sha256", self.calls[1][2]["software"][0])
 
     def test_failed_add_returns_fleets_reason(self):
         r = self.add([self.FLEET, (202, {"request_uuid": "u1"}),
                       (200, {"status": "failed", "message": "URL (https://x/foo.msi) received response status code 403"})])
         self.assertEqual(r, (None, "Fleet couldn't add it: URL (https://x/foo.msi) received response status code 403"))
+        self.assertEqual(self.patches, [])
 
     def test_hash_mismatch_removes_the_title(self):
         r = self.add([self.FLEET, (202, {"request_uuid": "u1"}),
                       (200, {"status": "completed", "packages": [{"title_id": 77, "hash_sha256": "cd" * 32}]}), (204, {})])
         self.assertEqual(r, (None, "SHA-256 mismatch (see the installer row)"))
+        self.assertEqual(self.calls[-1], ("DELETE", "/software/titles/77/available_for_install?fleet_id=99"))
+        self.assertEqual(self.patches, [])
+
+    def test_script_patch_failure_removes_the_title(self):
+        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}), self.DONE, (204, {})], patch_status=403)
+        self.assertEqual(r, (None, "setting the PR's scripts failed: 403"))
         self.assertEqual(self.calls[-1], ("DELETE", "/software/titles/77/available_for_install?fleet_id=99"))
 
     def test_refused_add_is_not_polled(self):
@@ -135,6 +153,36 @@ class AddPackage(Base):
     def test_unknown_fleet_is_an_error(self):
         with self.assertRaisesRegex(RuntimeError, "fleet's name"):
             self.add([(404, {"message": "Resource Not Found"})])
+
+
+class PatchPkgEncoding(unittest.TestCase):
+    """runner.patch_pkg(encode_scripts=True) sends scripts the way the UI does, so the WAF never sees ${env:...}."""
+    def sent(self, **kw):
+        seen = {}
+        class Resp:
+            status = 200
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        def urlopen(req, timeout=None):
+            seen["req"] = req
+            return Resp()
+        with mock.patch.object(R.urllib.request, "urlopen", urlopen):
+            st = R.patch_pkg(5, {"install_script": '$p = "${env:INSTALLER_PATH}"', "self_service": "true"}, **kw)
+        return st, seen["req"]
+
+    def test_encoded(self):
+        import base64
+        st, req = self.sent(encode_scripts=True)
+        self.assertEqual(st, 200)
+        self.assertEqual(req.get_header("X-fleet-scripts-encoded"), "base64")
+        self.assertNotIn(b"${env:", req.data)
+        self.assertIn(base64.b64encode(b'$p = "${env:INSTALLER_PATH}"'), req.data)
+        self.assertIn(b"\r\n\r\ntrue\r\n", req.data)  # non-script fields as they were
+
+    def test_plain_by_default(self):
+        st, req = self.sent()
+        self.assertIsNone(req.get_header("X-fleet-scripts-encoded"))
+        self.assertIn(b"${env:INSTALLER_PATH}", req.data)
 
 
 class Publish(unittest.TestCase):

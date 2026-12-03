@@ -10,11 +10,10 @@ an FMA. Two routes:
            A real macOS VM, but not MDM-enrolled and with GitHub's preinstalled tools (the pool runners' caveats).
   windows  the PR's installer added as a custom package to the PR-checks fleet on qa.fleetdm.com, with the
            manifest's install and uninstall scripts, and cycled on that fleet's Windows host (629, Windows 11 ARM).
-           Fleet downloads the installer from the manifest's URL itself (POST /software/batch), so the installer no
-           longer passes through Cloudflare in front of qa.fleetdm.com, which refuses request bodies over 100 MB.
-           The scripts still do, and Cloudflare's WAF blocks any body containing "${env:" (every Windows install
-           script has ${env:INSTALLER_PATH}): until qa.fleetdm.com has an exception for that rule, adds come back
-           "not run: add refused 403". Custom packages take .exe/.msi only; anything else is "not run" with the reason.
+           Fleet downloads the installer from the manifest's URL itself (POST /software/batch) and the scripts are
+           set base64-encoded (add_package): Cloudflare in front of qa.fleetdm.com refuses bodies over 100 MB and
+           its WAF blocks a plain "${env:INSTALLER_PATH}", which every Windows install script has.
+           Custom packages take .exe/.msi only; anything else is "not run" with the reason.
 
 Each app's result goes to results/prs/host/<pr>-<head10>-<app>_<platform>.json, which prcheck.py turns into the
 draft's "host cycle" row. The cycle's own records and state live under results/prs/ws/ (R.WS points there), apart
@@ -166,11 +165,19 @@ def fleet_name():
     return name
 
 
+# Stands in for the PR's scripts between the add and the PATCH that sets them; fails if anything ran it.
+PLACEHOLDER = "# prhost.py replaces this with the PR's script right after the add\nexit 1\n"
+
+
 def add_package(url, sha256, install_script, uninstall_script, timeout=R.STEP_TIMEOUT):
-    """The installer as a custom package in the PR-checks fleet, fetched by Fleet from the manifest's URL.
-    (title id, None) or (None, why). The batch call sets the fleet's whole package list, which is safe here: the fleet
-    holds only this job's package (drop_custom_titles, and the workflow runs one prcheck at a time)."""
-    pkg = {"url": url, "install_script": install_script, "uninstall_script": uninstall_script}
+    """The installer as a custom package in the PR-checks fleet with the PR's scripts. (title id, None) or (None, why).
+    Two steps, both clear of Cloudflare in front of qa.fleetdm.com: POST /software/batch with the manifest's URL, so
+    Fleet downloads the installer itself (Cloudflare refuses bodies over 100 MB), with placeholder scripts; then the
+    PR's scripts by PATCH, base64-encoded (Cloudflare's WAF blocks "${env:", and the batch call can't take encoded
+    scripts). The batch call sets the fleet's whole package list, which is safe here: the fleet holds only this job's
+    package (drop_custom_titles, and the workflow runs one prcheck at a time)."""
+    scripts = {k: v for k, v in (("install_script", install_script), ("uninstall_script", uninstall_script)) if v}
+    pkg = {"url": url, **{k: PLACEHOLDER for k in scripts}}
     if sha256 and sha256 != "no_check":
         pkg["sha256"] = sha256
     q = urllib.parse.urlencode({"fleet_name": fleet_name()})
@@ -191,10 +198,18 @@ def add_package(url, sha256, install_script, uninstall_script, timeout=R.STEP_TI
         got = next((p for p in d.get("packages") or [] if p.get("title_id")), None)
         if not got:
             return None, f"add finished without a title: {str(d)[:200]}"
+        tid = got["title_id"]
+        why = None
         if "sha256" in pkg and got.get("hash_sha256") and got["hash_sha256"] != pkg["sha256"]:
-            R.api("DELETE", f"/software/titles/{got['title_id']}/available_for_install?fleet_id={R.FID}")
-            return None, "SHA-256 mismatch (see the installer row)"
-        return got["title_id"], None
+            why = "SHA-256 mismatch (see the installer row)"
+        elif scripts:
+            st = R.patch_pkg(tid, scripts, encode_scripts=True)
+            if st != 200:
+                why = f"setting the PR's scripts failed: {st}"
+        if why:
+            R.api("DELETE", f"/software/titles/{tid}/available_for_install?fleet_id={R.FID}")
+            return None, why
+        return tid, None
     return None, f"Fleet was still adding it after {timeout // 60} min"
 
 

@@ -1160,16 +1160,24 @@ def context_findings(ctx, find, label, slug=None):
             find("S2", f"{label}: app executable isn't runnable by all users ({exe})")
 
 
-def patch_pkg(tid, fields):
-    """PATCH the title's package (multipart, like the UI): {"version": ...} pins, {"self_service": "true"} etc."""
-    import uuid as _uuid
+SCRIPT_FIELDS = ("install_script", "uninstall_script", "post_install_script", "pre_install_query")
+
+
+def patch_pkg(tid, fields, encode_scripts=False):
+    """PATCH the title's package (multipart, like the UI): {"version": ...} pins, {"self_service": "true"} etc.
+    encode_scripts: send script fields base64-encoded with X-Fleet-Scripts-Encoded, as the UI does. Cloudflare's WAF
+    in front of qa.fleetdm.com blocks a plain "${env:INSTALLER_PATH}" (every Windows install script) with a 403."""
+    import base64 as _b64, uuid as _uuid
     b = _uuid.uuid4().hex
+    headers = {"Authorization": "Bearer " + TOKEN, "User-Agent": "fleet-qa-fma-soak",
+               "Content-Type": "multipart/form-data; boundary=" + b}
+    if encode_scripts:
+        fields = {k: _b64.b64encode(v.encode()).decode() if k in SCRIPT_FIELDS else v for k, v in fields.items()}
+        headers["X-Fleet-Scripts-Encoded"] = "base64"
     parts = {"fleet_id": FID, **fields}
     body = ("".join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k, v in parts.items())
             + f"--{b}--\r\n").encode()
-    req = urllib.request.Request(f"{BASE}/software/titles/{tid}/package", method="PATCH", data=body,
-                                 headers={"Authorization": "Bearer " + TOKEN, "User-Agent": "fleet-qa-fma-soak",
-                                          "Content-Type": "multipart/form-data; boundary=" + b})
+    req = urllib.request.Request(f"{BASE}/software/titles/{tid}/package", method="PATCH", data=body, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             return r.status
