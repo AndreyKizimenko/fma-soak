@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "proxifier/windows": 61277
+  "bandicam/windows": 61287
  },
  "harness_installed": {
-  "proxifier/windows@859": true
+  "bandicam/windows@859": true
  },
  "harness_pins": {}
 }

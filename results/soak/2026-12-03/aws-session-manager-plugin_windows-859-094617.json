@@ -1,0 +1,87 @@
+{
+ "slug": "aws-session-manager-plugin/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:46:17",
+ "catalog_version": "1.2.896.0",
+ "catalog_id": "951b4b15a332",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:46:16Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T13:45:52Z"
+ },
+ "title_id": 61283,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.2.896.0",
+  "1.2.896.0"
+ ],
+ "package_version": "1.2.896.0",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Session Manager Plugin"
+  ],
+  "versions": [
+   "1.2.896.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 33,
+ "first_uninstall_output_tail": "Uninstall command: C:\\ProgramData\\Package Cache\\{cef0d74c-33bc-432b-941f-6e17bea1f9d3}\\SessionManagerPluginSetup.exe\nUninstall args: /uninstall /quiet /norestart\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\ProgramData\\Package Cache\\{cef0d74c-33bc-432b-941f-6e17bea1f9d3}\\SessionManagerPluginSetup.exe\nUninstall args: /uninstall /quiet /norestart\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:51:54",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:51:44Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T13:51:31Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/aws-session-manager-plugin_windows-859-094617.json"
+}

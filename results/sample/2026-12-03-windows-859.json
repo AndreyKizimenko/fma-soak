@@ -203,6 +203,22 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/zen-browser_windows-859-092741.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "proxifier/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T09:37:32",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/proxifier_windows-859-093732.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "aws-session-manager-plugin/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:46:17",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/aws-session-manager-plugin_windows-859-094617.json",
+   "cleanup": "removed"
   }
  ]
 }
