@@ -315,6 +315,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/twine-app_windows-859-142210.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "bambu-studio/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T14:32:40",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/bambu-studio_windows-859-143240.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "avs-image-converter/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T14:45:00",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/avs-image-converter_windows-859-144500.json",
+   "cleanup": "removed"
   }
  ]
 }
