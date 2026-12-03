@@ -1,0 +1,117 @@
+{
+ "slug": "breaktimer/darwin",
+ "host": 2003,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T09:48:09",
+ "catalog_version": "2.0.3",
+ "catalog_id": "57a1597f66d3",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T13:48:08Z",
+  "restarted": "2026-12-03T12:01:21.082631Z",
+  "software_updated": "2026-12-03T13:46:49Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 61285,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_PSttPN</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.0.3"
+ ],
+ "package_version": "2.0.3",
+ "context_after_install": {
+  "path": "/Applications/BreakTimer.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/BreakTimer.app/Contents/MacOS/BreakTimer",
+  "bundle_id": "com.tomjwatson.breaktimer",
+  "versions": [
+   "2.0.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "ving launchctl service com.tomjwatson.breaktimer.ShipIt\n/Users/<user>/Library/Application Support/BreakTimer doesn't exist.\n/Users/<user>/Library/Caches/com.tomjwatson.breaktimer doesn't exist.\n/Users/<user>/Library/Caches/com.tomjwatson.breaktimer.ShipIt doesn't exist.\n/Users/<user>/Library/Logs/BreakTimer doesn't exist.\n/Users/<user>/Library/Preferences/ByHost/com.tomjwatson.breaktimer.ShipIt.*.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.tomjwatson.breaktimer.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.tomjwatson.breaktimer.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_74j625</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "13892"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'com.tomjwatson.breaktimer' was running; will relaunch after installation.\nQuitting application 'com.tomjwatson.breaktimer'...\nApplication 'com.tomjwatson.breaktimer' quit successfully.\nRelaunching application 'com.tomjwatson.breaktimer'...\nApplication 'com.tomjwatson.breaktimer' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.tomjwatson.breaktimer' was running; will relaunch after installation.",
+  "Quitting application 'com.tomjwatson.breaktimer'...",
+  "Application 'com.tomjwatson.breaktimer' quit successfully.",
+  "Relaunching application 'com.tomjwatson.breaktimer'...",
+  "Application 'com.tomjwatson.breaktimer' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "15008",
+   "path": "/Applications/BreakTimer.app/Contents/MacOS/BreakTimer",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Removing launchctl service com.tomjwatson.breaktimer.ShipIt\nremoving /Users/<user>/Library/Application Support/BreakTimer.\n/Users/<user>/Library/Caches/com.tomjwatson.breaktimer doesn't exist.\n/Users/<user>/Library/Caches/com.tomjwatson.breaktimer.ShipIt doesn't exist.\nremoving /Users/<user>/Library/Logs/BreakTimer.\n/Users/<user>/Library/Preferences/ByHost/com.tomjwatson.breaktimer.ShipIt.*.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.tomjwatson.breaktimer.plist.\n/Users/<user>/Library/Saved Application State/com.tomjwatson.breaktimer.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T09:58:01",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T13:58:00Z",
+  "restarted": "2026-12-03T12:01:21.082631Z",
+  "software_updated": "2026-12-03T13:57:39Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/breaktimer_darwin-2003-094809.json"
+}
