@@ -1,0 +1,95 @@
+{
+ "slug": "adobe-acrobat-pro/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:16:21",
+ "catalog_version": "26.003.22110",
+ "catalog_id": "f73ae40ca3c7",
+ "findings": [
+  {
+   "shape": "S1",
+   "msg": "inventory never reported the app after install + refetch"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:16:08Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T14:15:55Z"
+ },
+ "title_id": 27169,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 261,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code (setup.exe): 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [],
+ "package_version": "26.003.22110",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Adobe\\Acrobat DC\\"
+  ],
+  "names": [
+   "Adobe Acrobat (64-bit)"
+  ],
+  "versions": [
+   "26.003.22110"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 154,
+ "first_uninstall_output_tail": "omplete... (36 seconds)\nWaiting for MsiExec to complete... (38 seconds)\nWaiting for MsiExec to complete... (40 seconds)\nWaiting for MsiExec to complete... (42 seconds)\nWaiting for MsiExec to complete... (44 seconds)\nWaiting for MsiExec to complete... (46 seconds)\nWaiting for MsiExec to complete... (48 seconds)\nWaiting for MsiExec to complete... (50 seconds)\nWaiting for MsiExec to complete... (52 seconds)\nWaiting for MsiExec to complete... (54 seconds)\nWaiting for MsiExec to complete... (56 seconds)\nWaiting for MsiExec to complete... (58 seconds)\nWaiting for MsiExec to complete... (60 seconds)\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 184,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code (setup.exe): 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 169,
+ "second_uninstall_output_tail": "omplete... (36 seconds)\nWaiting for MsiExec to complete... (38 seconds)\nWaiting for MsiExec to complete... (40 seconds)\nWaiting for MsiExec to complete... (42 seconds)\nWaiting for MsiExec to complete... (44 seconds)\nWaiting for MsiExec to complete... (46 seconds)\nWaiting for MsiExec to complete... (48 seconds)\nWaiting for MsiExec to complete... (50 seconds)\nWaiting for MsiExec to complete... (52 seconds)\nWaiting for MsiExec to complete... (54 seconds)\nWaiting for MsiExec to complete... (56 seconds)\nWaiting for MsiExec to complete... (58 seconds)\nWaiting for MsiExec to complete... (60 seconds)\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "findings",
+ "finished": "2026-12-03T10:48:32",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:48:32Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T14:48:08Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/adobe-acrobat-pro_windows-861-101621-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/adobe-acrobat-pro_windows-861-101621-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-acrobat-pro_windows-861-101621.json"
+}
