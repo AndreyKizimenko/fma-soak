@@ -1,7 +1,9 @@
 {
  "harness_titles": {
-  "adobe-creative-cloud/darwin": 61435
+  "topaz-video-ai/darwin": 61576
  },
- "harness_installed": {},
+ "harness_installed": {
+  "topaz-video-ai/darwin@865": true
+ },
  "harness_pins": {}
 }
