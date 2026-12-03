@@ -1,0 +1,147 @@
+{
+ "slug": "docker-desktop/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T03:59:58",
+ "catalog_version": "4.101.0",
+ "catalog_id": "3ec06075bf79",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T07:59:55Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T07:59:37Z"
+ },
+ "title_id": 13109,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": "/string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/tmp/dmg_mount_YQRtX8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>48465300-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>hfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk47</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk47\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.101.0"
+ ],
+ "package_version": "4.101.0",
+ "context_after_install": {
+  "path": "/Applications/Docker.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+  "bundle_id": "com.docker.docker",
+  "versions": [
+   "4.101.0"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "docker doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.docker.docker.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/Docker Desktop doesn't exist.\n/Users/<user>/Library/Preferences/com.docker.docker.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.docker-frontend.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.dockerdesktop.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.docker-frontend.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.dockerdesktop.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "\n\t\t\t<string>EFI</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk47s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>C12A7328-F81F-11D2-BA4B-00A0C93EC93B</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>msdos</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk47</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk47\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "73473",
+   "73477",
+   "73478",
+   "73576",
+   "73577",
+   "73578",
+   "73580"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 76,
+ "open_reinstall_output_tail": "\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk47</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk47\" ejected.\nApplication 'com.electron.dockerdesktop' was running; will relaunch after installation.\nQuitting application 'com.electron.dockerdesktop'...\nApplication 'com.electron.dockerdesktop' quit successfully.\nRelaunching application 'com.electron.dockerdesktop'...\nApplication 'com.electron.dockerdesktop' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.electron.dockerdesktop' was running; will relaunch after installation.",
+  "Quitting application 'com.electron.dockerdesktop'...",
+  "Application 'com.electron.dockerdesktop' quit successfully.",
+  "Relaunching application 'com.electron.dockerdesktop'...",
+  "Application 'com.electron.dockerdesktop' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "73661",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73664",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73665",
+   "path": "/Applications/Docker.app/Contents/MacOS/com.docker.backend",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73763",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/MacOS/Docker Desktop",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73764",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper.app/Contents/MacOS/Docker Desktop Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73765",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper.app/Contents/MacOS/Docker Desktop Helper",
+   "on_disk": "1"
+  },
+  {
+   "pid": "73767",
+   "path": "/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Frameworks/Docker Desktop Helper (Renderer).app/Contents/MacOS/Docker Desktop Helper (Renderer)",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 15,
+ "second_uninstall_output_tail": "docker doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.docker.docker.binarycookies doesn't exist.\n/Users/<user>/Library/Logs/Docker Desktop doesn't exist.\n/Users/<user>/Library/Preferences/com.docker.docker.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.docker-frontend.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.electron.dockerdesktop.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.docker-frontend.savedState doesn't exist.\n/Users/<user>/Library/Saved Application State/com.electron.dockerdesktop.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T04:08:51",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T08:08:43Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T08:08:30Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/docker-desktop_darwin-865-035958.json"
+}
