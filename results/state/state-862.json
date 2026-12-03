@@ -2,10 +2,10 @@
  "harness_titles": {
   "spyder/windows": 61087,
   "cinc/windows": 61344,
-  "insomnia/windows": 61643
+  "ibm-semeru-jre-17/windows": 61672
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "insomnia/windows@862": true
+  "ibm-semeru-jre-17/windows@862": true
  }
 }
