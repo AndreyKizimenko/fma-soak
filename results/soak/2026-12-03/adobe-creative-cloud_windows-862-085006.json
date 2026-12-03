@@ -1,0 +1,76 @@
+{
+ "slug": "adobe-creative-cloud/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T08:50:06",
+ "catalog_version": "6.11.0.478.6",
+ "catalog_id": "7ab37f1a6473",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "first install ended as failed_install"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T12:50:02Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T12:39:11Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61238,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 13
+ },
+ "first_install_request": 202,
+ "first_install_status": "failed_install",
+ "first_install_seconds": 213,
+ "first_install_output_tail": "Installing software...\nFailed\nExpecting inventory version compatible with: 2.14.0.111\nLaunched Creative Cloud stub installer (PID: 8748)\nStub installer exited with code 206 after 40s\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "Adobe Creative Cloud is not installed; nothing to do.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 229,
+ "second_install_output_tail": "Installing software...\nFailed\nExpecting inventory version compatible with: 2.14.0.111\nLaunched Creative Cloud stub installer (PID: 4484)\nStub installer exited with code 206 after 40s\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Adobe Creative Cloud is not installed; nothing to do.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings (different on retry)",
+ "finished": "2026-12-03T08:59:35",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:59:28Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T12:39:11Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/adobe-creative-cloud_windows-862-085006-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/adobe-creative-cloud_windows-862-085006-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-creative-cloud_windows-862-085006.json",
+ "retry_of": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-creative-cloud_windows-862-083948.json",
+ "crosshost_of": "soak/2026-12-03/adobe-creative-cloud_windows-859-052646.json"
+}

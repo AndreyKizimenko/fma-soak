@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "adobe-creative-cloud/windows": 61238
+  "camtasia/windows": 61249
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "adobe-creative-cloud/windows@862": true
+  "camtasia/windows@862": true
  }
 }
