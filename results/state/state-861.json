@@ -3,6 +3,8 @@
   "miro/windows": 60027,
   "poly-studio/windows": 61237
  },
- "harness_installed": {},
+ "harness_installed": {
+  "poly-studio/windows@861": true
+ },
  "harness_pins": {}
 }
