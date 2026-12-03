@@ -5,7 +5,12 @@
  "started": "2026-12-03T10:05:36",
  "catalog_version": "7.891.1",
  "catalog_id": "68016a3d4337",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 5 items the install created, still there 63 min later: task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{29e12aa2-7be2-468a-b892-fdf284eeabfe}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{3031ef47-9548-4ce2-8a5a-6b04299f349d}, task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{cd8c237d-fd35-48eb-9974-2df741dc7050} and 2 more"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-03T14:05:36Z",
@@ -31,7 +36,19 @@
     "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495529_EN-US-appOpen-{386ba901-7aa1-483e-9810-637331084bf6}"
    ]
   },
-  "recheck": "5 finding-kind item(s) left; rechecked from 10:46 before reporting"
+  "recheck": {
+   "at": "2026-12-03T11:19:30",
+   "minutes": 63,
+   "result": "still there: 5",
+   "still": [
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterDeferralTask-{29e12aa2-7be2-468a-b892-fdf284eeabfe}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterRefreshForExpirationTask-{3031ef47-9548-4ce2-8a5a-6b04299f349d}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\ActionCenterTriggerTask-128000000001627409-render-{cd8c237d-fd35-48eb-9974-2df741dc7050}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingRefreshForExpirationTask-{6b5b540d-8576-4e9c-a78d-7106a5d8a89f}",
+    "task:\\SoftLanding\\S-1-5-21-931869457-683489797-4032596054-1000\\SoftLandingTriggerTask-WW_128000000006495529_EN-US-appOpen-{386ba901-7aa1-483e-9810-637331084bf6}"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -119,7 +136,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-12-03T10:16:19",
  "host_at_end": {
   "status": "online",

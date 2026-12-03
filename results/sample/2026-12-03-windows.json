@@ -35,6 +35,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/granola_windows-861-100536.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "adobe-acrobat-pro/windows",
+   "why": "priority twice_weekly: last cycled 85 h ago",
+   "started": "2026-12-03T10:16:21",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-acrobat-pro_windows-861-104845.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "logi-options+/windows",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-12-03T11:19:30",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/logi-options+_windows-861-111947.json",
+   "cleanup": "removed"
   }
  ]
 }
