@@ -3,7 +3,7 @@
   "adobe-creative-cloud/darwin": 60821
  },
  "harness_installed": {
-  "figma/darwin@865": true
+  "teleport-suite/darwin@865": true
  },
  "harness_pins": {}
 }
