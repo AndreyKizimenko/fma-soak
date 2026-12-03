@@ -1,10 +1,9 @@
 {
  "harness_titles": {
-  "miro/windows": 60027,
-  "level-screen-recorder/windows": 61230
+  "miro/windows": 60027
  },
  "harness_installed": {
-  "level-screen-recorder/windows@861": true
+  "spyder/windows@861": true
  },
  "harness_pins": {}
 }
