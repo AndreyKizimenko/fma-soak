@@ -331,6 +331,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/iconjar_darwin-860-094939.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "affinity-publisher/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T09:55:58",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/affinity-publisher_darwin-860-095558.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "airbuddy/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T10:04:49",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/airbuddy_darwin-860-100449.json",
+   "cleanup": "removed"
   }
  ]
 }

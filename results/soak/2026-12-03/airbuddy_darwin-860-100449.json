@@ -1,0 +1,113 @@
+{
+ "slug": "airbuddy/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T10:04:49",
+ "catalog_version": "3.1",
+ "catalog_id": "bbb3a6df62ac",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T14:04:48Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T14:04:30Z"
+ },
+ "title_id": 20266,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 32,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 33,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "3.1"
+ ],
+ "package_version": "3.1",
+ "context_after_install": {
+  "path": "/Applications/AirBuddy.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/AirBuddy.app/Contents/MacOS/AirBuddy",
+  "bundle_id": "codes.rambo.AirBuddy",
+  "versions": [
+   "3.1"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 32,
+ "first_uninstall_output_tail": "ist.\n/Users/<user>/Library/HTTPStorages/codes.rambo.AirBuddy.binarycookies doesn't exist.\n/Users/<user>/Library/LaunchAgents/codes.rambo.AirBuddyHelper.plist doesn't exist.\n/Users/<user>/Library/Preferences/codes.rambo.AirBuddy.BluetoothClassicService.plist doesn't exist.\n/Users/<user>/Library/Preferences/codes.rambo.AirBuddy.plist doesn't exist.\n/Users/<user>/Library/SyncedPreferences/codes.rambo.AirBuddy.plist doesn't exist.\n/Users/<user>/Library/SyncedPreferences/com.apple.kvs/ChangeTokens/NoEncryption/AirBuddy doesn't exist.\n/Users/<user>/Library/WebKit/codes.rambo.AirBuddy doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_via": "self_service",
+ "second_install_self_service_enabled": 200,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "21582"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 32,
+ "open_reinstall_output_tail": "<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk7\" ejected.\nApplication 'codes.rambo.AirBuddy' was running; will relaunch after installation.\nQuitting application 'codes.rambo.AirBuddy'...\nApplication 'codes.rambo.AirBuddy' quit successfully.\nRelaunching application 'codes.rambo.AirBuddy'...\nApplication 'codes.rambo.AirBuddy' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'codes.rambo.AirBuddy' was running; will relaunch after installation.",
+  "Quitting application 'codes.rambo.AirBuddy'...",
+  "Application 'codes.rambo.AirBuddy' quit successfully.",
+  "Relaunching application 'codes.rambo.AirBuddy'...",
+  "Application 'codes.rambo.AirBuddy' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "21640",
+   "path": "/Applications/AirBuddy.app/Contents/MacOS/AirBuddy",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "AirBuddy.\n/Users/<user>/Library/HTTPStorages/codes.rambo.AirBuddy.binarycookies doesn't exist.\n/Users/<user>/Library/LaunchAgents/codes.rambo.AirBuddyHelper.plist doesn't exist.\n/Users/<user>/Library/Preferences/codes.rambo.AirBuddy.BluetoothClassicService.plist doesn't exist.\nremoving /Users/<user>/Library/Preferences/codes.rambo.AirBuddy.plist.\n/Users/<user>/Library/SyncedPreferences/codes.rambo.AirBuddy.plist doesn't exist.\n/Users/<user>/Library/SyncedPreferences/com.apple.kvs/ChangeTokens/NoEncryption/AirBuddy doesn't exist.\n/Users/<user>/Library/WebKit/codes.rambo.AirBuddy doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T10:11:52",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T14:11:44Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T14:11:42Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/airbuddy_darwin-860-100449.json"
+}
