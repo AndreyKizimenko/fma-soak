@@ -75,6 +75,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/linear_windows-862-051632.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "poly-studio/windows",
+   "why": "catch-up: not covered on any host yet",
+   "started": "2026-12-03T05:25:23",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/poly-studio_windows-862-053615.json",
+   "cleanup": "removed"
   }
  ]
 }
