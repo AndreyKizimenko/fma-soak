@@ -2,6 +2,8 @@
  "harness_titles": {
   "miro/windows": 60027
  },
- "harness_installed": {},
+ "harness_installed": {
+  "postman/windows@861": true
+ },
  "harness_pins": {}
 }
