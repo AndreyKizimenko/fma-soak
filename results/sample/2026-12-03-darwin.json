@@ -83,6 +83,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/postgres-app_darwin-865-115858.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "obsidian/darwin",
+   "why": "priority twice_weekly: last cycled 84 h ago",
+   "started": "2026-12-03T15:15:09",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/obsidian_darwin-865-151509.json",
+   "cleanup": "removed"
   }
  ]
 }
