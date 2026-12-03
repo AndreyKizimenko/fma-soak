@@ -1,6 +1,7 @@
 {
  "main": [
   "test_admin_script_edit_kept: FAIL",
+  "test_download_failure_error: PASS (was failing for #56891: retest it)",
   "test_gitops_adds_fma: FAIL",
   "test_gitops_patch_and_install_policy_same_slug: FAIL",
   "test_gitops_variant_swap_keeps_install_automation: FAIL",
