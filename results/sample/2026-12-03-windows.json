@@ -75,6 +75,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cherry-keys_windows-861-115042.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "gdevelop/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:58:48",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/gdevelop_windows-861-115849.json",
+   "cleanup": "removed"
   }
  ]
 }
