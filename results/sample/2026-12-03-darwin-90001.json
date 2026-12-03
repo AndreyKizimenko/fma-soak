@@ -259,6 +259,22 @@
    "outcome": "pass",
    "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adlock_darwin-2000-105808.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "dockside/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T12:49:38",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/dockside_darwin-2007-124938.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "pcoipclient/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T13:01:10",
+   "outcome": "pass",
+   "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/pcoipclient_darwin-2007-130111.json",
+   "cleanup": "removed"
   }
  ]
 }
