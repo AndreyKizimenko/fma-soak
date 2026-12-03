@@ -1,0 +1,111 @@
+{
+ "slug": "microsoft-copilot/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:47:49",
+ "catalog_version": "158.0.4370.45",
+ "catalog_id": "cd1a0a1ed4fc",
+ "findings": [
+  {
+   "shape": "S3",
+   "msg": "before it was installed, Fleet lists it as installed ['158.0.4370.45']: another app's inventory matches this title (#51299 shape)"
+  },
+  {
+   "shape": "S2",
+   "msg": "the Application event log has errors naming the app after Fleet installed and opened it: 10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:47:39Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T09:47:12Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61061,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [
+  "158.0.4370.45"
+ ],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 41,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 136,
+ "first_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:90) [09:55:54:139]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:90) [09:55:54:149]: Destroying RemoteAPI object.\r\nMSI (s) (C4:6C) [09:55:54:149]: Custom Action Manager thread ending.\r\nMSI (c) (78:68) [09:55:54:151]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (78:68) [09:55:54:153]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  9:55:54 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  9:55:54 ===",
+  "=== Verbose logging stopped: 12/3/2026  9:55:54 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "158.0.4370.45",
+  "158.0.4370.45"
+ ],
+ "package_version": "158.0.4370.45",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Copilot"
+  ],
+  "versions": [
+   "158.0.4370.45"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 106,
+ "second_install_output_tail": "indows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (C4:4C) [09:59:27:625]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (C4:4C) [09:59:27:633]: Destroying RemoteAPI object.\r\nMSI (s) (C4:F0) [09:59:27:633]: Custom Action Manager thread ending.\r\nMSI (c) (6C:F0) [09:59:27:637]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (6C:F0) [09:59:27:637]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  9:59:27 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  9:59:27 ===",
+  "=== Verbose logging stopped: 12/3/2026  9:59:27 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [
+  "10007 Microsoft-Windows-RestartManager: Application or service 'Poly Lens Control Service' could not be restarted."
+ ],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 30,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "findings",
+ "finished": "2026-12-03T06:01:37",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:01:31Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T10:01:23Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/microsoft-copilot_windows-862-054749-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/microsoft-copilot_windows-862-054749-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-copilot_windows-862-054749.json"
+}

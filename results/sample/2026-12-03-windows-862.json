@@ -83,6 +83,14 @@
    "outcome": "findings (reproduced on retry)",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/poly-studio_windows-862-053615.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-copilot/windows",
+   "why": "catch-up: not covered on any host yet",
+   "started": "2026-12-03T05:47:35",
+   "outcome": "flaky: findings on the first run, clean on the retry",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-copilot_windows-862-060146.json",
+   "cleanup": "removed"
   }
  ]
 }

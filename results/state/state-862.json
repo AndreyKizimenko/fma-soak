@@ -1,8 +1,8 @@
 {
  "harness_titles": {
-  "microsoft-copilot/windows": 61061
+  "textexpander/windows": 61081
  },
  "harness_installed": {
-  "microsoft-copilot/windows@862": true
+  "textexpander/windows@862": true
  }
 }
