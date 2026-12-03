@@ -3,7 +3,7 @@
   "adobe-creative-cloud/darwin": 60821
  },
  "harness_installed": {
-  "teleport-suite/darwin@865": true
+  "microsoft-defender/darwin@865": true
  },
  "harness_pins": {}
 }
