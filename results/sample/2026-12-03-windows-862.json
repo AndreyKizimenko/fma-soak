@@ -19,6 +19,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/slack_windows-862-034342.json",
    "cleanup": "kept: not added by the harness"
+  },
+  {
+   "slug": "notepad++/windows",
+   "why": "priority daily: last cycled 67 h ago",
+   "started": "2026-12-03T03:49:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/notepad++_windows-862-034936.json",
+   "cleanup": "removed"
   }
  ]
 }
