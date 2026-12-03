@@ -5,7 +5,12 @@
  "started": "2026-12-01T01:33:43",
  "catalog_version": "8.20.1",
  "catalog_id": "e2594c1345ec",
- "findings": [],
+ "findings": [
+  {
+   "shape": "leftover",
+   "msg": "the uninstall left 12 items the install created, still there 2960 min later: dir:C:\\Program Files\\Omnissa, dir:C:\\Program Files\\WorkspaceONE, dir:C:\\Program Files\\ZoomVDIPluginManagement and 9 more"
+  }
+ ],
  "host_at_start": {
   "status": "online",
   "seen": "2026-12-01T05:33:39Z",
@@ -48,7 +53,26 @@
     "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}"
    ]
   },
-  "recheck": "12 finding-kind item(s) left; rechecked from 02:45 before reporting"
+  "recheck": {
+   "at": "2026-12-03T03:35:27",
+   "minutes": 2960,
+   "result": "still there: 12",
+   "still": [
+    "dir:C:\\Program Files\\Omnissa",
+    "dir:C:\\Program Files\\WorkspaceONE",
+    "dir:C:\\Program Files\\ZoomVDIPluginManagement",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{5B61216F-D9E5-4492-9E23-774E272EAD77}",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C1A41150-C398-4E0F-ABE5-1271592B0945}",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{EF9E187F-E38F-48DD-9738-325D043F9D8E}",
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{dbea5e2e-02e3-47e1-bcf1-4264c33dd036}",
+    "service:OmnKsmNotifier",
+    "service:ZoomCptServiceForVDIPluginMgmt",
+    "service:omnksm",
+    "service:ws1etlm",
+    "task:\\ZoomVDIMGMTTaskUser"
+   ],
+   "cleared": []
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
@@ -119,7 +143,7 @@
  "second_uninstall_exit_code": 0,
  "second_present_after_uninstall": false,
  "presence_query_errors": [],
- "outcome": "pass",
+ "outcome": "findings",
  "finished": "2026-12-01T02:15:28",
  "host_at_end": {
   "status": "online",
