@@ -1,0 +1,14 @@
+{
+ "pr": 59457,
+ "head": "4cd3ea2da2618863f2a8aaf90dc9903c8d0b144c",
+ "slug": "jamovi/darwin",
+ "outcome": "environment: host unreliable during the cycle (restarted at 2026-12-02T23:39:48.259023Z)",
+ "findings": [
+  "[add] add failed 500: mismatch in maintained app SHA256 hash"
+ ],
+ "record": "results/prs/ws/results/soak/2026-12-02/jamovi_darwin-1-194459.json",
+ "build": "5.0.0-rc.2611301918 (25457173c7)",
+ "where": "GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled",
+ "attempt": 1,
+ "at": "2026-12-02T19:55:02"
+}
