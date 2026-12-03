@@ -4629,6 +4629,69 @@
       "msg_contains": "already exists with fleet \"Long-standing VMs\"",
       "verdict": "harness: add failed 409 'already exists with fleet \"Long-standing VMs\"' is a leftover SoftwareInstaller row from earlier testing on that fleet (#57133-class: names the add's own target fleet, not a cross-team conflict), not a Fleet bug",
       "added": "2026-11-30"
+    },
+    {
+      "app": "harmony-sase/darwin",
+      "shape": "leftover",
+      "msg_contains": "com.perimeter81",
+      "verdict": "filed #60687: the uninstall's rm fails on the immutable (schg) LaunchDaemon plists ('Operation not permitted') and still exits 0; script never runs chflags noschg on them",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "omnissa-horizon-client/windows",
+      "shape": "leftover",
+      "msg_contains": "C1A41150-C398-4E0F-ABE5-1271592B0945",
+      "verdict": "filed #60688: uninstall only targets '*Omnissa Horizon Client*' entries, leaving Zoom VDI Plugin Management, the HTML5 MMR client and an empty bundle key (still there after 861's reboot)",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "adobe-creative-cloud/darwin",
+      "shape": "install",
+      "msg_contains": "first install ended as pending_install",
+      "verdict": "filed #60689: install runs until Fleet kills it at 1 h (signal: killed) on long-lived hosts 860/865; a fresh host installed the same build in 31 s",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "adobe-creative-cloud/darwin",
+      "shape": "install",
+      "msg_contains": "second install ended as None",
+      "verdict": "filed #60689: the second install can't start while the first hung install is still pending",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "adobe-creative-cloud/darwin@865",
+      "shape": "install",
+      "msg_contains": "request refused (0: no result in time)",
+      "before": "2026-12-01T12:00:00",
+      "verdict": "environment: qa.fleetdm.com's authenticated API hung from ~01:54 local on 12-01; the self-service request got no answer",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "3dxware-10/windows@862",
+      "shape": "leftover",
+      "msg_contains": "service:KMJHidMini",
+      "verdict": "not a bug: both driver services are marked for deletion on reboot (DeleteFlag=1, Start=4 on 862, live 2026-12-02); 862 hadn't rebooted",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "tableau-prep/windows",
+      "shape": "leftover",
+      "msg_contains": "dir:C:\\Program Files\\Tableau",
+      "verdict": "not a bug: C:\\Program Files\\Tableau holds only empty Connectors\\ and Drivers\\ folders on 862 and 859 (live 2026-12-02); no Tableau entry in programs",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "securesafe/darwin@860",
+      "before": "2026-12-01T00:00:00",
+      "verdict": "environment (provisional): 6 installs on 860 failed running the pkg's scripts (not a hang; the soak's 30-min window closed first); 860 has a stray pre-soak macFUSE and a receipt-less SecureSafe.app. A clean install on 858 decides; a failure on another host shows up as new",
+      "added": "2026-12-03"
+    },
+    {
+      "app": "munki/darwin@860",
+      "shape": "S1",
+      "before": "2026-12-01T00:00:00",
+      "verdict": "unsettled: osquery version_compare on 860 is correct (0/-1, live 2026-12-02); whether the core receipt is missing after install waits for the next cycle that installs Munki on 860",
+      "added": "2026-12-03"
     }
   ]
 }
