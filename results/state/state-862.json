@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "air-explorer/windows": 61207
+  "go/windows": 18990
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "air-explorer/windows@862": true
+  "go/windows@862": true
  }
 }

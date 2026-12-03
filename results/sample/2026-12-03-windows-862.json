@@ -147,6 +147,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wrike_windows-862-071647.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "air-explorer/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T07:26:36",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/air-explorer_windows-862-072637.json",
+   "cleanup": "removed"
   }
  ]
 }
