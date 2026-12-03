@@ -235,6 +235,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/icon-composer_darwin-860-070247.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "syncthing-app/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:10:07",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/syncthing-app_darwin-860-071007.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "vnc-server/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T07:17:28",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vnc-server_darwin-860-071729.json",
+   "cleanup": "removed"
   }
  ]
 }

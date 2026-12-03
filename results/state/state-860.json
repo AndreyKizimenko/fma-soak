@@ -2,12 +2,12 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "syncthing-app/darwin": 61181
+  "voiceink/darwin": 61208
  },
  "harness_installed": {
   "herdr/darwin@860": true,
   "securesafe/darwin@860": true,
-  "syncthing-app/darwin@860": true
+  "voiceink/darwin@860": true
  },
  "harness_pins": {}
 }
