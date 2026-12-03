@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "bandicam/windows": 61287
+  "obsidian/windows": 61300
  },
  "harness_installed": {
-  "bandicam/windows@859": true
+  "obsidian/windows@859": true
  },
  "harness_pins": {}
 }
