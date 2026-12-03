@@ -2,6 +2,8 @@
  "harness_titles": {
   "microsoft-copilot/windows": 61061
  },
- "harness_installed": {},
+ "harness_installed": {
+  "microsoft-copilot/windows@859": true
+ },
  "harness_pins": {}
 }
