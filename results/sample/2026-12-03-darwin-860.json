@@ -651,6 +651,38 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/kicad_darwin-860-154145.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "microsoft-remote-help/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:05:19",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-remote-help_darwin-860-160520.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "betterdisplay/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:11:50",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/betterdisplay_darwin-860-161151.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "burp-suite/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:17:53",
+   "outcome": "environment: installer store: the instance answers 404 for this title's installer: the store has no file for it",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/burp-suite_darwin-860-161753.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "setapp/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T16:18:53",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/setapp_darwin-860-161853.json",
+   "cleanup": "removed"
   }
  ]
 }

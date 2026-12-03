@@ -1,0 +1,117 @@
+{
+ "slug": "setapp/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T16:18:53",
+ "catalog_version": "4.0.3",
+ "catalog_id": "8cb3e535009b",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T20:18:51Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T20:17:38Z"
+ },
+ "title_id": 61728,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 17,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.0.3"
+ ],
+ "package_version": "4.0.3",
+ "context_after_install": {
+  "path": "/Applications/Setapp.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Setapp.app/Contents/MacOS/Setapp",
+  "bundle_id": "com.setapp.DesktopClient",
+  "versions": [
+   "4.0.3"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "tappAgent doesn't exist.\n/Users/<user>/Library/Containers/com.setapp.DesktopClient.SetappAgent.FinderSyncExt doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.setapp.DesktopClient* doesn't exist.\n/Users/<user>/Library/LaunchAgents/com.setapp.DesktopClient.*plist doesn't exist.\n/Users/<user>/Library/Logs/Setapp doesn't exist.\n/Users/<user>/Library/Preferences/com.setapp.DesktopClient.plist doesn't exist.\n/Users/<user>/Library/Preferences/com.setapp.DesktopClient.SetappAgent.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.setapp.DesktopClient.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "16346"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 47,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.setapp.DesktopClient' was running; will relaunch after installation.\nQuitting application 'com.setapp.DesktopClient'...\nApplication 'com.setapp.DesktopClient' did not quit.\nLast quit error: 52:56: execution error: Setapp got an error: User canceled. (-128)\nStopping application 'com.setapp.DesktopClient'...\nApplication 'com.setapp.DesktopClient' stopped.\nRelaunching application 'com.setapp.DesktopClient'...\nApplication 'com.setapp.DesktopClient' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.setapp.DesktopClient' was running; will relaunch after installation.",
+  "Quitting application 'com.setapp.DesktopClient'...",
+  "Application 'com.setapp.DesktopClient' did not quit.",
+  "Last quit error: 52:56: execution error: Setapp got an error: User canceled. (-128)",
+  "Stopping application 'com.setapp.DesktopClient'...",
+  "Application 'com.setapp.DesktopClient' stopped.",
+  "Relaunching application 'com.setapp.DesktopClient'...",
+  "Application 'com.setapp.DesktopClient' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "16765",
+   "path": "/Applications/Setapp.app/Contents/MacOS/Setapp",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Setapp got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Setapp got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "iners/com.setapp.DesktopClient.SetappAgent.FinderSyncExt.\nremoving /Users/<user>/Library/HTTPStorages/com.setapp.DesktopClient.SetappAgent.\nremoving /Users/<user>/Library/HTTPStorages/com.setapp.DesktopClient.\n/Users/<user>/Library/LaunchAgents/com.setapp.DesktopClient.*plist doesn't exist.\nremoving /Users/<user>/Library/Logs/Setapp.\nremoving /Users/<user>/Library/Preferences/com.setapp.DesktopClient.plist.\n/Users/<user>/Library/Preferences/com.setapp.DesktopClient.SetappAgent.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.setapp.DesktopClient.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T16:25:26",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T20:25:21Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T20:25:15Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/setapp_darwin-860-161853.json"
+}
