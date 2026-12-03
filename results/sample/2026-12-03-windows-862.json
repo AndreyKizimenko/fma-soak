@@ -171,6 +171,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/camtasia_windows-862-090643.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "azure-cli/windows",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T09:14:32",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/azure-cli_windows-862-091433.json",
+   "cleanup": "removed"
   }
  ]
 }
