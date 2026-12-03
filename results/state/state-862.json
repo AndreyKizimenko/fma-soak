@@ -1,8 +1,6 @@
 {
- "harness_titles": {
-  "sqlectron/windows": 60851
- },
+ "harness_titles": {},
  "harness_installed": {
-  "sqlectron/windows@862": true
+  "1password/windows@862": true
  }
 }
