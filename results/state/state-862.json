@@ -1,11 +1,9 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "cinc/windows": 61344,
-  "mullvad-vpn/windows": 61680
+  "cinc/windows": 61344
  },
  "harness_installed": {
-  "spyder/windows@862": true,
-  "mullvad-vpn/windows@862": true
+  "spyder/windows@862": true
  }
 }

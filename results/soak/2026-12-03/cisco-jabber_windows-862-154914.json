@@ -1,0 +1,94 @@
+{
+ "slug": "cisco-jabber/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:49:14",
+ "catalog_version": "15.3.1.61358",
+ "catalog_id": "a3839e1fdef0",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:49:07Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T19:48:37Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61705,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 4,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 76,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (1C:28) [19:50:51:411]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (1C:28) [19:50:51:414]: Destroying RemoteAPI object.\r\nMSI (s) (1C:A0) [19:50:51:414]: Custom Action Manager thread ending.\r\nMSI (c) (84:A8) [19:50:51:416]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (84:A8) [19:50:51:418]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  19:50:51 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  19:50:49 ===",
+  "=== Verbose logging stopped: 12/3/2026  19:50:51 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "15.3.1.61358"
+ ],
+ "package_version": "15.3.1.61358",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files (x86)\\Cisco Systems\\Cisco Jabber\\"
+  ],
+  "names": [
+   "Cisco Jabber"
+  ],
+  "versions": [
+   "15.3.1.61358"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (1C:E4) [19:53:52:693]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (1C:E4) [19:53:52:695]: Destroying RemoteAPI object.\r\nMSI (s) (1C:38) [19:53:52:695]: Custom Action Manager thread ending.\r\nMSI (c) (B0:40) [19:53:52:698]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B0:40) [19:53:52:698]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  19:53:52 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  19:53:50 ===",
+  "=== Verbose logging stopped: 12/3/2026  19:53:52 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 61,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T15:56:38",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T19:56:27Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T19:56:04Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/cisco-jabber_windows-862-154914.json"
+}
