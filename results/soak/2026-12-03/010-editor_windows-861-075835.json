@@ -1,0 +1,110 @@
+{
+ "slug": "010-editor/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:58:35",
+ "catalog_version": "17.0.2",
+ "catalog_id": "75b286bbfa44",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:58:35Z",
+  "restarted": "2026-12-03T11:04:56.084023Z",
+  "software_updated": "2026-12-03T11:21:20Z"
+ },
+ "title_id": 16683,
+ "title_added_by_harness": false,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 15,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "17.0.2"
+ ],
+ "package_version": "17.0.2",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\010 Editor\\"
+  ],
+  "names": [
+   "010 Editor 17.0.2 (64-bit)"
+  ],
+  "versions": [
+   "17.0.2"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 15,
+ "first_uninstall_output_tail": "Uninstall command: C:\\Program Files\\010 Editor\\unins000.exe\nUninstall args: /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "4188"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nStopping 010Editor (PID 4188) before installing.\nInstall exit code: 0\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Stopping 010Editor (PID 4188) before installing."
+ ],
+ "open_reinstall_processes_after": [],
+ "open_reinstall_after_open": {
+  "exit": 0,
+  "pids": [
+   "3928"
+  ],
+  "note": null
+ },
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "0",
+ "open_reinstall": "done",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\Program Files\\010 Editor\\unins000.exe\nUninstall args: /SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T08:06:39",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:06:27Z",
+  "restarted": "2026-12-03T11:27:30.253321Z",
+  "software_updated": "2026-12-03T12:06:26Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-12-03T11:27:30.253321Z"
+ ],
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/010-editor_windows-861-075835.json",
+ "recheck_of": 57149
+}

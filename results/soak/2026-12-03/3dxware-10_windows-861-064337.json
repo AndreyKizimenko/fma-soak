@@ -28,7 +28,16 @@
     "service:KMJShim"
    ]
   },
-  "recheck": "2 finding-kind item(s) left; rechecked from 07:26 before reporting"
+  "recheck": {
+   "at": "2026-12-03T07:58:01",
+   "minutes": 62,
+   "result": "cleared: all 2 gone 62 min after the uninstall",
+   "still": [],
+   "cleared": [
+    "service:KMJHidMini",
+    "service:KMJShim"
+   ]
+  }
  },
  "first_install_request": 202,
  "first_install_status": "installed",
