@@ -115,6 +115,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/fathom_darwin-860-051641.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "duckduckgo/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:23:54",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/duckduckgo_darwin-860-052354.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "box-tools/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T05:32:48",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/box-tools_darwin-860-053248.json",
+   "cleanup": "removed"
   }
  ]
 }
