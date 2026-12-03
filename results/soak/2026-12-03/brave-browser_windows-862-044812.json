@@ -30,9 +30,9 @@
    ]
   },
   "recheck": {
-   "at": "2026-12-03T05:47:35",
-   "minutes": 49,
-   "result": "cleared: all 2 gone 49 min after the uninstall",
+   "at": "2026-12-03T07:58:51",
+   "minutes": 180,
+   "result": "cleared: all 2 gone 180 min after the uninstall",
    "still": [],
    "cleared": [
     "task:\\BraveSoftwareUpdateTaskUserS-1-5-21-317055473-2139834807-2198717243-1000Core{1A68BD0F-3A28-453C-AA4B-20C89CF7846E}",

@@ -1,8 +1,10 @@
 {
  "harness_titles": {
-  "spyder/windows": 61087
+  "spyder/windows": 61087,
+  "julia-app/windows": 61215
  },
  "harness_installed": {
-  "spyder/windows@862": true
+  "spyder/windows@862": true,
+  "julia-app/windows@862": true
  }
 }
