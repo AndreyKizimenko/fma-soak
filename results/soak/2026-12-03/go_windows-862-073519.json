@@ -1,0 +1,93 @@
+{
+ "slug": "go/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:35:19",
+ "catalog_version": "1.27.4",
+ "catalog_id": "2b0a03c5fa65",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:35:07Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T11:35:05Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 18990,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 212,
+ "first_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (70:9C) [11:39:15:541]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (70:9C) [11:39:15:543]: Destroying RemoteAPI object.\r\nMSI (s) (70:5C) [11:39:15:543]: Custom Action Manager thread ending.\r\nMSI (c) (B8:E0) [11:39:15:546]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (B8:E0) [11:39:15:548]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  11:39:15 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  11:39:15 ===",
+  "=== Verbose logging stopped: 12/3/2026  11:39:15 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.27.4"
+ ],
+ "package_version": "1.27.4",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Go Programming Language amd64 go1.27.4"
+  ],
+  "versions": [
+   "1.27.4"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 242,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 212,
+ "second_install_output_tail": "ndows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (70:5C) [11:48:17:398]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (s) (70:5C) [11:48:17:399]: Destroying RemoteAPI object.\r\nMSI (s) (70:64) [11:48:17:400]: Custom Action Manager thread ending.\r\nMSI (c) (D4:C8) [11:48:17:402]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (D4:C8) [11:48:17:403]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  11:48:17 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  11:48:17 ===",
+  "=== Verbose logging stopped: 12/3/2026  11:48:17 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 257,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T07:53:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T11:53:39Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T11:53:20Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/go_windows-862-073519.json"
+}

@@ -1,10 +1,8 @@
 {
  "harness_titles": {
-  "spyder/windows": 61087,
-  "go/windows": 18990
+  "spyder/windows": 61087
  },
  "harness_installed": {
-  "spyder/windows@862": true,
-  "go/windows@862": true
+  "spyder/windows@862": true
  }
 }
