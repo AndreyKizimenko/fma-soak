@@ -1,0 +1,75 @@
+{
+ "slug": "google-drive/windows",
+ "host": 864,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T12:41:55",
+ "catalog_version": "134.0.1.0",
+ "catalog_id": "d31c4056dba9",
+ "findings": [
+  {
+   "shape": "install",
+   "msg": "first install ended as failed_install"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T16:41:52Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-12-03T15:46:06Z"
+ },
+ "title_id": 61436,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 11
+ },
+ "first_install_request": 202,
+ "first_install_status": "failed_install",
+ "first_install_seconds": 110,
+ "first_install_output_tail": "Installing software...\nFailed\nInstall exit code: 1610 (a previous Google Drive install or uninstall is waiting on a restart; restart the host, then install again)\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": false,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": "failed_uninstall",
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "Uninstaller for 'Google Drive' not found.\n\nscript execution error: exit status 1",
+ "first_uninstall_exit_code": 1,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 109,
+ "second_install_output_tail": "Installing software...\nFailed\nInstall exit code: 1610 (a previous Google Drive install or uninstall is waiting on a restart; restart the host, then install again)\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": false,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": "failed_uninstall",
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "Uninstaller for 'Google Drive' not found.\n\nscript execution error: exit status 1",
+ "second_uninstall_exit_code": 1,
+ "second_present_after_uninstall": false,
+ "programs_named_after_uninstall": [],
+ "presence_query_errors": [],
+ "outcome": "environment: host needs a restart (first_install: exit code: 1610)",
+ "needs_restart": "first_install: exit code: 1610",
+ "finished": "2026-12-03T12:47:27",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T16:47:28Z",
+  "restarted": "2026-11-21T12:36:17.974479Z",
+  "software_updated": "2026-12-03T16:47:17Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/google-drive_windows-864-124155-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/google-drive_windows-864-124155-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/google-drive_windows-864-124155.json"
+}
