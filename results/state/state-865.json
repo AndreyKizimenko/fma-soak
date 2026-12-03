@@ -2,8 +2,6 @@
  "harness_titles": {
   "homebrew-app/darwin": 61224
  },
- "harness_installed": {
-  "homebrew-app/darwin@865": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
