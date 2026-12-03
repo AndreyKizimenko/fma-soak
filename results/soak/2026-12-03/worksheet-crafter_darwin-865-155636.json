@@ -1,0 +1,115 @@
+{
+ "slug": "worksheet-crafter/darwin",
+ "host": 865,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T15:56:36",
+ "catalog_version": "2026.3.8",
+ "catalog_id": "ff9c508a3b16",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T19:56:35Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T19:56:13Z"
+ },
+ "title_id": 61711,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 31,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Worksheet Crafter\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2026.3.8.321"
+ ],
+ "package_version": "2026.3.8",
+ "context_after_install": {
+  "path": "/Applications/WorksheetCrafter.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/WorksheetCrafter.app/Contents/MacOS/WorksheetCrafter",
+  "bundle_id": "com.schoolcraft.Worksheet Crafter",
+  "versions": [
+   "2026.3.8.321"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 15,
+ "second_install_output_tail": "Installing software...\nSuccess\ninstaller: Package name is Worksheet Crafter\ninstaller: Installing at base path /\ninstaller: The install was successful.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "49998"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 48,
+ "open_reinstall_output_tail": "tallation.\nQuitting application 'com.schoolcraft.Worksheet Crafter'...\nApplication 'com.schoolcraft.Worksheet Crafter' did not quit.\nLast quit error: 52:56: execution error: WorksheetCrafter got an error: User canceled. (-128)\nStopping application 'com.schoolcraft.Worksheet Crafter'...\nApplication 'com.schoolcraft.Worksheet Crafter' stopped.\ninstaller: Package name is Worksheet Crafter\ninstaller: Upgrading at base path /\ninstaller: The upgrade was successful.\nRelaunching application 'com.schoolcraft.Worksheet Crafter'...\nApplication 'com.schoolcraft.Worksheet Crafter' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.schoolcraft.Worksheet Crafter' was running; will relaunch after installation.",
+  "Quitting application 'com.schoolcraft.Worksheet Crafter'...",
+  "Application 'com.schoolcraft.Worksheet Crafter' did not quit.",
+  "Last quit error: 52:56: execution error: WorksheetCrafter got an error: User canceled. (-128)",
+  "Stopping application 'com.schoolcraft.Worksheet Crafter'...",
+  "Application 'com.schoolcraft.Worksheet Crafter' stopped.",
+  "Relaunching application 'com.schoolcraft.Worksheet Crafter'...",
+  "Application 'com.schoolcraft.Worksheet Crafter' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "50306",
+   "path": "/Applications/WorksheetCrafter.app/Contents/MacOS/WorksheetCrafter",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: WorksheetCrafter got an error: User canceled. (-128)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: WorksheetCrafter got an error: User canceled. (-128))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 17,
+ "second_uninstall_output_tail": "plication Scripts/com.SchoolCraft.WorksheetCrafter.WsCThumbnail doesn't exist.\nremoving /Users/<user>/Library/Application Support/WorksheetCrafter.\n/Users/<user>/Library/Containers/com.SchoolCraft.WorksheetCrafter.WsCQuickLook doesn't exist.\n/Users/<user>/Library/Containers/com.SchoolCraft.WorksheetCrafter.WsCThumbnail doesn't exist.\n/Users/<user>/Library/Containers/WorksheetCrafter doesn't exist.\n/Users/<user>/Library/Preferences/com.schoolcraft.Worksheet Crafter.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.SchoolCraft.WillBeReplacedByQMake.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T16:03:40",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T20:03:31Z",
+  "restarted": "2026-11-14T23:20:43.476736Z",
+  "software_updated": "2026-12-03T20:03:29Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/worksheet-crafter_darwin-865-155636.json"
+}
