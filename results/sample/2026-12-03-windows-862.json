@@ -227,6 +227,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/superhuman_windows-862-135808.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "digiseal-reader/windows",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T14:07:29",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/digiseal-reader_windows-862-140729.json",
+   "cleanup": "removed"
   }
  ]
 }

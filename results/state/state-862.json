@@ -2,10 +2,10 @@
  "harness_titles": {
   "spyder/windows": 61087,
   "cinc/windows": 61344,
-  "digiseal-reader/windows": 61590
+  "prisma-browser/windows": 61596
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "digiseal-reader/windows@862": true
+  "prisma-browser/windows@862": true
  }
 }
