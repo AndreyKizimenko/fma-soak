@@ -27,6 +27,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/microsoft-outlook_darwin-860-034712.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "libreoffice/darwin",
+   "why": "priority twice_weekly: last cycled 159 h ago",
+   "started": "2026-12-03T03:56:40",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/libreoffice_darwin-860-035640.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "intune-company-portal/darwin",
+   "why": "priority twice_weekly: last cycled 137 h ago",
+   "started": "2026-12-03T04:04:04",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/intune-company-portal_darwin-860-040404.json",
+   "cleanup": "removed"
   }
  ]
 }
