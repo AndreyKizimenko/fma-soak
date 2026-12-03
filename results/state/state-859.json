@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "3dxware-10/windows": 60855
+  "adobe-acrobat-reader/windows": 16681
  },
  "harness_installed": {
-  "3dxware-10/windows@859": true
+  "adobe-acrobat-reader/windows@859": true
  },
  "harness_pins": {}
 }
