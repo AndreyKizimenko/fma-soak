@@ -1,9 +1,9 @@
 {
  "harness_titles": {
-  "granola/windows": 61560
+  "wechat/windows": 61574
  },
  "harness_installed": {
-  "granola/windows@859": true
+  "wechat/windows@859": true
  },
  "harness_pins": {}
 }
