@@ -33,13 +33,13 @@
    ]
   },
   "recheck": {
-   "at": "2026-12-03T04:16:06",
-   "minutes": 32,
-   "result": "still there: 1",
-   "still": [
+   "at": "2026-12-03T07:58:24",
+   "minutes": 254,
+   "result": "cleared: all 1 gone 254 min after the uninstall",
+   "still": [],
+   "cleared": [
     "/Library/LaunchDaemons/com.google.GoogleUpdater.wake.system.plist"
-   ],
-   "cleared": []
+   ]
   }
  },
  "first_install_request": 202,
