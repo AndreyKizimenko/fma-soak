@@ -99,6 +99,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/textexpander_windows-862-061016.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "spyder/windows",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T06:20:29",
+   "outcome": "findings (reproduced on retry)",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spyder_windows-862-063632.json",
+   "cleanup": "kept: app may still be on the host"
   }
  ]
 }

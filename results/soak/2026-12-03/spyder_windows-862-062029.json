@@ -1,0 +1,110 @@
+{
+ "slug": "spyder/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:20:29",
+ "catalog_version": "6.1.8",
+ "catalog_id": "8f3aa081cc11",
+ "findings": [
+  {
+   "shape": "S3",
+   "msg": "first uninstall: app still on host (status None)"
+  },
+  {
+   "shape": "S3",
+   "msg": "second install: Fleet says failed but the app is on the host"
+  },
+  {
+   "shape": "install",
+   "msg": "second install ended as failed_install"
+  },
+  {
+   "shape": "S3",
+   "msg": "second uninstall: app still on host (status None)"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:20:27Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T10:20:14Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "title_id": 61087,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 3,
+  "left": 2,
+  "items": {
+   "data": [
+    "dir:C:\\ProgramData\\spyder-6"
+   ],
+   "uninstall_key": [
+    "key:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Spyder 6"
+   ]
+  }
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 575,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "6.1.8"
+ ],
+ "package_version": "6.1.8",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Spyder 6"
+  ],
+  "versions": [
+   "6.1.8"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 30,
+ "first_uninstall_output_tail": "Uninstall command: C:\\ProgramData\\spyder-6\\Uninstall-Spyder.exe\nUninstall args: /S /S\nUninstall exit code: 0\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": true,
+ "second_install_request": 202,
+ "second_install_status": "failed_install",
+ "second_install_seconds": 106,
+ "second_install_output_tail": "Installing software...\nFailed\nInstall exit code: 2\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "Uninstall command: C:\\ProgramData\\spyder-6\\Uninstall-Spyder.exe\nUninstall args: /S /S\nUninstall exit code: 0\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": true,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "findings",
+ "finished": "2026-12-03T06:36:23",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:36:11Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T10:31:19Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/spyder_windows-862-062029-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/spyder_windows-862-062029-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/spyder_windows-862-062029.json"
+}
