@@ -2,11 +2,10 @@
  "harness_titles": {
   "herdr/darwin": 50014,
   "securesafe/darwin": 60305,
-  "devtoys/darwin": 61627
+  "keyboard-cowboy/darwin": 61660
  },
  "harness_installed": {
-  "herdr/darwin@860": true,
-  "devtoys/darwin@860": true
+  "herdr/darwin@860": true
  },
  "harness_pins": {}
 }
