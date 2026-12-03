@@ -1,10 +1,10 @@
 {
  "harness_titles": {
   "spyder/windows": 61087,
-  "camtasia/windows": 61249
+  "azure-cli/windows": 61251
  },
  "harness_installed": {
   "spyder/windows@862": true,
-  "camtasia/windows@862": true
+  "azure-cli/windows@862": true
  }
 }
