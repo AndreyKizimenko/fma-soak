@@ -147,6 +147,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/charles_darwin-860-054835.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "glean/darwin",
+   "why": "version changed in the last 7 days",
+   "started": "2026-12-03T05:55:27",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/glean_darwin-860-055527.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "command-tab-plus/darwin",
+   "why": "validator blind spot (no_check sha256)",
+   "started": "2026-12-03T06:02:18",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/command-tab-plus_darwin-860-060218.json",
+   "cleanup": "removed"
   }
  ]
 }

@@ -1,0 +1,109 @@
+{
+ "slug": "command-tab-plus/darwin",
+ "host": 860,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:02:18",
+ "catalog_version": "2.9.14",
+ "catalog_id": "9144ace9bec5",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:02:19Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T10:02:06Z"
+ },
+ "title_id": 61073,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 16,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "2.9.14"
+ ],
+ "package_version": "2.9.14",
+ "context_after_install": {
+  "path": "/Applications/Command-Tab Plus 2.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Command-Tab Plus 2.app/Contents/MacOS/Command-Tab Plus 2",
+  "bundle_id": "com.sergey-gerasimenko.Command-Tab-Plus-2",
+  "versions": [
+   "2.9.14"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 16,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "3187"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 16,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.sergey-gerasimenko.Command-Tab-Plus-2' was running; will relaunch after installation.\nQuitting application 'com.sergey-gerasimenko.Command-Tab-Plus-2'...\nApplication 'com.sergey-gerasimenko.Command-Tab-Plus-2' quit successfully.\nRelaunching application 'com.sergey-gerasimenko.Command-Tab-Plus-2'...\nApplication 'com.sergey-gerasimenko.Command-Tab-Plus-2' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.sergey-gerasimenko.Command-Tab-Plus-2' was running; will relaunch after installation.",
+  "Quitting application 'com.sergey-gerasimenko.Command-Tab-Plus-2'...",
+  "Application 'com.sergey-gerasimenko.Command-Tab-Plus-2' quit successfully.",
+  "Relaunching application 'com.sergey-gerasimenko.Command-Tab-Plus-2'...",
+  "Application 'com.sergey-gerasimenko.Command-Tab-Plus-2' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "3229",
+   "path": "/Applications/Command-Tab Plus 2.app/Contents/MacOS/Command-Tab Plus 2",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "om.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.sergey-gerasimenko.command-tab-plus-2.sfl* doesn't exist.\nremoving /Users/<user>/Library/Application Support/com.sergey-gerasimenko.Command-Tab-Plus-2.\nremoving /Users/<user>/Library/Caches/com.sergey-gerasimenko.Command-Tab-Plus-2.\nremoving /Users/<user>/Library/HTTPStorages/com.sergey-gerasimenko.Command-Tab-Plus-2.\n/Users/<user>/Library/HTTPStorages/com.sergey-gerasimenko.Command-Tab-Plus-2.binarycookies doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.sergey-gerasimenko.Command-Tab-Plus-2.plist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T06:08:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:08:19Z",
+  "restarted": "2026-11-14T23:19:01.802987Z",
+  "software_updated": "2026-12-03T10:08:04Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/command-tab-plus_darwin-860-060218.json"
+}
