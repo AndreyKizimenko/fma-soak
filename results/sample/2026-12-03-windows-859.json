@@ -123,6 +123,14 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/yubico-authenticator_windows-859-060327.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "onedrive/windows",
+   "why": "priority twice_weekly: last cycled 93 h ago",
+   "started": "2026-12-03T06:09:18",
+   "outcome": "flaky: findings on the first run, clean on the retry",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/onedrive_windows-859-061748.json",
+   "cleanup": "removed"
   }
  ]
 }
