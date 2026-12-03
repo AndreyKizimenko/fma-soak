@@ -1,0 +1,92 @@
+{
+ "slug": "wireshark/windows",
+ "host": 859,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:24:27",
+ "catalog_version": "4.6.10",
+ "catalog_id": "f1d67bc98fa1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:24:27Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T10:24:01Z"
+ },
+ "title_id": 23540,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 39,
+  "created": 2,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "3:408]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (BC:BC) [10:25:33:408]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (BC:BC) [10:25:33:410]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (7C:58) [10:25:33:414]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (7C:58) [10:25:33:416]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  10:25:33 ===\r\n\r\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  10:25:31 ===",
+  "=== Verbose logging stopped: 12/3/2026  10:25:33 ==="
+ ],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.6.10.0"
+ ],
+ "package_version": "4.6.10",
+ "context_after_install": {
+  "install_locations": [
+   ""
+  ],
+  "names": [
+   "Wireshark"
+  ],
+  "versions": [
+   "4.6.10.0"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 46,
+ "first_uninstall_output_tail": "",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 46,
+ "second_install_output_tail": "2:470]: Note: 1: 2265 2:  3: -2147287035 \r\nMSI (s) (BC:04) [10:28:52:470]: Note: 1: 1402 2: HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Installer\\Rollback\\Scripts 3: 2 \r\nMSI (s) (BC:04) [10:28:52:470]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (40:C8) [10:28:52:474]: Decrementing counter to disable shutdown. If counter >= 0, shutdown will be denied.  Counter after decrement: -1\r\nMSI (c) (40:C8) [10:28:52:474]: MainEngineThread is returning 0\r\n=== Verbose logging stopped: 12/3/2026  10:28:52 ===\r\n\r\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [
+  "=== Logging stopped: 12/3/2026  10:28:50 ===",
+  "=== Verbose logging stopped: 12/3/2026  10:28:52 ==="
+ ],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 46,
+ "second_uninstall_output_tail": "",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [],
+ "outcome": "pass",
+ "finished": "2026-12-03T06:31:22",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:31:15Z",
+  "restarted": "2026-12-01T06:08:44.322844Z",
+  "software_updated": "2026-12-03T10:30:58Z"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wireshark_windows-859-062427.json"
+}
