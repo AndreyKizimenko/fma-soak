@@ -108,6 +108,12 @@ def triage_match(app, f, r, live=True, policy=True):
     return None
 
 
+def triaged(r, f):
+    """The entry covering finding f of record r: one written for this host (app@host) first, then one for the app on
+    every host (plain slug), as triage_queue and crosshost look them up."""
+    return triage_match(f"{r['slug']}@{r['host']}", f, r) or triage_match(r["slug"], f, r)
+
+
 def rel(p):
     return os.path.relpath(p, RES) if p and os.path.isabs(p) else p
 
@@ -317,7 +323,7 @@ def digest(date):
         for f in r["findings"]:
             if f["shape"] == "harness":
                 continue
-            t = triage_match(app, f, r)
+            t = triaged(r, f)
             if t:
                 triaged[(app, t["verdict"])]["n"] += 1
                 triaged[(app, t["verdict"])]["rec"] = r

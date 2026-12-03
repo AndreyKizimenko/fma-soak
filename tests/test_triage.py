@@ -112,3 +112,34 @@ class ArchPolicy(unittest.TestCase):
     def test_harness_findings_not_relabelled(self):
         r = self.rec("firefox/windows", 863)
         self.assertIsNone(D.triage_match("firefox/windows@863", {"shape": "harness", "msg": "x"}, r))
+
+
+class DigestLookup(unittest.TestCase):
+    """digest.triaged: the digest hides a finding covered by an app-wide entry (plain slug), not only by an app@host one."""
+    F = {"shape": "leftover", "msg": "the uninstall left 1 item: dir:C:\\Program Files\\Tableau"}
+    R = {"slug": "tableau-prep/windows", "host": 862, "started": "2026-11-30T12:21:48"}
+
+    def setUp(self):
+        self.triage = list(D.TRIAGE)
+        D.TRIAGE.clear()
+
+    def tearDown(self):
+        D.TRIAGE.clear(); D.TRIAGE.extend(self.triage)
+
+    def test_app_wide_entry_covers_every_host(self):
+        D.TRIAGE.append({"app": "tableau-prep/windows", "shape": "leftover", "verdict": "not a bug"})
+        self.assertIsNone(D.triage_match("tableau-prep/windows@862", self.F, self.R))  # the lookup the digest used to make
+        self.assertEqual(D.triaged(self.R, self.F)["verdict"], "not a bug")
+
+    def test_host_entry_wins_over_app_wide(self):
+        D.TRIAGE.extend([{"app": "tableau-prep/windows", "verdict": "app-wide"},
+                         {"app": "tableau-prep/windows@862", "verdict": "this host"}])
+        self.assertEqual(D.triaged(self.R, self.F)["verdict"], "this host")
+
+    def test_other_hosts_entry_does_not_cover(self):
+        D.TRIAGE.append({"app": "tableau-prep/windows@859", "verdict": "859 only"})
+        self.assertIsNone(D.triaged(self.R, self.F))
+
+    def test_shape_still_has_to_match(self):
+        D.TRIAGE.append({"app": "tableau-prep/windows", "shape": "install", "verdict": "install only"})
+        self.assertIsNone(D.triaged(self.R, self.F))
