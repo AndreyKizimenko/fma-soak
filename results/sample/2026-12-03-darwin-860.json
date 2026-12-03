@@ -427,6 +427,22 @@
    "outcome": "pass",
    "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wacom-tablet_darwin-860-111620.json",
    "cleanup": "removed"
+  },
+  {
+   "slug": "keyboardcleantool/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:24:05",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/keyboardcleantool_darwin-860-112405.json",
+   "cleanup": "removed"
+  },
+  {
+   "slug": "tableplus/darwin",
+   "why": "quarter 1 (week of 2026-11-30)",
+   "started": "2026-12-03T11:30:35",
+   "outcome": "pass",
+   "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/tableplus_darwin-860-113035.json",
+   "cleanup": "removed"
   }
  ]
 }
