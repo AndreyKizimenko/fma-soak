@@ -1,8 +1,10 @@
 {
  "harness_titles": {
   "miro/windows": 60027,
-  "infix-pdf-editor/windows": 61227
+  "level-screen-recorder/windows": 61230
  },
- "harness_installed": {},
+ "harness_installed": {
+  "level-screen-recorder/windows@861": true
+ },
  "harness_pins": {}
 }
