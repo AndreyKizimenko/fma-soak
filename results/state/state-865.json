@@ -2,8 +2,6 @@
  "harness_titles": {
   "topaz-video-ai/darwin": 61576
  },
- "harness_installed": {
-  "topaz-video-ai/darwin@865": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
