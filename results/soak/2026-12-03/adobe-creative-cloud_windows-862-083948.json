@@ -1,0 +1,34 @@
+{
+ "slug": "adobe-creative-cloud/windows",
+ "host": 862,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T08:39:48",
+ "catalog_version": "6.11.0.478.6",
+ "catalog_id": "7ab37f1a6473",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 500: mismatch in maintained app SHA256 hash"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T12:39:37Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T12:39:11Z"
+ },
+ "host_variety": "second explorer.exe always running for the signed-in user (SeparateProcess=1 + logon task fleet-qa-second-explorer, since 2026-11-21; #51127 class)",
+ "outcome": "findings",
+ "finished": "2026-12-03T08:49:55",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T12:49:44Z",
+  "restarted": "2026-11-24T14:00:59.111124Z",
+  "software_updated": "2026-12-03T12:39:11Z"
+ },
+ "evidence": {
+  "library": "results/soak/2026-12-03/evidence/adobe-creative-cloud_windows-862-083948-library.png",
+  "inventory": "results/soak/2026-12-03/evidence/adobe-creative-cloud_windows-862-083948-inventory.png"
+ },
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/adobe-creative-cloud_windows-862-083948.json"
+}
