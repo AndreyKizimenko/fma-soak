@@ -1,0 +1,125 @@
+{
+ "slug": "wondershare-edrawmax/darwin",
+ "host": 1994,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:41:45",
+ "catalog_version": "14.5.2",
+ "catalog_id": "987e693644d1",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:41:39Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T09:20:52Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 61058,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 61,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "14.5.2"
+ ],
+ "package_version": "14.5.2",
+ "context_after_install": {
+  "path": "/Applications/Wondershare EdrawMax.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/Wondershare EdrawMax.app/Contents/MacOS/EdrawMax",
+  "bundle_id": "com.edrawsoft.edrawmax",
+  "versions": [
+   "14.5.2"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64",
+  "cask_has_arm_build": false,
+  "note": "Intel-only on Apple Silicon, but upstream ships no Apple Silicon build (Rosetta)"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Edraw doesn't exist.\n/Users/<user>/Library/Preferences/com.edrawsoft.edrawmax.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.edrawsoft.edrawmax.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "37048"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 107,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.edrawsoft.edrawmax' was running; will relaunch after installation.\nQuitting application 'com.edrawsoft.edrawmax'...\nApplication 'com.edrawsoft.edrawmax' did not quit.\nLast quit error: 52:56: execution error: Wondershare EdrawMax got an error: Application isn\u2019t running. (-600)\nStopping application 'com.edrawsoft.edrawmax'...\nApplication 'com.edrawsoft.edrawmax' stopped.\nRelaunching application 'com.edrawsoft.edrawmax'...\nApplication 'com.edrawsoft.edrawmax' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.edrawsoft.edrawmax' was running; will relaunch after installation.",
+  "Quitting application 'com.edrawsoft.edrawmax'...",
+  "Application 'com.edrawsoft.edrawmax' did not quit.",
+  "Last quit error: 52:56: execution error: Wondershare EdrawMax got an error: Application isn\u2019t running. (-600)",
+  "Stopping application 'com.edrawsoft.edrawmax'...",
+  "Application 'com.edrawsoft.edrawmax' stopped.",
+  "Relaunching application 'com.edrawsoft.edrawmax'...",
+  "Application 'com.edrawsoft.edrawmax' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "39863",
+   "path": "/Applications/Wondershare EdrawMax.app/Contents/MacOS/EdrawMax",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_quit": "forced",
+ "open_reinstall_quit_error": "52:56: execution error: Wondershare EdrawMax got an error: Application isn\u2019t running. (-600)",
+ "open_reinstall_running_note": "the app ignored the polite quit and the script stopped it (#59031 force-quit; last quit error: 52:56: execution error: Wondershare EdrawMax got an error: Application isn\u2019t running. (-600))",
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Edraw.\n/Users/<user>/Library/Preferences/com.edrawsoft.edrawmax.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.edrawsoft.edrawmax.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:54:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:54:35Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T09:54:23Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/wondershare-edrawmax_darwin-1994-054145.json"
+}

@@ -1,0 +1,117 @@
+{
+ "slug": "vscodium/darwin",
+ "host": 1994,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T07:10:36",
+ "catalog_version": "1.143.17232",
+ "catalog_id": "85d9af57691a",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T11:10:35Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T11:09:53Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 61183,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 31,
+ "first_install_output_tail": "Installing software...\nSuccess\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "1.143.17232"
+ ],
+ "package_version": "1.143.17232",
+ "context_after_install": {
+  "path": "/Applications/VSCodium.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/VSCodium.app/Contents/MacOS/VSCodium",
+  "bundle_id": "com.vscodium",
+  "versions": [
+   "1.143.17232"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 16,
+ "first_uninstall_output_tail": "r>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.vscodium.sfl* doesn't exist.\n/Users/<user>/Library/Application Support/VSCodium doesn't exist.\n/Users/<user>/Library/Caches/com.vscodium doesn't exist.\n/Users/<user>/Library/Caches/com.vscodium.ShipIt doesn't exist.\n/Users/<user>/Library/Caches/VSCodium doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.vscodium doesn't exist.\n/Users/<user>/Library/Preferences/com.vscodium*.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/com.vscodium.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "Installing software...\nSuccess\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "24044"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 46,
+ "open_reinstall_output_tail": "Installing software...\nSuccess\nApplication 'com.vscodium' was running; will relaunch after installation.\nQuitting application 'com.vscodium'...\nApplication 'com.vscodium' quit successfully.\nRelaunching application 'com.vscodium'...\nApplication 'com.vscodium' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'com.vscodium' was running; will relaunch after installation.",
+  "Quitting application 'com.vscodium'...",
+  "Application 'com.vscodium' quit successfully.",
+  "Relaunching application 'com.vscodium'...",
+  "Application 'com.vscodium' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "25241",
+   "path": "/Applications/VSCodium.app/Contents/MacOS/VSCodium",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 16,
+ "second_uninstall_output_tail": "oss.\nremoving /Users/<user>/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.vscodium.sfl3.\nremoving /Users/<user>/Library/Application Support/VSCodium.\n/Users/<user>/Library/Caches/com.vscodium doesn't exist.\n/Users/<user>/Library/Caches/com.vscodium.ShipIt doesn't exist.\n/Users/<user>/Library/Caches/VSCodium doesn't exist.\n/Users/<user>/Library/HTTPStorages/com.vscodium doesn't exist.\nremoving /Users/<user>/Library/Preferences/com.vscodium.plist.\n/Users/<user>/Library/Saved Application State/com.vscodium.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T07:21:25",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T11:21:23Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T11:20:44Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/vscodium_darwin-1994-071036.json"
+}

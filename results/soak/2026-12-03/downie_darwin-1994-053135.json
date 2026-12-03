@@ -1,0 +1,31 @@
+{
+ "slug": "downie/darwin",
+ "host": 1994,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T05:31:35",
+ "catalog_version": "4.13.6",
+ "catalog_id": "64bc34196167",
+ "findings": [
+  {
+   "shape": "add",
+   "msg": "add failed 500: unexpected EOF"
+  }
+ ],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T09:31:31Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T09:20:52Z"
+ },
+ "pool_slot": 90005,
+ "outcome": "findings (reproduced on retry)",
+ "finished": "2026-12-03T05:41:44",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:41:39Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T09:20:52Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/downie_darwin-1994-053135.json",
+ "retry_of": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/downie_darwin-1994-052125.json"
+}

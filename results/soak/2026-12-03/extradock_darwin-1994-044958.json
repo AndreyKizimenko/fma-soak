@@ -1,0 +1,117 @@
+{
+ "slug": "extradock/darwin",
+ "host": 1994,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T04:49:58",
+ "catalog_version": "4.4.20",
+ "catalog_id": "6d676dc94b9e",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T08:49:47Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T08:49:35Z"
+ },
+ "pool_slot": 90005,
+ "title_id": 60985,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 30,
+  "created": 1,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 46,
+ "first_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "4.4.20"
+ ],
+ "package_version": "4.4.20",
+ "context_after_install": {
+  "path": "/Applications/ExtraDock.app",
+  "bundle": "0:80 0755",
+  "executable": "0:80 0755",
+  "exe": "/Applications/ExtraDock.app/Contents/MacOS/ExtraDock",
+  "bundle_id": "dignicy.extraDock",
+  "versions": [
+   "4.4.20"
+  ]
+ },
+ "arch": {
+  "host": "arm64",
+  "exe": "x86_64 arm64"
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 31,
+ "first_uninstall_output_tail": "/Users/<user>/Library/Application Support/ExtraDock doesn't exist.\n/Users/<user>/Library/Caches/dignicy.extraDock doesn't exist.\n/Users/<user>/Library/HTTPStorages/dignicy.extraDock doesn't exist.\n/Users/<user>/Library/Preferences/dignicy.extraDock.lifecycle.plist doesn't exist.\n/Users/<user>/Library/Preferences/dignicy.extraDock.plist doesn't exist.\n/Users/<user>/Library/Saved Application State/dignicy.extraDock.savedState doesn't exist.\n",
+ "first_uninstall_exit_code": 0,
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 31,
+ "second_install_output_tail": "ontent-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk6</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 0,
+  "pids": [
+   "47342"
+  ],
+  "note": null
+ },
+ "open_reinstall_request": 202,
+ "open_reinstall_status": "installed",
+ "open_reinstall_seconds": 31,
+ "open_reinstall_output_tail": "t>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk5s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n\"disk5\" ejected.\nApplication 'dignicy.extraDock' was running; will relaunch after installation.\nQuitting application 'dignicy.extraDock'...\nApplication 'dignicy.extraDock' quit successfully.\nRelaunching application 'dignicy.extraDock'...\nApplication 'dignicy.extraDock' relaunched successfully.\n",
+ "open_reinstall_error_markers": [],
+ "open_reinstall_app_lines": [
+  "Application 'dignicy.extraDock' was running; will relaunch after installation.",
+  "Quitting application 'dignicy.extraDock'...",
+  "Application 'dignicy.extraDock' quit successfully.",
+  "Relaunching application 'dignicy.extraDock'...",
+  "Application 'dignicy.extraDock' relaunched successfully."
+ ],
+ "open_reinstall_processes_after": [
+  {
+   "pid": "48377",
+   "path": "/Applications/ExtraDock.app/Contents/MacOS/ExtraDock",
+   "on_disk": "1"
+  }
+ ],
+ "open_reinstall_after_starts": true,
+ "open_reinstall_after_close": "",
+ "open_reinstall": "done",
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 31,
+ "second_uninstall_output_tail": "removing /Users/<user>/Library/Application Support/ExtraDock.\nremoving /Users/<user>/Library/Caches/dignicy.extraDock.\nremoving /Users/<user>/Library/HTTPStorages/dignicy.extraDock.\nremoving /Users/<user>/Library/Preferences/dignicy.extraDock.lifecycle.plist.\nremoving /Users/<user>/Library/Preferences/dignicy.extraDock.plist.\n/Users/<user>/Library/Saved Application State/dignicy.extraDock.savedState doesn't exist.\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results",
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T05:00:24",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T09:00:19Z",
+  "restarted": "2026-12-03T07:25:35.276869Z",
+  "software_updated": "2026-12-03T08:59:53Z"
+ },
+ "record": "/Users/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/extradock_darwin-1994-044958.json"
+}
