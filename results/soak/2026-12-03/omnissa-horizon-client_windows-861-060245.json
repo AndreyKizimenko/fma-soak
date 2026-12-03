@@ -1,0 +1,109 @@
+{
+ "slug": "omnissa-horizon-client/windows",
+ "host": 861,
+ "build": "5.0.0-rc.2612022138 (219e695427)",
+ "started": "2026-12-03T06:02:45",
+ "catalog_version": "8.20.1",
+ "catalog_id": "e2594c1345ec",
+ "findings": [],
+ "host_at_start": {
+  "status": "online",
+  "seen": "2026-12-03T10:02:43Z",
+  "restarted": "2026-12-01T06:06:48.302037Z",
+  "software_updated": "2026-12-03T09:51:03Z"
+ },
+ "title_id": 50043,
+ "title_added_by_harness": true,
+ "present_before": false,
+ "listed_before_install": [],
+ "console_admin": true,
+ "leftovers": {
+  "ok": true,
+  "seconds": 40,
+  "created": 8,
+  "left": 0,
+  "items": {}
+ },
+ "first_install_request": 202,
+ "first_install_status": "installed",
+ "first_install_seconds": 62,
+ "first_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "first_install_error_markers": [],
+ "first_install_app_lines": [],
+ "first_present_after_install": true,
+ "inventory_versions": [
+  "8.20.1.43782309723",
+  "8.20.1"
+ ],
+ "package_version": "8.20.1",
+ "context_after_install": {
+  "install_locations": [
+   "C:\\Program Files\\Omnissa\\Omnissa Horizon Client\\"
+  ],
+  "names": [
+   "Omnissa Horizon Client"
+  ],
+  "versions": [
+   "8.20.1"
+  ]
+ },
+ "patched_query_passes": true,
+ "first_uninstall_request": 202,
+ "first_uninstall_status": null,
+ "first_uninstall_seconds": 61,
+ "first_uninstall_output_tail": "Found 2 matching uninstall entries\nRunning: MsiExec.exe /X{85E947A4-F693-4F76-80A1-2CA134271C6B} /quiet /norestart\nmsiexec exit code: 3010\n",
+ "first_uninstall_exit_code": 0,
+ "restarts_in_cycle": [
+  {
+   "after": "first_uninstall",
+   "result": "restarted",
+   "at": "2026-12-03T10:22:52+00:00"
+  },
+  {
+   "after": "second_uninstall",
+   "result": "restarted",
+   "at": "2026-12-03T10:42:36+00:00"
+  }
+ ],
+ "restarted_after": [
+  "first_uninstall",
+  "second_uninstall"
+ ],
+ "first_present_after_uninstall": false,
+ "second_install_request": 202,
+ "second_install_status": "installed",
+ "second_install_seconds": 62,
+ "second_install_output_tail": "Installing software...\nSuccess\nInstall exit code: 0\n",
+ "second_install_error_markers": [],
+ "second_install_app_lines": [],
+ "second_present_after_install": true,
+ "open_reinstall_before_open": {
+  "exit": 4,
+  "pids": [],
+  "note": "NO_TARGET"
+ },
+ "open_reinstall": "skipped: couldn't open the app ({'exit': 4, 'pids': [], 'note': 'NO_TARGET'})",
+ "event_log_errors": [],
+ "second_uninstall_request": 202,
+ "second_uninstall_status": null,
+ "second_uninstall_seconds": 62,
+ "second_uninstall_output_tail": "Found 2 matching uninstall entries\nRunning: MsiExec.exe /X{85E947A4-F693-4F76-80A1-2CA134271C6B} /quiet /norestart\nmsiexec exit code: 3010\n",
+ "second_uninstall_exit_code": 0,
+ "second_present_after_uninstall": false,
+ "presence_query_errors": [
+  "200 timeout waiting for results"
+ ],
+ "outcome": "pass",
+ "finished": "2026-12-03T06:43:01",
+ "host_at_end": {
+  "status": "online",
+  "seen": "2026-12-03T10:42:59Z",
+  "restarted": "2026-12-03T10:12:53.451496Z",
+  "software_updated": "2026-12-03T10:26:52Z"
+ },
+ "host_disruption": [
+  "restarted at 2026-12-03T10:12:53.451496Z"
+ ],
+ "record": "/home/runner/work/fma-soak/fma-soak/harness/results/soak/2026-12-03/omnissa-horizon-client_windows-861-060245.json",
+ "crosshost_of": "soak/2026-12-01/omnissa-horizon-client_windows-859-015418.json"
+}
