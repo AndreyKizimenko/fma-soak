@@ -1,9 +1,8 @@
 {
  "harness_titles": {
-  "miro/windows": 60027
+  "miro/windows": 60027,
+  "infix-pdf-editor/windows": 61227
  },
- "harness_installed": {
-  "sublime-text/windows@861": true
- },
+ "harness_installed": {},
  "harness_pins": {}
 }
