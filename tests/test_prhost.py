@@ -58,14 +58,14 @@ class Windows(Base):
         r = self.run_one(man(url="https://x/foo.msix"))
         self.assertTrue(r["outcome"].startswith("not run: msix installer"))
 
-    def test_too_big_not_run(self):
-        r = self.run_one(man(), download_to=lambda *a: (None, "installer is 300 MB; qa.fleetdm.com takes uploads up to ~95 MB"))
-        self.assertIn("300 MB", r["outcome"])
+    def test_add_failed_not_run(self):
+        r = self.run_one(man(), add_package=lambda *a: (None, "Fleet couldn't add it: received response status code 403"))
+        self.assertEqual(r["outcome"], "not run: Fleet couldn't add it: received response status code 403")
 
-    def test_upload_refused_not_run_and_cycle_uses_title(self):
-        r = self.run_one(man(), download_to=lambda *a: (os.path.join(self.tmp, "f.msi"), None),
-                         upload=lambda *a: (None, "upload refused 413: too large"))
-        self.assertIn("413", r["outcome"])
+    def test_add_gets_manifest_url_hash_and_scripts(self):
+        seen = []
+        self.run_one(man(sha="ab" * 32), add_package=lambda *a: seen.append(a) or (None, "stop"))
+        self.assertEqual(seen, [("https://x/foo.msi", "ab" * 32, "a", "b")])
 
     def test_cycle_runs_with_override_and_title_is_removed(self):
         seen = {}
@@ -74,14 +74,67 @@ class Windows(Base):
             seen["manifest"] = R.catalog_manifest(slug)
             return {"outcome": "pass", "findings": [], "record": os.path.join(H.PR_WS, "results", "soak", "x.json")}
         with mock.patch.object(H.P, "fetch", lambda sha, path: man()), mock.patch.object(R, "run", fake_run), \
-                mock.patch.object(H, "download_to", lambda *a: (os.path.join(self.tmp, "f.msi"), None)), \
-                mock.patch.object(H, "upload", lambda *a: (4242, None)):
+                mock.patch.object(H, "add_package", lambda *a: (4242, None)):
             H.windows({"windows": [ITEM]}, 629)
         self.assertEqual(seen["tid"], 4242)
         self.assertEqual(seen["manifest"]["versions"][0]["installer_url"], "https://x/foo.msi")
         self.assertNotIn("foo/windows", R.TITLE_OVERRIDE)
         self.assertIn(("DELETE", "/software/titles/4242/available_for_install?fleet_id=99"), self.calls)
         self.assertEqual(json.load(open(H.result_path(ITEM)))["outcome"], "pass")
+
+
+class AddPackage(Base):
+    """Fleet fetches the installer from the URL (POST /software/batch); the runner never uploads it."""
+    def add(self, replies, sha="ab" * 32, timeout=1800):
+        replies = iter(replies)
+        def api(*a):
+            self.calls.append(a)
+            return next(replies)
+        with mock.patch.object(R, "api", api), mock.patch.object(H.time, "sleep"):
+            return H.add_package("https://x/foo.msi", sha, "inst", "uninst", timeout=timeout)
+
+    FLEET = (200, {"fleet": {"name": "fma-soak PR checks"}})
+
+    def test_posts_url_hash_and_scripts_then_polls_for_the_title(self):
+        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}), (200, {"status": "processing"}),
+                      (200, {"status": "completed", "packages": [{"title_id": 77, "url": "https://x/foo.msi"}]})])
+        self.assertEqual(r, (77, None))
+        method, path, body = self.calls[1]
+        self.assertEqual((method, path), ("POST", "/software/batch?fleet_name=fma-soak+PR+checks"))
+        self.assertEqual(body, {"software": [{"url": "https://x/foo.msi", "sha256": "ab" * 32,
+                                              "install_script": "inst", "uninstall_script": "uninst"}]})
+        self.assertEqual(self.calls[2][:2], ("GET", "/software/batch/u1?fleet_name=fma-soak+PR+checks"))
+
+    def test_no_check_hash_is_left_out(self):
+        self.add([self.FLEET, (202, {"request_uuid": "u1"}), (200, {"status": "completed", "packages": [{"title_id": 5}]})],
+                 sha="no_check")
+        self.assertNotIn("sha256", self.calls[1][2]["software"][0])
+
+    def test_failed_add_returns_fleets_reason(self):
+        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}),
+                      (200, {"status": "failed", "message": "URL (https://x/foo.msi) received response status code 403"})])
+        self.assertEqual(r, (None, "Fleet couldn't add it: URL (https://x/foo.msi) received response status code 403"))
+
+    def test_hash_mismatch_removes_the_title(self):
+        r = self.add([self.FLEET, (202, {"request_uuid": "u1"}),
+                      (200, {"status": "completed", "packages": [{"title_id": 77, "hash_sha256": "cd" * 32}]}), (204, {})])
+        self.assertEqual(r, (None, "SHA-256 mismatch (see the installer row)"))
+        self.assertEqual(self.calls[-1], ("DELETE", "/software/titles/77/available_for_install?fleet_id=99"))
+
+    def test_refused_add_is_not_polled(self):
+        r = self.add([self.FLEET, (422, {"message": "Validation Failed: install script required"})])
+        self.assertEqual(r, (None, "add refused 422: Validation Failed: install script required"))
+        self.assertEqual(len(self.calls), 2)
+
+    def test_gives_up_after_the_timeout(self):
+        clock = iter(range(0, 10_000, 60))
+        with mock.patch.object(H.time, "time", lambda: next(clock)):
+            r = self.add([self.FLEET, (202, {"request_uuid": "u1"})] + [(200, {"status": "processing"})] * 50, timeout=600)
+        self.assertEqual(r, (None, "Fleet was still adding it after 10 min"))
+
+    def test_unknown_fleet_is_an_error(self):
+        with self.assertRaisesRegex(RuntimeError, "fleet's name"):
+            self.add([(404, {"message": "Resource Not Found"})])
 
 
 class Publish(unittest.TestCase):

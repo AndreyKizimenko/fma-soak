@@ -8,10 +8,13 @@ an FMA. Two routes:
            is a local origin (pipeline/origin.py) serving the PR head's manifest: the app is added as a real FMA,
            every installer type (.dmg/.zip/.pkg) and Fleet's own FMA flow. The runner enrolls into it with fleetd.
            A real macOS VM, but not MDM-enrolled and with GitHub's preinstalled tools (the pool runners' caveats).
-  windows  the PR's installer uploaded as a custom package to the PR-checks fleet on qa.fleetdm.com, with the
+  windows  the PR's installer added as a custom package to the PR-checks fleet on qa.fleetdm.com, with the
            manifest's install and uninstall scripts, and cycled on that fleet's Windows host (629, Windows 11 ARM).
-           Custom packages take .exe/.msi only, and Cloudflare in front of qa.fleetdm.com refuses uploads over
-           ~100 MB; anything else is "not run" with the reason.
+           Fleet downloads the installer from the manifest's URL itself (POST /software/batch), so the installer no
+           longer passes through Cloudflare in front of qa.fleetdm.com, which refuses request bodies over 100 MB.
+           The scripts still do, and Cloudflare's WAF blocks any body containing "${env:" (every Windows install
+           script has ${env:INSTALLER_PATH}): until qa.fleetdm.com has an exception for that rule, adds come back
+           "not run: add refused 403". Custom packages take .exe/.msi only; anything else is "not run" with the reason.
 
 Each app's result goes to results/prs/host/<pr>-<head10>-<app>_<platform>.json, which prcheck.py turns into the
 draft's "host cycle" row. The cycle's own records and state live under results/prs/ws/ (R.WS points there), apart
@@ -20,7 +23,7 @@ from the soak's: the soak's digest, ledger and trends never see a PR run.
   python3 prhost.py darwin  --plan plan.json --host 1 --origin pipeline/state/origin --ctl ... --ctl-config ...
   python3 prhost.py windows --plan plan.json --host 629
 """
-import argparse, datetime, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, uuid
+import argparse, datetime, json, os, re, subprocess, sys, tempfile, time, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -31,7 +34,6 @@ HARNESS = R.WS  # before it's pointed at the PR workspace
 HOST_DIR = os.path.join(HARNESS, "results", "prs", "host")
 PR_WS = os.path.join(HARNESS, "results", "prs", "ws")
 CFG = R.CFG.get("prcheck", {})
-UPLOAD_MAX_MB = CFG.get("windows_upload_max_mb", 95)
 CUSTOM_TYPES = ("msi", "exe")
 
 
@@ -155,46 +157,45 @@ def installer_type(url):
     return m.group(1) if m else None
 
 
-def download_to(url, want, max_mb, dest_dir):
-    """(path, None) or (None, why not)."""
-    h, n = hashlib.sha256(), 0
-    name = re.sub(r"[^A-Za-z0-9._-]", "_", os.path.basename(url.split("?")[0])) or "installer"
-    path = os.path.join(dest_dir, name)
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=P.UA), timeout=120) as r, open(path, "wb") as f:
-            size = r.headers.get("Content-Length")
-            if size and int(size) > max_mb << 20:
-                return None, f"installer is {int(size) >> 20} MB; qa.fleetdm.com takes uploads up to ~{max_mb} MB"
-            for chunk in iter(lambda: r.read(1 << 20), b""):
-                h.update(chunk); f.write(chunk); n += len(chunk)
-                if n > max_mb << 20:
-                    return None, f"installer is over {max_mb} MB; qa.fleetdm.com takes uploads up to ~{max_mb} MB"
-    except Exception as e:
-        return None, f"download failed: {type(e).__name__}: {str(e)[:120]}"
-    if want != "no_check" and h.hexdigest() != want:
-        return None, "SHA-256 mismatch (see the installer row)"
-    return path, None
+def fleet_name():
+    """POST /software/batch takes the fleet's name, not its id."""
+    st, d = R.api("GET", f"/fleets/{R.FID}")
+    name = (d.get("fleet") or d.get("team") or {}).get("name") if st == 200 else None
+    if not name:
+        raise RuntimeError(f"can't read the PR-checks fleet's name: {st} {d.get('message')}")
+    return name
 
 
-def upload(path, install_script, uninstall_script):
-    """POST /software/package (multipart, like the UI) into the PR-checks fleet. (title id, None) or (None, why)."""
-    b = uuid.uuid4().hex
-    fields = {"fleet_id": R.FID, "install_script": install_script, "uninstall_script": uninstall_script}
-    body = b"".join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in fields.items())
-    body += (f'--{b}\r\nContent-Disposition: form-data; name="software"; filename="{os.path.basename(path)}"\r\n'
-             f"Content-Type: application/octet-stream\r\n\r\n").encode() + open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
-    req = urllib.request.Request(f"{R.BASE}/software/package", method="POST", data=body,
-                                 headers={"Authorization": "Bearer " + R.TOKEN, "User-Agent": "fleet-qa-fma-soak",
-                                          "Content-Type": "multipart/form-data; boundary=" + b})
-    try:
-        with urllib.request.urlopen(req, timeout=1800) as r:
-            d = json.loads(r.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        raw = e.read()[:300].decode(errors="replace")
-        return None, f"upload refused {e.code}: {raw}"
-    pkg = d.get("software_package") or d
-    tid = pkg.get("title_id") or pkg.get("software_title_id")
-    return (tid, None) if tid else (None, f"upload returned no title id: {str(d)[:200]}")
+def add_package(url, sha256, install_script, uninstall_script, timeout=R.STEP_TIMEOUT):
+    """The installer as a custom package in the PR-checks fleet, fetched by Fleet from the manifest's URL.
+    (title id, None) or (None, why). The batch call sets the fleet's whole package list, which is safe here: the fleet
+    holds only this job's package (drop_custom_titles, and the workflow runs one prcheck at a time)."""
+    pkg = {"url": url, "install_script": install_script, "uninstall_script": uninstall_script}
+    if sha256 and sha256 != "no_check":
+        pkg["sha256"] = sha256
+    q = urllib.parse.urlencode({"fleet_name": fleet_name()})
+    st, d = R.api("POST", f"/software/batch?{q}", {"software": [pkg]})
+    uid = d.get("request_uuid") if st in (200, 202) else None
+    if not uid:
+        return None, f"add refused {st}: {d.get('message')}"
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        time.sleep(R.POLL)
+        st, d = R.api("GET", f"/software/batch/{uid}?{q}")
+        if st == 404:
+            return None, "Fleet lost track of the add (request not found)"
+        if st != 200 or d.get("status") == "processing":
+            continue
+        if d.get("status") == "failed":
+            return None, f"Fleet couldn't add it: {str(d.get('message'))[:200]}"
+        got = next((p for p in d.get("packages") or [] if p.get("title_id")), None)
+        if not got:
+            return None, f"add finished without a title: {str(d)[:200]}"
+        if "sha256" in pkg and got.get("hash_sha256") and got["hash_sha256"] != pkg["sha256"]:
+            R.api("DELETE", f"/software/titles/{got['title_id']}/available_for_install?fleet_id={R.FID}")
+            return None, "SHA-256 mismatch (see the installer row)"
+        return got["title_id"], None
+    return None, f"Fleet was still adding it after {timeout // 60} min"
 
 
 def drop_custom_titles():
@@ -228,13 +229,9 @@ def windows(plan, host, until=None):
                                               f"(qa.fleetdm.com takes .exe/.msi)", where=where, attempt=attempt)
                 print(f"#{item['pr']} {item['slug']}: {r['outcome']}")
                 continue
-            path, why = download_to(v["installer_url"], v.get("sha256"), UPLOAD_MAX_MB, tmp)
-            if not path:
-                r = save_result(item, outcome=f"not run: {why}", where=where, attempt=attempt)
-                print(f"#{item['pr']} {item['slug']}: {r['outcome']}")
-                continue
             refs = manifest.get("refs") or {}
-            tid, why = upload(path, refs.get(v.get("install_script_ref"), ""), refs.get(v.get("uninstall_script_ref"), ""))
+            tid, why = add_package(v["installer_url"], v.get("sha256"), refs.get(v.get("install_script_ref"), ""),
+                                   refs.get(v.get("uninstall_script_ref"), ""))
             if not tid:
                 r = save_result(item, outcome=f"not run: {why}", where=where, attempt=attempt)
                 print(f"#{item['pr']} {item['slug']}: {r['outcome']}")
