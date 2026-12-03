@@ -1376,7 +1376,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-02T20:04:57"
  },
  "59457": {
   "head": "4cd3ea2da2618863f2a8aaf90dc9903c8d0b144c",
@@ -1388,9 +1389,7 @@
   "apps": {
    "jamovi/darwin": "fail"
   },
-  "host_pending": [
-   "jamovi/darwin"
-  ],
+  "host_pending": [],
   "detail": {
    "pr": {
     "number": 59457,
@@ -1429,16 +1428,17 @@
       },
       {
        "check": "host cycle",
-       "ok": null,
-       "detail": "pending: queued for the next host run"
+       "ok": "warn",
+       "detail": "environment: host unreliable during the cycle (restarted at 2026-12-02T23:39:48.259023Z); [add] add failed 500: mismatch in maintained app SHA256 hash (GitHub macOS runner (throwaway Fleet 5.0.0-rc.2611301918 (25457173c7)), not MDM-enrolled)"
       }
      ],
      "verdict": "fail",
      "path": "ee/maintained-apps/outputs/jamovi/darwin.json",
-     "host_pending": true
+     "host_pending": false
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-02T20:04:58"
  },
  "58980": {
   "head": "ac49d7d0a100817bd0f9fa65ad894a821cb7292a",
@@ -1652,12 +1652,6 @@
    "zoom-arm64/windows": "pass"
   },
   "host_pending": [
-   "git-arm64/windows",
-   "github-desktop-arm64/windows",
-   "google-chrome-arm64/windows",
-   "intellij-idea-arm64/windows",
-   "microsoft-teams-arm64/windows",
-   "notepad++-arm64/windows",
    "notepad++/windows",
    "phpstorm-arm64/windows",
    "powershell-arm64/windows",
@@ -1918,12 +1912,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url( (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/git-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "github-desktop-arm64/windows",
@@ -1949,12 +1943,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 255 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/github-desktop-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "google-chrome-arm64/windows",
@@ -1980,12 +1974,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 170 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "warn",
      "path": "ee/maintained-apps/outputs/google-chrome-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "intellij-idea-arm64/windows",
@@ -2011,12 +2005,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: installer is 1132 MB; qa.fleetdm.com takes uploads up to ~95 MB (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/intellij-idea-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "microsoft-teams-arm64/windows",
@@ -2042,12 +2036,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: msix installer can't be a custom package (qa.fleetdm.com takes .exe/.msi) (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/microsoft-teams-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "notepad++-arm64/windows",
@@ -2073,12 +2067,12 @@
       {
        "check": "host cycle",
        "ok": null,
-       "detail": "pending: queued for the next host run"
+       "detail": "not run: upload refused 403: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Blocked</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url( (host 629 (Windows 11 ARM) in the PR-checks fleet on qa.fleetdm.com, custom package)"
       }
      ],
      "verdict": "pass",
      "path": "ee/maintained-apps/outputs/notepad++-arm64/windows.json",
-     "host_pending": true
+     "host_pending": false
     },
     {
      "slug": "notepad++/windows",
@@ -2423,7 +2417,8 @@
      "host_pending": true
     }
    ]
-  }
+  },
+  "refreshed": "2026-12-02T20:04:58"
  },
  "42733": {
   "head": "66980a8bb78722374043bc4f89526c88ca57f417",
